@@ -1,0 +1,46 @@
+cases:
+  - name: Astra Microwave — BEL MPR subsystem order
+    event_date: 2024-03-28
+    symbol: ASTRAMICRO
+    beneficiary_type: DIRECT
+    catalyst: ₹385.58 crore MPR subsystem order from Bharat Electronics, 36-month execution.
+    source_url: https://nsearchives.nseindia.com/corporate/ASTRAMICRO_28032024140113_Orderbookintimation.pdf
+    expected_lesson: A primary filing, named customer, value and execution period make this a high-quality direct catalyst.
+  - name: Transformers & Rectifiers — POWERGRID transformer order
+    event_date: 2024-02-24
+    symbol: TRIL
+    beneficiary_type: DIRECT
+    catalyst: ₹232 crore POWERGRID order for 500 MVA transformers, 21-month execution.
+    source_url: https://nsearchives.nseindia.com/corporate/TRIL_26022024090433_IntimationOrderPGCIL24022024.pdf
+    expected_lesson: A material, binding, quantified order from a credible customer should enter the direct queue.
+  - name: HBL Engineering — Indian Railways Kavach order
+    event_date: 2024-12-14
+    symbol: HBLENGINE
+    fallback_symbol: HBLPOWER
+    beneficiary_type: DIRECT
+    catalyst: ₹1,522.40 crore order for onboard Kavach/TCAS equipment for 2,200 locomotives.
+    source_url: https://www.bseindia.com/xml-data/corpfiling/AttachHis/07a0a3b1-2b70-4003-8322-9ecf4dfde4c3.pdf
+    expected_lesson: Large quantified order plus railway-safety sector tailwind is a strong direct candidate, subject to execution and working-capital checks.
+  - name: Dynamatic Technologies — HAL Su-30MKI value-chain hypothesis
+    event_date: 2024-12-12
+    symbol: DYNAMATECH
+    beneficiary_type: ADJACENT
+    catalyst: Ministry of Defence ₹13,500 crore contract with HAL for 12 Su-30MKI aircraft with 62.6% indigenous content.
+    source_url: https://pib.gov.in/PressReleasePage.aspx?PRID=2083948
+    linkage_url: https://dynamatics.com/annual-reports.aspx
+    expected_lesson: The radar should surface an evidence-backed aerospace supplier as adjacent, but keep it WATCHLIST until program content or a supplier order is confirmed.
+  - name: Gensol Engineering — EV pre-orders
+    event_date: 2025-01-28
+    symbol: GENSOL
+    beneficiary_type: DIRECT_FAILURE
+    catalyst: Company announced 30,000 EV pre-orders; SEBI later found the underlying documents were non-binding MOUs without price or delivery schedules.
+    source_url: https://www.bseindia.com/xml-data/corpfiling/AttachHis/602440a8-a4e5-4d34-875c-7a5b0c4fafbc.pdf
+    failure_source_url: https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/confirm_order_gensol_engg.pdf
+    expected_lesson: Headline NLP alone fails. Binding status, pricing, delivery, debt service, related parties and governance must be hard gates.
+  - name: Borosil Renewables — solar value-chain tailwind but earnings failure
+    event_date: 2024-05-28
+    symbol: BORORENEW
+    beneficiary_type: ADJACENT_FAILURE
+    catalyst: Solar capacity remained a sector tailwind, but the solar-glass supplier reported a ₹53.32 crore Q4 loss and later suffered imported-glass price pressure.
+    source_url: https://www.cnbctv18.com/market/borosil-renewables-shares-tank-more-than-5-after-weak-q4-earnings-19418797.htm
+    expected_lesson: A correct value-chain map can still lose money when import pricing, utilisation and costs overwhelm demand growth; financial and risk checks must veto the theme.

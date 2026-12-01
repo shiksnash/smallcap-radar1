@@ -1,0 +1,28 @@
+sectors:
+  Defence & aerospace:
+    search_terms: [defence order, aerospace order, Ministry of Defence, defence procurement]
+    keywords: [defence, defense, aerospace, missile, radar, army, navy, air force, drdo, hal, bel, tejas, ammunition]
+  Electronics & semiconductors:
+    search_terms: [electronics manufacturing, semiconductor India, electronics PLI, component localisation]
+    keywords: [electronics, semiconductor, chip, ems, pcb, component, mobile manufacturing, pli]
+  Power-grid equipment & capital goods:
+    search_terms: [power transmission order, grid equipment, transformer order, power capex]
+    keywords: [power grid, transmission, transformer, substation, conductor, switchgear, grid expansion, reactor]
+  Renewable energy & storage:
+    search_terms: [renewable energy India, solar order, battery storage, green hydrogen]
+    keywords: [renewable, solar, wind, battery, storage, green hydrogen, photovoltaic, electrolyser]
+  Railways & transport infrastructure:
+    search_terms: [Indian Railways order, Kavach order, railway tender, metro order]
+    keywords: [railway, railways, metro, kavach, tcas, wagon, locomotive, signalling, station redevelopment]
+  Industrial manufacturing:
+    search_terms: [India industrial capex, manufacturing investment, factory expansion, industrial order]
+    keywords: [industrial, manufacturing, factory, capex, machinery, gearbox, compressor, automation]
+  Healthcare & pharmaceuticals:
+    search_terms: [India pharma approval, USFDA India, drug approval, pharma capacity]
+    keywords: [pharma, pharmaceutical, drug, usfda, api, hospital, medical device, cdmo, healthcare]
+  Data centres & digital infrastructure:
+    search_terms: [India data centre investment, hyperscale India, cloud infrastructure India, telecom order]
+    keywords: [data centre, data center, hyperscale, cloud, fibre, fiber, telecom, digital infrastructure, server]
+  Water & waste infrastructure:
+    search_terms: [India water treatment order, sewage project, desalination India, waste management tender]
+    keywords: [water treatment, wastewater, sewage, desalination, waste management, effluent, municipal water]

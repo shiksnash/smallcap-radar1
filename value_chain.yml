@@ -1,0 +1,144 @@
+# Curated, evidence-required relationships. A row is eligible only when the
+# beneficiary is in the current small-cap universe. Revenue exposure is never
+# guessed: use "undisclosed" unless a primary source states a number.
+relationships:
+  - sector: Defence & aerospace
+    trigger_aliases: [Hindustan Aeronautics, HAL, Tejas, Su-30]
+    beneficiary_symbol: DYNAMATECH
+    beneficiary_company: Dynamatic Technologies Ltd.
+    role: airframe structures and assemblies
+    relationship: Manufactures complex aerostructures for Indian and global aerospace programs; a HAL/aircraft-production catalyst can increase content demand.
+    evidence_title: Dynamatic Technologies aerospace capabilities and annual reports
+    evidence_url: https://dynamatics.com/annual-reports.aspx
+    revenue_exposure: undisclosed by trigger program
+    mapping_confidence: 4
+  - sector: Defence & aerospace
+    trigger_aliases: [Bharat Electronics, BEL, radar, electronic warfare]
+    beneficiary_symbol: ASTRAMICRO
+    beneficiary_company: Astra Microwave Products Ltd.
+    role: RF and microwave modules, radar and electronic-warfare subsystems
+    relationship: Defence-electronics subsystem supplier; large radar/electronic-warfare awards can pull through RF and microwave content.
+    evidence_title: Astra Microwave FY2024-25 annual report
+    evidence_url: https://astramwp.com/wp-content/uploads/2025/08/Astra-Annual-Report-FY25.pdf
+    revenue_exposure: disclosed at defence/space/meteorology segment level; customer-program exposure not separately disclosed
+    mapping_confidence: 4
+  - sector: Defence & aerospace
+    trigger_aliases: [ISRO, launch vehicle, cryogenic engine, space mission]
+    beneficiary_symbol: MTARTECH
+    beneficiary_company: MTAR Technologies Ltd.
+    role: precision-engineered assemblies for civil nuclear, space and defence
+    relationship: Manufactures mission-critical precision assemblies used in space and clean-energy programs; launch cadence can pull through component demand.
+    evidence_title: MTAR financial information and annual reports
+    evidence_url: https://mtar.in/financial-information/
+    revenue_exposure: customer concentration is disclosed in annual reports; trigger-specific exposure undisclosed
+    mapping_confidence: 4
+  - sector: Power-grid equipment & capital goods
+    trigger_aliases: [Power Grid Corporation, POWERGRID, transmission project, substation]
+    beneficiary_symbol: TRIL
+    beneficiary_company: Transformers & Rectifiers (India) Ltd.
+    role: power transformers and reactors
+    relationship: Supplies grid equipment including transformers to transmission utilities; POWERGRID awards can translate into transformer demand.
+    evidence_title: Company filing for POWERGRID order
+    evidence_url: https://nsearchives.nseindia.com/corporate/TRIL_26022024090433_IntimationOrderPGCIL24022024.pdf
+    revenue_exposure: order-specific value appears in each exchange filing; recurring customer share undisclosed
+    mapping_confidence: 5
+  - sector: Power-grid equipment & capital goods
+    trigger_aliases: [Power Grid Corporation, POWERGRID, transmission line, T&D capex]
+    beneficiary_symbol: SKIPPER
+    beneficiary_company: Skipper Ltd.
+    role: transmission towers, poles and EPC
+    relationship: Transmission-line capex pulls through tower and EPC demand.
+    evidence_title: Skipper investor relations and annual reports
+    evidence_url: https://www.skipperlimited.com/investor-relations/annual-reports.aspx
+    revenue_exposure: segment exposure disclosed; prime-specific exposure undisclosed
+    mapping_confidence: 3
+  - sector: Power-grid equipment & capital goods
+    trigger_aliases: [transmission line, grid expansion, renewable evacuation, conductor]
+    beneficiary_symbol: APARINDS
+    beneficiary_company: Apar Industries Ltd.
+    role: conductors and power cables
+    relationship: Grid and renewable-evacuation capex increases demand for conductors and cables.
+    evidence_title: Apar Industries annual reports
+    evidence_url: https://apar.com/investor/annual-reports/
+    revenue_exposure: conductor and cable segment revenue disclosed; project-specific exposure undisclosed
+    mapping_confidence: 3
+  - sector: Railways & transport infrastructure
+    trigger_aliases: [Indian Railways, Kavach, TCAS, locomotive]
+    beneficiary_symbol: HBLENGINE
+    beneficiary_company: HBL Engineering Ltd.
+    role: train-collision avoidance (Kavach/TCAS) equipment
+    relationship: Supplies onboard Kavach/TCAS equipment; railway safety rollout is a direct demand driver even when the headline is at network level.
+    evidence_title: HBL exchange filing for ₹1,522.40 crore Kavach order
+    evidence_url: https://www.bseindia.com/xml-data/corpfiling/AttachHis/07a0a3b1-2b70-4003-8322-9ecf4dfde4c3.pdf
+    revenue_exposure: ₹1,522.40 crore order in the cited filing; wider rollout exposure undisclosed
+    mapping_confidence: 5
+  - sector: Railways & transport infrastructure
+    trigger_aliases: [Indian Railways, Kavach, TCAS, railway signalling]
+    beneficiary_symbol: KERNEX
+    beneficiary_company: Kernex Microsystems (India) Ltd.
+    role: railway safety and anti-collision systems
+    relationship: Railway safety spending can create tender opportunities for approved signalling and anti-collision vendors.
+    evidence_title: Kernex investor disclosures
+    evidence_url: https://www.kernex.in/investors/
+    revenue_exposure: contract-specific; recurring Indian Railways share should be verified from the latest annual report
+    mapping_confidence: 3
+  - sector: Renewable energy & storage
+    trigger_aliases: [solar module, solar manufacturing, photovoltaic, solar capacity]
+    beneficiary_symbol: BORORENEW
+    beneficiary_company: Borosil Renewables Ltd.
+    role: solar glass
+    relationship: Domestic PV module capacity pulls through demand for solar glass, subject to import pricing and utilisation.
+    evidence_title: Borosil Renewables FY2024-25 annual report
+    evidence_url: https://borosilrenewables.com/Files/Borosil%20Renewables%20AR%202024-25.pdf
+    revenue_exposure: solar-glass-led business; customer-program exposure undisclosed
+    mapping_confidence: 4
+  - sector: Electronics & semiconductors
+    trigger_aliases: [electronics PLI, electronics manufacturing, semiconductor, localisation]
+    beneficiary_symbol: KAYNES
+    beneficiary_company: Kaynes Technology India Ltd.
+    role: electronics system design and manufacturing
+    relationship: Electronics localisation and OEM outsourcing can pull through EMS and box-build demand.
+    evidence_title: Kaynes Technology investor relations
+    evidence_url: https://www.kaynestechnology.co.in/investor-relations/
+    revenue_exposure: sector mix disclosed; individual policy-event exposure undisclosed
+    mapping_confidence: 3
+  - sector: Data centres & digital infrastructure
+    trigger_aliases: [data centre, hyperscale, cloud capacity, AI infrastructure]
+    beneficiary_symbol: ANANTRAJ
+    beneficiary_company: Anant Raj Ltd.
+    role: data-centre capacity owner/operator
+    relationship: New hyperscale and AI-capacity commitments can tighten local capacity and support data-centre utilisation.
+    evidence_title: Anant Raj investor presentations and annual reports
+    evidence_url: https://anantrajlimited.com/investors/
+    revenue_exposure: data-centre contribution should be taken from the latest presentation; trigger-specific exposure undisclosed
+    mapping_confidence: 3
+  - sector: Water & waste infrastructure
+    trigger_aliases: [water treatment, desalination, sewage treatment, municipal water]
+    beneficiary_symbol: WABAG
+    beneficiary_company: VA Tech Wabag Ltd.
+    role: water-treatment EPC and operations
+    relationship: Municipal and industrial water capex creates EPC and O&M tender opportunities.
+    evidence_title: VA Tech Wabag annual reports
+    evidence_url: https://www.wabag.com/investors/annual-reports/
+    revenue_exposure: order-specific; government/customer concentration should be verified in the latest report
+    mapping_confidence: 3
+  - sector: Industrial manufacturing
+    trigger_aliases: [industrial capex, factory expansion, manufacturing investment]
+    beneficiary_symbol: ELECON
+    beneficiary_company: Elecon Engineering Co. Ltd.
+    role: industrial gears and material handling equipment
+    relationship: Broad industrial capex can pull through demand for gearboxes and material-handling systems.
+    evidence_title: Elecon annual reports
+    evidence_url: https://www.elecon.com/investors/annual-reports
+    revenue_exposure: segment exposure disclosed; project-specific exposure undisclosed
+    mapping_confidence: 2
+  - sector: Healthcare & pharmaceuticals
+    trigger_aliases: [USFDA approval, drug approval, pharma capacity, API localisation]
+    beneficiary_symbol: LAURUSLABS
+    beneficiary_company: Laurus Labs Ltd.
+    role: APIs, intermediates and contract development/manufacturing
+    relationship: Drug approvals and supply-chain localisation can pull through API/intermediate and CDMO demand, but linkage must be verified per molecule/customer.
+    evidence_title: Laurus Labs annual reports
+    evidence_url: https://www.lauruslabs.com/investors/annual-reports.html
+    revenue_exposure: segment mix disclosed; named-customer exposure generally undisclosed
+    mapping_confidence: 2

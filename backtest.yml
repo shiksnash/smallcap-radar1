@@ -1,0 +1,27 @@
+name: Historical event study
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python backtest.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-event-study
+          path: |
+            docs/backtest_results.md
+            docs/backtest_results.json
+          retention-days: 30
