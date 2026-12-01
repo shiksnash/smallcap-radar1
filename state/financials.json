@@ -1,0 +1,44 @@
+{
+  "WELCORP": {
+    "fetched_at": "2026-12-01T13:40:35.603217+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "CROMPTON": {
+    "fetched_at": "2026-12-01T13:40:37.596553+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "CLEANMAX": {
+    "fetched_at": "2026-12-01T13:40:39.575045+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "INDIACEM": {
+    "fetched_at": "2026-12-01T13:40:41.826035+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "DYNAMATECH": {
+    "fetched_at": "2026-12-01T13:40:43.877350+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "ASTRAMICRO": {
+    "fetched_at": "2026-12-01T13:40:45.975220+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  }
+}
