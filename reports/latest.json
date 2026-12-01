@@ -1,0 +1,376 @@
+{
+  "meta": {
+    "version": "2.0",
+    "generated_at_utc": "2026-12-01T13:20:35.361097+00:00",
+    "generated_at_ist": "2026-12-01T18:50:35.361097+05:30",
+    "universe_count": 251,
+    "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "news_items_seen": 16,
+    "candidate_count": 0,
+    "flagged_count": 0,
+    "direct_count": 0,
+    "adjacent_count": 0,
+    "value_chain_mappings_loaded": 14,
+    "warnings": [],
+    "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
+  },
+  "score_guide": {
+    "sector_score": "0-25 opportunity score: volume 0-7 + source quality 0-5 + breadth 0-5 + recency 0-4 + momentum 0-4 - negative penalty 0-10. Higher means stronger, fresher, broader and more credible positive catalyst evidence; it is not a probability of return.",
+    "candidate_score": "0-85 before technical analysis: sector 25 + company catalyst 25 + financial quality 35 + risk penalties."
+  },
+  "sectors": [
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 15,
+      "direction": "MIXED",
+      "score_components": {
+        "volume": 4,
+        "source_quality": 2,
+        "breadth": 3,
+        "recency": 3,
+        "momentum": 3,
+        "negative_penalty": 0
+      },
+      "evidence_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock - Fierce Biotech",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMFVXazhySXhTVHVsM3dsd2tUcENoRWF0cGRGYlFKM2EzTkg0SmYxSGZhMVdPbWZ0bVJISVpNU2VwRTd5WGNlQ3dJeXFDQS0tNk1qdUdPdkMtNEFkQ1RKaTlVdFEtdGRQN1drMXdGQjdUcWlFWkhCTzI2UVI1djhOT2VFN1BDQWlLR1dFWHBUMDJZQ09YNS1lTllBeS1UWkUzbWRYT2ZIYw?oc=5",
+          "published": "Mon, 30 Nov 2026 14:20:19 GMT",
+          "source": "Fierce Biotech",
+          "summary": "FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock Fierce Biotech",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 23.004544749166666,
+          "id": "285c970d82d2"
+        },
+        {
+          "title": "Vertex's Next Big Drug Approval Just Got Pushed Back — Should Investors Worry? - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkgxeXozSVc3N1NsN2dfd0xwM2lBYl9sZUdrbi03S1FLX2xYTmNMZjd4em1oN0xKN2pEcWNWTm1rYk16MGRyQlhrTkQwalN3U1dfWlZCMktMUjBhV0hHTjB6dnNMd2UtMXZjSnFwUXVDemNkckhKemM5M1BPUUgxWkJSenBtMlpnSkx2MXlyVTlsMzVYMUpXMDA1QWE5M0VFckZobWdsSlZXblh4NXlFb2VZcHNJdFJu?oc=5",
+          "published": "Mon, 30 Nov 2026 10:25:22 GMT",
+          "source": "The Motley Fool",
+          "summary": "Vertex's Next Big Drug Approval Just Got Pushed Back — Should Investors Worry? The Motley Fool",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 26.9203780825,
+          "id": "04bde8351023"
+        },
+        {
+          "title": "FDA Drug Approval Decisions Expected in December 2026 - Endocrinology Advisor",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOVVLWU5XeXFXcC1OalpZYUZFNXhMQl9hV1ROajByUjU3dXp5dExHWUVVZG05eE9zZHNady1BTTlvNkI5enp2eWtDbTVJc1Q3ekFvUkQ2SVpRT21qemJmUXF0Sl9nZzJPblRIWDB1a004Mi16RzlENW1wYUJncVpfUm5R?oc=5",
+          "published": "Mon, 30 Nov 2026 05:00:00 GMT",
+          "source": "Endocrinology Advisor",
+          "summary": "FDA Drug Approval Decisions Expected in December 2026 Endocrinology Advisor",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 32.343155860277776,
+          "id": "cc58643e27b8"
+        }
+      ]
+    },
+    {
+      "name": "Defence & aerospace",
+      "score": 14,
+      "direction": "MIXED",
+      "score_components": {
+        "volume": 4,
+        "source_quality": 2,
+        "breadth": 2,
+        "recency": 4,
+        "momentum": 2,
+        "negative_penalty": 0
+      },
+      "evidence_count": 4,
+      "positive_count": 2,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "HAL Stock Price Hits Fresh 52-Week High of ₹5,430.50 Amid Defence Order Prospects and Manufacturing Expansion - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYTZsMXcyUEtsM3drRGFuck1XZHFjSXVFUTVOVjVvWDF1Xy16MHZrRXRXNDZYbVZTUDRodVgxNUNIU3ZvbkNSdlpiX1R6MU1ZV0daQUxKV1RmOS1Jckt3Q0ZIbkZPY0VHME9CaFdacy1KX2dIbzM3OGVSckdNZWFXeGVNVlE3MGl4c0FKNDRGdnFZSW8yVmtTaVFNXzhQcUlpTW1iTWVaa3hRcUlnU0hSV3FZY29lWXAwUjVnOTZFOVNfcDlTYXFOLW44dnFmcWM?oc=5",
+          "published": "Tue, 01 Dec 2026 10:47:40 GMT",
+          "source": "Kotak Neo",
+          "summary": "HAL Stock Price Hits Fresh 52-Week High of ₹5,430.50 Amid Defence Order Prospects and Manufacturing Expansion Kotak Neo",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 2.5487114158333335,
+          "id": "32c332e6309d"
+        },
+        {
+          "title": "India and Germany Finalise Terms for $8 Billion Project to Build Six Advanced Submarines for Indian Navy - SSBCrack",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHVjNVZoYkRFcnlrUUlvanFZVUJBZjRaVmpiZ1ozUWp3ckFVT2dvN3NYSGF4Y09TZDVRSW9fbWJoU2hjSDhTd3NaQlczVkVFVnpQeVF1QmJWUjZPS01kcERxdHZvSmpwSVh3SUVrUk5ZelpEZkxIbE9IQ1F1ZnMwX3R6RkJFN1VMcUdkUEotN2NxNWltQ1NwN1pBdGN6VTlSVFozb1d0N2g4QldoRHBkamkzZFU3ZzBTLVBTSzR2UkVxT0xUWnU4WFJMMDFqVHNzc3RVNmIweUc?oc=5",
+          "published": "Tue, 01 Dec 2026 06:16:51 GMT",
+          "source": "SSBCrack",
+          "summary": "India and Germany Finalise Terms for $8 Billion Project to Build Six Advanced Submarines for Indian Navy SSBCrack",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 7.0623225269444445,
+          "id": "ce6ed7354409"
+        },
+        {
+          "title": "India's ₹3.7 Lakh Crore Defence Order Pipeline: Why Analysts Are Watching HAL, BEL and Solar Industries - Envanter Medya",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMmdYQkl0Q0hOemh0ay1zbWFwTmVMSjcxOWV4QU1oS2tuREUwb2oyeHM0clVZaHVXLVR5M2lSQTNZZ3hqVkJsZEZVU0loVGg3bWNVdjRXYzhoeDZSeWhLUHJtTDhXOVFYUVRmSjRCSmxWazFCTDBRaHBkZmowcEptc09rTk9HaGY3VVo0TDhHUQ?oc=5",
+          "published": "Mon, 30 Nov 2026 07:48:48 GMT",
+          "source": "Envanter Medya",
+          "summary": "India's ₹3.7 Lakh Crore Defence Order Pipeline: Why Analysts Are Watching HAL, BEL and Solar Industries Envanter Medya",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 29.529822526944443,
+          "id": "77e8dfdaa249"
+        },
+        {
+          "title": "India's Defence Strength Powering National Security through Self-Reliance - pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
+          "published": "Sun, 29 Nov 2026 19:27:28 GMT",
+          "source": "pib.gov.in",
+          "summary": "India's Defence Strength Powering National Security through Self-Reliance pib.gov.in",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 41.8853780825,
+          "id": "f4503c2d811e"
+        }
+      ]
+    },
+    {
+      "name": "Renewable energy & storage",
+      "score": 8,
+      "direction": "MIXED",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Green Hydrogen: India’s moment to shape the world’s clean energy future - Indian Chemical News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3VHdGpET2RIUjVMWGhsOTdmS1ZTRDNkckhnNFhPaEZUZENiQWg0VnBtRGlUUENta3p1MXYzUnVsM1ZFeGpWMHAzMFZtWDlGUHR2UUQ5QUlJWG9UbU9Wa29oNTNoLWtwWnI3eVdsMWhFQTd5bFBaVGRTcWJ5VGN1dk5Vb1ZLZFc1MGdtMHVHT0d3dllSVkVtQjlrbXotVUxoWlUzSGpoUWlYNHhVYmxiZmN3eTFUZXhX0gG_AUFVX3lxTE84X3hFSG9DV1J6bHVOem8tQTVpSXZXS0trOFJPWE5veGdWR1ZfQVFJSGxqd0Z4M182UlR0ZXBCSzZUS0J6LS1HRUhBNEN0aWxpaHMxM29DQ3ZFWFQwdGZEcS1Lc1RwdkdXZncxZUxvSWxzejdUTGZhM0FGTTJHV2xZRmNQQXp4VVJ1RmNJSkZhZ01qakxrXzBwb1o4TFphZnZ5bV9sSkxEZFotekJxRThSZDAxaGdhWTcyeWNjUGk4?oc=5",
+          "published": "Tue, 01 Dec 2026 02:22:50 GMT",
+          "source": "Indian Chemical News",
+          "summary": "Green Hydrogen: India’s moment to shape the world’s clean energy future Indian Chemical News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.962600304722223,
+          "id": "dc0d03a4e66f"
+        },
+        {
+          "title": "Green hydrogen set to play crucial role in India’s sustainable energy future - DD News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNajFDa3FrOTJGb0dac1ZDSEx4c0trX2x6NTlGRkl2c2o3NXRkSHlMMjBZWkk2WVM5UDZwb0ZhaWx3ZVdIUjlub0pkSFdSTXAycGJ6VFI2WTRPMGhnd2FvWXhZazBTZ1NYX3Q5SlVLYWdYTlE0SU1lOGZuS1c0Njh0ME13ZnRrWVUtUHFaMWRlRnVYamJ5ODVqaFM5WWxhNUZtbFdN?oc=5",
+          "published": "Mon, 30 Nov 2026 18:30:42 GMT",
+          "source": "DD News",
+          "summary": "Green hydrogen set to play crucial role in India’s sustainable energy future DD News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 18.831489193611112,
+          "id": "fb5e5904ec38"
+        },
+        {
+          "title": "Sahaj Solar (NSE: SAHAJSOLAR): Mauritius Solar and Battery Storage Order - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWZ6Y1lDenU4NE5vaTFuT01rQ0hkNEN5RFduOVBuZm9kc1BpcXIyQ1p2OWhnZmlrZmJTeDFyYTlQX2hESnFRbnQ1bk84UmF3VnRUanVoUi1FT3RucUVfLTVmdV9sUkZxc3IyXzlhUVZBTDZGOFpIekpPQWFkZERZaTNHZ3VsY2IweFVMOVZCdldxOE1KTl9VX3NzeXlSb3dsZ25RdDdpOUtBTHJLOXc?oc=5",
+          "published": "Mon, 30 Nov 2026 12:02:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Sahaj Solar (NSE: SAHAJSOLAR): Mauritius Solar and Battery Storage Order Kalkine India",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 25.309822526944444,
+          "id": "01174ff7d687"
+        }
+      ]
+    },
+    {
+      "name": "Electronics & semiconductors",
+      "score": 0,
+      "direction": "MIXED",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 2,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "How India is building its semiconductor ecosystem: From electronics manufacturing to Semicon 2.0 - DD News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRl9aMURkdm1SS0ZESnJqbFBfX0RtaFFHRHprd1pmdmdyMTExbXhmako5ejhBSWRhbmJ3YmxZUWxlZEpoSDZqVVJkaEt3c3RTWEMzMjNRUHZKZDgtUFVkLWstb2ZPUE5BRkhXa3NZeTFadkRUcFdPZVp6VkRvMFA5M3N4bGJKbFZObC1TcXNGekdLSU9TcWV2Rk9wMVQ0WHFWU29Rc0tLNWR6cVMweEFkYUxsMnhyRkFzM1NNN1hR?oc=5",
+          "published": "Tue, 01 Dec 2026 09:14:43 GMT",
+          "source": "DD News",
+          "summary": "How India is building its semiconductor ecosystem: From electronics manufacturing to Semicon 2.0 DD News",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.0978780825,
+          "id": "8082130d6e9f"
+        },
+        {
+          "title": "Jewar Aerocity emerges as a new hub for employment and investment - India Today",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNanUtdk5XR0JrTHdZUm55OFFNWkNKSVdHal9fV2F2cElPY2tNNWU4RnJVQ1hNWDdIUlQwSmRIRUsxS3Z6bmFOLVUxeGtGNVFhRmhQaEVCWk1uN2ZHTUJpZ2JvRk43RS1VNW5OSzk1Z3R4ZFVUTjg2bHEyQzZ3TERaOFNJQ1prcFFZUUVDVm9ycXlPRTZicTBGWVdaWDB3QWZPajB1WEkwRm9kZVEtbU9yWHYyWC1pQUFWRzBPNg?oc=5",
+          "published": "Mon, 30 Nov 2026 10:28:26 GMT",
+          "source": "India Today",
+          "summary": "Jewar Aerocity emerges as a new hub for employment and investment India Today",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 26.86926697138889,
+          "id": "0e40b4bee8e6"
+        }
+      ]
+    },
+    {
+      "name": "Power-grid equipment & capital goods",
+      "score": 0,
+      "direction": "MIXED",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 0,
+      "direction": "MIXED",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 0,
+      "direction": "MIXED",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 3,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Haryana Offers Up to 70% SGST Reimbursement to Boost Manufacturing Investment - KNN India",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT0hVNnJtWG5BNS04eXl3UEhmcVQxMFpJbkJweXFQeUN1cjVQRl9DQmF3QjN6VVE5TWd6Ukg3Y2NKWjA4eUpQX1l3dFZ5Umw2S0JpVFhFTk9kd3o3a0ljMVpIVTNNdzNmemN2UTNnbjBZVzMzdzVrVjM2dDJKbjFqQXQ5cnpYWmpEOXRCNDZzVHp5NG1ZWEEtcHFuZUtuVVREdUhqNV9YNUdyZkpRNWdhRzY2UlhVZ3BnUF9zQzNLOA?oc=5",
+          "published": "Tue, 01 Dec 2026 09:47:36 GMT",
+          "source": "KNN India",
+          "summary": "Haryana Offers Up to 70% SGST Reimbursement to Boost Manufacturing Investment KNN India",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.549822526944445,
+          "id": "36dea187153d"
+        },
+        {
+          "title": "Top 10 Best Electronics Manufacturing Services Companies In India In 2027 - Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLURjZjRZTko4R1VocmFQUHBYdXM3T2M2ekNDVmJ1QjdvQ1prLWpmU2w3dFFTTm9SdkFVX19HVFJQeHNUTVk0U04xeDZyOHMxUkZHRkhBUngxMjNuRVRYU0s4MFF2UTZ5RnNUdjBEaE1xT3FMbU0zRXd2Z1NhTlhVbGVfRFZPdkJsUzRmOUFvaUhobUxjVmJuQ0J2NmNRdkU2WXBuZjJPbzNQNW14cEE?oc=5",
+          "published": "Mon, 30 Nov 2026 10:33:07 GMT",
+          "source": "Inventiva",
+          "summary": "Top 10 Best Electronics Manufacturing Services Companies In India In 2027 Inventiva",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 26.791211415833335,
+          "id": "042babbe59d8"
+        },
+        {
+          "title": "India must shift from electronics manufacturing to owning products and intellectual property: CII - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaHNjTXhPSDVJYy1lYmZhNGFlRjBXaXVoRmpFaTd3VFl5OHJKZUxEYTBaRDdQS0FoNzZQQzVKbXZXZlJpcFhnRnRvMmw5TEZqS2N6N1dTYmFpZlFaN1FscFNKbjZyZzkyRHQtb1JwRk1yaVp1c2NlVlVYRXNtMXZ0VHoyWnA3MndnWnptWDBtMjV5WVd0ZkRob2pERkx0UzJkUUZNaWJ0OTBBYXVPdHU5UXZyLXFNWVI5VG84dWxrS2U5cHU2eXVydENtci1nU1lIbnlRYzBsNkdDVDRNeTJLb05OYnVsRnhScl9BRElIaHkwcmRJX0xQVHZzMGVxWHfSAYQCQVVfeXFMTkM5MkVzM2ItdGoyTnV3b2NucXJKVnl4VjlQSFdpUEdRYjMxdkh2ZmlUNlpkRnBtbzVsdEptbU5JUlFXX2l6YXRNQ242djFKaFBsUG8xZy1XRUEzNVRzQU9mWlVfS3MzSjdmaXpOSF9fdi1iVno2VzcxZ3dwczN0WkFZNzdHNzVjZ1ZLZ3FJYkZZbmVWRzl3aXp2OFR4RXdCMDlVUjFXWGdtYVlKa3N2UDFYbF9wVkRrTlAxRE1JWlNNUi1xbGNkRWlrZzZCbXpGekN3c0dqak9tS2w0Nmd1VnliWGxwdE9uUWdSbGhNTEdoWUlaanVYYU50dHhSYWpXM3p5X2Y?oc=5",
+          "published": "Sun, 29 Nov 2026 07:49:36 GMT",
+          "source": "The Economic Times",
+          "summary": "India must shift from electronics manufacturing to owning products and intellectual property: CII The Economic Times",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 53.51648919361111,
+          "id": "ec6af1826238"
+        }
+      ]
+    },
+    {
+      "name": "Data centres & digital infrastructure",
+      "score": 0,
+      "direction": "MIXED",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Water & waste infrastructure",
+      "score": 0,
+      "direction": "MIXED",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Pimpri-Chinchwad: PCMC’s Rs 500 Crore Waste Management Tender Under Scrutiny; Rahul Kalate Seeks Probe into Alleged Irregularities - Punekar News",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT25EQ1VZQktwUjVwNWg3am9LYUQya1RhQXc4RDIzX2Nkb1dtcmFCbmplTzlxNk9JWGNBSEpaVXRteWotWEVWektLLWdMdmlRS2YwUk1lQUFDQVdBV1dpaFpPcm51UEM2cjlYSHlyVTkwTW54VXNxMWVDWGFGdlJEYnRRR2JHc1ROTXZ4OVdlajE1d2RmRmJVUVVORWhkZmpSNmZGV1FHNDZkWkJkSnRGVFpQQUoyaTNFN2xDWjA4YjNWbXR0Y0JPS1Y2RzJLd1plQW9EaXVOOUVCcmtCQ19mcE1iR3dlRHFJQnhV?oc=5",
+          "published": "Tue, 01 Dec 2026 10:10:57 GMT",
+          "source": "Punekar News",
+          "summary": "Pimpri-Chinchwad: PCMC’s Rs 500 Crore Waste Management Tender Under Scrutiny; Rahul Kalate Seeks Probe into Alleged Irregularities Punekar News",
+          "sector": "Water & waste infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.160655860277778,
+          "id": "6f743ea5ae25"
+        }
+      ]
+    }
+  ],
+  "candidates": [],
+  "near_misses": []
+}
