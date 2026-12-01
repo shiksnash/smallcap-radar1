@@ -46,16 +46,19 @@ except ImportError:  # tiny RSS fallback keeps diagnostics/tests usable
 
 ROOT = Path(__file__).resolve().parent
 IST = ZoneInfo("Asia/Kolkata")
-USER_AGENT = "Mozilla/5.0 (compatible; IndiaSmallcapCatalystRadar/2.0; research-only)"
+USER_AGENT = "Mozilla/5.0 (compatible; IndiaSmallcapCatalystRadar/2.1; research-only)"
 OFFICIAL_UNIVERSE_URLS = [
     "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
     "https://archives.nseindia.com/content/indices/ind_niftysmallcap250list.csv",
 ]
 GOOGLE_RSS = "https://news.google.com/rss/search?q={query}&hl=en-IN&gl=IN&ceid=IN:en"
+NSE_ANNOUNCEMENTS_RSS = "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml"
+BSE_ANNOUNCEMENTS_RSS = "https://www.bseindia.com/data/xml/announcements.xml"
 
 LEGAL_WORDS = {
     "limited", "ltd", "india", "industries", "industry", "company", "corporation",
     "corp", "private", "pvt", "technologies", "technology", "systems", "system",
+    "and", "the",
 }
 POSITIVE_TERMS = {
     "order": 6, "contract": 6, "award": 6, "purchase order": 8,
@@ -63,12 +66,17 @@ POSITIVE_TERMS = {
     "approval": 6, "approved": 6, "capacity expansion": 5, "new facility": 5,
     "export order": 8, "tender won": 7, "lowest bidder": 3, "l1 bidder": 3,
     "production linked incentive": 5, "pli": 4, "acquisition": 3,
+    "wins": 6, "won": 6, "secures": 6, "receives": 4, "bags": 6,
+    "signs agreement": 4, "order book": 3,
 }
 NEGATIVE_TERMS = {
     "order cancelled": 8, "contract cancelled": 8, "cancellation": 6,
     "default": 9, "downgrade": 6, "fraud": 10, "sebi order": 8,
     "insolvency": 10, "delay": 4, "cost overrun": 5, "recall": 6,
     "regulatory action": 7, "promoter pledge": 5, "auditor resignation": 7,
+    "rejected": 8, "denied": 8, "refused": 8, "fails": 7, "failed": 7,
+    "pushed back": 7, "setback": 7, "dims": 7, "sinking": 7, "sinks": 7,
+    "slumps": 6, "plunges": 6, "warning letter": 7, "import alert": 8,
 }
 SOURCE_WEIGHTS = {
     "bseindia.com": 5, "nseindia.com": 5, "sebi.gov.in": 5, "pib.gov.in": 5,
@@ -132,9 +140,13 @@ def source_weight(url: str, source: str = "") -> int:
 
 
 def classify_polarity(text: str) -> str:
-    pos = max((v for k, v in POSITIVE_TERMS.items() if k in text), default=0)
-    neg = max((v for k, v in NEGATIVE_TERMS.items() if k in text), default=0)
-    if neg >= max(5, pos):
+    norm = normalize(text)
+    pos = max((v for k, v in POSITIVE_TERMS.items() if normalize(k) in norm), default=0)
+    neg = max((v for k, v in NEGATIVE_TERMS.items() if normalize(k) in norm), default=0)
+    # Negative outcome language must override a merely mentioned positive event.
+    # Example: "FDA dims ... hopes of approval, sinking stock" contains the word
+    # approval but describes a setback, not a catalyst.
+    if neg >= 6 or neg >= max(5, pos):
         return "negative"
     if pos:
         return "positive"
@@ -149,7 +161,7 @@ def company_aliases(company: str, symbol: str) -> list[str]:
     if len(tokens) >= 2:
         aliases.add(" ".join(tokens[:2]))
     sym = normalize(symbol)
-    if len(sym) >= 5:  # short symbols such as CCL create many false matches
+    if len(sym) >= 4:  # exact token boundaries below keep short symbols controlled
         aliases.add(sym)
     return sorted((a for a in aliases if len(a) >= 5), key=len, reverse=True)
 
@@ -166,8 +178,37 @@ def match_company(item: NewsItem, universe: pd.DataFrame) -> tuple[pd.Series | N
     return (best[1], best[2]) if best else (None, "")
 
 
+def contains_phrase(text: str, phrase: str) -> bool:
+    hay, needle = f" {normalize(text)} ", normalize(phrase)
+    return bool(needle and f" {needle} " in hay)
+
+
+def is_india_relevant(item: NewsItem, universe: pd.DataFrame | None = None) -> bool:
+    """Reject global false positives while retaining Indian company/sector news."""
+    hay = f"{item.title} {item.summary} {item.source} {item.url}"
+    official = any(token in hay.lower() for token in (
+        "nseindia.com", "nsearchives.nseindia.com", "bseindia.com", "sebi.gov.in", "pib.gov.in"
+    ))
+    if official:
+        return True
+    if universe is not None and not universe.empty and match_company(item, universe)[0] is not None:
+        return True
+    markers = [
+        "india", "indian", "nse", "bse", "sebi", "₹", "crore", "lakh",
+        "ministry of defence", "hindustan aeronautics", "hal", "bharat electronics",
+        "bel", "drdo", "isro", "powergrid", "power grid corporation", "indian railways",
+    ]
+    return any(contains_phrase(hay, marker) if marker.isalnum() else marker.lower() in hay.lower() for marker in markers)
+
+
 def request(url: str, timeout: int = 25) -> requests.Response:
-    r = requests.get(url, headers={"User-Agent": USER_AGENT, "Accept": "text/csv,application/rss+xml,text/xml,*/*"}, timeout=timeout)
+    headers = {
+        "User-Agent": USER_AGENT,
+        "Accept": "text/csv,application/rss+xml,text/xml,application/xml,*/*",
+        "Accept-Language": "en-IN,en;q=0.9",
+        "Referer": "https://www.google.com/",
+    }
+    r = requests.get(url, headers=headers, timeout=timeout)
     r.raise_for_status()
     return r
 
@@ -236,12 +277,12 @@ def fixture_news(path: str, now: datetime) -> list[NewsItem]:
     return [NewsItem(**x).finalize(now) for x in raw]
 
 
-def fetch_feed(url: str, sector: str, now: datetime) -> tuple[list[NewsItem], str | None]:
+def fetch_feed(url: str, sector: str, now: datetime, source_label: str = "") -> tuple[list[NewsItem], str | None]:
     try:
         parsed = feedparser.parse(request(url).content)
         items = []
-        for e in parsed.entries[:40]:
-            source = clean_text(getattr(getattr(e, "source", None), "title", ""))
+        for e in parsed.entries[:250]:
+            source = clean_text(getattr(getattr(e, "source", None), "title", "")) or source_label
             item = NewsItem(
                 title=clean_text(getattr(e, "title", "")),
                 url=str(getattr(e, "link", "")),
@@ -252,36 +293,103 @@ def fetch_feed(url: str, sector: str, now: datetime) -> tuple[list[NewsItem], st
             ).finalize(now)
             if item.title:
                 items.append(item)
+        if not items:
+            return [], f"Feed returned no usable items: {source_label or sector or url}"
         return items, None
     except Exception as exc:
-        return [], f"Feed failed for {sector}: {type(exc).__name__}: {exc}"
+        return [], f"Feed failed for {source_label or sector or url}: {type(exc).__name__}: {exc}"
 
 
-def collect_news(sectors: dict[str, dict[str, Any]], now: datetime, lookback_hours: int) -> tuple[list[NewsItem], list[str]]:
+def collect_news(
+    sectors: dict[str, dict[str, Any]],
+    now: datetime,
+    lookback_hours: int,
+    universe: pd.DataFrame | None = None,
+) -> tuple[list[NewsItem], list[str], list[dict[str, Any]], dict[str, int]]:
     items: list[NewsItem] = []
     warnings: list[str] = []
-    catalysts = "order OR contract OR tender OR approval OR commissioning OR policy OR investment OR cancellation OR downgrade"
-    for name, spec in sectors.items():
-        anchors = " OR ".join(f'"{x}"' for x in spec.get("search_terms", [])[:4])
-        query = quote_plus(f"India ({anchors}) ({catalysts}) when:{max(1, lookback_hours // 24 + 1)}d")
-        found, err = fetch_feed(GOOGLE_RSS.format(query=query), name, now)
+    source_health: list[dict[str, Any]] = []
+
+    # Official machine-readable feeds. NSE's JSON page API is often blocked on
+    # hosted runners, while its archive RSS endpoint is intended for feed readers.
+    # BSE also publishes a corporate-announcements RSS feed.
+    exchange_sources = [
+        ("NSE Corporate Announcements", NSE_ANNOUNCEMENTS_RSS),
+        ("BSE Corporate Announcements", BSE_ANNOUNCEMENTS_RSS),
+    ]
+    exchange_count = 0
+    for label, url in exchange_sources:
+        found, err = fetch_feed(url, "", now, label)
+        exchange_count += len(found)
         items.extend(found)
+        source_health.append({"source": label, "url": url, "status": "FAILED" if err else "OK", "items": len(found), "message": err or ""})
         if err:
             warnings.append(err)
-        time.sleep(0.15)
+
+    # Google News is a discovery fallback, not the sole source. Two query
+    # families per sector improve recall without issuing 251 company queries.
+    catalysts = '"order received" OR "wins order" OR contract OR tender OR approval OR commissioning OR capex OR investment OR cancellation OR downgrade'
+    google_count = 0
+    google_failures = 0
+    for name, spec in sectors.items():
+        terms = spec.get("search_terms", [])
+        anchors = " OR ".join(f'"{x}"' for x in terms[:6])
+        queries = [
+            f"India ({anchors}) ({catalysts}) when:{max(1, lookback_hours // 24 + 1)}d",
+            f"India ({anchors}) (smallcap OR NSE OR BSE OR company) when:{max(1, lookback_hours // 24 + 1)}d",
+        ]
+        sector_seen: dict[str, NewsItem] = {}
+        sector_errors: list[str] = []
+        for raw_query in queries:
+            query = quote_plus(raw_query)
+            found, err = fetch_feed(GOOGLE_RSS.format(query=query), name, now, f"Google News · {name}")
+            for item in found:
+                sector_seen.setdefault(item.id, item)
+            if err:
+                sector_errors.append(err)
+                google_failures += 1
+            time.sleep(0.10)
+        google_count += len(sector_seen)
+        items.extend(sector_seen.values())
+        source_health.append({
+            "source": f"Google News · {name}", "url": "Google News RSS",
+            "status": "FAILED" if len(sector_errors) == len(queries) else "PARTIAL" if sector_errors else "OK",
+            "items": len(sector_seen), "message": "; ".join(sector_errors),
+        })
+    if google_count == 0:
+        warnings.append("Google News discovery returned zero usable items across all sectors.")
+    elif google_failures:
+        warnings.append(f"Google News discovery had {google_failures} failed/empty sector queries; see source health.")
+    if exchange_count == 0:
+        warnings.append("Both exchange announcement feeds returned zero items; corporate-filing coverage is incomplete.")
+
     # Deduplicate while preserving sector tags as a list encoded later.
     unique: dict[str, NewsItem] = {}
+    stale_count = 0
     for item in items:
         if item.age_hours <= lookback_hours or item.age_hours == 999.0:
             unique.setdefault(item.id, item)
-    return list(unique.values()), warnings
+        else:
+            stale_count += 1
+    relevant = [item for item in unique.values() if is_india_relevant(item, universe)]
+    irrelevant_count = len(unique) - len(relevant)
+    if not relevant:
+        warnings.append("No India-relevant items survived relevance filtering; treat this run as inconclusive.")
+    stats = {
+        "raw_items": len(items), "deduplicated_items": len(unique),
+        "india_relevant_items": len(relevant), "irrelevant_items_filtered": irrelevant_count,
+        "stale_items_filtered": stale_count, "exchange_items": exchange_count,
+        "google_items": google_count,
+    }
+    return relevant, warnings, source_health, stats
 
 
 def sector_for_text(text: str, sectors: dict[str, dict[str, Any]], fallback: str = "") -> str:
     norm = normalize(text)
     scored = []
     for name, spec in sectors.items():
-        hits = sum(1 for k in spec.get("keywords", []) if normalize(k) in norm)
+        vocabulary = list(spec.get("keywords", [])) + list(spec.get("search_terms", []))
+        hits = sum(1 for k in vocabulary if contains_phrase(norm, str(k)))
         scored.append((hits, name))
     hits, name = max(scored, default=(0, fallback))
     return name if hits else fallback
@@ -298,7 +406,14 @@ def sector_score(items: list[NewsItem]) -> tuple[int, str, dict[str, int]]:
     momentum = min(4, max(0, len(pos) - len(neg)))
     penalty = min(10, sum(max(2, x.source_weight) for x in neg))
     score = max(0, min(25, volume + quality + breadth + recency + momentum - penalty))
-    direction = "BULLISH" if score >= 17 and len(pos) > len(neg) else "BEARISH" if len(neg) > len(pos) else "MIXED"
+    if pos and len(pos) > len(neg):
+        direction = "BULLISH"
+    elif neg and len(neg) > len(pos):
+        direction = "BEARISH"
+    elif pos or neg:
+        direction = "MIXED"
+    else:
+        direction = "NEUTRAL"
     return score, direction, {"volume": volume, "source_quality": quality, "breadth": breadth, "recency": recency, "momentum": momentum, "negative_penalty": -penalty}
 
 
@@ -404,8 +519,21 @@ def financial_score(data: dict[str, Any]) -> tuple[int, int, list[str]]:
     return min(35, score), penalty, risks
 
 
-def build_report(universe: pd.DataFrame, universe_source: str, items: list[NewsItem], sectors: dict[str, dict[str, Any]], now: datetime, warnings: list[str], value_chain: list[dict[str, Any]] | None = None) -> dict[str, Any]:
+def build_report(
+    universe: pd.DataFrame,
+    universe_source: str,
+    items: list[NewsItem],
+    sectors: dict[str, dict[str, Any]],
+    now: datetime,
+    warnings: list[str],
+    value_chain: list[dict[str, Any]] | None = None,
+    source_health: list[dict[str, Any]] | None = None,
+    collection_stats: dict[str, int] | None = None,
+    financials_enabled: bool = True,
+) -> dict[str, Any]:
     value_chain = value_chain or []
+    source_health = source_health or []
+    collection_stats = collection_stats or {}
     for item in items:
         item.sector = sector_for_text(item.title + " " + item.summary, sectors, item.sector)
 
@@ -423,10 +551,16 @@ def build_report(universe: pd.DataFrame, universe_source: str, items: list[NewsI
         })
 
     matches: dict[str, list[tuple[NewsItem, str]]] = {}
+    neutral_matches: dict[str, list[tuple[NewsItem, str]]] = {}
+    company_match_evidence_count = 0
     for item in items:
         row, alias = match_company(item, universe)
-        if row is not None and item.polarity in {"positive", "negative"}:
-            matches.setdefault(str(row["Symbol"]), []).append((item, alias))
+        if row is not None:
+            company_match_evidence_count += 1
+            if item.polarity in {"positive", "negative"}:
+                matches.setdefault(str(row["Symbol"]), []).append((item, alias))
+            else:
+                neutral_matches.setdefault(str(row["Symbol"]), []).append((item, alias))
 
     candidates = []
     near_misses = []
@@ -439,12 +573,12 @@ def build_report(universe: pd.DataFrame, universe_source: str, items: list[NewsI
             continue
         best = max(positives, key=lambda x: catalyst_score(x, len(positives)))
         cat_score = catalyst_score(best, len(positives))
-        fin, fin_warnings = financials_for(symbol)
+        fin, fin_warnings = financials_for(symbol) if financials_enabled else ({}, ["Financial retrieval skipped for this diagnostic run."])
         f_score, risk_penalty, risks = financial_score(fin)
         if negatives:
             risk_penalty -= min(10, 3 * len(negatives))
             risks.append("Recent negative catalyst also detected; read both sides before acting.")
-        sec = best.sector or sector_for_text(str(row["Industry"]), sectors)
+        sec = best.sector or sector_for_text(str(row["Industry"]), sectors) or "Other / unclassified"
         s_score = sector_scores.get(sec, 0)
         total = max(0, min(85, s_score + cat_score + f_score + risk_penalty))
         hard_block = any(k in normalize(" ".join(x.title for x in negatives)) for k in ["fraud", "default", "insolvency", "order cancelled"])
@@ -464,17 +598,28 @@ def build_report(universe: pd.DataFrame, universe_source: str, items: list[NewsI
             "corroborating_evidence": [asdict(x) for x in positives if x.id != best.id][:4],
             "negative_evidence": [asdict(x) for x in negatives][:4], "financials": fin,
             "risks": risks + fin_warnings + ["Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."],
+            "universe_member": True,
+        })
+
+    for symbol, found in neutral_matches.items():
+        if symbol in matches:
+            continue
+        row = universe[universe["Symbol"] == symbol].iloc[0]
+        near_misses.append({
+            "symbol": symbol, "company": row["Company Name"],
+            "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+            "evidence": [asdict(x) for x, _ in found],
         })
 
     # Second-order beneficiaries are triggered by the prime/sector terms in any
     # positive evidence item, even when the prime contractor is a large-cap and
     # therefore absent from the small-cap universe. Every mapping must include
     # a source and is shown as a hypothesis, never as a confirmed order.
-    existing_symbols = {c["symbol"] for c in candidates}
+    existing_symbols = {str(c["symbol"]).upper() for c in candidates}
     for link in value_chain:
         symbol = str(link["beneficiary_symbol"])
         eligible = universe[universe["Symbol"].astype(str).str.upper() == symbol.upper()]
-        if eligible.empty or symbol in existing_symbols:
+        if symbol.upper() in existing_symbols:
             continue
         triggers: list[tuple[NewsItem, str]] = []
         for item in items:
@@ -482,18 +627,31 @@ def build_report(universe: pd.DataFrame, universe_source: str, items: list[NewsI
                 continue
             text = normalize(item.title + " " + item.summary)
             for trigger in link.get("trigger_aliases", []):
-                if normalize(str(trigger)) in text:
+                if contains_phrase(text, str(trigger)):
                     triggers.append((item, str(trigger)))
                     break
+            else:
+                # Optional broad demand-node triggers allow a sector catalyst to
+                # surface a curated supplier even when no prime is named.
+                if item.sector == str(link["sector"]):
+                    for trigger in link.get("sector_trigger_terms", []):
+                        if contains_phrase(text, str(trigger)):
+                            triggers.append((item, f"sector: {trigger}"))
+                            break
         if not triggers:
             continue
         best, trigger = max(triggers, key=lambda pair: catalyst_score(pair[0], len(triggers)))
-        row = eligible.iloc[0]
+        universe_member = not eligible.empty
+        row = eligible.iloc[0] if universe_member else pd.Series({
+            "Company Name": link.get("beneficiary_company", symbol),
+            "Symbol": symbol,
+            "Industry": link.get("role", "Curated value-chain supplier"),
+        })
         map_conf = int(link.get("mapping_confidence", 2))
         # Adjacent names receive the same checks but a haircut because the
         # revenue pass-through is uncertain until a supplier order is filed.
         cat_score = max(5, min(22, catalyst_score(best, len(triggers)) - 5 + map_conf))
-        fin, fin_warnings = financials_for(symbol)
+        fin, fin_warnings = financials_for(symbol) if financials_enabled else ({}, ["Financial retrieval skipped for this diagnostic run."])
         f_score, risk_penalty, risks = financial_score(fin)
         sec = str(link["sector"])
         s_score = sector_scores.get(sec, 0)
@@ -501,6 +659,8 @@ def build_report(universe: pd.DataFrame, universe_source: str, items: list[NewsI
         status = "FLAGGED" if cat_score >= 12 and total >= 45 and map_conf >= 4 else "WATCHLIST"
         confidence = "HIGH" if map_conf >= 5 and best.source_weight >= 4 else "MEDIUM" if map_conf >= 3 else "LOW"
         risks.insert(0, "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.")
+        if not universe_member:
+            risks.insert(1, "This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.")
         candidates.append({
             "symbol": symbol, "company": str(row["Company Name"]), "industry": str(row["Industry"]), "sector": sec,
             "beneficiary_type": "ADJACENT", "status": status, "confidence": confidence, "total_score": total,
@@ -513,18 +673,21 @@ def build_report(universe: pd.DataFrame, universe_source: str, items: list[NewsI
                 "revenue_exposure": link.get("revenue_exposure", "undisclosed"), "mapping_confidence": map_conf,
             },
             "risks": risks + fin_warnings + ["Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."],
+            "universe_member": universe_member,
         })
-        existing_symbols.add(symbol)
+        existing_symbols.add(symbol.upper())
     candidates.sort(key=lambda x: (x["status"] == "FLAGGED", x["total_score"]), reverse=True)
     sector_rows.sort(key=lambda x: x["score"], reverse=True)
     return {
         "meta": {
-            "version": "2.0", "generated_at_utc": now.isoformat(), "generated_at_ist": now.astimezone(IST).isoformat(),
+            "version": "2.1", "generated_at_utc": now.isoformat(), "generated_at_ist": now.astimezone(IST).isoformat(),
             "universe_count": len(universe), "universe_source": universe_source, "news_items_seen": len(items),
             "candidate_count": len(candidates), "flagged_count": sum(x["status"] == "FLAGGED" for x in candidates),
             "direct_count": sum(x.get("beneficiary_type") == "DIRECT" for x in candidates),
             "adjacent_count": sum(x.get("beneficiary_type") == "ADJACENT" for x in candidates),
             "value_chain_mappings_loaded": len(value_chain),
+            "company_match_evidence_count": company_match_evidence_count,
+            "source_health": source_health, "collection_stats": collection_stats,
             "warnings": warnings,
             "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision.",
         },
@@ -560,6 +723,10 @@ def markdown(report: dict[str, Any]) -> str:
                 lines += [f"- Adjacent linkage: {l['relationship']}", f"- Link evidence: [{l['evidence_title']}]({l['evidence_url']})", f"- Revenue exposure: {l['revenue_exposure']}"]
     if m["warnings"]:
         lines += ["", "## Run health warnings", ""] + [f"- {x}" for x in m["warnings"]]
+    if m.get("source_health"):
+        lines += ["", "## Source health", "", "| Source | Status | Items |", "|---|---|---:|"]
+        for source in m["source_health"]:
+            lines.append(f"| {source['source']} | {source['status']} | {source['items']} |")
     return "\n".join(lines) + "\n"
 
 
@@ -581,18 +748,25 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--fixture", help="Use a local JSON news fixture instead of live feeds")
     parser.add_argument("--lookback-hours", type=int, default=int(os.getenv("LOOKBACK_HOURS", "72")))
-    parser.add_argument("--no-financials", action="store_true", help="Reserved for diagnostics")
+    parser.add_argument("--no-financials", action="store_true", help="Skip yfinance during diagnostics/validation")
     args = parser.parse_args()
     now = datetime.now(timezone.utc)
     sectors = load_sectors()
     value_chain = load_value_chain()
     universe, source, warnings = load_universe()
     if args.fixture:
-        items = fixture_news(args.fixture, now)
+        fixture_items = fixture_news(args.fixture, now)
+        items = [item for item in fixture_items if is_india_relevant(item, universe)]
+        source_health = [{"source": "Local validation fixture", "url": args.fixture, "status": "OK", "items": len(items), "message": ""}]
+        collection_stats = {"raw_items": len(fixture_items), "deduplicated_items": len(fixture_items), "india_relevant_items": len(items), "irrelevant_items_filtered": len(fixture_items) - len(items), "stale_items_filtered": 0, "exchange_items": 0, "google_items": 0}
     else:
-        items, feed_warnings = collect_news(sectors, now, args.lookback_hours)
+        items, feed_warnings, source_health, collection_stats = collect_news(sectors, now, args.lookback_hours, universe)
         warnings += feed_warnings
-    report = build_report(universe, source, items, sectors, now, warnings, value_chain)
+    report = build_report(
+        universe, source, items, sectors, now, warnings, value_chain,
+        source_health=source_health, collection_stats=collection_stats,
+        financials_enabled=not args.no_financials,
+    )
     jp, mp = save_report(report)
     print(json.dumps({"json": str(jp), "markdown": str(mp), "flagged": report["meta"]["flagged_count"], "all_candidates": report["meta"]["candidate_count"], "warnings": len(warnings)}))
     return 0

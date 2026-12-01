@@ -1,6 +1,14 @@
-# India Small-cap Catalyst Radar v2
+# India Small-cap Catalyst Radar v2.1
 
-An evidence-first research queue for Indian small-cap catalysts. It creates an interactive Streamlit dashboard, Markdown/JSON reports, and twice-daily email alerts. It is **not** a buy/sell system.
+An evidence-first research queue for Indian small-cap catalysts. The primary interface is an interactive Streamlit dashboard with a **Refresh / run scan now** button. GitHub Actions continues the 08:00 and 18:30 IST scans and email alerts in the background. It is **not** a buy/sell system.
+
+## One-time setup (recommended)
+
+1. In GitHub, open `shiksnash/smallcap-radar1` → **Add file → Upload files**. Drag the **contents** of the supplied `repo-update/` folder onto the page and commit. GitHub preserves the included folder paths.
+2. Open <https://share.streamlit.io/> → **Create app** → choose `shiksnash/smallcap-radar1`, branch `main`, file `app.py` → **Deploy**.
+3. Bookmark the Streamlit link. That dashboard is now the normal interface; use **Refresh / run scan now** whenever you want an immediate scan.
+
+No desktop GitHub app, command line, manual folder moves, or artifact downloads are needed for normal use.
 
 ## What changed from v1
 
@@ -34,9 +42,9 @@ Suggested reading bands:
 
 `DIRECT` means the small-cap itself appears in catalyst evidence. `ADJACENT` means an evidence-backed value-chain link was triggered. Adjacent is a hypothesis until a supplier filing confirms an order and material revenue exposure.
 
-## Replace the existing repository files
+## Update the existing repository in one go
 
-The safest update is to upload **all contents** of this package into the repository root and allow GitHub to replace files with the same name. The workflow must end up at `.github/workflows/radar.yml`, not at the root.
+Upload the supplied `repo-update/` folder contents in one drag-and-drop operation at the repository root and allow GitHub to replace files with the same names. The workflow must end up at `.github/workflows/radar.yml`, not at the root.
 
 Required root files:
 
@@ -73,15 +81,17 @@ Go to **Settings → Secrets and variables → Actions → New repository secret
 
 For Gmail: enable two-step verification, create an App Password, and use it as `SMTP_PASSWORD`. If `ALERT_EMAIL_TO` is absent the radar still runs and simply skips email.
 
-## Deploy the interactive frontend on Streamlit Community Cloud
+## Interactive dashboard
 
 1. Visit <https://share.streamlit.io/> and sign in with GitHub.
 2. Click **Create app**.
-3. Select repository `shiksnash/smallcap-radar`, branch `main`, file `app.py`.
+3. Select repository `shiksnash/smallcap-radar1`, branch `main`, file `app.py`.
 4. Click **Deploy**. Private repositories require Streamlit’s GitHub permission for that repository.
 5. Copy the app URL.
 6. In GitHub, create/update the `DASHBOARD_URL` Actions secret with that URL.
 7. Run the workflow once. The email will contain the dashboard link.
+
+The dashboard shows sector scores and score explanations, direct and adjacent candidates, financials, risks, evidence links, source-by-source Run Health, and downloads. Its refresh button runs a scan inside the app and displays the result immediately. Scheduled GitHub Actions runs remain the durable background record and continue to send alerts.
 
 The workflow commits `reports/latest.json`, `reports/latest.md` and caches back to `main`; Streamlit then reloads the new report. If branch protection blocks the bot commit, allow GitHub Actions to push or create an exception for this workflow.
 
@@ -135,7 +145,7 @@ Otherwise the dashboard labels the run inconclusive. The system never invents a 
 
 ## Known limitations
 
-- Google News RSS is discovery, not a primary source. Open and verify the linked exchange filing.
+- NSE and BSE announcement RSS feeds are the primary discovery sources; Google News RSS adds broader sector/company discovery. Open and verify the linked filing.
 - The bundled universe seed is deliberately partial; normal runs refresh the official Nifty Smallcap 250 CSV and cache it.
 - Point-in-time index membership is needed for rigorous historical backtests.
 - Automated financials can contain provider mapping gaps; verify annual reports.

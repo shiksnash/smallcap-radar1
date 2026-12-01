@@ -4,6 +4,7 @@
 relationships:
   - sector: Defence & aerospace
     trigger_aliases: [Hindustan Aeronautics, HAL, Tejas, Su-30]
+    sector_trigger_terms: [defence aircraft order, aircraft production, defence procurement]
     beneficiary_symbol: DYNAMATECH
     beneficiary_company: Dynamatic Technologies Ltd.
     role: airframe structures and assemblies
@@ -14,6 +15,7 @@ relationships:
     mapping_confidence: 4
   - sector: Defence & aerospace
     trigger_aliases: [Bharat Electronics, BEL, radar, electronic warfare]
+    sector_trigger_terms: [defence electronics order, radar order, electronic warfare order]
     beneficiary_symbol: ASTRAMICRO
     beneficiary_company: Astra Microwave Products Ltd.
     role: RF and microwave modules, radar and electronic-warfare subsystems
@@ -24,6 +26,7 @@ relationships:
     mapping_confidence: 4
   - sector: Defence & aerospace
     trigger_aliases: [ISRO, launch vehicle, cryogenic engine, space mission]
+    sector_trigger_terms: [space programme, satellite launch, launch vehicle order]
     beneficiary_symbol: MTARTECH
     beneficiary_company: MTAR Technologies Ltd.
     role: precision-engineered assemblies for civil nuclear, space and defence
@@ -34,6 +37,7 @@ relationships:
     mapping_confidence: 4
   - sector: Power-grid equipment & capital goods
     trigger_aliases: [Power Grid Corporation, POWERGRID, transmission project, substation]
+    sector_trigger_terms: [transmission order, substation order, grid expansion]
     beneficiary_symbol: TRIL
     beneficiary_company: Transformers & Rectifiers (India) Ltd.
     role: power transformers and reactors
@@ -64,6 +68,7 @@ relationships:
     mapping_confidence: 3
   - sector: Railways & transport infrastructure
     trigger_aliases: [Indian Railways, Kavach, TCAS, locomotive]
+    sector_trigger_terms: [railway safety order, kavach rollout, railway signalling order]
     beneficiary_symbol: HBLENGINE
     beneficiary_company: HBL Engineering Ltd.
     role: train-collision avoidance (Kavach/TCAS) equipment
@@ -84,6 +89,7 @@ relationships:
     mapping_confidence: 3
   - sector: Renewable energy & storage
     trigger_aliases: [solar module, solar manufacturing, photovoltaic, solar capacity]
+    sector_trigger_terms: [solar manufacturing capacity, solar module order, photovoltaic capacity]
     beneficiary_symbol: BORORENEW
     beneficiary_company: Borosil Renewables Ltd.
     role: solar glass
@@ -94,6 +100,7 @@ relationships:
     mapping_confidence: 4
   - sector: Electronics & semiconductors
     trigger_aliases: [electronics PLI, electronics manufacturing, semiconductor, localisation]
+    sector_trigger_terms: [electronics manufacturing investment, semiconductor policy, component localisation]
     beneficiary_symbol: KAYNES
     beneficiary_company: Kaynes Technology India Ltd.
     role: electronics system design and manufacturing
@@ -104,6 +111,7 @@ relationships:
     mapping_confidence: 3
   - sector: Data centres & digital infrastructure
     trigger_aliases: [data centre, hyperscale, cloud capacity, AI infrastructure]
+    sector_trigger_terms: [data centre investment, hyperscale capacity, AI infrastructure investment]
     beneficiary_symbol: ANANTRAJ
     beneficiary_company: Anant Raj Ltd.
     role: data-centre capacity owner/operator
@@ -114,6 +122,7 @@ relationships:
     mapping_confidence: 3
   - sector: Water & waste infrastructure
     trigger_aliases: [water treatment, desalination, sewage treatment, municipal water]
+    sector_trigger_terms: [water treatment order, sewage project, municipal water tender]
     beneficiary_symbol: WABAG
     beneficiary_company: VA Tech Wabag Ltd.
     role: water-treatment EPC and operations

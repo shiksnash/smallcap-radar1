@@ -1,6 +1,9 @@
 from __future__ import annotations
 
 import json
+import subprocess
+import sys
+import time
 from pathlib import Path
 from typing import Any
 
@@ -10,6 +13,7 @@ import streamlit as st
 
 ROOT = Path(__file__).resolve().parent
 LATEST = ROOT / "reports" / "latest.json"
+REFRESH_LOCK = ROOT / "state" / "dashboard-refresh.lock"
 
 st.set_page_config(page_title="Small-cap Catalyst Radar", page_icon="📡", layout="wide")
 st.markdown("""
@@ -48,6 +52,37 @@ def score_band(score: int) -> str:
 
 st.title("📡 India Small-cap Catalyst Radar")
 st.caption("An evidence-first research queue — not a buy/sell signal. Your technical analysis remains the final timing gate.")
+
+refresh_col, schedule_col = st.columns([1, 3])
+with refresh_col:
+    refresh_clicked = st.button("🔄 Refresh / run scan now", type="primary", use_container_width=True)
+with schedule_col:
+    st.caption("Automatic scans continue at 08:00 and 18:30 IST. Refresh runs an immediate scan in this app and can take a few minutes.")
+
+if refresh_clicked:
+    REFRESH_LOCK.parent.mkdir(parents=True, exist_ok=True)
+    lock_age = time.time() - REFRESH_LOCK.stat().st_mtime if REFRESH_LOCK.exists() else 10_000
+    if lock_age < 20 * 60:
+        st.warning("A refresh started recently. Please wait a few minutes and reload the page.")
+    else:
+        REFRESH_LOCK.write_text(str(time.time()), encoding="utf-8")
+        try:
+            with st.spinner("Scanning exchange announcements and news, then checking candidates…"):
+                completed = subprocess.run(
+                    [sys.executable, str(ROOT / "radar.py")], cwd=ROOT,
+                    capture_output=True, text=True, timeout=20 * 60,
+                )
+            if completed.returncode:
+                detail = (completed.stderr or completed.stdout or "Unknown scan error")[-1500:]
+                st.error(f"Refresh failed. The previous report is still shown.\n\n{detail}")
+            else:
+                st.success("Scan complete. Loading the new report…")
+                st.rerun()
+        except subprocess.TimeoutExpired:
+            st.error("Refresh exceeded 20 minutes. The previous report is still shown; check Run Health after the next automatic scan.")
+        finally:
+            REFRESH_LOCK.unlink(missing_ok=True)
+
 report = load_latest()
 if report is None:
     st.warning("No report is available yet. In GitHub, open Actions → India Small-cap Radar → Run workflow. Refresh this app when the run finishes.")
@@ -61,7 +96,7 @@ with st.sidebar:
     st.header("Filters")
     status_options = sorted({c["status"] for c in candidates})
     selected_status = st.multiselect("Candidate status", status_options, default=status_options)
-    sector_options = [s["name"] for s in report.get("sectors", [])]
+    sector_options = sorted({s["name"] for s in report.get("sectors", [])} | {c.get("sector", "Other / unclassified") for c in candidates})
     selected_sectors = st.multiselect("Sectors", sector_options, default=sector_options)
     min_total = st.slider("Minimum candidate score", 0, 85, 0)
     confidence = st.multiselect("Confidence", ["HIGH", "MEDIUM", "LOW"], default=["HIGH", "MEDIUM", "LOW"])
@@ -88,7 +123,7 @@ with tab1:
         show = sectors[["name", "score", "direction", "positive_count", "negative_count", "evidence_count"]].copy()
         show.columns = ["Sector", "Score", "Direction", "Positive", "Negative", "All evidence"]
         show["Band"] = show["Score"].apply(score_band)
-        fig = px.bar(show.sort_values("Score"), x="Score", y="Sector", orientation="h", color="Direction", range_x=[0, 25], color_discrete_map={"BULLISH":"#14b86e", "MIXED":"#f4b400", "BEARISH":"#d93025"})
+        fig = px.bar(show.sort_values("Score"), x="Score", y="Sector", orientation="h", color="Direction", range_x=[0, 25], color_discrete_map={"BULLISH":"#14b86e", "MIXED":"#f4b400", "BEARISH":"#d93025", "NEUTRAL":"#9aa0a6"})
         fig.update_layout(height=max(420, len(show)*35), margin=dict(l=0,r=10,t=20,b=0))
         st.plotly_chart(fig, use_container_width=True)
         st.dataframe(show.sort_values("Score", ascending=False), use_container_width=True, hide_index=True)
@@ -147,6 +182,14 @@ with tab5:
             st.write("-", w)
     else:
         st.success("No feed or universe warnings were recorded.")
+    if meta.get("source_health"):
+        st.subheader("Source coverage")
+        health = pd.DataFrame(meta["source_health"])
+        keep = [c for c in ["source", "status", "items", "message"] if c in health.columns]
+        st.dataframe(health[keep], use_container_width=True, hide_index=True)
+    if meta.get("collection_stats"):
+        st.subheader("Collection diagnostics")
+        st.json(meta["collection_stats"], expanded=False)
     st.json({k:v for k,v in meta.items() if k != "warnings"}, expanded=False)
     st.subheader("Near misses / exclusions")
     if report.get("near_misses"):
