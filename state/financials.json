@@ -28,14 +28,35 @@
     ]
   },
   "DYNAMATECH": {
-    "fetched_at": "2026-12-01T13:40:43.877350+00:00",
+    "fetched_at": "2026-12-02T11:44:38.298564+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
   },
   "ASTRAMICRO": {
-    "fetched_at": "2026-12-01T13:40:45.975220+00:00",
+    "fetched_at": "2026-12-02T11:44:40.566026+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "PWL": {
+    "fetched_at": "2026-12-02T11:44:31.175952+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "SHRIPISTON": {
+    "fetched_at": "2026-12-02T11:44:33.510269+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "REDINGTON": {
+    "fetched_at": "2026-12-02T11:44:35.907407+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
