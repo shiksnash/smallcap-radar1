@@ -1,23 +1,23 @@
 {
   "meta": {
     "version": "2.1",
-    "generated_at_utc": "2026-12-02T11:44:06.554875+00:00",
-    "generated_at_ist": "2026-12-02T17:14:06.554875+05:30",
+    "generated_at_utc": "2026-12-03T00:47:32.958949+00:00",
+    "generated_at_ist": "2026-12-03T06:17:32.958949+05:30",
     "universe_count": 251,
-    "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
-    "news_items_seen": 544,
-    "candidate_count": 5,
+    "universe_source": "https://archives.nseindia.com/content/indices/ind_niftysmallcap250list.csv",
+    "news_items_seen": 318,
+    "candidate_count": 3,
     "flagged_count": 0,
-    "direct_count": 3,
+    "direct_count": 1,
     "adjacent_count": 2,
     "value_chain_mappings_loaded": 14,
-    "company_match_evidence_count": 107,
+    "company_match_evidence_count": 9,
     "source_health": [
       {
         "source": "NSE Corporate Announcements",
         "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
         "status": "OK",
-        "items": 250,
+        "items": 5,
         "message": ""
       },
       {
@@ -31,49 +31,49 @@
         "source": "Google News · Defence & aerospace",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 60,
+        "items": 89,
         "message": ""
       },
       {
         "source": "Google News · Electronics & semiconductors",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 51,
+        "items": 40,
         "message": ""
       },
       {
         "source": "Google News · Power-grid equipment & capital goods",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 15,
+        "items": 14,
         "message": ""
       },
       {
         "source": "Google News · Renewable energy & storage",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 120,
+        "items": 138,
         "message": ""
       },
       {
         "source": "Google News · Railways & transport infrastructure",
         "url": "Google News RSS",
-        "status": "OK",
+        "status": "PARTIAL",
         "items": 50,
-        "message": ""
+        "message": "Feed returned no usable items: Google News · Railways & transport infrastructure"
       },
       {
         "source": "Google News · Industrial manufacturing",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 91,
+        "items": 108,
         "message": ""
       },
       {
         "source": "Google News · Healthcare & pharmaceuticals",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 111,
+        "items": 112,
         "message": ""
       },
       {
@@ -92,16 +92,17 @@
       }
     ],
     "collection_stats": {
-      "raw_items": 1021,
-      "deduplicated_items": 595,
-      "india_relevant_items": 544,
-      "irrelevant_items_filtered": 51,
-      "stale_items_filtered": 404,
-      "exchange_items": 500,
-      "google_items": 521
+      "raw_items": 829,
+      "deduplicated_items": 378,
+      "india_relevant_items": 318,
+      "irrelevant_items_filtered": 60,
+      "stale_items_filtered": 450,
+      "exchange_items": 255,
+      "google_items": 574
     },
     "warnings": [
-      "Google News discovery had 1 failed/empty sector queries; see source health."
+      "Universe source failed: https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv (HTTPError)",
+      "Google News discovery had 2 failed/empty sector queries; see source health."
     ],
     "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
   },
@@ -112,20 +113,44 @@
   "sectors": [
     {
       "name": "Defence & aerospace",
-      "score": 22,
+      "score": 19,
       "direction": "BULLISH",
       "score_components": {
-        "volume": 7,
+        "volume": 5,
         "source_quality": 2,
-        "breadth": 5,
+        "breadth": 4,
         "recency": 4,
         "momentum": 4,
         "negative_penalty": 0
       },
-      "evidence_count": 29,
-      "positive_count": 10,
+      "evidence_count": 13,
+      "positive_count": 4,
       "negative_count": 0,
       "evidence": [
+        {
+          "title": "Patil Automation Limited Secures ₹9.40 Crore Defence Order - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUtTU1JOdTJ4a1VoeFFmT3U3SkNkOFVEN0Jwd2Jub2h5RURIbUYxVzJ1SGduVVMxS1U4NlBIbnZaSnlxcW1lNmZXRlVPR1BFQzcxU2NLRVJCZmxqNmVsaFZodTV0cVFIRE5ucGFjbzJwUEdOcUJLa3Jnc2xTb3dOVU5tVThXajlnRXo4Q1o0MDNndHB3ZHBDcm1MbC05aFpQUmlkUm1Na1h2Z1hWZDJDWEZ3?oc=5",
+          "published": "Wed, 02 Dec 2026 22:43:30 GMT",
+          "source": "Multibagg AI",
+          "summary": "Patil Automation Limited Secures ₹9.40 Crore Defence Order Multibagg AI",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 2.0674885969444445,
+          "id": "daf1430904db"
+        },
+        {
+          "title": "India's Defence Strength Powering National Security through Self-Reliance - pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
+          "published": "Wed, 02 Dec 2026 20:08:31 GMT",
+          "source": "pib.gov.in",
+          "summary": "India's Defence Strength Powering National Security through Self-Reliance pib.gov.in",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 4.6505441525,
+          "id": "f4503c2d811e"
+        },
         {
           "title": "Patil Automation Bags Rs 9.40 Crore Defence Order for Robotic Artillery Shell Welding - NewsX",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMV9RWDZYMUNSTjBCdWpqRThsWkFEd1dzQl9ibUUtaVV6T0lvbGl0eEdPZmktTnRueE1HT1lNMU8tclJ4bWs0cjhqbjFvdmk1RTFBenl3OHczS0cyVjBQZUNQakpYc0JiYWgwaE1oSmpoeUpzTURUWElYYWIydVVWck5xcENqTnROSmpwaDhFVDRFb0RESXNyVVZXVFFGZmhyVy1EZkh3VjFBX0wteXdMSkZ3WXlsYWR3WHN5ZV9zLXfSAcYBQVVfeXFMTjRXWGhWM0ZOUHJZN0dQaWwwV0VuZ21DdlpmUF9qTVNxZ0RXTEhxSVhBSk5MS0t2ZWxLbVZCVk55ZUdVcFFCeWlxZGpwQzN5RFc0TjIwSHBaVTVWQmZmZ0QyV3JfcFhPN016MzdZSElYczduTHNuemU3ZldGdmlKNEotemEtUkh3alhlcmlWczk4cjZpWm1jckpVSkpHLXRUZmYtc1RINUk4TlNUcjItbS1QQmVrbV9lWnlpYTR2SjBHUTBWWTRR?oc=5",
@@ -135,32 +160,8 @@
           "sector": "Defence & aerospace",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 1.1498763541666666,
+          "age_hours": 14.207210819166667,
           "id": "9e3e6a273534"
-        },
-        {
-          "title": "Forge Auto International Secures ₹93.57 Lakh Defence Orders from Yantra India - Machine Maker",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlpvMER0WjU1ZEJIc3RWWGlFanBMTzlGRmhYZi1UbHlMU1laSDBKNm1jTERfSVBjclVsNjhrTFZrT0U1WGdjS1hjZzltVHR4T1hRR1d6bHhwSWpoNWNJbURZVHZ5RDQ5dFA4aWFhTWI0czE0XzA4OVNrVkVya19BZlNya1NtdWhPWXJGaVF0Y1p1YmlFbUY4QlhLSU00VVpIWURBRHo1N0RidGdXRnBXYVNiRUoyc3QxMEpF?oc=5",
-          "published": "Wed, 02 Dec 2026 07:00:13 GMT",
-          "source": "Machine Maker",
-          "summary": "Forge Auto International Secures ₹93.57 Lakh Defence Orders from Yantra India Machine Maker",
-          "sector": "Defence & aerospace",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 4.731543020833334,
-          "id": "a118bcabe799"
-        },
-        {
-          "title": "India and Tanzania Expand Defence Cooperation With New Focus on Drones and Counter-Insurgency Operations - Defence.in",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa183dlFKLUdxN0tuWnJObF9JcjY2dnhleWQ2MjJzeEVSQ1FEbVZtYUFlRGdGVmxsaE9IVVNSSkF5QnVoRU9RS0VRU1BkNWc4ekgwM0FHcGtDTVdubkV5NlJQOHJ0cjdmWDZ2QWJrQUhCeURMeXFxcjBTQ016dGlQVjBCMDNPY2RpYkJsLUpPT25SaDRRTlhOUzJoMHE5SHN2bENDNDVqekVETHJVSzRYaGlYU2ttdHNwdUI5N21keUVqeF9DX2tudVFnemRvOTlZUnEyVm1iM2lIaUxKMGdqMzNR?oc=5",
-          "published": "Wed, 02 Dec 2026 05:28:56 GMT",
-          "source": "Defence.in",
-          "summary": "India and Tanzania Expand Defence Cooperation With New Focus on Drones and Counter-Insurgency Operations Defence.in",
-          "sector": "Defence & aerospace",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 6.252931909722222,
-          "id": "31481f19f608"
         },
         {
           "title": "India's Defence Strength Powering National Security through Self-Reliance - www.pib.gov.in",
@@ -171,482 +172,182 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 5,
-          "age_hours": 10.364043020833334,
+          "age_hours": 23.421377485833336,
           "id": "fd7679f85acc"
         },
         {
-          "title": "India and Tanzania explore new areas of defence cooperation, including drones - The Tribune",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0cydUpZbUxIc2FUN2FnU0lWVFdxMk5ocW5Bek9Kdko5UjZSQnd4RGREZk55MHNPcnNJV1RaVWJFWHk2ZTVzZlNyNjZLTmJoOWlSWVhhUTRuOF8zQllvd2ZlaC1TNC1hYWVaNWdjZU5qYmVKWWJmcmdBN3BhNlJNQUo0Wl9EUC1jRllWZ1BWWFJaZ01FbmYyb0lScm5lR3FId1dHUVM2bHFQTHpDRHZCU0ZySnNXekZBUU1oc9IBvAFBVV95cUxPd0cydUpZbUxIc2FUN2FnU0lWVFdxMk5ocW5Bek9Kdko5UjZSQnd4RGREZk55MHNPcnNJV1RaVWJFWHk2ZTVzZlNyNjZLTmJoOWlSWVhhUTRuOF8zQllvd2ZlaC1TNC1hYWVaNWdjZU5qYmVKWWJmcmdBN3BhNlJNQUo0Wl9EUC1jRllWZ1BWWFJaZ01FbmYyb0lScm5lR3FId1dHUVM2bHFQTHpDRHZCU0ZySnNXekZBUU1ocw?oc=5",
-          "published": "Tue, 01 Dec 2026 21:42:14 GMT",
-          "source": "The Tribune",
-          "summary": "India and Tanzania explore new areas of defence cooperation, including drones The Tribune",
+          "title": "India and Tanzania explore new areas of defence cooperation, including drones - https://www.indiagazette.com/",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZmZmbThQbTRMbmJPc2IzdkNTUEJMS3hwNlU3cVBKV0dJYVN5RDEwNnVZenNMb0dweGhqUERuT0hQUm4xT0h4Q21nVjdfVkhZYlc5OUpJQjRpSzZmdjhjV2V3UExlUVpYLTR2cWFYelhQR2JfSlNXc1NKQWQtNi1iRlpLRGJLRGd6TTFnbHVlUmlsYWtjVzhzcmxxbUM0UzFvVld0a1UtUEUyWENpMHoxTWFWQ2ZkbmhZalFXSw?oc=5",
+          "published": "Tue, 01 Dec 2026 17:27:00 GMT",
+          "source": "https://www.indiagazette.com/",
+          "summary": "India and Tanzania explore new areas of defence cooperation, including drones https://www.indiagazette.com/",
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 14.031265243055556,
-          "id": "8e63bc21b2fc"
+          "age_hours": 31.342488596944445,
+          "id": "deb75ace2058"
         },
         {
-          "title": "Aero India 2027: Ministry Adds 2 Hangars As Global Defence Companies Rush To Join - Indian Masterminds",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLTlXUUpLdG11ajEycFk3d09XUVRiZVZBakFZY2pKVVNLZzJ5Zl91WlFPVG1EbkNPdnpxQ3hLNDJrbkFOVGUybjBhdnVjVFI2SmxROHB4UFdkenc5OEtrVV9LRVBIWjdUVFZoTmd5NnVKb1dNTmQycS1LdTZJcC1SYUd0NUFUVnZiVFlUdzJOZ3E?oc=5",
-          "published": "Tue, 01 Dec 2026 20:46:34 GMT",
-          "source": "Indian Masterminds",
-          "summary": "Aero India 2027: Ministry Adds 2 Hangars As Global Defence Companies Rush To Join Indian Masterminds",
+          "title": "India and Tanzania explore new areas of defence cooperation, including drones - Social News XYZ",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFZrN1lFdkxiUy1rYXhlYkttLU5hSi1uZF9SMWZubmRpcXVveE9idXFlcnR6UUd2YXlaUlE0S1pzZ1kwQ2V1d2U2djhseG9IVW5WYkZiVkZJcTdDdEpmbW1nRnFpZ2RYV3ZzQjQ3eG1LbTZQUDVFOWE3ZUNYZ09IZGR0RURMdXh3cTl5b1hZN0x6NjRrd0dfcDRaM0NDYWQyTkRpbEdVZFBCT3V4NmVUVkJEQXdzZ9IBtgFBVV95cUxPUFZrN1lFdkxiUy1rYXhlYkttLU5hSi1uZF9SMWZubmRpcXVveE9idXFlcnR6UUd2YXlaUlE0S1pzZ1kwQ2V1d2U2djhseG9IVW5WYkZiVkZJcTdDdEpmbW1nRnFpZ2RYV3ZzQjQ3eG1LbTZQUDVFOWE3ZUNYZ09IZGR0RURMdXh3cTl5b1hZN0x6NjRrd0dfcDRaM0NDYWQyTkRpbEdVZFBCT3V4NmVUVkJEQXdzZw?oc=5",
+          "published": "Tue, 01 Dec 2026 14:53:44 GMT",
+          "source": "Social News XYZ",
+          "summary": "India and Tanzania explore new areas of defence cooperation, including drones Social News XYZ",
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 14.959043020833334,
-          "id": "6ce6461d8294"
+          "age_hours": 33.89693304138889,
+          "id": "6325baea458f"
         },
         {
-          "title": "Arit Industries Secures $7 Million Follow-On Order from India - Israel Defense",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1obnZBWlV1UXNWMS1Md0R2bVNnbndhQzVVOW80MWZvZnN1UEh6dGlZVzYwbUN6c09WOVdIaXlhYm9uR0gyOEtobmw5R3lXYnZBeFN2SG8xSmQ?oc=5",
-          "published": "Tue, 01 Dec 2026 17:00:00 GMT",
-          "source": "Israel Defense",
-          "summary": "Arit Industries Secures $7 Million Follow-On Order from India Israel Defense",
-          "sector": "Defence & aerospace",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 18.735154131944444,
-          "id": "5b49b2213bb3"
-        },
-        {
-          "title": "India's Defence Strength Powering National Security through Self-Reliance - pib.gov.in",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
-          "published": "Tue, 01 Dec 2026 15:45:37 GMT",
-          "source": "pib.gov.in",
-          "summary": "India's Defence Strength Powering National Security through Self-Reliance pib.gov.in",
+          "title": "India, Philippines Explore Joint Research, Co-Development And Co-Production Of Defence Equipment - Ommcom News",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYUl3Z1N4N3hOdGZ2YWpnTGRUOVNRMnNQUG0tdkdGNXRvRGd1OG4tSHR1NHhXN09CODNyOUgzVG1sTGdyaWIwQ2RhUVppYVlLVGlCRFpwT0FBTFFLdUd4dlI5YlRWSWNpWVlRS0x0NmVoMUxmMmEyeXRhejBNVXlRTVBQQmJvRDZ2Q1FkOWlNeGpQY3doVE1Jd3duZkdqRkFueU9zRmJlZ0JRNk11Q043S2tPdVI1UVFrRFpMNnBVSnhiQjdqcHNSdg?oc=5",
+          "published": "Mon, 30 Nov 2026 14:37:55 GMT",
+          "source": "Ommcom News",
+          "summary": "India, Philippines Explore Joint Research, Co-Development And Co-Production Of Defence Equipment Ommcom News",
           "sector": "Defence & aerospace",
           "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 19.974876354166668,
-          "id": "f4503c2d811e"
-        }
-      ]
-    },
-    {
-      "name": "Industrial manufacturing",
-      "score": 17,
-      "direction": "BULLISH",
-      "score_components": {
-        "volume": 6,
-        "source_quality": 5,
-        "breadth": 1,
-        "recency": 2,
-        "momentum": 3,
-        "negative_penalty": 0
-      },
-      "evidence_count": 16,
-      "positive_count": 3,
-      "negative_count": 0,
-      "evidence": [
-        {
-          "title": "Kaynes, Dixon to Syrma: Why Jefferies flags higher capex & backs component plays - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWp4NXZjS1FmZjlZUGpFTU9odE1LMUJka1V3NnhVMnR5Zm5xS0hiaVlKUkNIN0hmRFJWWjMyYnN2dW9jampDcTRRRDZ1LWFRQldIenV6WTVTRGtNTUliUnZPTG9UQ0dITG9vTzBnLVplQk5MeFI5N1BtYlhfQ3BkbHdyMjBWdER6bU5YN0tqdms1RjV4bjZLRkdRNUthVWRkVVQtWUJ6NThfbU9XcHFiT0FDT2N2Y0hWY3NTQkQyNHpJbnpIck9CStIBzwFBVV95cUxPNnBNV3VLU0J6U2M0c1lEb0JFXzUtUHhTeVp1WUtEaVNwcW1jSUo5dHpKNUZQTTI2Z2ZZN21tdTRmaVdJYlBTWC0xS2xLWHpLSDBSZkg5dmdPR0Z4UFZOOFRUMC1zRDVYVHBwNEMtWFJBbjJ5ZFQxZ3NSbWpfMDRUTGFJNVdjQmMwVThlY1RDZjZIcUVRMXhSTDlNaWdWRUxVUVRhYVZTLUtRODd6Y2RqWG96RTdjcVRlYTB6MktGZ3liWElLOU9LbV94eXFBQkk?oc=5",
-          "published": "Wed, 02 Dec 2026 07:50:32 GMT",
-          "source": "The Financial Express",
-          "summary": "Kaynes, Dixon to Syrma: Why Jefferies flags higher capex & backs component plays The Financial Express",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 3.8929319097222224,
-          "id": "3dd3660cf91a"
+          "age_hours": 58.160544152499995,
+          "id": "4bc2653ca920"
         },
         {
-          "title": "RJ Corp plans ₹1,400 crore solar manufacturing investment in India, $1.5 billion Africa push - Fortune India",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWDB4WHprTzE1M2pWVk1Da1p5ZkdLWC1aQ25HRnZkN2liYTV2S2R3S085eHZxSlE1R3ZRS0plaWxMRjRSRWF0TXI4Rnp2LWlUMjNNTnlfME9kZ1NYbjlIWWtnbzAzNnJSdk5ocWRlQ3hCQjlOQlpOU2JoRGtZQ2p3dGRXMVpFc0RsRE42aHdnSmtWbHpEVWYtTGxFSmltel9lcWdLN3A0eTdqLTlxaG1TOVlKSGFfcnBnLXhvQWZKQlo3UFlWanpFMmN4VzZHM3ZrR3JJ0gHgAUFVX3lxTFBFLUE2bi1mY0M2d3prY3lPWldSeDRDMVVMX3lYanduTnlPcjVlYVlqdzBoWmJjUmxMRWVHbkpTbUNHcE1SODFMbGRZQzlqdlAzcy16SkpJUXBlMU5ZenlpQmxFWUZ5Mk90cExxNXlSVGdBdlpLT2hTRFdZQjhFQWUzM0wyU0hwWWZadTVZeEZOQUVqdk5NVTlBeWtSbzIwTXM4VWI2bG1CdDNOYms3MFN0YnRjUkpTd1FXclpRMzQ0MWJPaEZwZGp4TzJERm5yYnZpSmJiNml5OXFGMV9HcUox?oc=5",
-          "published": "Wed, 02 Dec 2026 06:44:20 GMT",
-          "source": "Fortune India",
-          "summary": "RJ Corp plans ₹1,400 crore solar manufacturing investment in India, $1.5 billion Africa push Fortune India",
-          "sector": "Industrial manufacturing",
+          "title": "India, Philippines explore joint research, co-production of defence equipment at 6th JDCC meeting - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY0tMTFVzNTByRHA5am55ZmJwbW1XR3ZDNVBDUFAtTVluZkV2S0V5Mm9hdDVGSmxUZGxDTFRGSUVRTlA2aGswTzJjNHpaX3pzVWhWbUZ0ZEMycURZa0I4NjE0RTM4YTNCdVlvTURFTkU4R1lMbWtiWElfamFtQThTUkMxVHBPQTFmWWJSd2lpMlBNVHgtNmRJN1FhMzl4X0pRVm5xVldhQzh5c2U5MzFMR3JIX1ZOM0trd21hajI5Szk3RHhKR2pxYkJ2b3NkYzlCazNiZ0VfdExlLVY4T0hmVW1B?oc=5",
+          "published": "Mon, 30 Nov 2026 14:11:00 GMT",
+          "source": "ANI News",
+          "summary": "India, Philippines explore joint research, co-production of defence equipment at 6th JDCC meeting ANI News",
+          "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 4.996265243055556,
-          "id": "d3cda4e5a124"
-        },
-        {
-          "title": "Kawasaki Heavy Industries stock: Company commits INR 800 crore in India - ad-hoc-news.de",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWGRUTWlocE1kU3dFMTd0dDFOODU4TG1HbEZMeVUweWdfcDk3M3RWOEJnNDd5ZmdpMHY0SjhMR18wVjV4N0pEc2xXZzhScDdiSWtKaHpScXZ3UTBlSzBCUjQyWkcxX29sUXFqdzdxNmJPVmF2YlVYc0RjU0hQUF9XYldmTkhqUVk2bG5nU1JoVW5lSXBSd0Qwcl9BZDFia19JekZtWnNzYTRBVUF4R3RwV1ZVZm5oQVVIYWstUTZUQlRkQmN4cHNTX25Tbl80dw?oc=5",
-          "published": "Tue, 01 Dec 2026 19:24:25 GMT",
-          "source": "ad-hoc-news.de",
-          "summary": "Kawasaki Heavy Industries stock: Company commits INR 800 crore in India ad-hoc-news.de",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 16.3282096875,
-          "id": "7b1242cf86cc"
-        },
-        {
-          "title": "Haryana Offers Up to 70% SGST Reimbursement to Boost Manufacturing Investment - KNN India",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT0hVNnJtWG5BNS04eXl3UEhmcVQxMFpJbkJweXFQeUN1cjVQRl9DQmF3QjN6VVE5TWd6Ukg3Y2NKWjA4eUpQX1l3dFZ5Umw2S0JpVFhFTk9kd3o3a0ljMVpIVTNNdzNmemN2UTNnbjBZVzMzdzVrVjM2dDJKbjFqQXQ5cnpYWmpEOXRCNDZzVHp5NG1ZWEEtcHFuZUtuVVREdUhqNV9YNUdyZkpRNWdhRzY2UlhVZ3BnUF9zQzNLOA?oc=5",
-          "published": "Tue, 01 Dec 2026 09:54:13 GMT",
-          "source": "KNN India",
-          "summary": "Haryana Offers Up to 70% SGST Reimbursement to Boost Manufacturing Investment KNN India",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 25.831543020833333,
-          "id": "36dea187153d"
-        },
-        {
-          "title": "Cabinet approves Rs 62,500 crore Mobile Phone Manufacturing Scheme to boost production, exports and Indian brands - DD News",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdWZkaTF3VEVpa013aFFhZy1rLWlLNnNtSUlOVXVaS3BmS1Bqd2ZlZ2hSYmdvaDVqeVhYT0FSYmdSdXVzcTV5Vk9kNlFwZldBT3NBLUJoaW01bm9qWUhtV3FabTFmd2dETFhYcGtIMEJISkxFU3o1OGhPODBLSWp4U3BjeklnODJrTzJRM0JhWllnUmJfVTVLTEJtUE5HTFM4T3gyZVRNM2twTnFBTnJ3ay1jV2tjZzJ2MGR5aHJVM3F0bmhaeU95ejVjaGU2WHFzdFVN?oc=5",
-          "published": "Mon, 30 Nov 2026 18:53:13 GMT",
-          "source": "DD News",
-          "summary": "Cabinet approves Rs 62,500 crore Mobile Phone Manufacturing Scheme to boost production, exports and Indian brands DD News",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 40.8482096875,
-          "id": "e0c805034be6"
-        },
-        {
-          "title": "India and Germany review defence industrial cooperation, push advanced technology partnership - Defence Watch",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeTFZb3FVMUtibFo4dG1FTUF4cFdjM2NvM0hveGVuY2doeG5HS05vbG80X3V2N3kzUzZic01RME9RV0pab1BEOTdWWlZPQnNhZFFSSUwxSm9lR2lVaXN5WFo1TW9GZjIwXzBHd294Mkt6QWM5dTMzS19WZGpZYjZHdGxtWFV0aWxITy1zWkw1cUJWR1huZ280Z0RhTXFkZmpjcjVxaXhnclFmeWZ4cGJhVG1NcXJzVlpPaWUwT0NwWFRYdGZDVVVIYjZlcHFnZl9wQy1HbjY0S3ZRX09jVkHSAesBQVVfeXFMUHlueFBZM2k3LS1taDdCNnQxdHg0RWNOcjdraGFfVmplOFdpcXphUmtJNk1FNF84cE41cTd3LVpFeFhUZ00tU2dUSlJDOHM5eXVkX2h1VEJ1T3hpdWFqWjI5QWVSVThMaHVfNzR6Tk94MnVSeTd5SF9SVWp6Sm42YnlWTDVxZ3ZSNE1nYTV1eXhYOXJwcHFpWlBfaGdHM1RlSkhPWWQ1Ykc4M24zUEZPLXN3dk5CODh4SGhSYlNwbzNBSV9nVkFYNXdjSGdpcTI0QVFTS3MwUGtSbGZRUWZxajR0YTRjaERaRDE1RQ?oc=5",
-          "published": "Mon, 30 Nov 2026 14:59:55 GMT",
-          "source": "Defence Watch",
-          "summary": "India and Germany review defence industrial cooperation, push advanced technology partnership Defence Watch",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 44.73654302083333,
-          "id": "5f657b7826f9"
-        },
-        {
-          "title": "Karnataka plans Korean industrial township to boost South Korean investment - India Today",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWHV5UlZTX0ZFRnhKS1VVeDdRekU5N0FmUEM0aE1BcjlmOUpVMnBPY0tDbEJGd2x0NkUydXU3ZnpValQ5M05EQWlxRm1wWWRDdzlwd0hhX3plT2dnYjF0WG1ralFTdG53N2FOT3cwODh1Y0I4Q1ZLUUtMU2hjaDNPcFBPa2J4NWNzeUtMUTRvaElkRDNaRDM3NU5HSkF3RmlmbXdWR2kzcDRaNUFjbC1ZUi1TUFBvYVRSYTBEZzlWbUhUb0lISHdOMDNiS0xJSTRJUVHSAdcBQVVfeXFMUElSSkJxSGZyRmMtZDNIS0JKSHJsME56YUlPczN5Wmhxclh2MldrTUFIaWRkcUdLbEVfSUhqbUhsUm9RX2wtTU10aGVZb0lXc3pjQUZhUEFZUVRVSUdJWVk4cnpySjdpVmJSR090V3lDTWVOcGc5SjZzUEdiVFZCcGp6Q2N1UXdsb1otdUZ5dGg3V1VQV25CZ0dORUZpZ3dwT0dvNGswMVdwVy1Ga3c4eWdFZ1NWem1Wb08yTmVRLUNxUnJoMUt4VW5HcURzT25yQ2pfeU5vVmc?oc=5",
-          "published": "Mon, 30 Nov 2026 14:03:49 GMT",
-          "source": "India Today",
-          "summary": "Karnataka plans Korean industrial township to boost South Korean investment India Today",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 45.67154302083333,
-          "id": "6b5fd15f9345"
-        },
-        {
-          "title": "How Green Fuel Companies Are Taking On India’s Industrial Decarbonization Challenge - SolarQuarter",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcTh3bHdPWkthbVNBTG1WYzRzVjAyRnJoaFNJRmlBa3c4V3RaMk9UWXF5VzQwWTZyU1daajdjdnBwU2tJdTVrUC1RQXA1TVR3LWE2a2NNNU95SV9wU2JieHNpQkI1dmVIaWc3NllVcHF4cmhtRkxDOGhibHBhS09mOWVuNTd5VGpBNGZ5Q3l5ampVekFfNUl6YjRNQmMtVWJjdzI5MHM4WHBycXhxUzRrMnBDYUgxVkhpWGk0?oc=5",
-          "published": "Mon, 30 Nov 2026 08:41:42 GMT",
-          "source": "SolarQuarter",
-          "summary": "How Green Fuel Companies Are Taking On India’s Industrial Decarbonization Challenge SolarQuarter",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 51.04015413194445,
-          "id": "4b1aba9cd174"
+          "age_hours": 58.60915526361111,
+          "id": "8c8d5169f2ff"
         }
       ]
     },
     {
       "name": "Renewable energy & storage",
-      "score": 13,
-      "direction": "BULLISH",
-      "score_components": {
-        "volume": 4,
-        "source_quality": 2,
-        "breadth": 2,
-        "recency": 3,
-        "momentum": 2,
-        "negative_penalty": 0
-      },
-      "evidence_count": 15,
-      "positive_count": 2,
-      "negative_count": 0,
-      "evidence": [
-        {
-          "title": "DHL Supply Chain Launches EV And Battery Logistics Network Across Seven Indian Cities - BW Auto World",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcllQa3lJcmVRb0NjMm5aM3VMcHVIRkJqWjNRMGN4WHpyYjlhX2VSdzA0Z25QaW9TQ0x6MUNXNGhvLVFseTI2T1JOVWhjMXBLOVYycnJIVmNKbWd5c1NGWGpobTMxU1RkZTVGbTVfbjRYSlNkWjhNZUUxRHpXaXVwbW1rUVBpcWd1TkhDazcwUHMtOWRuTUFXRWZ6S19scjZBUGtERExiOU9sNkZ3cXVWU0RaX1ZtTDlsaUtBcDdIS3lxZw?oc=5",
-          "published": "Wed, 02 Dec 2026 08:27:36 GMT",
-          "source": "BW Auto World",
-          "summary": "DHL Supply Chain Launches EV And Battery Logistics Network Across Seven Indian Cities BW Auto World",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 3.2751541319444444,
-          "id": "05f6734fa5a2"
-        },
-        {
-          "title": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV - The Tribune",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTFV1SVk3Z3FMbHpyWVg2Q01uWk5MYm03T1l5MUxPYWE5YTJfWlV4VXNLOTVubTJ3V0l4UUdjZjJFc1Q2aU1jSm16NWNmN1V2ekU0QnZfeDVpd3h6MnJYRC0wTGpxNHBOMDJTSWNmS2hkQ3ppS0FpMFZ6Q3h0YXJsRm5zMmpyYUpxMTVrQ3dpWlY5VUM0YlRCRFlVWVdiaDJWUkdZblRlZUM0M3ZIRGdvUFNoZHBnODIta2ZJd0p2bVl1SDVZdUZ3d9IBzAFBVV95cUxPQXFTYXpVZnd1Q0NKQUh6Vm1PVzliWER2Y1BJNUFsaUhtYVQ2cUt6QlhWTGNXcXpkVG8wWjJTZkljYXRsbUY3RHNHS1g0ZzV4dHNEU3kzb2xGVDRrZUJPVy1KT2VqV09fU3RYQjY1WXRQZzBnVFFjekFOZTFjem5jQmxYTXdjQlE2eUpCeFQzaTUxNHBBMHprMUJmY1ljNXNncXp0SzZSQ1Y4RFpsNDRFclZfWERRWGxlazRzeWZxSjVmOXREVEVoMndDR18?oc=5",
-          "published": "Wed, 02 Dec 2026 05:08:07 GMT",
-          "source": "The Tribune",
-          "summary": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV The Tribune",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 6.599876354166667,
-          "id": "5152ac7a2de9"
-        },
-        {
-          "title": "First acquisition by an Indian battery storage maker in downstream push - ESS News",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPajBleWVjbTROZlQzWGlDTVN5ek5rd3JLNXA4aDJHUzVTMGsyNUIwMkFyOGRvZ3VpZGsyU2M0NHV1ZW91ZjhRbVBCdzliVzAwRFZ4cThobXpYamlmdWJOeFF1aW1lNmFDM0hQb0lUY2ZMZEdoaFhTdlM3ZE91ZnlLTV9iYmk0TTRTbWxMNGNqRjFTOTI3RkVlR1hBVUIzbjVZMW03WDhHOEplNVRK?oc=5",
-          "published": "Tue, 01 Dec 2026 21:23:56 GMT",
-          "source": "ESS News",
-          "summary": "First acquisition by an Indian battery storage maker in downstream push ESS News",
-          "sector": "Renewable energy & storage",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 14.336265243055555,
-          "id": "65b9591bf5f9"
-        },
-        {
-          "title": "Long-term offtake agreements signal growing confidence in India's green hydrogen market: MNRE Secretary - India's News.Net",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNHJaRDhBa1YxVUphT09rU1hyRmZham02U3JfUWNmejV1ZExLNmVtS3RuSnlvT1VVT3RZRzdOQW81SHlXOWZNQ0pOeDVrSEg5NWVBOUNzNS1YNEtJcklrSVM4WDM2WWlQU05lUDZXSFl5bXp5Yk9GYmpaSmgzQVVxajNLRkdGdkRMaGh0RnVINGJMdTUwVEN2alM0LUs3N0s1Q0RhOU5QcFUycGJOYlVuSEhEdk1HWkp3cjN2ZlQ1RnNuc0VUUWxyTDRTcktvWTJMODE0RTU0TzduQQ?oc=5",
-          "published": "Tue, 01 Dec 2026 19:32:00 GMT",
-          "source": "India's News.Net",
-          "summary": "Long-term offtake agreements signal growing confidence in India's green hydrogen market: MNRE Secretary India's News.Net",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 16.201820798611113,
-          "id": "00edd321d5e3"
-        },
-        {
-          "title": "India's Exovolt Energy acquires majority stake in Austrian solar heating specialist my-PV - Tech.eu",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelh2SVAwUGt2SWw2amhCMlVuektObTF5a2QxWmpBSVFpWFg3YzN0UFpfVnVZbkJpWFozLVFDZFdmajJldm5tcnl1LWtwS2lLVVRmUU1aRXVIZU0zdGQwNEZZWjdTMV9tdGE0Q0pqOTFxUHdjYnZMYzFPcXp3d2hYREhyQjFFa2RFVU4tb1lPZ1VUa0RNeHp5SEVqdWtyOVdkdWpqcThTUDJia09aX1ZmYVhMVEpDUHc?oc=5",
-          "published": "Tue, 01 Dec 2026 15:20:49 GMT",
-          "source": "Tech.eu",
-          "summary": "India's Exovolt Energy acquires majority stake in Austrian solar heating specialist my-PV Tech.eu",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 20.3882096875,
-          "id": "7cc9cd0edb9c"
-        },
-        {
-          "title": "English Releases - pib.gov.in",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDRWRtU3EtT0lubFVFT1BJQXNnTXlfUmU3eVhBQkR2b1hkcU55dEF4elc3WDc1TVpQMjllNGZlbzNJeGJlWk1qaXozSUstMno0bmwzY2gyYU9QeGg3ZUEtRHA5a2hYck01cnE3eHVGckk?oc=5",
-          "published": "Tue, 01 Dec 2026 13:44:15 GMT",
-          "source": "pib.gov.in",
-          "summary": "English Releases pib.gov.in",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 21.997654131944444,
-          "id": "7db1a45948b4"
-        },
-        {
-          "title": "India-Japan alliance drives EAAS adoption - Law.asia",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xaEEyX09yTzZyTl9qTS04dHRGYUxDbWlhNWlIUVpXZ1VoNkdIVW4zWWRIZGlXdGV6QjZ2ZHIwd2xPYXJwU0lOTmp5MDJVeFVsbjJxRUJJak1PYkJYdWUyZlFWZ2FKdzA?oc=5",
-          "published": "Tue, 01 Dec 2026 10:54:20 GMT",
-          "source": "Law.asia",
-          "summary": "India-Japan alliance drives EAAS adoption Law.asia",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 24.82959857638889,
-          "id": "2ae91156dd1d"
-        },
-        {
-          "title": "Beyond the IPO tussle: Tata Sons clears Rs 29,000 crore funding push, Air India gets lion's share - ET Now",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMkxheWc2RzJWR1JNVVU2TGU2dDBXOTVhTjRoakc4SnktSjJ5RV8zaFE0U09pOXVHdkdDN1E5VkZZUDNORmN1SFBpNk5DaTVEVG5PRnlqOVdQalM4ckdSS3ExY1JEWE9jWEUyTW9icFptMFlXWlpDQXlTRjhmdDJ3TFR2Mi1NVFh2SENCRUV0RG9wSUZxT3pyS3phVW9nZ05rYTdYT0p3R25IUjcxcU9xWHBzX2pZVlYxT0hmYloweXBxclFOaEF6dlVKSzc3YjZXUDFIeGxBdU9oRFVsUHJYdNIB5gFBVV95cUxNeHhGb3lENHdDbndMa3M2bi1ONzZRVmx0SnZLdG9hRTFiWmxJdDg1QnkyRVdDYzRRbE5MUkRaY09jZGFpUWtncVNIT1NGY1FlS2FPS2Etek1jMmdWQnZwQ2FEN18tbHRzUWxacFBoTXJEclU5M2o1SVVnaU1ydlE2bFZ3YThQNW9jY0QwdTZMdEduLUhuYXBzOWEtdElpUVdyYXJFOXAwdUVXajU0NEFsRlllNDdMZ1pmQkpvU1JPb1NfYlRsMloxMWRLWVpBdVY5aTAwRDFPVXdSRFZvUXptZ3hNbGFsZw?oc=5",
-          "published": "Tue, 01 Dec 2026 09:13:58 GMT",
-          "source": "ET Now",
-          "summary": "Beyond the IPO tussle: Tata Sons clears Rs 29,000 crore funding push, Air India gets lion's share ET Now",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 26.502376354166667,
-          "id": "a6dc75780634"
-        }
-      ]
-    },
-    {
-      "name": "Railways & transport infrastructure",
-      "score": 12,
-      "direction": "BULLISH",
-      "score_components": {
-        "volume": 3,
-        "source_quality": 5,
-        "breadth": 1,
-        "recency": 2,
-        "momentum": 1,
-        "negative_penalty": 0
-      },
-      "evidence_count": 1,
-      "positive_count": 1,
-      "negative_count": 0,
-      "evidence": [
-        {
-          "title": "Abha Power and Steel Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/ABHA_02122026165551_ABHA_POWER_PRESS_RELEASE_SIGNED.pdf",
-          "published": "02-Dec-2026 16:55:58",
-          "source": "NSE Corporate Announcements",
-          "summary": "Abha Power and Steel Limited is pleased to announce that the Company has secured new order worth approximately Rs. 1.28 Crore from a reputed railway-sector manufacturer. |SUBJECT: Bagging/Receiving of orders/contracts",
-          "sector": "Railways & transport infrastructure",
-          "polarity": "positive",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "790e2eb88754"
-        }
-      ]
-    },
-    {
-      "name": "Healthcare & pharmaceuticals",
-      "score": 12,
-      "direction": "BULLISH",
-      "score_components": {
-        "volume": 3,
-        "source_quality": 5,
-        "breadth": 1,
-        "recency": 2,
-        "momentum": 1,
-        "negative_penalty": 0
-      },
-      "evidence_count": 12,
-      "positive_count": 1,
-      "negative_count": 0,
-      "evidence": [
-        {
-          "title": "Narayana Hrudayalaya Ltd.",
-          "url": "https://nsearchives.nseindia.com/corporate/Narayana_02122026170652_SEINTIMATIONDISCLOSUREOFMERGERORDER.pdf",
-          "published": "02-Dec-2026 17:10:03",
-          "source": "NSE Corporate Announcements",
-          "summary": "Narayana Hrudayalaya Ltd. has informed the Exchange about Amalgamation/Merger - Filing of the Order of the Hon ble National Company Law Tribunal, Bengaluru Bench sanctioning the Scheme of Arrangement between Meridian Medical Research and Hospital Limited and NarayanaHrudayalaya Limited and their respective shareholders and creditors. |SUBJECT: Amalgamation/Merger",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "positive",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "5d42057e5764"
-        },
-        {
-          "title": "Fortis Healthcare Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/CLOSURE_TRADING_WINDOW_2587_WebXMLFile_20261202_165704746.xml",
-          "published": "02-Dec-2026 16:57:05",
-          "source": "NSE Corporate Announcements",
-          "summary": "FORTIS HEALTHCARE LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "8e432c3fa096"
-        },
-        {
-          "title": "Fortis Healthcare Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2587_WebXMLFile_20261202_165637016.xml",
-          "published": "02-Dec-2026 16:56:38",
-          "source": "NSE Corporate Announcements",
-          "summary": "FORTIS HEALTHCARE LIMITED has informed the Exchange about Board Meeting to be held on 07-Dec-2026 to consider and approve Fund raising/Other business. |SUBJECT: Board Meeting Intimation",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "4a55aa80e93f"
-        },
-        {
-          "title": "Fortis Healthcare Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/FORTIS_02122026165300_finalupload.pdf",
-          "published": "02-Dec-2026 16:53:11",
-          "source": "NSE Corporate Announcements",
-          "summary": "Fortis Healthcare Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "d19d09d22f56"
-        },
-        {
-          "title": "Healthcare Global Enterprises Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/HCG1_02122026163328_Investors_Call_-_08Dec2026.pdf",
-          "published": "02-Dec-2026 16:34:12",
-          "source": "NSE Corporate Announcements",
-          "summary": "Healthcare Global Enterprises Limited has informed the Exchange that the officials of the Company will be meeting Investors/Analysts (Participants) as per the details provided herein. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "290568c50aa9"
-        },
-        {
-          "title": "Healthcare Global Enterprises Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_13642_WebXMLFile_20261202_162939236.xml",
-          "published": "02-Dec-2026 16:29:40",
-          "source": "NSE Corporate Announcements",
-          "summary": "HEALTHCARE GLOBAL ENTERPRISES LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "a06e90ef3e38"
-        },
-        {
-          "title": "Max Healthcare Institute Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/MAXHEALTH_02122026160448_SE_Intimation_Investor_Presentation.pdf",
-          "published": "02-Dec-2026 16:06:58",
-          "source": "NSE Corporate Announcements",
-          "summary": "Max Healthcare Institute Limited has informed the Exchange about Investor Presentation |SUBJECT: Investor Presentation",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "a5af995b77fb"
-        },
-        {
-          "title": "Fortis Healthcare Ltd (532843)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/24b8a767-b25c-49b3-889b-a208699b1d63.pdf",
-          "published": "02-Dec-2026 16:50:50",
-          "source": "BSE Corporate Announcements",
-          "summary": "The relevant disclosure is attached",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "7fa348a94587"
-        }
-      ]
-    },
-    {
-      "name": "Data centres & digital infrastructure",
-      "score": 12,
-      "direction": "BULLISH",
-      "score_components": {
-        "volume": 3,
-        "source_quality": 5,
-        "breadth": 1,
-        "recency": 2,
-        "momentum": 1,
-        "negative_penalty": 0
-      },
-      "evidence_count": 2,
-      "positive_count": 1,
-      "negative_count": 0,
-      "evidence": [
-        {
-          "title": "Why India's data center boom may deliver less economic value than expected, according to JPMorgan - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWFWNWVGTHBPdDRWRk9hdTlpYWZ4VU9sQURpaENKTV9yVWhEekVmOWxpWEVoLWgyZmNSX3l4Z2wzRF9OMkJ4dm1GWl8tNTFrTlhwNk9qZGJFYmlHdnJSZ0JjRkM0eTlhN19HTTBSdllQZnBqa09MZTZnb0RUMFRyclltamV5dHFnaHpwY2xjVE92dm9ZdnV3bTNabi1NWWNzaU1jX1RPNHdpRG1Cam42MWExVm02Z9IBuwFBVV95cUxNVGpqb09nd2lEQ0VSRlNyNzh2NG92bzlHOVJrMXdmTmNmRTJYdE92dDlxczJDZWhuX2lCa1YwVUpSOXdOeDc2akV0TjFvY244YnRUV2toVUNhYTRERDQ0OWwwUTFjSjhDcGNxRUVWdTQwbTlDSTB2UTltNi1lbHFwUjNYdHNMU3hTbF96OHdKR3NkWUpQUkZlMVN6Z0lhUjFBenNzdkRnQjRDbldpLTJXdGROQ2tsMzA2eTJz?oc=5",
-          "published": "Tue, 01 Dec 2026 18:28:17 GMT",
-          "source": "CNBC TV18",
-          "summary": "Why India's data center boom may deliver less economic value than expected, according to JPMorgan CNBC TV18",
-          "sector": "Data centres & digital infrastructure",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 17.263765243055555,
-          "id": "5425fa33026b"
-        },
-        {
-          "title": "Annu Projects Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/ANNU2025_02122026154959_VodafoneAPLAnnouncementDec022026.pdf",
-          "published": "02-Dec-2026 15:51:40",
-          "source": "NSE Corporate Announcements",
-          "summary": "Annu Projects Limited has informed the Exchange about Purchase Order (PO) from Vodafone Idea Telecom Infrastructure Limited |SUBJECT: General Updates",
-          "sector": "Data centres & digital infrastructure",
-          "polarity": "positive",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "4ff4501dc5eb"
-        }
-      ]
-    },
-    {
-      "name": "Power-grid equipment & capital goods",
       "score": 11,
       "direction": "BULLISH",
       "score_components": {
         "volume": 3,
         "source_quality": 2,
+        "breadth": 2,
+        "recency": 2,
+        "momentum": 2,
+        "negative_penalty": 0
+      },
+      "evidence_count": 27,
+      "positive_count": 2,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "RJ Corp to invest ₹1,400 crore in solar manufacturing, plans $1.5-billion Africa expansion - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNR1gzMzhpUmNhWGhBTzMtdG9mTDIxNnVITWRQNE9XMHBFYXRSeUFSajZzdFRjMXg4RWpPQl9HX01fT3ZkalNVNGljVjBOWE9USXc4QUlYQ1ZpRDd0TWFNMjI5TGkzcWVlX2hFVTcxWGZ5NW5WLUdvQXZpQ1NUWk55UzFrQ0FyOXJ3cTVkSHdIREZBZ3BaZHlaaS02cVhPZ0hUeGM0aV9IemUzdWRoMmlKeTluV2RmSm5lWlhKSnhIelB3VUprcnB0blMtWF85ODRBSVYxN0daLXp4YUR0QllaT1BWc1hubHU3NXRrc0pyd3MtZ9IB9wFBVV95cUxQUjhvQ0o4RFRySTlpVHluZXBWNGtCRHdsanpDZzFrVHcxdUJxc2plX21Qdm0zcDB6cnZfcGJoblNINl9kd21RODhmUThLUnJHMVd4dHF0UGdoZFV3ZHdzc1pwTEV4RWU0OEdyT3dSd1dKRVN5dzdDM2E5QjFTZU1ZNFdYc0NXeDY0c3pGZUVOblhRakNLMmFjWEFUZ2lWQ09hRGJreGRWNlZpR3NPUEl2amVucE5UczN0NWJTZWdPLXlpb1FsNTdTRjJFSGx6ZHBCVl84N3M0Nmpxc1JpUGttbC1SQ2ltMklaMDA1MUQ4NzdvRDhOaXRZ?oc=5",
+          "published": "Wed, 02 Dec 2026 19:07:41 GMT",
+          "source": "The Economic Times",
+          "summary": "RJ Corp to invest ₹1,400 crore in solar manufacturing, plans $1.5-billion Africa expansion The Economic Times",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.664433041388889,
+          "id": "2383ccc20941"
+        },
+        {
+          "title": "GK Energy sets up renewables and storage subsidiaries - pv magazine India",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWmRuNkp1NkxIZlJiOHMyWGtmZWtVdW5LM0RURnFpQTJ4UzNoSXB3dGNZemJUc21HVG9CVmJ2MG1FVDE1Qk1NNGpNbFFzeU8tWFpwdmRzdjBpb1ZXOEhxTUd0XzZqVDRnc3lEY3FzdkdOYk10TUxIMnVWZzJPcDZHVFVnTWJVR0hrYnREY1F4YXBzR3k1Z0oyQUF2TkUzZDQ1?oc=5",
+          "published": "Wed, 02 Dec 2026 16:58:39 GMT",
+          "source": "pv magazine India",
+          "summary": "GK Energy sets up renewables and storage subsidiaries pv magazine India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 7.814988596944445,
+          "id": "22e91e07061d"
+        },
+        {
+          "title": "DHL Sets Up EV And Battery Logistics Network Across Seven Indian Cities - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHBFdXpTLVZ0VmxVMS1tYlJTcHRsM1VyTFR0MkVmeHJDWUgzc0NLWXFsRTg0OUlkdEd5WmpxaERlSDE5TEF0UEdhOEFCVlNsYTFobUdJTGFHbUQtZ3VfVjc3dDgyNlI2eDZXQ0JLOVc1a0I2Skt0TXpQNklZcUFjeEZNamw5ZVVIWjJNVlRteGg4UV8tTkJwTFVTalpiQndFMDFQV1hQM2g5QWtIQ1kwaEozaUxuanROSzN1dnd6VWxxSkRzTzBn?oc=5",
+          "published": "Wed, 02 Dec 2026 16:08:08 GMT",
+          "source": "TradingView",
+          "summary": "DHL Sets Up EV And Battery Logistics Network Across Seven Indian Cities TradingView",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.65693304138889,
+          "id": "8ac375742dc3"
+        },
+        {
+          "title": "Triphos Power Signs ₹500 Crore MoU with Andhra Pradesh for Behind-the-Meter Battery Storage Projects - T&D India",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUzB1QnFwZHZtNDc4aXN6a3ktcnlkNWlnVmRZc3BzSHVuU0gtMUh2QkF5b2ZFa0s5RVhCUXFoN0JPeWhxd25vY3ZWNVNfdFpXelVTMTZhQWEwSkR0VmRkQ0puX2ptTzd4aHJvaWE2ZWNDRmVsVy1WT1lYZXYzRUV1a25Qa055UlJnRE9rWDMwRV9abXNkMUVBa09VMzJQc2FGNEd3ZEo1dTZmd2FrMnhvRHZsRVhfX1RTVDR5aTZNMHVvcTNNQmNGQWtSUXpoNFXSAdQBQVVfeXFMTkkwODd5U082bFRYQWxLU01BUjgzR3dKc01udUg5M2tLa0V5blJMZ2Ixcks0dGtxT00wWWVDUjY1aWJlVUVraVN5YTROMzJXeUZnUFNzdkNLQVJtS19mUEVkTFpXRkMwdkdNZlBiT2kwYlQ1VE5jZGdJWktEUTFhenJ6MDZfOVR4VmVSbC1kVEtTaVNZMkhZS1BERWhxUTFjTmRKakdBc1h6RmhYeFJMUFlPYUt2cHl0bWM3N0tRaURSQ1d4akRfdDJ1dW1EdW85RWxNeE4?oc=5",
+          "published": "Wed, 02 Dec 2026 14:03:09 GMT",
+          "source": "T&D India",
+          "summary": "Triphos Power Signs ₹500 Crore MoU with Andhra Pradesh for Behind-the-Meter Battery Storage Projects T&D India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.739988596944444,
+          "id": "8ffeb8acda2d"
+        },
+        {
+          "title": "India decides against 10% green hydrogen mandate for oil refineries due to concerns over fuel prices - Hydrogen Insight",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZFZSd3Y1U1QxREhUNEJ6OTUwcUhVZFh4LVJPVnVWSFVIWUhrUDg4X2RDMElGamZ5VExUME84Y3k3TUFUUE1TYU8tSnZydkNRS1JqUFR2NW1NVm5KWl8ybVBxZE92NGNHUGkyODZWWGpJRFlsdmZscW1tZkIyZXZWNXA5VEZ6dE52VWhuY2p3OWdZaE1hVmthMVQ3UldGRjVuWTctU0hsSWJvcHJ4Q1VUUGJfVnlQQWlaR2RqM0s3YVNuSktidHRPQjF5TU5CSng3TDIySGxHanRyYzJqWE9Lb3p3T2o?oc=5",
+          "published": "Wed, 02 Dec 2026 12:24:16 GMT",
+          "source": "Hydrogen Insight",
+          "summary": "India decides against 10% green hydrogen mandate for oil refineries due to concerns over fuel prices Hydrogen Insight",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 12.3880441525,
+          "id": "ef836f0d8854"
+        },
+        {
+          "title": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV - TheWire.in",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmFaT2lhSE9UbkExRUZlajVWaU1tOVF1bFBOc2FMZllMa3lrcXV6aGVBREVPOUpjN2Q3bGV6Z3JHanBhZDdNcTJwbXBHZFZaOTRNVUkxUWhTSFQ0aDd1UDQwU2tzd2p3WW9DMTNNN0NhcldFU1RRTGFKc2pnUjBqMXdoX1VERXV3dE1OdUdMUjIwTFFPb2xnbFBtclNnai1oMVpOU2tNTlBsWnVWc0dMN0ItcldDYjkySjF6ZzEzbW9CRFVvUGZz0gHHAUFVX3lxTFBWYVpPaWFIT1RuQTFFRmVqNVZpTW05UXVsUE5zYUxmWUxreWtxdXpoZUFERU85SmM3ZDdsZXpnckdqcGFkN01xMnBtcEdkVlo5NE1VSTFRaFNIVDRoN3VQNDBTa3N3andZb0MxM003Q2FyV0VTVFFMYUpzamdSMGoxd2hfVURFdXd0TU51R0xSMjBMUU9vbGdsUG1yU2dqLWgxWk5Ta01OUGxadVZzR0w3Qi1yV0NiOTJKMXpnMTNtb0JEVW9QZnM?oc=5",
+          "published": "Wed, 02 Dec 2026 12:13:08 GMT",
+          "source": "TheWire.in",
+          "summary": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV TheWire.in",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 12.573599708055555,
+          "id": "1571afd24e91"
+        },
+        {
+          "title": "India to host Bharat Renewable Energy Summit & Expo 2026 in New Delhi from November 2–5: Pralhad Joshi - DD News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaElUZHpwakwzRjhTZEF2T3Q1ODhDdHlMRW9CZ2NqZ1pETmY3bWlNbEJuMnA4Z0ZoZWRlRmFVY2RlU2EyUTZWSGNGSWxFTC1adkNiNmFqOHV1WDdwV1hOOEdVN3hMbWZxdkdQejFrMk8wbFdXNTRSZENNQTA5X0NyV3hKelEtcjZaR1dtbTBpbzBWbnl5b2tGdENacjhleURfaTliYmpZY1o3ZzJoVHMwWFA1X2xhZlVHQ3dyaXI3VTN0aW8?oc=5",
+          "published": "Wed, 02 Dec 2026 12:02:06 GMT",
+          "source": "DD News",
+          "summary": "India to host Bharat Renewable Energy Summit & Expo 2026 in New Delhi from November 2–5: Pralhad Joshi DD News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 12.757488596944444,
+          "id": "4113e1558732"
+        },
+        {
+          "title": "ACME Solar Project Funding and Renewable Expansion - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVVYQTRyRDY1TzM0SzVxdGVDS0RMZlNtN2huQzFTSGZvTE1zdTY1MXk1WTBqWVR3aHdhTHIxQmRjcnk5R0VXMnpwUy1HenM3Y2VYMlZ4YVEtUVpwOS1pWUUycC1GXzBDb3o1UmZfSmIwbURMbFpjR0dEaE5iMkFwaFhNX3FMZzZzaUlhWVZ5c3BxN0pWYTVBU3cxb0p1WW1URHlBVDRwU0JqTlBITjYxNzJzbGM4SHM?oc=5",
+          "published": "Wed, 02 Dec 2026 08:25:00 GMT",
+          "source": "Kalkine India",
+          "summary": "ACME Solar Project Funding and Renewable Expansion Kalkine India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 16.375821930277777,
+          "id": "15f85e9a2d7c"
+        }
+      ]
+    },
+    {
+      "name": "Power-grid equipment & capital goods",
+      "score": 10,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 3,
+        "source_quality": 2,
         "breadth": 1,
-        "recency": 4,
+        "recency": 3,
         "momentum": 1,
         "negative_penalty": 0
       },
@@ -663,8 +364,122 @@
           "sector": "Power-grid equipment & capital goods",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 1.352931909722222,
+          "age_hours": 14.410266374722223,
           "id": "3264ee2b04be"
+        }
+      ]
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 10,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "22 European Industrial Groups Urge EU to Protect €38bn in Clean Manufacturing Investment - CEO Magazyn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3JNMU5naDQ5T005azVCS0c5NEM0VXEzWUFqOFdaeERPVUVGRlRlaXVHZkJBRDhHd2ZfQmd2Wm1UTU1qOHhfLVZHaElIemhOU0FkdklnczNocFRVNm9HNGU1WUI4RDZnZm5sVG1ScG9XX3hfbVFrMGdXTUdCWDk3U3pHV2oxamtSczNGdy1abw?oc=5",
+          "published": "Wed, 02 Dec 2026 19:32:55 GMT",
+          "source": "CEO Magazyn",
+          "summary": "22 European Industrial Groups Urge EU to Protect €38bn in Clean Manufacturing Investment CEO Magazyn",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.243877485833333,
+          "id": "90ce14e37996"
+        },
+        {
+          "title": "Kaynes, Dixon to Syrma: Why Jefferies flags higher capex & backs component plays - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWp4NXZjS1FmZjlZUGpFTU9odE1LMUJka1V3NnhVMnR5Zm5xS0hiaVlKUkNIN0hmRFJWWjMyYnN2dW9jampDcTRRRDZ1LWFRQldIenV6WTVTRGtNTUliUnZPTG9UQ0dITG9vTzBnLVplQk5MeFI5N1BtYlhfQ3BkbHdyMjBWdER6bU5YN0tqdms1RjV4bjZLRkdRNUthVWRkVVQtWUJ6NThfbU9XcHFiT0FDT2N2Y0hWY3NTQkQyNHpJbnpIck9CStIBzwFBVV95cUxPNnBNV3VLU0J6U2M0c1lEb0JFXzUtUHhTeVp1WUtEaVNwcW1jSUo5dHpKNUZQTTI2Z2ZZN21tdTRmaVdJYlBTWC0xS2xLWHpLSDBSZkg5dmdPR0Z4UFZOOFRUMC1zRDVYVHBwNEMtWFJBbjJ5ZFQxZ3NSbWpfMDRUTGFJNVdjQmMwVThlY1RDZjZIcUVRMXhSTDlNaWdWRUxVUVRhYVZTLUtRODd6Y2RqWG96RTdjcVRlYTB6MktGZ3liWElLOU9LbV94eXFBQkk?oc=5",
+          "published": "Wed, 02 Dec 2026 07:50:32 GMT",
+          "source": "The Financial Express",
+          "summary": "Kaynes, Dixon to Syrma: Why Jefferies flags higher capex & backs component plays The Financial Express",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 16.950266374722222,
+          "id": "3dd3660cf91a"
+        },
+        {
+          "title": "RJ Corp plans ₹1,400 crore solar manufacturing investment in India, $1.5 billion Africa push - Fortune India",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWDB4WHprTzE1M2pWVk1Da1p5ZkdLWC1aQ25HRnZkN2liYTV2S2R3S085eHZxSlE1R3ZRS0plaWxMRjRSRWF0TXI4Rnp2LWlUMjNNTnlfME9kZ1NYbjlIWWtnbzAzNnJSdk5ocWRlQ3hCQjlOQlpOU2JoRGtZQ2p3dGRXMVpFc0RsRE42aHdnSmtWbHpEVWYtTGxFSmltel9lcWdLN3A0eTdqLTlxaG1TOVlKSGFfcnBnLXhvQWZKQlo3UFlWanpFMmN4VzZHM3ZrR3JJ0gHgAUFVX3lxTFBFLUE2bi1mY0M2d3prY3lPWldSeDRDMVVMX3lYanduTnlPcjVlYVlqdzBoWmJjUmxMRWVHbkpTbUNHcE1SODFMbGRZQzlqdlAzcy16SkpJUXBlMU5ZenlpQmxFWUZ5Mk90cExxNXlSVGdBdlpLT2hTRFdZQjhFQWUzM0wyU0hwWWZadTVZeEZOQUVqdk5NVTlBeWtSbzIwTXM4VWI2bG1CdDNOYms3MFN0YnRjUkpTd1FXclpRMzQ0MWJPaEZwZGp4TzJERm5yYnZpSmJiNml5OXFGMV9HcUox?oc=5",
+          "published": "Wed, 02 Dec 2026 06:44:20 GMT",
+          "source": "Fortune India",
+          "summary": "RJ Corp plans ₹1,400 crore solar manufacturing investment in India, $1.5 billion Africa push Fortune India",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 18.053599708055554,
+          "id": "d3cda4e5a124"
+        },
+        {
+          "title": "Kawasaki Heavy Industries stock: Company commits INR 800 crore in India - ad-hoc-news.de",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWGRUTWlocE1kU3dFMTd0dDFOODU4TG1HbEZMeVUweWdfcDk3M3RWOEJnNDd5ZmdpMHY0SjhMR18wVjV4N0pEc2xXZzhScDdiSWtKaHpScXZ3UTBlSzBCUjQyWkcxX29sUXFqdzdxNmJPVmF2YlVYc0RjU0hQUF9XYldmTkhqUVk2bG5nU1JoVW5lSXBSd0Qwcl9BZDFia19JekZtWnNzYTRBVUF4R3RwV1ZVZm5oQVVIYWstUTZUQlRkQmN4cHNTX25Tbl80dw?oc=5",
+          "published": "Tue, 01 Dec 2026 19:24:25 GMT",
+          "source": "ad-hoc-news.de",
+          "summary": "Kawasaki Heavy Industries stock: Company commits INR 800 crore in India ad-hoc-news.de",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 29.385544152500003,
+          "id": "7b1242cf86cc"
+        },
+        {
+          "title": "Exovolt Energy makes first acquisition with my-PV deal - Manufacturing Today India",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uV1p2OU1KTzJMVGpSNHJEM19VWXpZWUREbGZkbFhaYl9BUE9UUHlfQkllRnp1YWJ6SFR0bkxaaGxaSzkwRFFIYXNTcVVJY092eXRFM05RZF9ueVNyNDF4OGNlWllRVUxKUTFqZXlsMWNVUjRMbEo3ZDZn?oc=5",
+          "published": "Tue, 01 Dec 2026 12:54:00 GMT",
+          "source": "Manufacturing Today India",
+          "summary": "Exovolt Energy makes first acquisition with my-PV deal Manufacturing Today India",
+          "sector": "Industrial manufacturing",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 35.892488596944446,
+          "id": "425320972938"
+        },
+        {
+          "title": "Haryana Offers Up to 70% SGST Reimbursement to Boost Manufacturing Investment - KNN India",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT0hVNnJtWG5BNS04eXl3UEhmcVQxMFpJbkJweXFQeUN1cjVQRl9DQmF3QjN6VVE5TWd6Ukg3Y2NKWjA4eUpQX1l3dFZ5Umw2S0JpVFhFTk9kd3o3a0ljMVpIVTNNdzNmemN2UTNnbjBZVzMzdzVrVjM2dDJKbjFqQXQ5cnpYWmpEOXRCNDZzVHp5NG1ZWEEtcHFuZUtuVVREdUhqNV9YNUdyZkpRNWdhRzY2UlhVZ3BnUF9zQzNLOA?oc=5",
+          "published": "Tue, 01 Dec 2026 09:54:13 GMT",
+          "source": "KNN India",
+          "summary": "Haryana Offers Up to 70% SGST Reimbursement to Boost Manufacturing Investment KNN India",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 38.88887748583333,
+          "id": "36dea187153d"
+        },
+        {
+          "title": "Piyush Goyal pitches for opportunities to deepen India-Japan cooperation in chips, steel manufacturing - DD News",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS3luTDFqMENiSTg2NG1JR0tGMjFiczB2dDZva0t6UmxZQ2I0UFduZ3FqU0NhUzhKeTlhd0hwZ0lZVGpReU9xclRXSkNLbVJtLU1qU3FNLWNVTEwtRXVnR010TWJRdHVTdW5YdXVNOWMxaVZZSzJLTmZpV3VxamlLLWg1VmU2SGl1bjNjekREOVE4OFBMNTJhUE54bjlCY0d0bVhhTkdKS3pndkV4ZEMxbXRxbVQ3NW5zWjVoRjFXWlVLNlZickE?oc=5",
+          "published": "Tue, 01 Dec 2026 08:57:23 GMT",
+          "source": "DD News",
+          "summary": "Piyush Goyal pitches for opportunities to deepen India-Japan cooperation in chips, steel manufacturing DD News",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 39.836099708055556,
+          "id": "5e6a416b680f"
+        },
+        {
+          "title": "Direct Taipei-Delhi flights resume after seven-year gap; Indian Representative Deshpande terms it 'reassurance for the future' - WION",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSjRHYjhsSzVFaEthN1dSZjA2LVl6WUJuLVJ4YUtRQ2xzM1pLV1FOZS1Xdk05dTJyQTBBYzM2XzN0QXNkV1o0bmEtZ0RyY05UOHhhc19MeElKbHBLQjg0WFBBWHMtamFjT0ZLRXdFR21TOFE4cllaWE1sd2FCOHdhLTNBdUVRaWZFZVpUdkNXQV95TTVqRFZZc2hERzlENTNGYmpMaElITTRPTDZxSTNNdkwxVFpHRHRoWlNESWhJLXRKaVF1Ym1yMExfNlVYc2JGbWUycHFmT0dnR1BNOGd5MmpNSUtmNUxaRDdWc3hXUUpRMXdZV1ZGcUJvMVBXNVZoLTlIbGwxMNIBhwJBVV95cUxOSjRHYjhsSzVFaEthN1dSZjA2LVl6WUJuLVJ4YUtRQ2xzM1pLV1FOZS1Xdk05dTJyQTBBYzM2XzN0QXNkV1o0bmEtZ0RyY05UOHhhc19MeElKbHBLQjg0WFBBWHMtamFjT0ZLRXdFR21TOFE4cllaWE1sd2FCOHdhLTNBdUVRaWZFZVpUdkNXQV95TTVqRFZZc2hERzlENTNGYmpMaElITTRPTDZxSTNNdkwxVFpHRHRoWlNESWhJLXRKaVF1Ym1yMExfNlVYc2JGbWUycHFmT0dnR1BNOGd5MmpNSUtmNUxaRDdWc3hXUUpRMXdZV1ZGcUJvMVBXNVZoLTlIbGwxMA?oc=5",
+          "published": "Tue, 01 Dec 2026 06:00:00 GMT",
+          "source": "WION",
+          "summary": "Direct Taipei-Delhi flights resume after seven-year gap; Indian Representative Deshpande terms it 'reassurance for the future' WION",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 42.792488596944445,
+          "id": "b9e3ddd6f60b"
         }
       ]
     },
@@ -680,10 +495,22 @@
         "momentum": 0,
         "negative_penalty": 0
       },
-      "evidence_count": 14,
+      "evidence_count": 11,
       "positive_count": 0,
       "negative_count": 0,
       "evidence": [
+        {
+          "title": "3 Indian Small-Cap Sectors Offering Long-Term Growth Potential - SmallCap Asia",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVpzbUVmbW1XdmJQYzZnTnpzN3FaMjRQc3ltX1A5Q0tGdWNRdXhYQS16M1lnSDJ2ZWxCSTRXajBlVVRFa216UGJfRGVVd1Q2TmJXQUs4amp6eVFPR05sU2F6bWFEcDZoQVZXSnVFMll3TGlLM2V3OWJ5aTNIMjdSOHQ1eUpXeDFydUYtbzFZUVFDYlJkZXM0?oc=5",
+          "published": "Wed, 02 Dec 2026 13:43:14 GMT",
+          "source": "SmallCap Asia",
+          "summary": "3 Indian Small-Cap Sectors Offering Long-Term Growth Potential SmallCap Asia",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.071933041388888,
+          "id": "61342e1c4e04"
+        },
         {
           "title": "Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
@@ -693,7 +520,7 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 4.882931909722223,
+          "age_hours": 17.94026637472222,
           "id": "5b77e4770fdc"
         },
         {
@@ -705,7 +532,7 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 5,
-          "age_hours": 17.569876354166666,
+          "age_hours": 30.62721081916667,
           "id": "db6d752f4bac"
         },
         {
@@ -717,7 +544,7 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 24.74543190972222,
+          "age_hours": 37.80276637472222,
           "id": "c32450ccccbe"
         },
         {
@@ -729,32 +556,8 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 26.489876354166668,
+          "age_hours": 39.547210819166665,
           "id": "8082130d6e9f"
-        },
-        {
-          "title": "India Accelerates Semiconductor Push as Chip Manufacturing Becomes Key to Digital and AI Ambitions - Bold News",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUmlUbUF2MXE0ZWktSy1zV3BYVWgzX1VVcHJrQzlhY0xXb3FiYXlpdldkNnN3MC1pdjJjZGlIVFhQYU1GV2NoUW9GelZzM2ZQcXJNbkx1LXo4c3g2N3dCOFhUX1kwTFJSUGc3UFBPQ3ZrRmU0QW4yVHFlNmtWU3F1MGJMM3JNdUxPdFQ1UFZMUVgyQVJ3Wkk4Q0ptRk5GdXRyVUE3YkFRNWxKVXB5a2I3MW10ZG5FaTVnZEdPWWQ4ZmVPUVg3?oc=5",
-          "published": "Tue, 01 Dec 2026 06:37:54 GMT",
-          "source": "Bold News",
-          "summary": "India Accelerates Semiconductor Push as Chip Manufacturing Becomes Key to Digital and AI Ambitions Bold News",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 29.103487465277777,
-          "id": "608d9fcb595b"
-        },
-        {
-          "title": "Credit co-op societies need Rs 300 crore net worth for UCB licence: RBI - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdzA5ZEd4ZkVSQk9kLUVKVktNRVlaa0ZzbDNPVXpFb1YxMXhrVDFxRUc4OVdubFZIQnRULWkyeWpMQkVWTXgyYlNiRkZaZmxadHdzN2lUbWM1SmRuYWRxLWxxQ0I5U19wQnNxRXBXQTFucE1SX0tabWZWal9Hd0x6a1pwVHlST2F2d2V2cWVLcGhDa0NTalRHZnF2aHllb0FTM1pJOThlVExHTjdycXZ2VkdZXzRyZS1rdXVtcHpncUhVV0U5aVVzYW14eG91TXJrUm1Vdm5nSF9QM3dQ0gHiAUFVX3lxTE5URmpqZHVCY2J3UVJjb0htZ2c0S3FsOU85amlza1F0TGhpZEFHcVViN0I0bmRxc2NfMUhxU3hoRGNOejkyWnQ2YXZNSDJJc05FQTdWME5jbnVWSVczRUFJbHk1Qk9aa19aV2lZZE5fMGdERFRPT3kxb2tBSU1oODZuSEVhNHllbmdyQlMtWVhmeEZfRDdsNUdNbFk5Y2Q4c1hQMlVYbkR6b0dtRlZiSHplaHNPYlA3Z3ZCUGVnWHBsN0EwQ3N6MFFzYW1RcEIwTlRlc2l6dmpPbGlVWUVzVjlQTUE?oc=5",
-          "published": "Mon, 30 Nov 2026 14:18:19 GMT",
-          "source": "The Economic Times",
-          "summary": "Credit co-op societies need Rs 300 crore net worth for UCB licence: RBI The Economic Times",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 45.429876354166666,
-          "id": "ca8efe9aafbe"
         },
         {
           "title": "LeSol Group to Expand Electronics Manufacturing in Gujarat - Indian Retailer",
@@ -765,7 +568,7 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 47.182654131944446,
+          "age_hours": 60.23998859694444,
           "id": "a919fa81106b"
         },
         {
@@ -777,8 +580,181 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 49.05265413194444,
+          "age_hours": 62.10998859694444,
           "id": "9b0fecc6961c"
+        },
+        {
+          "title": "Top 10 Best Electronics Manufacturing Services Companies In India In 2027 - Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLURjZjRZTko4R1VocmFQUHBYdXM3T2M2ekNDVmJ1QjdvQ1prLWpmU2w3dFFTTm9SdkFVX19HVFJQeHNUTVk0U04xeDZyOHMxUkZHRkhBUngxMjNuRVRYU0s4MFF2UTZ5RnNUdjBEaE1xT3FMbU0zRXd2Z1NhTlhVbGVfRFZPdkJsUzRmOUFvaUhobUxjVmJuQ0J2NmNRdkU2WXBuZjJPbzNQNW14cEE?oc=5",
+          "published": "Mon, 30 Nov 2026 10:33:07 GMT",
+          "source": "Inventiva",
+          "summary": "Top 10 Best Electronics Manufacturing Services Companies In India In 2027 Inventiva",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 62.2405441525,
+          "id": "042babbe59d8"
+        }
+      ]
+    },
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 12,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "DSP Nifty Healthcare Index Fund - Direct - IDCW Reinvest (9011383)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9e78ebf-fa80-4db2-8c3b-707985d89a07.pdf",
+          "published": "03-Dec-2026 01:50:47",
+          "source": "BSE Corporate Announcements",
+          "summary": "NAV as on 01/12/2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e7ceaa730ac7"
+        },
+        {
+          "title": "DSP Nifty Healthcare Index Fund - Direct - IDCW (9011382)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9e78ebf-fa80-4db2-8c3b-707985d89a07.pdf",
+          "published": "03-Dec-2026 01:50:47",
+          "source": "BSE Corporate Announcements",
+          "summary": "NAV as on 01/12/2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "2ad42a2509db"
+        },
+        {
+          "title": "DSP Nifty Healthcare Index Fund - Direct - Growth (9011381)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9e78ebf-fa80-4db2-8c3b-707985d89a07.pdf",
+          "published": "03-Dec-2026 01:50:47",
+          "source": "BSE Corporate Announcements",
+          "summary": "NAV as on 01/12/2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a12fcec101e9"
+        },
+        {
+          "title": "DSP Nifty Healthcare Index Fund - Regular - IDCW Reinvest (9011380)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9e78ebf-fa80-4db2-8c3b-707985d89a07.pdf",
+          "published": "03-Dec-2026 01:50:47",
+          "source": "BSE Corporate Announcements",
+          "summary": "NAV as on 01/12/2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f6029b5f18d2"
+        },
+        {
+          "title": "DSP Nifty Healthcare Index Fund - Regular - IDCW (9011379)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9e78ebf-fa80-4db2-8c3b-707985d89a07.pdf",
+          "published": "03-Dec-2026 01:50:47",
+          "source": "BSE Corporate Announcements",
+          "summary": "NAV as on 01/12/2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "de02eaca1a7e"
+        },
+        {
+          "title": "DSP Nifty Healthcare Index Fund - Regular - Growth (9011378)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9e78ebf-fa80-4db2-8c3b-707985d89a07.pdf",
+          "published": "03-Dec-2026 01:50:47",
+          "source": "BSE Corporate Announcements",
+          "summary": "NAV as on 01/12/2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b0cb9fe4cd92"
+        },
+        {
+          "title": "DSP Healthcare Fund - Reg - Growth (9006545)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9e78ebf-fa80-4db2-8c3b-707985d89a07.pdf",
+          "published": "03-Dec-2026 01:50:45",
+          "source": "BSE Corporate Announcements",
+          "summary": "NAV as on 01/12/2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "bf2cb5acd66f"
+        },
+        {
+          "title": "DSP Healthcare Fund - Reg - IDCW - Reinvest (9006544)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9e78ebf-fa80-4db2-8c3b-707985d89a07.pdf",
+          "published": "03-Dec-2026 01:50:45",
+          "source": "BSE Corporate Announcements",
+          "summary": "NAV as on 01/12/2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "aa9302b4a3a9"
+        }
+      ]
+    },
+    {
+      "name": "Data centres & digital infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Why India's data center boom may deliver less economic value than expected, according to JPMorgan - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWFWNWVGTHBPdDRWRk9hdTlpYWZ4VU9sQURpaENKTV9yVWhEekVmOWxpWEVoLWgyZmNSX3l4Z2wzRF9OMkJ4dm1GWl8tNTFrTlhwNk9qZGJFYmlHdnJSZ0JjRkM0eTlhN19HTTBSdllQZnBqa09MZTZnb0RUMFRyclltamV5dHFnaHpwY2xjVE92dm9ZdnV3bTNabi1NWWNzaU1jX1RPNHdpRG1Cam42MWExVm02Z9IBuwFBVV95cUxNVGpqb09nd2lEQ0VSRlNyNzh2NG92bzlHOVJrMXdmTmNmRTJYdE92dDlxczJDZWhuX2lCa1YwVUpSOXdOeDc2akV0TjFvY244YnRUV2toVUNhYTRERDQ0OWwwUTFjSjhDcGNxRUVWdTQwbTlDSTB2UTltNi1lbHFwUjNYdHNMU3hTbF96OHdKR3NkWUpQUkZlMVN6Z0lhUjFBenNzdkRnQjRDbldpLTJXdGROQ2tsMzA2eTJz?oc=5",
+          "published": "Tue, 01 Dec 2026 18:28:17 GMT",
+          "source": "CNBC TV18",
+          "summary": "Why India's data center boom may deliver less economic value than expected, according to JPMorgan CNBC TV18",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 30.321099708055556,
+          "id": "5425fa33026b"
         }
       ]
     },
@@ -807,7 +783,7 @@
           "sector": "Water & waste infrastructure",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 25.552654131944443,
+          "age_hours": 38.60998859694444,
           "id": "6f743ea5ae25"
         }
       ]
@@ -822,8 +798,8 @@
       "beneficiary_type": "ADJACENT",
       "status": "WATCHLIST",
       "confidence": "MEDIUM",
-      "total_score": 27,
-      "sector_score": 22,
+      "total_score": 24,
+      "sector_score": 19,
       "catalyst_score": 8,
       "financial_score": 0,
       "risk_penalty": -3,
@@ -837,7 +813,7 @@
         "sector": "Defence & aerospace",
         "polarity": "positive",
         "source_weight": 2,
-        "age_hours": 51.92182079861111,
+        "age_hours": 64.9791552636111,
         "id": "77e8dfdaa249"
       },
       "corroborating_evidence": [],
@@ -869,8 +845,8 @@
       "beneficiary_type": "ADJACENT",
       "status": "WATCHLIST",
       "confidence": "MEDIUM",
-      "total_score": 27,
-      "sector_score": 22,
+      "total_score": 24,
+      "sector_score": 19,
       "catalyst_score": 8,
       "financial_score": 0,
       "risk_penalty": -3,
@@ -884,7 +860,7 @@
         "sector": "Defence & aerospace",
         "polarity": "positive",
         "source_weight": 2,
-        "age_hours": 51.92182079861111,
+        "age_hours": 64.9791552636111,
         "id": "77e8dfdaa249"
       },
       "corroborating_evidence": [],
@@ -909,112 +885,61 @@
       "universe_member": false
     },
     {
-      "symbol": "REDINGTON",
-      "company": "Redington Ltd.",
-      "industry": "Services",
-      "sector": "Other / unclassified",
+      "symbol": "KIMS",
+      "company": "Krishna Institute of Medical Sciences Ltd.",
+      "industry": "Healthcare",
+      "sector": "Healthcare & pharmaceuticals",
       "beneficiary_type": "DIRECT",
       "linkage": null,
       "status": "WATCHLIST",
       "confidence": "HIGH",
-      "total_score": 9,
+      "total_score": 22,
       "sector_score": 0,
-      "catalyst_score": 12,
-      "financial_score": 0,
-      "risk_penalty": -3,
-      "matched_alias": "redington",
+      "catalyst_score": 11,
+      "financial_score": 16,
+      "risk_penalty": -5,
+      "matched_alias": "krishna institute of medical sciences",
       "catalyst": {
-        "title": "Redington Limited",
-        "url": "https://nsearchives.nseindia.com/corporate/Abhinandhanan_02122026140024_Press_realse_AWS_SE.pdf",
-        "published": "02-Dec-2026 14:00:51",
+        "title": "Krishna Institute of Medical Sciences Limited",
+        "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19312_WebXMLFile_20261203_001913428.xml",
+        "published": "03-Dec-2026 00:19:14",
         "source": "NSE Corporate Announcements",
-        "summary": "Redington Limited has informed the Exchange regarding a press release titled \"Redington Limited Awarded a 2026 AWS Partner Award\". |SUBJECT: Press Release",
+        "summary": "KRISHNA INSTITUTE OF MEDICAL SCIENCES LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
         "sector": "",
         "polarity": "positive",
         "source_weight": 5,
         "age_hours": 999.0,
-        "id": "c3556ac16864"
+        "id": "8e654e9c2175"
       },
-      "corroborating_evidence": [],
-      "negative_evidence": [],
-      "financials": {},
-      "risks": [
-        "Insufficient financial history; verify annual reports manually.",
-        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
-        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      "corroborating_evidence": [
+        {
+          "title": "Krishna Institute of Medical Sciences Limited",
+          "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19312_WebXMLFile_20261203_001242334.xml",
+          "published": "03-Dec-2026 00:12:43",
+          "source": "NSE Corporate Announcements",
+          "summary": "KRISHNA INSTITUTE OF MEDICAL SCIENCES LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
+          "sector": "",
+          "polarity": "positive",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a9e1280ff674"
+        }
       ],
-      "universe_member": true
-    },
-    {
-      "symbol": "PWL",
-      "company": "Physicswallah Ltd.",
-      "industry": "Consumer Services",
-      "sector": "Other / unclassified",
-      "beneficiary_type": "DIRECT",
-      "linkage": null,
-      "status": "WATCHLIST",
-      "confidence": "HIGH",
-      "total_score": 6,
-      "sector_score": 0,
-      "catalyst_score": 9,
-      "financial_score": 0,
-      "risk_penalty": -3,
-      "matched_alias": "physicswallah",
-      "catalyst": {
-        "title": "Physicswallah Limited",
-        "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_25642_WebXMLFile_20261202_170659373.xml",
-        "published": "02-Dec-2026 17:07:00",
-        "source": "NSE Corporate Announcements",
-        "summary": "Physicswallah Limited has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
-        "sector": "",
-        "polarity": "positive",
-        "source_weight": 5,
-        "age_hours": 999.0,
-        "id": "356dbe1514cd"
-      },
-      "corroborating_evidence": [],
       "negative_evidence": [],
-      "financials": {},
-      "risks": [
-        "Insufficient financial history; verify annual reports manually.",
-        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
-        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
-      ],
-      "universe_member": true
-    },
-    {
-      "symbol": "SHRIPISTON",
-      "company": "SPR Auto Technologies Ltd.",
-      "industry": "Automobile and Auto Components",
-      "sector": "Other / unclassified",
-      "beneficiary_type": "DIRECT",
-      "linkage": null,
-      "status": "WATCHLIST",
-      "confidence": "HIGH",
-      "total_score": 6,
-      "sector_score": 0,
-      "catalyst_score": 9,
-      "financial_score": 0,
-      "risk_penalty": -3,
-      "matched_alias": "spr auto",
-      "catalyst": {
-        "title": "SPR Auto Technologies Limited",
-        "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_13852_WebXMLFile_20261202_151137446.xml",
-        "published": "02-Dec-2026 15:11:38",
-        "source": "NSE Corporate Announcements",
-        "summary": "SPR Auto Technologies Limited has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
-        "sector": "",
-        "polarity": "positive",
-        "source_weight": 5,
-        "age_hours": 999.0,
-        "id": "bff7b4252622"
+      "financials": {
+        "revenue_cagr_3y": 0.21334656948446273,
+        "profit_cagr_3y": -0.10464761198697792,
+        "roe": 0.10741301059001512,
+        "debt_equity": 1.8923645101005606,
+        "interest_cover": 2.697508896797153,
+        "ocf_pat": 2.115990057995029,
+        "market_cap_inr": 325148049408.0,
+        "trailing_pe": 147.45715,
+        "price_to_book": 8.249769,
+        "data_periods": 4
       },
-      "corroborating_evidence": [],
-      "negative_evidence": [],
-      "financials": {},
       "risks": [
-        "Insufficient financial history; verify annual reports manually.",
-        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "High debt/equity (1.89x).",
         "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
       ],
       "universe_member": true
@@ -1022,1305 +947,21 @@
   ],
   "near_misses": [
     {
-      "symbol": "CGCL",
-      "company": "Capri Global Capital Ltd.",
+      "symbol": "TTML",
+      "company": "Tata Teleservices (Maharashtra) Ltd.",
       "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
       "evidence": [
         {
-          "title": "Capri Global Capital Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/CGCL_02122026170742_CPRedemption.pdf",
-          "published": "02-Dec-2026 17:09:56",
+          "title": "Tata Teleservices (Maharashtra) Limited",
+          "url": "https://nsearchives.nseindia.com/corporate/TTMLCS_03122026000318_TTML532371_Voting_Results.pdf",
+          "published": "03-Dec-2026 00:04:08",
           "source": "NSE Corporate Announcements",
-          "summary": "Capri Global Capital Limited has informed the Exchange regarding 'Redemption of Commercial Paper - Listed on BSE'. |SUBJECT: Updates",
+          "summary": "Tata Teleservices (Maharashtra) Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 5,
           "age_hours": 999.0,
-          "id": "6b9a602ac9d5"
-        },
-        {
-          "title": "Capri Global Capital Ltd (732435)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1e3d2a7a-eb70-495a-9d86-c13f9a80c50e.pdf",
-          "published": "02-Dec-2026 17:09:31",
-          "source": "BSE Corporate Announcements",
-          "summary": "Redemption of Commercial Paper.",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "d2ecd62dd92b"
-        }
-      ]
-    },
-    {
-      "symbol": "ABREL",
-      "company": "Aditya Birla Real Estate Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Aditya Birla Capital Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_15440_WebXMLFile_20261202_170414962.xml",
-          "published": "02-Dec-2026 17:04:16",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "221e1bed4e12"
-        },
-        {
-          "title": "Aditya Birla Capital Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/ABCAPITAL_02122026165005_02December2026Intimation_of_AnalystMeet_Signed.pdf",
-          "published": "02-Dec-2026 16:50:41",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "c7d78722597a"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (540691)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:43",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "f91001e9cceb"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (978397)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:43",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "2804385fd035"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (978389)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:43",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "471357d4364e"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (978388)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:43",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "38e5e2472af6"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (978058)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:43",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "14bb9085b79d"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977918)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:43",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "0543ec8cf15d"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977872)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:43",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "c4e851743b49"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977759)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:43",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "8e3a93eb28d8"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977703)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "63094c01f010"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977603)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "185870b6a358"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977465)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "7d4c1a75ea00"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977312)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "42d9d6e06144"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977147)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "98e79321f084"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977146)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "f3def635501c"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977103)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "59b14f369a49"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977081)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "9a2a723170f0"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (977034)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "3c6914ac5446"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976975)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "f2bb4d3aed45"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976974)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "f756c2427e1e"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976957)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:42",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "0cec36a27dd1"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976931)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "cc6f8bc4de89"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976721)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "05b5033bdc7c"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976720)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "b0d910397b0c"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976676)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "4df0032bd004"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976502)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "2ce48f260050"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976501)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "d374cf04fb24"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976480)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "4c9882898af0"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976396)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "b0b711cff27b"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (976092)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "eac45a838b35"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (975995)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "692a4b92b124"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (975895)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "7bad8db1951d"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (975602)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "33a61c3877c6"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (975508)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "ea8bd7df53e7"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (975443)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "8f39082a578e"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (975381)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "1229e912d1fe"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (974976)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "f2c3cef431ce"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (974928)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "7d7e8d58a52c"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (974892)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:40",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "30244bb1cb95"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (974806)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:40",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "7359c1cf687e"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (974693)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:40",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "5cc045e69e26"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (974644)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:40",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "52959000239f"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (974472)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:40",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "7ee8d3a95cc6"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (974407)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:40",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "41188e99f93d"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (974372)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:40",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "505614d518bc"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (974370)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:40",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "237d7a8c42b2"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (973627)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:40",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "611ab87c33a0"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (973521)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:40",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "6d0b6e45386a"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (973520)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:40",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "b0e609e1c71c"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (973335)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:39",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "8d1f81404927"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (973229)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:39",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "ef623a5213e2"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (973213)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:39",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "3b1fb1a3213e"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (960492)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:39",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "b9c9ade91bed"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (960364)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:39",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "5d7e4ca952ac"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (959863)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:39",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "7e70334ba772"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (959208)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:39",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "77fc1069a429"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (958866)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:39",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "02f6e72dea88"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (958814)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:39",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "2329715035dd"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (958789)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:38",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "0ca23e8cee20"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (958487)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:38",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "1ac5b8c96ab6"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (958433)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:38",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "d2528db08049"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (957649)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:38",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "337988c2f7d3"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (957647)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:38",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "353b67798719"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (957646)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:38",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "245c3b624124"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (957645)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:37",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "d1c017bf870a"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (957644)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:37",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "60ef83c8a9fa"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (957643)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:37",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "d4d2afd14f27"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (957642)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:37",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "7fa24950a5da"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (957641)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:37",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "de6dbce5f668"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (957615)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:37",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "25cc8d097614"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (957549)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:37",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "63c0cbfdc396"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (938892)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:37",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "4328507ea73c"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (938890)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:37",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "87a138a0e8c7"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (938888)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:36",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "0988dd978204"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (938886)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:36",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "f5d7d976e586"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (938884)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:36",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "00e66c3b5848"
-        },
-        {
-          "title": "Aditya Birla Capital Ltd (938882)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/274c4c42-55bd-4ed7-84bb-a73a5f6fef0b.pdf",
-          "published": "02-Dec-2026 16:57:36",
-          "source": "BSE Corporate Announcements",
-          "summary": "Aditya Birla Capital Limited has informed the Exchange about Schedule of meet",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "a3581905927e"
-        }
-      ]
-    },
-    {
-      "symbol": "VTL",
-      "company": "Vardhman Textiles Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Vardhman Textiles Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_307_WebXMLFile_20261202_170301561.xml",
-          "published": "02-Dec-2026 17:03:02",
-          "source": "NSE Corporate Announcements",
-          "summary": "VARDHMAN TEXTILES LIMITED has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "df25eabda1fa"
-        },
-        {
-          "title": "Vardhman Textiles Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/VTL_02122026165156_INTIMATION_sd.pdf",
-          "published": "02-Dec-2026 16:55:01",
-          "source": "NSE Corporate Announcements",
-          "summary": "Vardhman Textiles Limited has informed the Exchange regarding allotment of 32000 securities pursuant to ESOP/ESPS at its meeting held on December 02, 2026. |SUBJECT: Allotment of Securities",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "ebc2a4a11f40"
-        },
-        {
-          "title": "Vardhman Textiles Ltd (502986)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c53bc18f-8ac0-4fcf-8f3c-28c2f0102b04.pdf",
-          "published": "02-Dec-2026 16:55:31",
-          "source": "BSE Corporate Announcements",
-          "summary": "Please find enclosed herewith intimation regarding allotment of equity shares pursuant to Vardhman Textiles Limited Employee Stock Option Plan, 2024.",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "f9371d624dbb"
-        }
-      ]
-    },
-    {
-      "symbol": "IIFL",
-      "company": "IIFL Finance Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "IIFL Finance Limited",
-          "url": "https://nsearchives.nseindia.com/content/debt/WDM/IIFL_02122026163415_CP_Redemption_Intimation.pdf",
-          "published": "02-Dec-2026 16:39:26",
-          "source": "NSE Corporate Announcements",
-          "summary": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "8ff060eb15f4"
-        },
-        {
-          "title": "IIFL Finance Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/VTPL_02122026162818_IIFL_finance_NOC.pdf",
-          "published": "02-Dec-2026 16:28:42",
-          "source": "NSE Corporate Announcements",
-          "summary": "Vardhman Trusteeship Private Limited has informed the exchange for IIFL Finance Limited regarding NOC/No dues certificate/consent/permission of ISIN INE530B07310 for the FY 2026-2027 |SUBJECT: NOC/No dues certificate/consent/permission",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "78d477c83baf"
-        }
-      ]
-    },
-    {
-      "symbol": "TDPOWERSYS",
-      "company": "TD Power Systems Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "TD Power Systems Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_5180_WebXMLFile_20261202_161427799.xml",
-          "published": "02-Dec-2026 16:14:29",
-          "source": "NSE Corporate Announcements",
-          "summary": "TD POWER SYSTEMS LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "49c95f6d595f"
-        },
-        {
-          "title": "TD Power Systems Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/TDPOWERSYS_02122026160127_Cover_Letter-SG123456789.pdf",
-          "published": "02-Dec-2026 16:02:01",
-          "source": "NSE Corporate Announcements",
-          "summary": "TD Power Systems Limited has informed the Exchange about Schedule of Analyst / Investor Meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "e8f9fb999922"
-        },
-        {
-          "title": "TD Power Systems Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/TDPOWERSYS_02122026160151_Cover_Letter-SG123456789.pdf",
-          "published": "02-Dec-2026 16:02:01",
-          "source": "NSE Corporate Announcements",
-          "summary": "TD Power Systems Limited has informed the Exchange about Schedule of Analyst / Investor Meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "738ad6233a55"
-        }
-      ]
-    },
-    {
-      "symbol": "URBANCO",
-      "company": "Urban Company Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "HCL Technologies Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/HCLTECH_02122026161336_Release2December2026.pdf",
-          "published": "02-Dec-2026 16:13:48",
-          "source": "NSE Corporate Announcements",
-          "summary": "HCL Technologies Limited has informed the Exchange regarding Release \"HCLFoundation and NIUA join hands to strengthen urban water resilience\". |SUBJECT: Updates",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "29e0fe7b05ce"
-        }
-      ]
-    },
-    {
-      "symbol": "AEGISVOPAK",
-      "company": "Aegis Vopak Terminals Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Aegis Vopak Terminals Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_24874_WebXMLFile_20261202_160114031.xml",
-          "published": "02-Dec-2026 16:01:15",
-          "source": "NSE Corporate Announcements",
-          "summary": "AEGIS VOPAK TERMINALS LIMITED has informed the Exchange about Notice of Shareholders Meeting for Postal Ballot |SUBJECT: Notice Of Shareholders Meetings-XBRL",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "622fac48bee0"
-        },
-        {
-          "title": "Aegis Vopak Terminals Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/AVTL_02122026155414_AVTL_Postal_Ballot_Notice_Signed.pdf",
-          "published": "02-Dec-2026 15:58:38",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aegis Vopak Terminals Limited has informed the Exchange regarding Notice of Postal Ballot |SUBJECT: Shareholders meeting",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "90230a039877"
-        }
-      ]
-    },
-    {
-      "symbol": "FSL",
-      "company": "Firstsource Solutions Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Firstsource Solutions Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_2535_WebXMLFile_20261202_160026246.xml",
-          "published": "02-Dec-2026 16:00:27",
-          "source": "NSE Corporate Announcements",
-          "summary": "Firstsource Solutions Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "edf84ef0001b"
-        },
-        {
-          "title": "Firstsource Solutions Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/FSL_02122026155910_Reg30ESOS2003ESOP2019_2nd_December_2026_signed.pdf",
-          "published": "02-Dec-2026 15:59:32",
-          "source": "NSE Corporate Announcements",
-          "summary": "Firstsource Solutions Limited has informed the Exchange regarding of 937 Options. |SUBJECT: ESOP/ESOS/ESPS",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "c381d606c9b7"
-        }
-      ]
-    },
-    {
-      "symbol": "UTIAMC",
-      "company": "UTI Asset Management Company Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "UTI Asset Management Company Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_18779_WebXMLFile_20261202_155714904.xml",
-          "published": "02-Dec-2026 15:57:15",
-          "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "68c1f05771fb"
-        },
-        {
-          "title": "UTI Asset Management Company Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/CSUTIAMC_02122026155411_Intimation_of_Allotment.pdf",
-          "published": "02-Dec-2026 15:55:06",
-          "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange regarding Allotment of 200 Shares. |SUBJECT: ESOP/ESOS/ESPS",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "8325744001f7"
-        }
-      ]
-    },
-    {
-      "symbol": "SANSERA",
-      "company": "Sansera Engineering Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Sansera Engineering Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/SANSERA_02122026154609_NRCOutcome.pdf",
-          "published": "02-Dec-2026 15:46:32",
-          "source": "NSE Corporate Announcements",
-          "summary": "Sansera Engineering Limited has informed the Exchange regarding Allotment of 29475 Shares. |SUBJECT: ESOP/ESOS/ESPS",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "3eaebf3221e8"
-        },
-        {
-          "title": "Sansera Engineering Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_19738_WebXMLFile_20261202_154131372.xml",
-          "published": "02-Dec-2026 15:41:32",
-          "source": "NSE Corporate Announcements",
-          "summary": "SANSERA ENGINEERING LIMITED has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "deb49f46a8b3"
-        },
-        {
-          "title": "Sansera Engineering Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_19738_WebXMLFile_20261202_154050668.xml",
-          "published": "02-Dec-2026 15:40:51",
-          "source": "NSE Corporate Announcements",
-          "summary": "SANSERA ENGINEERING LIMITED has informed the Exchange about Options to purchase securities ESOPS (Sub-para 10-Para B) |SUBJECT: Options to purchase securities ESOPS (Sub-para 10-Para B)",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "ffa330060257"
-        }
-      ]
-    },
-    {
-      "symbol": "SIGNATURE",
-      "company": "Signatureglobal (India) Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Signatureglobal (India) Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/SGLOBAL_02122026143357_finalfor.pdf",
-          "published": "02-Dec-2026 14:34:19",
-          "source": "NSE Corporate Announcements",
-          "summary": "Signatureglobal (India) Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "d8348d8c8abb"
-        }
-      ]
-    },
-    {
-      "symbol": "HONAUT",
-      "company": "Honeywell Automation India Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Honeywell Automation India Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/HONAUT_02122026135451_HAILOIO01122026.pdf",
-          "published": "02-Dec-2026 13:55:05",
-          "source": "NSE Corporate Announcements",
-          "summary": "Honeywell Automation India Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "fe79dacbef93"
-        }
-      ]
-    },
-    {
-      "symbol": "WELCORP",
-      "company": "Welspun Corp Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Welspun Specialty Solutions Ltd (500365)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/65b11855-7b11-43eb-9213-79ec197cb129.pdf",
-          "published": "02-Dec-2026 16:48:41",
-          "source": "BSE Corporate Announcements",
-          "summary": "Resignation of Chief Financial Officer",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "9b7f609c71d4"
+          "id": "293e1f8b0dff"
         }
       ]
     },
@@ -2338,7 +979,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 3.8929319097222224,
+          "age_hours": 16.950266374722222,
           "id": "3dd3660cf91a"
         }
       ]
@@ -2351,26 +992,69 @@
         {
           "title": "Green Hydrogen: India’s moment to shape the world’s clean energy future - Indian Chemical News",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3VHdGpET2RIUjVMWGhsOTdmS1ZTRDNkckhnNFhPaEZUZENiQWg0VnBtRGlUUENta3p1MXYzUnVsM1ZFeGpWMHAzMFZtWDlGUHR2UUQ5QUlJWG9UbU9Wa29oNTNoLWtwWnI3eVdsMWhFQTd5bFBaVGRTcWJ5VGN1dk5Vb1ZLZFc1MGdtMHVHT0d3dllSVkVtQjlrbXotVUxoWlUzSGpoUWlYNHhVYmxiZmN3eTFUZXhX0gG_AUFVX3lxTE84X3hFSG9DV1J6bHVOem8tQTVpSXZXS0trOFJPWE5veGdWR1ZfQVFJSGxqd0Z4M182UlR0ZXBCSzZUS0J6LS1HRUhBNEN0aWxpaHMxM29DQ3ZFWFQwdGZEcS1Lc1RwdkdXZncxZUxvSWxzejdUTGZhM0FGTTJHV2xZRmNQQXp4VVJ1RmNJSkZhZ01qakxrXzBwb1o4TFphZnZ5bV9sSkxEZFotekJxRThSZDAxaGdhWTcyeWNjUGk4?oc=5",
-          "published": "Tue, 01 Dec 2026 02:22:50 GMT",
+          "published": "Tue, 01 Dec 2026 02:26:56 GMT",
           "source": "Indian Chemical News",
           "summary": "Green Hydrogen: India’s moment to shape the world’s clean energy future Indian Chemical News",
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 33.35459857638889,
+          "age_hours": 46.34359970805556,
           "id": "dc0d03a4e66f"
         },
         {
-          "title": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV - The Tribune",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTFV1SVk3Z3FMbHpyWVg2Q01uWk5MYm03T1l5MUxPYWE5YTJfWlV4VXNLOTVubTJ3V0l4UUdjZjJFc1Q2aU1jSm16NWNmN1V2ekU0QnZfeDVpd3h6MnJYRC0wTGpxNHBOMDJTSWNmS2hkQ3ppS0FpMFZ6Q3h0YXJsRm5zMmpyYUpxMTVrQ3dpWlY5VUM0YlRCRFlVWVdiaDJWUkdZblRlZUM0M3ZIRGdvUFNoZHBnODIta2ZJd0p2bVl1SDVZdUZ3d9IBzAFBVV95cUxPQXFTYXpVZnd1Q0NKQUh6Vm1PVzliWER2Y1BJNUFsaUhtYVQ2cUt6QlhWTGNXcXpkVG8wWjJTZkljYXRsbUY3RHNHS1g0ZzV4dHNEU3kzb2xGVDRrZUJPVy1KT2VqV09fU3RYQjY1WXRQZzBnVFFjekFOZTFjem5jQmxYTXdjQlE2eUpCeFQzaTUxNHBBMHprMUJmY1ljNXNncXp0SzZSQ1Y4RFpsNDRFclZfWERRWGxlazRzeWZxSjVmOXREVEVoMndDR18?oc=5",
-          "published": "Wed, 02 Dec 2026 05:08:07 GMT",
-          "source": "The Tribune",
-          "summary": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV The Tribune",
+          "title": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV - TheWire.in",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmFaT2lhSE9UbkExRUZlajVWaU1tOVF1bFBOc2FMZllMa3lrcXV6aGVBREVPOUpjN2Q3bGV6Z3JHanBhZDdNcTJwbXBHZFZaOTRNVUkxUWhTSFQ0aDd1UDQwU2tzd2p3WW9DMTNNN0NhcldFU1RRTGFKc2pnUjBqMXdoX1VERXV3dE1OdUdMUjIwTFFPb2xnbFBtclNnai1oMVpOU2tNTlBsWnVWc0dMN0ItcldDYjkySjF6ZzEzbW9CRFVvUGZz0gHHAUFVX3lxTFBWYVpPaWFIT1RuQTFFRmVqNVZpTW05UXVsUE5zYUxmWUxreWtxdXpoZUFERU85SmM3ZDdsZXpnckdqcGFkN01xMnBtcEdkVlo5NE1VSTFRaFNIVDRoN3VQNDBTa3N3andZb0MxM003Q2FyV0VTVFFMYUpzamdSMGoxd2hfVURFdXd0TU51R0xSMjBMUU9vbGdsUG1yU2dqLWgxWk5Ta01OUGxadVZzR0w3Qi1yV0NiOTJKMXpnMTNtb0JEVW9QZnM?oc=5",
+          "published": "Wed, 02 Dec 2026 12:13:08 GMT",
+          "source": "TheWire.in",
+          "summary": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV TheWire.in",
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 6.599876354166667,
-          "id": "5152ac7a2de9"
+          "age_hours": 12.573599708055555,
+          "id": "1571afd24e91"
+        },
+        {
+          "title": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV - Lokmat Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPem5UZV9Dd0V1WlVOek16NURYR3FobWhhUVc2bnkzaGRDWGt3aWM0RlRGTno1Y2lwY0hEZFhQdFBoN2dZREl6dUxxRnR1aHdjN3hTTVNWN19DSllTQXNqVHhYZWRMempaNDVhcUdHQ0VRRWZpRk1tNTVYQ1kxejlTMmJ5MXJTZFotUEtHcWJndUhTVy0zV1piWks1S0pNdVdoUXczNF9OV0NBb25Ka0dNczBJdWwybGZKRkdDa21XLTdUc2VnN004LWVDdG_SAdIBQVVfeXFMT25uM2ctU0NWaTVsWEZvZ2lKLUhDYmozN1ByS2xUVEVFeGxGREp2bU1ZVThaSnF3dTZMQ185Y2hkY2d4a1JQY1VlZkk2TXdRUXRMdGNXOWItbVdpX0Q5RkJYSFpsc2JxYW1RSlJyOVVuLVRTXzNTa2tJVkRLM0Y2MmVBQjNENDBJTndkSkhuVXRwdGhYMzYxNzRSTHRRZHdiV1ZGZkRfeno0aDRZamthT3NBN1B0TkZmcDMtYmh5UmloMG5KeVFCMXFCX20wTUVYa1pR?oc=5",
+          "published": "Wed, 02 Dec 2026 05:18:13 GMT",
+          "source": "Lokmat Times",
+          "summary": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV Lokmat Times",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 19.488877485833335,
+          "id": "d6d1e7bdddae"
+        },
+        {
+          "title": "22 European Industrial Groups Urge EU to Protect €38bn in Clean Manufacturing Investment - CEO Magazyn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3JNMU5naDQ5T005azVCS0c5NEM0VXEzWUFqOFdaeERPVUVGRlRlaXVHZkJBRDhHd2ZfQmd2Wm1UTU1qOHhfLVZHaElIemhOU0FkdklnczNocFRVNm9HNGU1WUI4RDZnZm5sVG1ScG9XX3hfbVFrMGdXTUdCWDk3U3pHV2oxamtSczNGdy1abw?oc=5",
+          "published": "Wed, 02 Dec 2026 19:32:55 GMT",
+          "source": "CEO Magazyn",
+          "summary": "22 European Industrial Groups Urge EU to Protect €38bn in Clean Manufacturing Investment CEO Magazyn",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.243877485833333,
+          "id": "90ce14e37996"
+        }
+      ]
+    },
+    {
+      "symbol": "ACMESOLAR",
+      "company": "ACME Solar Holdings Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "ACME Solar Project Funding and Renewable Expansion - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVVYQTRyRDY1TzM0SzVxdGVDS0RMZlNtN2huQzFTSGZvTE1zdTY1MXk1WTBqWVR3aHdhTHIxQmRjcnk5R0VXMnpwUy1HenM3Y2VYMlZ4YVEtUVpwOS1pWUUycC1GXzBDb3o1UmZfSmIwbURMbFpjR0dEaE5iMkFwaFhNX3FMZzZzaUlhWVZ5c3BxN0pWYTVBU3cxb0p1WW1URHlBVDRwU0JqTlBITjYxNzJzbGM4SHM?oc=5",
+          "published": "Wed, 02 Dec 2026 08:25:00 GMT",
+          "source": "Kalkine India",
+          "summary": "ACME Solar Project Funding and Renewable Expansion Kalkine India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 16.375821930277777,
+          "id": "15f85e9a2d7c"
         }
       ]
     }
