@@ -77,5 +77,53 @@
       "data_periods": 4
     },
     "warnings": []
+  },
+  "EMCURE": {
+    "fetched_at": "2026-12-03T15:44:21.941970+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.15404257344449346,
+      "profit_cagr_3y": 0.20218551362676562,
+      "roe": 0.18673838876193125,
+      "debt_equity": 0.3073194274299641,
+      "interest_cover": 11.429557664103458,
+      "ocf_pat": 1.0207537964063824,
+      "market_cap_inr": 421859524608.0,
+      "trailing_pe": 38.585804,
+      "price_to_book": 7.8945312,
+      "data_periods": 4
+    },
+    "warnings": []
+  },
+  "HSCL": {
+    "fetched_at": "2026-12-03T15:44:22.527598+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.037402585863998805,
+      "profit_cagr_3y": 0.5152193845940267,
+      "roe": 0.15963190384260406,
+      "debt_equity": 0.1635928672658487,
+      "interest_cover": 16.986937708939955,
+      "ocf_pat": 0.5084357640940788,
+      "market_cap_inr": 270224687104.0,
+      "trailing_pe": 31.689348,
+      "price_to_book": 5.2624598,
+      "data_periods": 4
+    },
+    "warnings": []
+  },
+  "CYIENT": {
+    "fetched_at": "2026-12-03T15:44:23.041981+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.06506330064916233,
+      "profit_cagr_3y": -0.059525317535970346,
+      "roe": 0.07530931554585614,
+      "debt_equity": 0.07587250743589292,
+      "interest_cover": 11.600328947368421,
+      "ocf_pat": 1.8401495676559945,
+      "market_cap_inr": 137658105856.0,
+      "trailing_pe": 38.86959,
+      "price_to_book": 2.7245417,
+      "data_periods": 4
+    },
+    "warnings": []
   }
 }
