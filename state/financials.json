@@ -111,19 +111,10 @@
     "warnings": []
   },
   "CYIENT": {
-    "fetched_at": "2026-12-03T15:44:23.041981+00:00",
-    "data": {
-      "revenue_cagr_3y": 0.06506330064916233,
-      "profit_cagr_3y": -0.059525317535970346,
-      "roe": 0.07530931554585614,
-      "debt_equity": 0.07587250743589292,
-      "interest_cover": 11.600328947368421,
-      "ocf_pat": 1.8401495676559945,
-      "market_cap_inr": 137658105856.0,
-      "trailing_pe": 38.86959,
-      "price_to_book": 2.7245417,
-      "data_periods": 4
-    },
-    "warnings": []
+    "fetched_at": "2026-12-04T21:26:24.001912+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   }
 }

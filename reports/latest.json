@@ -1,104 +1,104 @@
 {
   "meta": {
     "version": "2.1",
-    "generated_at_utc": "2026-12-04T03:24:11.463896+00:00",
-    "generated_at_ist": "2026-12-04T08:54:11.463896+05:30",
-    "universe_count": 251,
+    "generated_at_utc": "2026-12-04T21:26:03.418137+00:00",
+    "generated_at_ist": "2026-12-05T02:56:03.418137+05:30",
+    "universe_count": 250,
     "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
-    "news_items_seen": 512,
+    "news_items_seen": 344,
     "candidate_count": 1,
     "flagged_count": 0,
     "direct_count": 1,
     "adjacent_count": 0,
     "value_chain_mappings_loaded": 14,
-    "company_match_evidence_count": 43,
+    "company_match_evidence_count": 12,
     "source_health": [
       {
         "source": "NSE Corporate Announcements",
         "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
         "status": "OK",
-        "items": 187,
+        "items": 5,
         "message": ""
       },
       {
         "source": "BSE Corporate Announcements",
         "url": "https://www.bseindia.com/data/xml/announcements.xml",
         "status": "OK",
-        "items": 241,
+        "items": 250,
         "message": ""
       },
       {
         "source": "Google News · Defence & aerospace",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 115,
+        "items": 120,
         "message": ""
       },
       {
         "source": "Google News · Electronics & semiconductors",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 88,
+        "items": 107,
         "message": ""
       },
       {
         "source": "Google News · Power-grid equipment & capital goods",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 57,
+        "items": 60,
         "message": ""
       },
       {
         "source": "Google News · Renewable energy & storage",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 142,
+        "items": 145,
         "message": ""
       },
       {
         "source": "Google News · Railways & transport infrastructure",
         "url": "Google News RSS",
         "status": "PARTIAL",
-        "items": 10,
+        "items": 51,
         "message": "Feed returned no usable items: Google News · Railways & transport infrastructure"
       },
       {
         "source": "Google News · Industrial manufacturing",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 107,
+        "items": 105,
         "message": ""
       },
       {
         "source": "Google News · Healthcare & pharmaceuticals",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 32,
+        "items": 108,
         "message": ""
       },
       {
         "source": "Google News · Data centres & digital infrastructure",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 10,
+        "items": 11,
         "message": ""
       },
       {
         "source": "Google News · Water & waste infrastructure",
         "url": "Google News RSS",
         "status": "PARTIAL",
-        "items": 13,
+        "items": 48,
         "message": "Feed returned no usable items: Google News · Water & waste infrastructure"
       }
     ],
     "collection_stats": {
-      "raw_items": 1002,
-      "deduplicated_items": 568,
-      "india_relevant_items": 512,
-      "irrelevant_items_filtered": 56,
-      "stale_items_filtered": 434,
-      "exchange_items": 428,
-      "google_items": 574
+      "raw_items": 1010,
+      "deduplicated_items": 399,
+      "india_relevant_items": 344,
+      "irrelevant_items_filtered": 55,
+      "stale_items_filtered": 610,
+      "exchange_items": 255,
+      "google_items": 755
     },
     "warnings": [
       "Google News discovery had 2 failed/empty sector queries; see source health."
@@ -122,124 +122,136 @@
         "momentum": 4,
         "negative_penalty": 0
       },
-      "evidence_count": 38,
+      "evidence_count": 43,
       "positive_count": 21,
       "negative_count": 0,
       "evidence": [
         {
-          "title": "India, Tanzania explore co-production of drone, counter-drone systems as fifth JDCC concludes in Jaipur - ANI News",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVWhGaURHdWEzVi00cDYzdUZzYk1xcUROMkxJTmstbXpXaS10Q2VuNk9GUTA4cFpxQmZta0pKT05kbUNRVjFYM3NuU2lFMkVKRzh5LTFTZVBGUEZWS3pnSzRRaXhkTFRaMFlMV3docWh0c01iaUdjZXI5X0xGdEwxS0JIMlpISDNhcW80VUZ1elpkWmlIM0MyRzZaT2dhdHh1RExFbHdFRzNNQWM5cnZYYlpic3NFcEpCM0p6VzFlUVNqQ2I4a19VNHlKMWNPSC1JMlR6V0xfQTR1S183d2FHYlJsX0Y4bFU3WkE?oc=5",
-          "published": "Thu, 03 Dec 2026 23:52:00 GMT",
-          "source": "ANI News",
-          "summary": "India, Tanzania explore co-production of drone, counter-drone systems as fifth JDCC concludes in Jaipur ANI News",
+          "title": "India's Defence Strength Powering National Security through Self-Reliance - pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
+          "published": "Fri, 04 Dec 2026 17:01:07 GMT",
+          "source": "pib.gov.in",
+          "summary": "India's Defence Strength Powering National Security through Self-Reliance pib.gov.in",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 4.4156717047222225,
+          "id": "f4503c2d811e"
+        },
+        {
+          "title": "Why India And Tanzania Talking Drone Co-production Is Bigger Than Jaipur - ИФЗ РАН",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHNkQWFzUWU2eDdQalU5UUFRQklkbW5ETUNzeDc1bUJndl9TakFIU2haYWZFNVBVUnluSVlEWFQ1T3JpOTFNaWJvSEFNandaa29LTXpKeF9VTHBsQU53eFEtNTg4RmlyZTZRc0M3QlVKWFgya19CMGNNX2sxOEFHUG10YUcxeGdr?oc=5",
+          "published": "Fri, 04 Dec 2026 12:24:29 GMT",
+          "source": "ИФЗ РАН",
+          "summary": "Why India And Tanzania Talking Drone Co-production Is Bigger Than Jaipur ИФЗ РАН",
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 3.5365177488888886,
-          "id": "f653fff65a6a"
+          "age_hours": 9.026227260277778,
+          "id": "b74d007d2983"
         },
         {
-          "title": "Airbus and India’s Paras Defence to manufacture five types of drones in India — AeroTime - UA.NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNFlUcFZOWkQ3c2x2VVZSUEM2SzhHeVpxbHpLaGtOVnphZW5DaHJWTDY3NjZwZG94SzVRVFA1YWZTNHlvYU1WeHdyM1RxWW9hR1ZCSk1BZXJmaHNrNk9TeDlPQkJuN3dxOUxMMnVNRTZIaktpSXlwYmxuYXFnS1g2WlBzRjlSZXdfd19BU3dRXzMyaGN3NEN6LTQtOGU3bkJkZ1JhQ3UtbTFIa0dmM0ZPVVI1ZjU0a1lXUFFUZUlLNUJSUQ?oc=5",
-          "published": "Thu, 03 Dec 2026 21:40:40 GMT",
-          "source": "UA.NEWS",
-          "summary": "Airbus and India’s Paras Defence to manufacture five types of drones in India — AeroTime UA.NEWS",
+          "title": "Paras Defence partners Airbus for Uncrewed Aerial Systems in India - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbklKYUtEZFo1c1ItdnpuYXQyck9vWEN3cDJoQzlCMFFRallwUVlzMXNlejBNQXM0eFdrdVM0aUpFV19GbVJjRE9lZWdHTlY4SlRsdDZjZV9meHdHSUVUSUItVzNGQ3kwaHkyS0VpclczS3B6SG1EZkZMcHRmOFIxQy0zNmZ4VDIyMmRxX0ljVUl2OFphTEpPN1RGVVZsTXNYMm9tRUxjTUd3empjUTBSUlJXOXZzMXBKSEdfaUw3VXRtMlJKMHMxUk1Ua9IBywFBVV95cUxQbklKYUtEZFo1c1ItdnpuYXQyck9vWEN3cDJoQzlCMFFRallwUVlzMXNlejBNQXM0eFdrdVM0aUpFV19GbVJjRE9lZWdHTlY4SlRsdDZjZV9meHdHSUVUSUItVzNGQ3kwaHkyS0VpclczS3B6SG1EZkZMcHRmOFIxQy0zNmZ4VDIyMmRxX0ljVUl2OFphTEpPN1RGVVZsTXNYMm9tRUxjTUd3empjUTBSUlJXOXZzMXBKSEdfaUw3VXRtMlJKMHMxUk1Uaw?oc=5",
+          "published": "Fri, 04 Dec 2026 11:57:04 GMT",
+          "source": "The Financial Express",
+          "summary": "Paras Defence partners Airbus for Uncrewed Aerial Systems in India The Financial Express",
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 5.725406637777778,
-          "id": "216678263db5"
+          "age_hours": 9.483171704722222,
+          "id": "f8e0199fc89a"
         },
         {
-          "title": "BEML bags ₹767 crore order for indigenous mine burier; stock up 75% from March lows — can the rally sustain? - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWlo0UG5SMEJKMTFJVUVwNGpDYzhtb09EM1VndXQzY2xMUjNLa1F3LXRIMnc3UGRfak9nejNKLVBQNENBNWFFYkR2Smo3QUZrVER4b1JwQ2dZcnd1Y2VEV1NpTEpFVkhGS2wtbUNPWlNKSWFlcUlfd3F6RHFEcUJoUEFpVTMxMVBxMmFuM0tYREsyMEpOSFMwUFlhalZMV3dWRmhzZ0E2VlZaOGVtLUM0NGVXblViSEJRV1JiQ2lNS0FFaHRFM2J2MWF6V1FqRGZVX3kwbllDRE1TLWhEbHE4SmhjLU02UmpGS1JVTWZrc1p4NnllV1FPMy1iSmRZa0gyallLLWVR0gGLAkFVX3lxTE56eW9DTWNEQUE1WW9zQXZVRER3QXZmTG5wdTgycWxJSWRhWjVwWEpxQWhqMGVVTHBvb1ZOTE0zcDh5YUp1eVdsUHJhX2xyaTFzMHBWTEFSVmpqcmZoMHktVjlXN3dPVW9idXpnMzZYMU5WODRHS0hkUTZyOUl6WmlxWkFzczRQTjBmVU82ZHFwVkI1eEVMVjZkWkZzM3lGVWFxYkJxLUFZZFhnS01UTi03SXU5NVI1Ul9YVHg4UTR6eEl0VkNOTzdPTUVvVFgxRFN3LURTNGhNSTdwZ3JHYlpGYUlOanlXaXJSRlQzOWpRNnE1RTZtTC1oR2lFNmRCczN0bEF5U3pZQXRXYw?oc=5",
-          "published": "Thu, 03 Dec 2026 14:15:54 GMT",
-          "source": "Livemint",
-          "summary": "BEML bags ₹767 crore order for indigenous mine burier; stock up 75% from March lows — can the rally sustain? Livemint",
+          "title": "Airbus selects Paras Defence for Uncrewed Aerial Systems partnership in India - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbS1ocFprV0JsTzVaSnNBNnNFQTJwdjJ6a3NxVkJwbHdIN3pLRG1aYkdYTXNLRlBMd0NZSXhYb2hoaGlrLXhBTFptRjFSNVVMVXJwYlZmMlJQcmpjYy1rMlZLakk4RmlfWGhLVkFnS0NEOTUzb3A2QVU4U2M2TmJvUG9rTmdRdVFBeDhISjFDVHJlVTk1SzF2dy1HZmNfUTJTWXltYWtUUHNJWUU0NG1oVFM4dEQ?oc=5",
+          "published": "Fri, 04 Dec 2026 10:30:39 GMT",
+          "source": "Business Upturn",
+          "summary": "Airbus selects Paras Defence for Uncrewed Aerial Systems partnership in India Business Upturn",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.9234494825,
+          "id": "6d65090ef5a8"
+        },
+        {
+          "title": "BEML Share Price: Rs 767 Crore Mine Burier Order Explained - Univest",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQjhhbFFoaWxURWF3Sm95eFVxdU8ySkVVT1dCMkRTaXBMQm9yWXJzS29pb3V0VVVvd3NWX1c0eVZsYzBkOVlQUjBtZ05BOVZJZmtHNnY3aF9iTTNEN3h3UDlkTDBybWNMQjdjYm5zdWJBbUNScXoyYktCbXo0Z0RqMDRlNVFJWGhLdlJUN3ZnTkpwSlBCSklZZWxLZGNFNHB3aEJmZ0U1WVJYeTJsUm5MenJvR2hEM1EwTE9QR1c0ZUtNVFk?oc=5",
+          "published": "Fri, 04 Dec 2026 04:32:00 GMT",
+          "source": "Univest",
+          "summary": "BEML Share Price: Rs 767 Crore Mine Burier Order Explained Univest",
           "sector": "Defence & aerospace",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 13.138184415555555,
-          "id": "7a7a2f6f43ae"
+          "age_hours": 16.9009494825,
+          "id": "95d0288db70b"
         },
         {
-          "title": "BEML bags Rs 767 crore defence order, boosts Make in India - India Business Trade",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVHFURmY1OEpVZWYyNmxXdVZ3cGhfSlZBelBuMTZTZnA4V05Fb0JWYVRUREVaNG83S0lSRkRmZHVJeUZZMF8yVXM5Y1lIY01DZV9ycVlnSHE4dUtYeXZVVTY0T0NMRlVrOGd3Ui1aWlBEVmdOdi15cFRlRGNOai1fQ3NjTVRZRlVsdmtfM0tyQnhNMlVnc2c?oc=5",
-          "published": "Thu, 03 Dec 2026 12:48:30 GMT",
-          "source": "India Business Trade",
-          "summary": "BEML bags Rs 767 crore defence order, boosts Make in India India Business Trade",
+          "title": "BEML (NSE:BEML) Unveils Record Domestic and Export Order Books in December 2026 Investor Presentation - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU1hVN3ZUV095TUJhVkxMRHlOWEktbGFENHM2c2xGeEgxLVI1WFBFcGVPQk92ZlRUMzJNSDF3QzBZX25UMTlNeTc1REk5VDltQVNUUVVzVmJKYjJqbW0xRnROOUlrMXUya013S0dGSWlLbWpRZ0FaNVcyM2VFVHJhMGRYemtybWdKTkRpN2FMcU54RkEtal92RUFJZTVxWVU4VU56RVVKRkw4SnNoRE1nUWZIbHlBei1JekpZYlFicUhrN0RxNHRoTW9rb1JPNWxEQjJWZnltQkk5NzZGVkE?oc=5",
+          "published": "Fri, 04 Dec 2026 03:47:00 GMT",
+          "source": "Kalkine Media",
+          "summary": "BEML (NSE:BEML) Unveils Record Domestic and Export Order Books in December 2026 Investor Presentation Kalkine Media",
           "sector": "Defence & aerospace",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 14.594851082222222,
-          "id": "5dfd72879fee"
+          "age_hours": 17.6509494825,
+          "id": "435479fa2232"
         },
         {
-          "title": "BEML Defence Order: Rs 767 Crore Mine Burier Contract Signed for Indian Army - theopenpress.in",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVJPank1eFZmdTBpeWVBVlpmd3FrTHhpdXZZRW1oMml0RWMycmZxQzZDdDdPR1JQU3VvSWtyeUlmZ29aWFhzcDJVRXF1Zzg4amxEVjBxR1Yta1gwN1RRUHVzWU5sX1pMaEs4X1A5YlljUkl4UlNYajZaX3dKeTVuUnR6eUlwMnFCc2ZzZFNSU1JzZFNPZzFweEdQUk4?oc=5",
-          "published": "Thu, 03 Dec 2026 12:38:00 GMT",
-          "source": "theopenpress.in",
-          "summary": "BEML Defence Order: Rs 767 Crore Mine Burier Contract Signed for Indian Army theopenpress.in",
-          "sector": "Defence & aerospace",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 14.769851082222223,
-          "id": "81634c31c9d8"
-        },
-        {
-          "title": "Paras Defence signs exclusive Airbus drone partnership for Indian forces - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2tQMEl6Y1BwQmxKS2d4VVB5Mk95b3Y2eHBvRTRTODdaNlM0VTc5NEtJVW12QUNnRzNMZENLR1gwVEZGTzNVQl9YdUF2TURNMzgwYUkwd0NIVGhWR2pDTWtBZFljU05aMWFOZUgyMWNWVE1jUnZ0LXB4UlM3dWhxQjhfWUNuaDlCZkFuSjZIUFlCVnhycTdWRnMyQjczWDZWa2xOdVFNNVNKT0tFOU95ZF8yQklreGNsUl9FWmdrazVHSHc?oc=5",
-          "published": "Thu, 03 Dec 2026 12:27:33 GMT",
-          "source": "scanx.trade",
-          "summary": "Paras Defence signs exclusive Airbus drone partnership for Indian forces scanx.trade",
+          "title": "BEML NSE:BEML Investor Meet December 2026 Key Highlights - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWJNQ2hQcUV6eko0U3dhM1BfSHhBMXNBUHQ2SDhESnRjR2dzMmo2R0k4Mk9UZ2ZIdHNoSTdnajJXMFJtRmZtUWNrQzUzVEJScEpuNHI4SFE0TXJzbnljNUJJVy1YaUwzWDY3UEpETlp5MkFzcGF1bGRrTC1scmJfeVJhSS1vT1poS2VyUE5iMXpBclZYYTVpZFlZa0prbFJpVmFZaG82Nm5kRUxZVlZtdGl3UW5ocHIxMUp0OTEtSERDUQ?oc=5",
+          "published": "Fri, 04 Dec 2026 03:47:00 GMT",
+          "source": "Kalkine India",
+          "summary": "BEML NSE:BEML Investor Meet December 2026 Key Highlights Kalkine India",
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 14.94401774888889,
-          "id": "2aca4003485b"
+          "age_hours": 17.6509494825,
+          "id": "c752fe590c9c"
         },
         {
-          "title": "Defence stock in focus: Airbus selects Paras Defence as partner for UAS in India - Business Today",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRnNSZUdicHhEQWN5R3cwOXMyaU5jVW5rSnRRRFlHNE9BRlVwUk9fUTZqbnlxRVFDY2xBSGhLVnZVN1d3UEh2Mks2NTZrR1BKZVoxdGI3ZUJLQVpRdXZsSEZFQTRXaXhzbFowbmV6WDJadE9LQjEzQWoyWXJZQTVLMEVhSXNlT1VBNUlsNkN3TnRXT1YwX1R2eUpoMFUxZ2xpQ3huUklfRDBkQ3ROOHFGbTBkbnFwa0hZUmVvNUd1ZnA0MlpUNjgxeXFPR2RGSm1DYnpWSExXWWRyNW43MkVvddIB5gFBVV95cUxQX2s0MUtrSVRTOWQtcS1BaDBORFBXTmo1VnRqMDloTG5CVHAteWN2WkhGbnZuV1NiSzlSRlNVcEdBU3BGS1dCNjI5akp3eVU1OGJmNkRfeVU3akFxUEE2QjlRRFZ2NDhMaktTeXlCTEhaakVaOUZVUFdIMDNrT0pNZEZFbkZ1dVQ2TG1vQ0pYSFNYXzJuTF8tU1hrXzhEUDVLOEs0VzBHN2NUOUtQQVBOM1RJNXd6UFhPdjVlb1RJYVQycVkzckxjY01XVVZqdWU1QmFxeVZZZVdFRGpGd0dtaXNlS0Fjdw?oc=5",
-          "published": "Thu, 03 Dec 2026 12:26:20 GMT",
-          "source": "Business Today",
-          "summary": "Defence stock in focus: Airbus selects Paras Defence as partner for UAS in India Business Today",
+          "title": "Larsen & Toubro to build two corvettes for the Indian Navy - Asian Military Review",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOME0wT2xtalpnSk5MaEZiTVYzVVFkZ25WV2hSbWdySWlHUUVhR0o0a3JESk5nUUVYUEdNdVY3ZHcyZzdlVWxnR2gya2xtM1dYOWhGRmZVME1STzUzaGwwWjdrVGVJeFpqTHlRVVJkUXdMSVVVX0RmbURaZDRiMEVBRHBtNWdadUZJbjg1dzJZUk93a3o2TTRJWW5uY3Bac2pRWndzZXB0dzc?oc=5",
+          "published": "Fri, 04 Dec 2026 02:19:50 GMT",
+          "source": "Asian Military Review",
+          "summary": "Larsen & Toubro to build two corvettes for the Indian Navy Asian Military Review",
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 14.964295526666668,
-          "id": "884e962faed1"
-        },
-        {
-          "title": "Paras Defence becomes Airbus UAS tender prime for India - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY20yREFmOUhNYi11MHZNZlNrRUtBWEZEeFYtMF9KalJVRDhHX2YzcGlPNlA4cmNxTFU3UXlDQTludERtZl9ocldkamtzcEoyQlg2VUQxdXBFMkZvTFBhd0NkUnhVbklnWl9WdXJtTlJZcTRTd1JqWlFraTY3RFFZbDZqR3cwcXF0d0t0WmU4cV85NU9CT3gyVU1lMk51VHFNYkJMMUxHU3lkeEctdU5EMS1YbkxfQjQ3ZzNnVWJGQQ?oc=5",
-          "published": "Thu, 03 Dec 2026 12:06:29 GMT",
-          "source": "Multibagg AI",
-          "summary": "Paras Defence becomes Airbus UAS tender prime for India Multibagg AI",
-          "sector": "Defence & aerospace",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 15.29512886,
-          "id": "b7dde1d989f4"
+          "age_hours": 19.10372726027778,
+          "id": "82ed6ae47a01"
         }
       ]
     },
     {
       "name": "Data centres & digital infrastructure",
-      "score": 10,
+      "score": 13,
       "direction": "BULLISH",
       "score_components": {
-        "volume": 3,
+        "volume": 4,
         "source_quality": 2,
-        "breadth": 1,
+        "breadth": 2,
         "recency": 3,
-        "momentum": 1,
+        "momentum": 2,
         "negative_penalty": 0
       },
       "evidence_count": 2,
-      "positive_count": 1,
+      "positive_count": 2,
       "negative_count": 0,
       "evidence": [
+        {
+          "title": "Cyient Bags $145M Telecom Order in Europe - Electronics For You BUSINESS",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVA4Z2NZYUxjenU3Skl6bW9jaG02WVhDT1AxNEV4WU1HYllJZk9PR0M1R1NGS2ZqaWlKc1ZmLW9LMWx5M0Vta3Q2bmJTX3JnT2FtaEdOSFZSTG9DM3dBeEJGUHM2Z055MnYybk5ZRy1CZXloaEsyWmczTWw5R1F1dkRfNDFMN2diUmdtRlNFSUFSQkU?oc=5",
+          "published": "Fri, 04 Dec 2026 07:56:32 GMT",
+          "source": "Electronics For You BUSINESS",
+          "summary": "Cyient Bags $145M Telecom Order in Europe Electronics For You BUSINESS",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 13.49206059361111,
+          "id": "31751aa237f8"
+        },
         {
           "title": "Cyient Shares Rally 10.32% to 52-Week High of ₹1,352 After European Arm Secures Telecom Order Worth $145 Million - Kotak Neo",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX3ZXUmE0MERINDB6YUZ5WUUzM2REVFZtZEhVVXJycHp2S2pIQ3poYVdaQVN4WHVKMGV3UUsteERWbHk0ekUtVHpVOGJNc3RRWEpCbzNHd3h6R1lGUmJLOC0wRFRfeEw3cW5FeFVTLWNSbDBrU0I3RExMektNWE9EeVdHMGR2QVJJbm1RS2FRX1JDVHpsdUJBWV8xUUNSTUJNMFZRbmt4RTNzcjRoSlo2X3c4UTBKOFZEemtrejd5aTdEbkN6RkdTMUZqRVlUOTV1WU5TOTlMRjBSZXNYR1RF?oc=5",
@@ -249,20 +261,122 @@
           "sector": "Data centres & digital infrastructure",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 18.058739971111113,
+          "age_hours": 36.089838371388886,
           "id": "2ac6a796b68d"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Renewable energy & storage",
+      "score": 11,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 3,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 4,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 20,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
         {
-          "title": "Why India's data center boom may deliver less economic value than expected, according to JPMorgan - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWFWNWVGTHBPdDRWRk9hdTlpYWZ4VU9sQURpaENKTV9yVWhEekVmOWxpWEVoLWgyZmNSX3l4Z2wzRF9OMkJ4dm1GWl8tNTFrTlhwNk9qZGJFYmlHdnJSZ0JjRkM0eTlhN19HTTBSdllQZnBqa09MZTZnb0RUMFRyclltamV5dHFnaHpwY2xjVE92dm9ZdnV3bTNabi1NWWNzaU1jX1RPNHdpRG1Cam42MWExVm02Z9IBuwFBVV95cUxNVGpqb09nd2lEQ0VSRlNyNzh2NG92bzlHOVJrMXdmTmNmRTJYdE92dDlxczJDZWhuX2lCa1YwVUpSOXdOeDc2akV0TjFvY244YnRUV2toVUNhYTRERDQ0OWwwUTFjSjhDcGNxRUVWdTQwbTlDSTB2UTltNi1lbHFwUjNYdHNMU3hTbF96OHdKR3NkWUpQUkZlMVN6Z0lhUjFBenNzdkRnQjRDbldpLTJXdGROQ2tsMzA2eTJz?oc=5",
-          "published": "Tue, 01 Dec 2026 18:28:17 GMT",
-          "source": "CNBC TV18",
-          "summary": "Why India's data center boom may deliver less economic value than expected, according to JPMorgan CNBC TV18",
-          "sector": "Data centres & digital infrastructure",
+          "title": "Zetwerk’s OGO deal expands India battery-storage capabilities - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yTWljX2FoYVVwMmdWbUJoRW04N21nWDNpSTZ2MXR6WnZzVFBybmd3WlEwMVhnTFFiUElxdlJjTFYyNlE3elcteDhGSTZxNjVPeWVtb2FidmtrTDlwM0xkT1hOaUVmUFBZTENWQXFEejNLSzlGbG4wVTBR?oc=5",
+          "published": "Fri, 04 Dec 2026 15:23:47 GMT",
+          "source": "Urban Acres",
+          "summary": "Zetwerk’s OGO deal expands India battery-storage capabilities Urban Acres",
+          "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 56.93179552666667,
-          "id": "5425fa33026b"
+          "age_hours": 6.037893926944444,
+          "id": "fc61d20c2ea0"
+        },
+        {
+          "title": "Zetwerk deepens battery storage play with ₹8-crore OGO Energy acquisition - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMkdYNmpSNVBTdWhEaHM1c0JTUGs1TUN1aTlaSTEtOE9vU1lMaF9DRjNqUXpYSnhNdEt5UUpkRjZvdTNWTlFrX0pPdFVrWnJibzdEWHEyd2RJalJRa0o3OENBMXZvXzhMRWFrYnhWQU5oZFpfY3djZnRqN2E3d2REbkRuTjFrUlg1MEYydXZLM0hxN0NZZ0p3VlZPUWVzTy10eW1PWktEdnVYV3lualBrWndSZzd3Q1RVdWN2SXRrVnNlbTh4alVGdg?oc=5",
+          "published": "Fri, 04 Dec 2026 15:21:00 GMT",
+          "source": "TradingView",
+          "summary": "Zetwerk deepens battery storage play with ₹8-crore OGO Energy acquisition TradingView",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 6.084282815833333,
+          "id": "788462802210"
+        },
+        {
+          "title": "Zetwerk to acquire OGOEnergy India for ₹8 cr to expand battery capabilities - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzBNdHYzUWZ6NGNMN19ILWhQT25nbHdJY0RYc1FNMFFQRFZuS1NSVXJZWWJ2VDBYN2t3V1NCd1VoM3ItU253NjIzT0NTLUdBY0YteENOd1pKbnFYMENCcVg2RUUycmVNRndVZGItb181ZGhsaDJ2SjFkUFdBSWdpcmpkOFB3eHQ1eVZDdGZ6ZUdqRzZSdlJZQmQtV2pXZGQwQlkzTTFBd1Z2MmJjQkNFTUcteUcweUFBM21XaWhIRUZZXzdnYWtldmJGRlRaVlRPNHfSAdIBQVVfeXFMTTMwTXR2M1FmejRjTDdfSC1oUE9uZ2x3SWNEWHNRTTBRUERWbktTUlVyWVlidlQwWDdrd1dTQndVaDNyLVNudzYyM09DUy1HQWNGLXhDTndaSm5xWDBDQnFYNkVFMnJlTUZ3VWRiLW9fNWRobGgydkoxZFBXQUlnaXJqZDhQd3h0NXlWQ3RmemVHakc2UnZSWUJkLVdqV2RkMEJZM00xQXdWdjJiY0JDRU1HLXlHMHlBQTNtV2loSEVGWV83Z2FrZXZiRkZUWlZUTzR3?oc=5",
+          "published": "Fri, 04 Dec 2026 10:14:02 GMT",
+          "source": "Business Standard",
+          "summary": "Zetwerk to acquire OGOEnergy India for ₹8 cr to expand battery capabilities Business Standard",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.200393926944445,
+          "id": "802eb257c5a6"
+        },
+        {
+          "title": "India expands domestic manufacturing across solar, wind, battery and hydrogen sectors - DD India",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQVlWcXRrQ0NLemNEeXlya3ExOFRJZGw4cTM4WFNZS3BPZ2wwRHh2MDA3ckhjMnZJZU5mc2d6ZUdvNHg3LUNCakRGN2RfN3dNRWxYdi0tdzdyMy1CS2ZsM3dpYVk0OWRPWXktcFdnUTdsb3NjUWo3MHlmdnljVWxoaG13QWxySVB1cUJHZWNPUnFlVTR3dzI0bUttT2kzUjdMRkxheU5RMzNkOEwyZFpZOWJ3Z3A?oc=5",
+          "published": "Fri, 04 Dec 2026 10:13:50 GMT",
+          "source": "DD India",
+          "summary": "India expands domestic manufacturing across solar, wind, battery and hydrogen sectors DD India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.203727260277779,
+          "id": "2cd64eaae833"
+        },
+        {
+          "title": "Green hydrogen and India’s energy transition - INSIGHTS IAS",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMlRlUkg5NXBVNEJBcGRWNndKMkpWRU5EX2UzTjlhc1FCRThJUFBGdFlmMy1tY1B6ME43Zk9wTFhLV0dRcDZ5NnN3UTN2VTVUUVVCU3FVcU9FaHRPN05NUWlid0JSRVJCSTZrbEx1TWY0S1hQanFaR3R3U0xIU1RaQkY1Qk9CQXNJMkh1LWN3WXE?oc=5",
+          "published": "Fri, 04 Dec 2026 10:04:19 GMT",
+          "source": "INSIGHTS IAS",
+          "summary": "Green hydrogen and India’s energy transition INSIGHTS IAS",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.362338371388889,
+          "id": "51e26b334927"
+        },
+        {
+          "title": "Zetwerk expands battery storage reach with OGO deal - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mV2gzeWh2MXA3RVBIdm5yMmZ5Tk5IUUxaSXNfenk1SjQ5ZUlhU2pNcDFJZktzdFBrdjUtTV9JN25RRFFLUGk3aDdPcGo2NjBZY003OW1MLWhSYmZtZHpETjF6R3NMWkxzWjlKWkdUNC1xMjJLOWZPSUZn?oc=5",
+          "published": "Fri, 04 Dec 2026 09:21:54 GMT",
+          "source": "Urban Acres",
+          "summary": "Zetwerk expands battery storage reach with OGO deal Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 12.069282815833333,
+          "id": "271687445afb"
+        },
+        {
+          "title": "India's Green Hydrogen Initiatives: Targeting a 10% Shift in Refinery Hydrogen Supply - Hydrogen Fuel News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXN0d2hoMWswM0RCOVZfeTEyN2xBUFlQcGg4ampkLTlpSmpIeDRyb0hvWGJNc19aMGdVODM4QkhDa2pjenpXYVVnak1ndVVPLTFyNlZzNEhRX3MyUVFUeXZianVncjB1dFBHOFNLTWhiMlBhdnFpbmdqRlpPTHFoNFJ0VHM4eVVDYnVORlJDWm8wdUhiZ1VOR19MVTc2NFVQaFNWdEFabkFrd1NNc0FGQnJ4Qlk0eDk1Y05XaUlNVQ?oc=5",
+          "published": "Fri, 04 Dec 2026 08:54:05 GMT",
+          "source": "Hydrogen Fuel News",
+          "summary": "India's Green Hydrogen Initiatives: Targeting a 10% Shift in Refinery Hydrogen Supply Hydrogen Fuel News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 12.532893926944444,
+          "id": "4004b634364d"
+        },
+        {
+          "title": "Government unveils roadmap for green urea production, pushes 7.24 lakh MT green ammonia procurement under National Green Hydrogen Mission | DD News - DD News",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdlhsZ2c3QWxqNHRTU1ZiVm15YUdiVnE0bTFoMTBTQmFvSVpKT04tNjVVUTVkS0dmX1ZFd1lLbHdrOVotNXpPYzI5d3NoUXV3ZjYwcC1ETUFRaHVfVlllYjFBd3BrdVk0YjQ5akVSMGNNY3ZLUml4eDNUQ0ZFZi1ma2ZsbDRQajNKQzZWdUwxSklUR1VQUU1pc21jclpfME5RWlk2UWRmcXpSR0gtX0JyN3F1RlFFeVFyajJDOWdpby1VbGRJanNnY0I4SzRwM0Q2ZGhwLV9nMG9KMnA3a0NmSHRPR0dNeFdGN05PMkxDdjNDWDlk?oc=5",
+          "published": "Fri, 04 Dec 2026 08:06:44 GMT",
+          "source": "DD News",
+          "summary": "Government unveils roadmap for green urea production, pushes 7.24 lakh MT green ammonia procurement under National Green Hydrogen Mission | DD News DD News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 13.322060593611111,
+          "id": "6319e6c10409"
         }
       ]
     },
@@ -291,236 +405,8 @@
           "sector": "Power-grid equipment & capital goods",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 41.02096219333333,
+          "age_hours": 59.05206059361111,
           "id": "3264ee2b04be"
-        }
-      ]
-    },
-    {
-      "name": "Renewable energy & storage",
-      "score": 8,
-      "direction": "BULLISH",
-      "score_components": {
-        "volume": 2,
-        "source_quality": 2,
-        "breadth": 1,
-        "recency": 2,
-        "momentum": 1,
-        "negative_penalty": 0
-      },
-      "evidence_count": 22,
-      "positive_count": 1,
-      "negative_count": 0,
-      "evidence": [
-        {
-          "title": "India weighs 10% green hydrogen mandate for state-run oil companies to curb fossil fuel imports - Down To Earth",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNWdDOTk2OUtqS3JGT09yOFhZMkFiT2REZU1EYWwyYUJ4aUpzdjctY3JYYkQ1M2lKU3JzZVlibWNRQ0NVWnNDV2V4VHhuRU1vcVlRdW43M2JRMHBqNDhtdjRPNWhuLUtRSUZUOGtFd1ptblVCeVppUjY0TTQ4eVNTRzFuZm5BS2NjTFpwTTNvUW53RkIySlhoa1pTYVJnNWd0dWNPUFFxOV92WG1xRXVmVEZCS2NnYjBmM0JsWTdzMjJtelF2NVJndS12bzDSAdoBQVVfeXFMTmo5a1lLV2ZicjVERUNic1NsWkx2b0M4WXlIQ0Yzclo1Z1AwcTRiX3Bid3NZZERnM2x6eU8xX0FCQ2ZYalloZXFwQmU4TW8tMG8zdGE5dExJU0dZMlppckdEMWlTcmVqTnd0aUpOTEgwbmpQRXZTY1NWeDRkc3N4V3E5YTFYUGFkVEtBOUltRlVKdFN6dUMtQng4aXM3U0laSlltLU5RbWRVOTZjVHhOMEs2dGhyM0VRbm1jM0xlZjJxbkpOX0YzR1ZpRGpDTU15WnlIdUtXU3c4WHc?oc=5",
-          "published": "Thu, 03 Dec 2026 09:31:14 GMT",
-          "source": "Down To Earth",
-          "summary": "India weighs 10% green hydrogen mandate for state-run oil companies to curb fossil fuel imports Down To Earth",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 17.88262886,
-          "id": "68c97c234f22"
-        },
-        {
-          "title": "Government unveils roadmap for green urea production, pushes 7.24 lakh MT green ammonia procurement under National Green Hydrogen Mission | DD News - DD News",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdlhsZ2c3QWxqNHRTU1ZiVm15YUdiVnE0bTFoMTBTQmFvSVpKT04tNjVVUTVkS0dmX1ZFd1lLbHdrOVotNXpPYzI5d3NoUXV3ZjYwcC1ETUFRaHVfVlllYjFBd3BrdVk0YjQ5akVSMGNNY3ZLUml4eDNUQ0ZFZi1ma2ZsbDRQajNKQzZWdUwxSklUR1VQUU1pc21jclpfME5RWlk2UWRmcXpSR0gtX0JyN3F1RlFFeVFyajJDOWdpby1VbGRJanNnY0I4SzRwM0Q2ZGhwLV9nMG9KMnA3a0NmSHRPR0dNeFdGN05PMkxDdjNDWDlk?oc=5",
-          "published": "Thu, 03 Dec 2026 07:00:46 GMT",
-          "source": "DD News",
-          "summary": "Government unveils roadmap for green urea production, pushes 7.24 lakh MT green ammonia procurement under National Green Hydrogen Mission | DD News DD News",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 20.39040663777778,
-          "id": "6319e6c10409"
-        },
-        {
-          "title": "MNRE Proposes 14 Cybersecurity Principles to Protect India's Green Hydrogen Electrolyzers - SolarQuarter",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONndDNUNmb21YLWJxWEhUZTMzRmt0TWcxak5Hbm9SaS1fMzRQM1c3bEp3RkwwU2lsZjNvd3R4ekh1czkxdExqOVRkckNTX0h1d0xCNmFmNXJNY1cybV9qSGVJaURZMV9GY3VodllpUDlBejJZOGpkQlR2blVCUlZFRkd2UEhmYzR5UDlkVEhTeVdDZW1QUEdqbThFelJaMlhUWlFqRVNVUnpQZzFNd3NKSTVIU1dHMGhfS2RwbjlNbmpPb28?oc=5",
-          "published": "Thu, 03 Dec 2026 06:29:02 GMT",
-          "source": "SolarQuarter",
-          "summary": "MNRE Proposes 14 Cybersecurity Principles to Protect India's Green Hydrogen Electrolyzers SolarQuarter",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 20.919295526666666,
-          "id": "3c47a75b3f29"
-        },
-        {
-          "title": "RJ Corp invests ₹1,400 crore in solar manufacturing and plans 2,500 MW projects in Africa - ET EnergyWorld",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVmZJZzh1UkVoV1J2OWFfSUd0TVI5WXRzSTd0YmRLUk9HSUpDSGRTdkVpZUFDZEEtQmM5QktyenJUSDRLX1hxNnFBR1gxZ29TaDFIYk1Cd3laZjd2a3NqczFNWmtYNHJWWnhKNEN5a0dMOGI5cS1pOUZjUy1fVzB0ZU1ZajNRT0UxaVd0VGJONHpVTWhocjlSdTVlRVh3VzRxYldqQ01vOS1qMEwtSVBZTGptNzZPTHU4N2NySW5aT2xWdFZLa0diSmpIZU5yN0FheE1PUzlpUG1NSE5INTVCYXIweFpXdnN6Vkgw0gHwAUFVX3lxTE5rWVhUdi1hczQ0N25TS1NQOXpqQkx3VDF1S2VEM3czS0p2cEFCNU9GSVpKaUdyNVd3azNXMTcxbnkxSFBHODk1Zy1WazZuV2FSaFdtZVlhR29NbzN1MjYxTTFOcmRvUzJqX0dRa1RzcGMtU3BNcGZtV0lfR2JfeXpkaXhLak05anp4UjhnVndXZFBRNHY2eFFvRGl4ZWtTZ1gwQjRhTkJqVGNZWXpyR19OUlFGOUZ1NTExOWdTTWpjUzBuMzljRlYzUWhpY3NGdDNMSV8yb0F4eHdHWDBYTHRfcU5LWUhDSTJnVnh4ajBGUQ?oc=5",
-          "published": "Thu, 03 Dec 2026 03:17:00 GMT",
-          "source": "ET EnergyWorld",
-          "summary": "RJ Corp invests ₹1,400 crore in solar manufacturing and plans 2,500 MW projects in Africa ET EnergyWorld",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 24.119851082222223,
-          "id": "1389ef262089"
-        },
-        {
-          "title": "RJ Corp to invest ₹1,400 crore in solar manufacturing, plans $1.5-billion Africa expansion - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNR1gzMzhpUmNhWGhBTzMtdG9mTDIxNnVITWRQNE9XMHBFYXRSeUFSajZzdFRjMXg4RWpPQl9HX01fT3ZkalNVNGljVjBOWE9USXc4QUlYQ1ZpRDd0TWFNMjI5TGkzcWVlX2hFVTcxWGZ5NW5WLUdvQXZpQ1NUWk55UzFrQ0FyOXJ3cTVkSHdIREZBZ3BaZHlaaS02cVhPZ0hUeGM0aV9IemUzdWRoMmlKeTluV2RmSm5lWlhKSnhIelB3VUprcnB0blMtWF85ODRBSVYxN0daLXp4YUR0QllaT1BWc1hubHU3NXRrc0pyd3MtZ9IB9wFBVV95cUxQUjhvQ0o4RFRySTlpVHluZXBWNGtCRHdsanpDZzFrVHcxdUJxc2plX21Qdm0zcDB6cnZfcGJoblNINl9kd21RODhmUThLUnJHMVd4dHF0UGdoZFV3ZHdzc1pwTEV4RWU0OEdyT3dSd1dKRVN5dzdDM2E5QjFTZU1ZNFdYc0NXeDY0c3pGZUVOblhRakNLMmFjWEFUZ2lWQ09hRGJreGRWNlZpR3NPUEl2amVucE5UczN0NWJTZWdPLXlpb1FsNTdTRjJFSGx6ZHBCVl84N3M0Nmpxc1JpUGttbC1SQ2ltMklaMDA1MUQ4NzdvRDhOaXRZ?oc=5",
-          "published": "Wed, 02 Dec 2026 19:07:41 GMT",
-          "source": "The Economic Times",
-          "summary": "RJ Corp to invest ₹1,400 crore in solar manufacturing, plans $1.5-billion Africa expansion The Economic Times",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 32.27512886,
-          "id": "2383ccc20941"
-        },
-        {
-          "title": "GK Energy sets up renewables and storage subsidiaries - pv magazine India",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWmRuNkp1NkxIZlJiOHMyWGtmZWtVdW5LM0RURnFpQTJ4UzNoSXB3dGNZemJUc21HVG9CVmJ2MG1FVDE1Qk1NNGpNbFFzeU8tWFpwdmRzdjBpb1ZXOEhxTUd0XzZqVDRnc3lEY3FzdkdOYk10TUxIMnVWZzJPcDZHVFVnTWJVR0hrYnREY1F4YXBzR3k1Z0oyQUF2TkUzZDQ1?oc=5",
-          "published": "Wed, 02 Dec 2026 16:58:39 GMT",
-          "source": "pv magazine India",
-          "summary": "GK Energy sets up renewables and storage subsidiaries pv magazine India",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 34.42568441555556,
-          "id": "22e91e07061d"
-        },
-        {
-          "title": "DHL Sets Up EV And Battery Logistics Network Across Seven Indian Cities - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHBFdXpTLVZ0VmxVMS1tYlJTcHRsM1VyTFR0MkVmeHJDWUgzc0NLWXFsRTg0OUlkdEd5WmpxaERlSDE5TEF0UEdhOEFCVlNsYTFobUdJTGFHbUQtZ3VfVjc3dDgyNlI2eDZXQ0JLOVc1a0I2Skt0TXpQNklZcUFjeEZNamw5ZVVIWjJNVlRteGg4UV8tTkJwTFVTalpiQndFMDFQV1hQM2g5QWtIQ1kwaEozaUxuanROSzN1dnd6VWxxSkRzTzBn?oc=5",
-          "published": "Wed, 02 Dec 2026 16:08:08 GMT",
-          "source": "TradingView",
-          "summary": "DHL Sets Up EV And Battery Logistics Network Across Seven Indian Cities TradingView",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 35.26762886,
-          "id": "8ac375742dc3"
-        },
-        {
-          "title": "Triphos Power Signs ₹500 Crore MoU with Andhra Pradesh for Behind-the-Meter Battery Storage Projects - T&D India",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUzB1QnFwZHZtNDc4aXN6a3ktcnlkNWlnVmRZc3BzSHVuU0gtMUh2QkF5b2ZFa0s5RVhCUXFoN0JPeWhxd25vY3ZWNVNfdFpXelVTMTZhQWEwSkR0VmRkQ0puX2ptTzd4aHJvaWE2ZWNDRmVsVy1WT1lYZXYzRUV1a25Qa055UlJnRE9rWDMwRV9abXNkMUVBa09VMzJQc2FGNEd3ZEo1dTZmd2FrMnhvRHZsRVhfX1RTVDR5aTZNMHVvcTNNQmNGQWtSUXpoNFXSAdQBQVVfeXFMTkkwODd5U082bFRYQWxLU01BUjgzR3dKc01udUg5M2tLa0V5blJMZ2Ixcks0dGtxT00wWWVDUjY1aWJlVUVraVN5YTROMzJXeUZnUFNzdkNLQVJtS19mUEVkTFpXRkMwdkdNZlBiT2kwYlQ1VE5jZGdJWktEUTFhenJ6MDZfOVR4VmVSbC1kVEtTaVNZMkhZS1BERWhxUTFjTmRKakdBc1h6RmhYeFJMUFlPYUt2cHl0bWM3N0tRaURSQ1d4akRfdDJ1dW1EdW85RWxNeE4?oc=5",
-          "published": "Wed, 02 Dec 2026 14:03:09 GMT",
-          "source": "T&D India",
-          "summary": "Triphos Power Signs ₹500 Crore MoU with Andhra Pradesh for Behind-the-Meter Battery Storage Projects T&D India",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 37.350684415555556,
-          "id": "8ffeb8acda2d"
-        }
-      ]
-    },
-    {
-      "name": "Industrial manufacturing",
-      "score": 8,
-      "direction": "BULLISH",
-      "score_components": {
-        "volume": 2,
-        "source_quality": 2,
-        "breadth": 1,
-        "recency": 2,
-        "momentum": 1,
-        "negative_penalty": 0
-      },
-      "evidence_count": 10,
-      "positive_count": 1,
-      "negative_count": 0,
-      "evidence": [
-        {
-          "title": "ABB India stock: Vadodara factory expands digital grid production - AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM1lNNi1fdmFIa2p2MEJGcDRaVHpMdlZ5T243NWNYSUFScEJWWF9HczNpTWhWUTB1TXEyNVZ3S3Zab0tuc0ZMdzF5OG03bzJFd2hFSTV0SE5HZTZJMGZFV09GNjk3Nmx3czNhYmtQY0JNc1M5QXd1U19LUlRuUW9ObVh0VFNpQ0tGRVA0dmcwdnMwUm1DSTdSLU83N2JZdkJDVUFhVjlKM0Y4c0NCRGR3WmFlbFNnUVUwaU1tLVFHazM?oc=5",
-          "published": "Fri, 04 Dec 2026 00:49:28 GMT",
-          "source": "AD HOC NEWS",
-          "summary": "ABB India stock: Vadodara factory expands digital grid production AD HOC NEWS",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 2.5787399711111108,
-          "id": "81a631ec8984"
-        },
-        {
-          "title": "₹62,500 Crore Mobile Phone Manufacturing Scheme to Boost India’s Electronics Sector - DD News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVU5KTUUyRkE2VkdGZDlCblZpdkt2NUgtU2M0SWwxQlp6b3ZNdWFZSnJUV21RYjd4d1JZYU1vREc3NmFWUlpiMXN3OFFRNko5cnRuMFlINks3OTVMVEpWLU1OMTczR3RLamd1czJ4TWs3UEp0QTBIQ3ZtV05jSzBMV2RhdmJXSi1aMHpOOGN1MXJzVjZPMmplWm5aLUVObTRNX2xGR2VWbE5BYlhaemd4NXRSYjdjdw?oc=5",
-          "published": "Thu, 03 Dec 2026 06:10:29 GMT",
-          "source": "DD News",
-          "summary": "₹62,500 Crore Mobile Phone Manufacturing Scheme to Boost India’s Electronics Sector DD News",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 21.228462193333332,
-          "id": "e90faf948386"
-        },
-        {
-          "title": "India Inc’s missing engine starts firing after a decade-long lull. What it could mean for the economy and - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNa2JCZTEwNGt0OTl3YkttMml5VW5mVHRUejE2WHhhcjRNRy1MRGpuaHdzRU80cTRrYnRUbkw4dko0d2hCeEVpZWh5LWtiSDFFdHpWV2FlaS1WMEZjbDVBZzY0UW1XdWRHeXJ2TFNLOTk1YlVuUkhzYjFteEx2d0FNeXhyeUZDWlVwMXpITlhFMm84MkpXdUtJX3BYOWZpeDZIdHhiS3pZZzRZYlBRd3NUODdBRnpXZk55Y3c5Y3V3Uk04bV80bFdmUUxYblF2QjMybzUwNjRFb3o1NldURWRUVTctRkJfNDVPSnlnMkxZclZ0YmloYUt5eGIyZEEweTE4Qm1XNzRockowOVYxdFROVDN30gGXAkFVX3lxTE5hUG93bHB0OWIzQkNmWDNsZWdxYjg4bUtiRFJuV1plbjU5YmlwZ3Nzd2g2dFlXUHM1U1pHLXlrU1ZzSXNOQndadDNQdFdqUHF4Rl9jYnVRRFFVYXFDaW5ldWlHT3hJSkMzbEsyUTRMYW1SWW4xeVFGOE1KM3NYUDZLYnJaS21kTEVqRzlpdm1lLXFHam9tSlIzM19Jc0lRRlkzVGNieFFRblBUSG9Hb2ROVzVSQTF4MGs4M3gzSUs5NzhjMDREYUVKOEgyQVJPU2pSODR5MFJwTjdyLUlKMU9IQ3BIVFhLb2hsQnV5RnNNaDFQVzI4NFQxZzl4Y0pPT0ZreE9wVWJSV1pPXzR5MWY3Q2dpMDN4QQ?oc=5",
-          "published": "Thu, 03 Dec 2026 03:57:37 GMT",
-          "source": "The Economic Times",
-          "summary": "India Inc’s missing engine starts firing after a decade-long lull. What it could mean for the economy and The Economic Times",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 23.442906637777778,
-          "id": "debfbbe027d5"
-        },
-        {
-          "title": "22 European Industrial Groups Urge EU to Protect €38bn in Clean Manufacturing Investment - CEO Magazyn",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3JNMU5naDQ5T005azVCS0c5NEM0VXEzWUFqOFdaeERPVUVGRlRlaXVHZkJBRDhHd2ZfQmd2Wm1UTU1qOHhfLVZHaElIemhOU0FkdklnczNocFRVNm9HNGU1WUI4RDZnZm5sVG1ScG9XX3hfbVFrMGdXTUdCWDk3U3pHV2oxamtSczNGdy1abw?oc=5",
-          "published": "Wed, 02 Dec 2026 19:32:55 GMT",
-          "source": "CEO Magazyn",
-          "summary": "22 European Industrial Groups Urge EU to Protect €38bn in Clean Manufacturing Investment CEO Magazyn",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 31.854573304444443,
-          "id": "90ce14e37996"
-        },
-        {
-          "title": "Kaynes, Dixon to Syrma: Why Jefferies flags higher capex & backs component plays - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWp4NXZjS1FmZjlZUGpFTU9odE1LMUJka1V3NnhVMnR5Zm5xS0hiaVlKUkNIN0hmRFJWWjMyYnN2dW9jampDcTRRRDZ1LWFRQldIenV6WTVTRGtNTUliUnZPTG9UQ0dITG9vTzBnLVplQk5MeFI5N1BtYlhfQ3BkbHdyMjBWdER6bU5YN0tqdms1RjV4bjZLRkdRNUthVWRkVVQtWUJ6NThfbU9XcHFiT0FDT2N2Y0hWY3NTQkQyNHpJbnpIck9CStIBzwFBVV95cUxPNnBNV3VLU0J6U2M0c1lEb0JFXzUtUHhTeVp1WUtEaVNwcW1jSUo5dHpKNUZQTTI2Z2ZZN21tdTRmaVdJYlBTWC0xS2xLWHpLSDBSZkg5dmdPR0Z4UFZOOFRUMC1zRDVYVHBwNEMtWFJBbjJ5ZFQxZ3NSbWpfMDRUTGFJNVdjQmMwVThlY1RDZjZIcUVRMXhSTDlNaWdWRUxVUVRhYVZTLUtRODd6Y2RqWG96RTdjcVRlYTB6MktGZ3liWElLOU9LbV94eXFBQkk?oc=5",
-          "published": "Wed, 02 Dec 2026 07:50:32 GMT",
-          "source": "The Financial Express",
-          "summary": "Kaynes, Dixon to Syrma: Why Jefferies flags higher capex & backs component plays The Financial Express",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 43.56096219333333,
-          "id": "3dd3660cf91a"
-        },
-        {
-          "title": "RJ Corp plans ₹1,400 crore solar manufacturing investment in India, $1.5 billion Africa push - Fortune India",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWDB4WHprTzE1M2pWVk1Da1p5ZkdLWC1aQ25HRnZkN2liYTV2S2R3S085eHZxSlE1R3ZRS0plaWxMRjRSRWF0TXI4Rnp2LWlUMjNNTnlfME9kZ1NYbjlIWWtnbzAzNnJSdk5ocWRlQ3hCQjlOQlpOU2JoRGtZQ2p3dGRXMVpFc0RsRE42aHdnSmtWbHpEVWYtTGxFSmltel9lcWdLN3A0eTdqLTlxaG1TOVlKSGFfcnBnLXhvQWZKQlo3UFlWanpFMmN4VzZHM3ZrR3JJ0gHgAUFVX3lxTFBFLUE2bi1mY0M2d3prY3lPWldSeDRDMVVMX3lYanduTnlPcjVlYVlqdzBoWmJjUmxMRWVHbkpTbUNHcE1SODFMbGRZQzlqdlAzcy16SkpJUXBlMU5ZenlpQmxFWUZ5Mk90cExxNXlSVGdBdlpLT2hTRFdZQjhFQWUzM0wyU0hwWWZadTVZeEZOQUVqdk5NVTlBeWtSbzIwTXM4VWI2bG1CdDNOYms3MFN0YnRjUkpTd1FXclpRMzQ0MWJPaEZwZGp4TzJERm5yYnZpSmJiNml5OXFGMV9HcUox?oc=5",
-          "published": "Wed, 02 Dec 2026 06:44:20 GMT",
-          "source": "Fortune India",
-          "summary": "RJ Corp plans ₹1,400 crore solar manufacturing investment in India, $1.5 billion Africa push Fortune India",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 44.66429552666667,
-          "id": "d3cda4e5a124"
-        },
-        {
-          "title": "Kawasaki Heavy Industries stock: Company commits INR 800 crore in India - AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWGRUTWlocE1kU3dFMTd0dDFOODU4TG1HbEZMeVUweWdfcDk3M3RWOEJnNDd5ZmdpMHY0SjhMR18wVjV4N0pEc2xXZzhScDdiSWtKaHpScXZ3UTBlSzBCUjQyWkcxX29sUXFqdzdxNmJPVmF2YlVYc0RjU0hQUF9XYldmTkhqUVk2bG5nU1JoVW5lSXBSd0Qwcl9BZDFia19JekZtWnNzYTRBVUF4R3RwV1ZVZm5oQVVIYWstUTZUQlRkQmN4cHNTX25Tbl80dw?oc=5",
-          "published": "Tue, 01 Dec 2026 19:24:25 GMT",
-          "source": "AD HOC NEWS",
-          "summary": "Kawasaki Heavy Industries stock: Company commits INR 800 crore in India AD HOC NEWS",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 55.99623997111111,
-          "id": "d5a6009b59bf"
-        },
-        {
-          "title": "Exovolt Energy makes first acquisition with my-PV deal - Manufacturing Today India",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uV1p2OU1KTzJMVGpSNHJEM19VWXpZWUREbGZkbFhaYl9BUE9UUHlfQkllRnp1YWJ6SFR0bkxaaGxaSzkwRFFIYXNTcVVJY092eXRFM05RZF9ueVNyNDF4OGNlWllRVUxKUTFqZXlsMWNVUjRMbEo3ZDZn?oc=5",
-          "published": "Tue, 01 Dec 2026 12:54:00 GMT",
-          "source": "Manufacturing Today India",
-          "summary": "Exovolt Energy makes first acquisition with my-PV deal Manufacturing Today India",
-          "sector": "Industrial manufacturing",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 62.50318441555556,
-          "id": "425320972938"
         }
       ]
     },
@@ -536,21 +422,45 @@
         "momentum": 0,
         "negative_penalty": 0
       },
-      "evidence_count": 12,
+      "evidence_count": 13,
       "positive_count": 0,
       "negative_count": 0,
       "evidence": [
         {
-          "title": "Sanford Plans Larger Electronics Manufacturing Unit In India Amid Pan-India Expansion - Electronics For You BUSINESS",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbXZCUTg3ZC1qOG81bm1UeFVZRklOZlNKSllFMF9rOGZycGZXb2p2TXVUWFBFY1ZFM295dGIxcHFMRGRNS013NjlvNUdMdTdraGxubmFXWVo0Z2pCZ0hRa2pLOENsTDNuSE8wRHFrbkdaTGFUaTdnLUZCMXhsNHFiTGNVUGZpU3NGV05kejE0N1FBR0VPMjIxa2dBdmhuR3c2TnF1SkViaEJaUkxqQURvVVhZbkZoN3lBRG9EVTNCRWhkTWlXWEVmNTVhdkdUcVU?oc=5",
-          "published": "Thu, 03 Dec 2026 07:49:14 GMT",
-          "source": "Electronics For You BUSINESS",
-          "summary": "Sanford Plans Larger Electronics Manufacturing Unit In India Amid Pan-India Expansion Electronics For You BUSINESS",
+          "title": "Semiconductor Stocks in India 2026 - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MTmpiVjNTZEdKY1VuYVVBQWRDODZSTko0NW1Wd2t5MV9hMS01c2psaFR6dlJ1bktsV0JNZjBhd1FmQmlhSm51VktSRkNla3J3TzJfaXlXWk9NOU9WWDFCckM5WHlDQQ?oc=5",
+          "published": "Fri, 04 Dec 2026 17:02:29 GMT",
+          "source": "HDFC Sky",
+          "summary": "Semiconductor Stocks in India 2026 HDFC Sky",
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 19.58262886,
-          "id": "adaadedda98e"
+          "age_hours": 4.392893926944445,
+          "id": "8116c3f551d5"
+        },
+        {
+          "title": "BlogDescription - pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjNjZPVUQzckJkWWFneTFMNnU4dkNzMDV5eWpzZFlYZ0pSVlNTQ2M3RUVwUmJ1RmNjbjhiWmlKOGlld2hMZUhYNkJWSE9ZOHRKTVQxdjRUUHhxNjNvUGlZcHBrUE5DOGdGWE1QelU1dw?oc=5",
+          "published": "Fri, 04 Dec 2026 14:28:03 GMT",
+          "source": "pib.gov.in",
+          "summary": "BlogDescription pib.gov.in",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 6.966782815833334,
+          "id": "376be10266c6"
+        },
+        {
+          "title": "Dixon Technologies DIXON Institutional Meet DAM Capital Dec 2026 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOG1qRHZQQThVZTY1Q2FGckV4QkRXaFdXUkV4VDE3SlpnX1g5T3A3M3JtbFM0VXRrMzFzNFFPZ1djbXZjd3dNaWF6X3d3NnpnZ2xhQ2p3Qk1CanZIU3h0QUZzN0dDZGczQzdrMXNnSFkxcUUxeldIejl3MDNBd1FJOS1yM2l5ZzkxS3hxUzFzUFZrTjFqU3R0Y201SDBqbTNRNE9qaHBJS0FkYVFVNWx2NVdQR2dDRHUtUE1Gejk3X0RNWFE?oc=5",
+          "published": "Fri, 04 Dec 2026 12:39:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Dixon Technologies DIXON Institutional Meet DAM Capital Dec 2026 Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.784282815833334,
+          "id": "b1145f8abfc8"
         },
         {
           "title": "SEMICON India 2026: India’s semiconductor push moves from ambition to ecosystem - DD News",
@@ -561,8 +471,20 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 20.83401774888889,
+          "age_hours": 38.86511614916667,
           "id": "23c55ae1748b"
+        },
+        {
+          "title": "Global Partners line up for Tata Electronics' Dholera Fab as India's semicon city takes shape - www.indiagazette.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDBlZHE5VEdoWnZSUWNLZGRNaFdUR3Vfa2trdG5ZWGtJSUktMkNyb0FGakhVWEdsc0c0THZqZ3VfaVk0aUFrdTVweFM2S21DWVZoblNiMWYyZldYQllWWWdISTFRSFhEU05WN0FqX3lOSHVYUTVPLTI3Vl80cFF5d3NHVDhpVnVJeFdhRHYzaWoxWmtrQzBwR25yOGRldkVKdUpfcEwtWnE1eHAzNVZGZTcxMl9OVG1qMUQwV2VYcmQ2VmVtR3NRamJLWVFkRGc?oc=5",
+          "published": "Thu, 03 Dec 2026 06:15:00 GMT",
+          "source": "www.indiagazette.com",
+          "summary": "Global Partners line up for Tata Electronics' Dholera Fab as India's semicon city takes shape www.indiagazette.com",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 39.184282815833335,
+          "id": "c17321a15433"
         },
         {
           "title": "Dixon Technologies, Amber Enterprises shares in focus as electronics brands cut features, use cheaper components to protect margins amid rising costs - Business Upturn",
@@ -573,68 +495,32 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 23.524017748888888,
+          "age_hours": 41.555116149166665,
           "id": "9f024f7a3e74"
         },
         {
-          "title": "3 Indian Small-Cap Sectors Offering Long-Term Growth Potential - SmallCap Asia",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVpzbUVmbW1XdmJQYzZnTnpzN3FaMjRQc3ltX1A5Q0tGdWNRdXhYQS16M1lnSDJ2ZWxCSTRXajBlVVRFa216UGJfRGVVd1Q2TmJXQUs4amp6eVFPR05sU2F6bWFEcDZoQVZXSnVFMll3TGlLM2V3OWJ5aTNIMjdSOHQ1eUpXeDFydUYtbzFZUVFDYlJkZXM0?oc=5",
-          "published": "Wed, 02 Dec 2026 13:43:14 GMT",
-          "source": "SmallCap Asia",
-          "summary": "3 Indian Small-Cap Sectors Offering Long-Term Growth Potential SmallCap Asia",
+          "title": "India–Taiwan Bilateral Trade May Touch $18–19 Billion in 2026: TCCI - Asian Community News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSFRQY05YR1dORmVaQ1dra2JNdTJtME9sODZYZm9fd0NuR0lEdGtETFk1M0NHSjFQdWMtbDNhU3dsY251Zi1GZTYzb2I5Q181dHlVTVdncUpmS0w2aUJ6eXVXRlQzWElhM0ZpSlFNcWJKajVkQV9rc1dJQkJPWFI0RThyaUpjUmw3TXo2YTNLZXFZeElVN1FvLXBYWE1wUGw1SDRZ?oc=5",
+          "published": "Thu, 03 Dec 2026 03:07:45 GMT",
+          "source": "Asian Community News",
+          "summary": "India–Taiwan Bilateral Trade May Touch $18–19 Billion in 2026: TCCI Asian Community News",
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 37.68262886,
-          "id": "61342e1c4e04"
+          "age_hours": 42.305116149166665,
+          "id": "426e561142b8"
         },
         {
-          "title": "10 Mid & Smallcap Stocks To Buy: Brokerage sees up to 37% upside in Apollo Tyres, Bharat Forge, BEML & others - Zee Business",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU0tHd2RZM25wWVhXQkNoTENpVVJBRmNlU2lGb0tyUzF1VjVzWk9KNU13X3A5bzItRjBLYV8zMERjQlJkMU5vWkFTQTN5ZkZIM2E4eGFYa1JxRm1fTHJmN1hTQXZsVERFenQ3YnhmdUwwR3FmYXB0elV2ZjdlRXZ0SUFNOGZiTUVnbFdISzh5SWZ2UUZUalZCeFVCZHFUVkp0eW1CNEM1VTZienZGVVNMYVNiRE9lTUxBXzQzZ0VOZGFZX19zVTczYmdJRjNPWXZPT0o5Nmg2VTJkbkdsUm4tV241VDlaUlp6dWk4?oc=5",
-          "published": "Wed, 02 Dec 2026 11:47:55 GMT",
-          "source": "Zee Business",
-          "summary": "10 Mid & Smallcap Stocks To Buy: Brokerage sees up to 37% upside in Apollo Tyres, Bharat Forge, BEML & others Zee Business",
+          "title": "India, Taiwan Get Closer Via Delhi–Taipei Direct Flights After Six Years - Asian Community News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMUZsck9UNVVuZExHVlRZMk5rc2NjaENlc1Q4OGVQWHZNeWREVXJDbmY5bDgzTllqNVF6Uy1kb083SHRiQ3JUTmFjT2pZN1ZwOWI2akhNVnh6NVRFdGtmbzc3Mm5hbUJ3Qy1fUm5TRTZvNWxhMXVHUzNZTU5VM1F5a040YzRDWlZHc2txeDhTaVpxaTkxV3Izb01TdTdKVGRBVkwxSFRwYWd5SVU?oc=5",
+          "published": "Thu, 03 Dec 2026 02:40:49 GMT",
+          "source": "Asian Community News",
+          "summary": "India, Taiwan Get Closer Via Delhi–Taipei Direct Flights After Six Years Asian Community News",
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 39.60457330444444,
-          "id": "588195e0c0f0"
-        },
-        {
-          "title": "Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
-          "published": "Wed, 02 Dec 2026 06:51:08 GMT",
-          "source": "Samco",
-          "summary": "Top 6 Semiconductor Stocks In India To Invest In December 2026 Samco",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 44.55096219333333,
-          "id": "5b77e4770fdc"
-        },
-        {
-          "title": "Government approves 29 more proposals under the Electronics Component Manufacturing Scheme (ECMS) - www.pib.gov.in",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ONzlMZEVmTlJfV0dhOWVBYVdkcWZldDZseUFjay13bVpUZzBrNFctRTVoN1I1TGVrVWF0TGJhUVVWTEw3WnhiWlVNQjY4VG1qc1NvdjU1RGswV2ozX1d0WEd5NjB1YzFxOERCTmVDWlRtcnBkR01ZSU85SQ?oc=5",
-          "published": "Tue, 01 Dec 2026 18:09:55 GMT",
-          "source": "www.pib.gov.in",
-          "summary": "Government approves 29 more proposals under the Electronics Component Manufacturing Scheme (ECMS) www.pib.gov.in",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 57.237906637777776,
-          "id": "db6d752f4bac"
-        },
-        {
-          "title": "India Needs to Strengthen Domestic Value Addition in Electronics Manufacturing: CII - KNN India",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRC03MVo0a25FckJ0bVR6clRBSnQtMWdCNUVQQVFWU1M1MWxHN2Uyd2VPX3NhMTNXRE1UdzRoQTlaTlZBVkRxa3Z1M0xWeHdfb2tsd2ZGRkpSbERSS0xWLU5qNlJCWnVSZWlwOXhWdnVFQkFVaG8tZENNdEs4V3FqN1E3QVg4Z0tWWDZJeXVySlE3Q3VKZk1uSjJQYzN6SWRrTGppenZ5WjNRa3RCbkxjazhQbWVVNkRRVnEyMTUxbGVybjJPaFFnVHdB?oc=5",
-          "published": "Tue, 01 Dec 2026 10:59:23 GMT",
-          "source": "KNN India",
-          "summary": "India Needs to Strengthen Domestic Value Addition in Electronics Manufacturing: CII KNN India",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 64.41346219333333,
-          "id": "c32450ccccbe"
+          "age_hours": 42.75400503805555,
+          "id": "b9bea3d59ea3"
         }
       ]
     },
@@ -650,21 +536,122 @@
         "momentum": 0,
         "negative_penalty": 0
       },
-      "evidence_count": 1,
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 22,
       "positive_count": 0,
       "negative_count": 0,
       "evidence": [
         {
-          "title": "Groww Mutual Fund - Groww Nifty India Railways PSU ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "GROWWRAIL : Groww Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Groww Mutual Fund - Groww Nifty India Railways PSU ETF as on December 03, 2026 is Rs. 25.7. |SUBJECT: Declaration of NAV",
-          "sector": "Railways & transport infrastructure",
+          "title": "OECD raises India FY27 growth forecast to 7.5% - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVJLTkg3YXhBdmxBVzY3c2tLM2R6bk0wakZYSERQWU9lYWg5N0lhMHA3S2cwejlxUzI5MEp3c3RsZ3dqZklHTHAzZ2d0SEtDaGJwQjhza3JXbWVkUEUtdThEWm9zOUVUcUpWM2Jxd1YwUEFOUFVsY1RfTVBVbVViZThEdVM0U0lldlUwd1MzT0FiQ2tyZG1tV0VGQjNvcXpucXRqeTFjMDFCVlXSAasBQVVfeXFMT0FSS05IN2F4QXZsQVc2N3NrSzNkem5NMGpGWEhEUFlPZWFoOTdJYTBwN0tnMHo5cVMyOTBKd3N0bGd3amZJR0xwM2dndEhLQ2hicEI4c2tyV21lZFBFLXU4RFpvczlFVHFKVjNicXdWMFBBTlBVbGNUX01QVW1VYmU4RHVTNFNJZXZVMHdTM09BYkNrcmRtbVdFRkIzb3F6bnF0ankxYzAxQlZV?oc=5",
+          "published": "Fri, 04 Dec 2026 13:10:32 GMT",
+          "source": "The Financial Express",
+          "summary": "OECD raises India FY27 growth forecast to 7.5% The Financial Express",
+          "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "c2a2001dbe81"
+          "age_hours": 8.258727260277778,
+          "id": "1893d7a5ce22"
+        },
+        {
+          "title": "India Strengthens Clean Energy Manufacturing with Push for Domestic Supply Chains - Dainik Jagran MP CG",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXVXV1luRm9MeDlJNjlnZUQyaUh5U2xiV0tDTTVTbDJDbm93SGttRHJvdElTWjhIOVI5UHRuQkxfUElFZ2JUdVk2UnVWLW9GTUwxRjBKNWxFelpEQ1VySHBRU2YtbDJkWHRGQ0l5V0gtcnhwdzlaWkNnWlNMMDZFUzhKSjNfSXowc1ZndThnN2taSVQ0Y1VQaE9WMzRybFk3UmdJT2pNdmFON1RzNGM2Z0RyY1VmQlpsNHoyNENQck9vRnltZXRZNG1HV3htUnc?oc=5",
+          "published": "Fri, 04 Dec 2026 12:24:20 GMT",
+          "source": "Dainik Jagran MP CG",
+          "summary": "India Strengthens Clean Energy Manufacturing with Push for Domestic Supply Chains Dainik Jagran MP CG",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.028727260277778,
+          "id": "9893e16e6583"
+        },
+        {
+          "title": "India’s Clean Energy Manufacturing: Strengthening the Domestic Supply Chain - www.pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bHZ2WjJ0Z2JoOVBGNV8yMU1jQWZqQzRsWEwzSHA3eDVucHlXUjFjSVJYQnh6N1FEc3RadnlmWkRaLU16UngwMU91VndjODFGV0VwUENzTW92TTJ1MDh1T3lxeUNFUVJKMDBaVXQ4LWRCS3NqTWlwNVVUcw?oc=5",
+          "published": "Fri, 04 Dec 2026 07:12:00 GMT",
+          "source": "www.pib.gov.in",
+          "summary": "India’s Clean Energy Manufacturing: Strengthening the Domestic Supply Chain www.pib.gov.in",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 14.234282815833334,
+          "id": "3ae3378d3d3f"
+        },
+        {
+          "title": "Paras Defence shares rally over 5% after Airbus selects company as industrial partner for unmanned aerial systems in India - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTmk4OURZdFQ4a1pzcVBkSXd4OUNzTW9oS3VNaEZ3bE9JUi1aSGFvRldCaGNEczhKeUxhOWE3SWg1ZFZacFl0NUotLTV4TXFtQnJLMkdaYnAza3hLRjRCWXBWakY4Vmx4YlV2amdtM1g4Sms3TmFRS0JadjJNbU5kd3NrYlRBLTYxWWdvWVdpUUJHeE45M1ZEOUxkYlpXbnphR09zcHE0c1JKU1RNaXZVZkpTZlVzQXl5eTg5dDhmSW5CdVlMVHdOX2FTYzFuZFhmZk5ieEJlRDJVN2xMQkRteXV6WExnZHZpQ1BpS04yblU4dmZjTFp4VG1VZEFuZzA?oc=5",
+          "published": "Fri, 04 Dec 2026 06:41:35 GMT",
+          "source": "Business Upturn",
+          "summary": "Paras Defence shares rally over 5% after Airbus selects company as industrial partner for unmanned aerial systems in India Business Upturn",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.741227260277778,
+          "id": "6e41e2e628a2"
+        },
+        {
+          "title": "INOX India Gujarat Cryogenic Manufacturing Proposal - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNGFNYUdRZDFrd3NJNU9udVdZZ0k0bEVVLTFGcERMSW1qMnRRMlpCYnJfYXM2bWFzOEZrRmd0NXBRcy1kZC1yWGZNWkhoRjU1V1lYWFZvbjEwQ3lnLXJWMVBlcTJJRFpOYXhYakxheGFNb3FhM2ZYakhyTkg1TU13OFZ2T3JZSExEa0VQeEZLVWE1U1J4YjA4WHNsRkFRMXdoeVNmdkJORm5iaDRUT1JXcVVSWVZCd2lMYUIzYXlkajhZeGlhMktvMy1seG9ocnNWN3FuSEE3eHlqQnFSZ3RGV0JYblRFYUdzeVE?oc=5",
+          "published": "Fri, 04 Dec 2026 06:39:00 GMT",
+          "source": "Kalkine India",
+          "summary": "INOX India Gujarat Cryogenic Manufacturing Proposal Kalkine India",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.784282815833334,
+          "id": "1fdf4baf5c87"
+        },
+        {
+          "title": "Airbus selects Paras Defence & Space Technologies as Industrial Partner for Unmanned Aerial Systems in India - Bisinfotech",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSUMxQV9RRFNRUVVHeHUzRDdZZXg3dEN4bXdySE1PcHlCNjJjRkV3Vk5DWmNZQWM2QU54TmNEeHg4dXdHWU9nU0h5ZGxkVl9IZUxzSE1ZRnc2aUtXMjh6dmYyTDdqUTJwU1VBbGhqekxuNVZxX1lCaE9mLU9Mb0VUdjdVUWZCTGtTdllybXMxT0xVWTN4MEFtRzY5RThZTHU1c1BRX3lkUnV2SVpVNlF0ZklVem9hTi1uNXJMN3dGN2FQRDdabTdyRmtHdWtPbVM4?oc=5",
+          "published": "Fri, 04 Dec 2026 06:35:43 GMT",
+          "source": "Bisinfotech",
+          "summary": "Airbus selects Paras Defence & Space Technologies as Industrial Partner for Unmanned Aerial Systems in India Bisinfotech",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.839005038055555,
+          "id": "c0058e6fd743"
+        },
+        {
+          "title": "Paras Defence Partners With Airbus for Drone Manufacturing in India; Shares Rise 11.74% - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcmFlRzZpUGRnTkJrQlhCLU50WTkxNEsyemdpSWNPV20tZjE5OHB0SUY5NnVtQXNSaGFLUUVyTDc5bnV0LTRwRF9obFNiVEdhLVVhTVFaWi1hWm1UYlJlRmxFZUtIVGt1S1NOdkdpTmw5azEtSWlwME1uYnpycXh5ZXpNQQ?oc=5",
+          "published": "Fri, 04 Dec 2026 06:02:38 GMT",
+          "source": "HDFC Sky",
+          "summary": "Paras Defence Partners With Airbus for Drone Manufacturing in India; Shares Rise 11.74% HDFC Sky",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 15.390393926944444,
+          "id": "06df78ec92d9"
+        },
+        {
+          "title": "Electronics Components Manufacturing Scheme - www.pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12VUkzTklPM1ZFQ2pob1VOT0hrbEpKUFNRSVo3V2ctVFRXNGhCU3V3a2FHUTlCT0RHdVllT2VxYmpJdFUtbXYycFk3NnMxc3VJbUQtaWtXSFY1eXR5TVFJN3FhZzdPQ2hNZ2s4QVJ4R0tOVWZpOW5n?oc=5",
+          "published": "Fri, 04 Dec 2026 05:11:14 GMT",
+          "source": "www.pib.gov.in",
+          "summary": "Electronics Components Manufacturing Scheme www.pib.gov.in",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 16.24706059361111,
+          "id": "7bb4308df026"
         }
       ]
     },
@@ -680,45 +667,81 @@
         "momentum": 0,
         "negative_penalty": 0
       },
-      "evidence_count": 3,
+      "evidence_count": 6,
       "positive_count": 0,
       "negative_count": 0,
       "evidence": [
         {
-          "title": "Onesource Specialty Pharma Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/ONESOURCECDMO_04122026084305_OS_Postal_Ballot_Notice_Intimation.pdf",
-          "published": "04-Dec-2026 08:43:15",
-          "source": "NSE Corporate Announcements",
-          "summary": "Onesource Specialty Pharma Limited has informed the Exchange regarding Notice of Postal Ballot |SUBJECT: Shareholders meeting",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "73d0969560ee"
-        },
-        {
-          "title": "Aditya Birla Sun Life MF-Aditya Birla Sun Life Nifty Healthcare ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "HEALTHY : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life MF-Aditya Birla Sun Life Nifty Healthcare ETF as on December 03, 2026 is Rs. 18.8442. |SUBJECT: Declaration of NAV",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "8738505c502a"
-        },
-        {
-          "title": "Onesource Specialty Pharma Ltd (544292)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e94ed4c6-5896-41c7-aa84-8675e4a3e831.pdf",
-          "published": "04-Dec-2026 08:31:00",
+          "title": "HDFC Pharma and Healthcare Fund Direct IDCW Reinvestment (9006284)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
+          "published": "05-Dec-2026 00:51:02",
           "source": "BSE Corporate Announcements",
-          "summary": "Intimation of notice of Postal Ballot",
+          "summary": "Unit Capital Movement as on 04 Dec 2026",
           "sector": "Healthcare & pharmaceuticals",
           "polarity": "neutral",
           "source_weight": 5,
           "age_hours": 999.0,
-          "id": "f414fb8ddadb"
+          "id": "b1d264f21be0"
+        },
+        {
+          "title": "HDFC Pharma and Healthcare Fund Regular Growth (9006283)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
+          "published": "05-Dec-2026 00:51:02",
+          "source": "BSE Corporate Announcements",
+          "summary": "Unit Capital Movement as on 04 Dec 2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "bcf0d0615797"
+        },
+        {
+          "title": "HDFC Pharma and Healthcare Fund Regular IDCW Option (9006282)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
+          "published": "05-Dec-2026 00:51:02",
+          "source": "BSE Corporate Announcements",
+          "summary": "Unit Capital Movement as on 04 Dec 2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "9b1a44a71dbe"
+        },
+        {
+          "title": "HDFC Pharma and Healthcare Fund Regular IDCW Reinvestment (9006281)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
+          "published": "05-Dec-2026 00:51:02",
+          "source": "BSE Corporate Announcements",
+          "summary": "Unit Capital Movement as on 04 Dec 2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "973fb5852064"
+        },
+        {
+          "title": "HDFC Pharma and Healthcare Fund Direct IDCW Option (9006280)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
+          "published": "05-Dec-2026 00:51:02",
+          "source": "BSE Corporate Announcements",
+          "summary": "Unit Capital Movement as on 04 Dec 2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "fa698d64ac78"
+        },
+        {
+          "title": "HDFC Pharma and Healthcare Fund Direct Growth (9006279)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
+          "published": "05-Dec-2026 00:51:02",
+          "source": "BSE Corporate Announcements",
+          "summary": "Unit Capital Movement as on 04 Dec 2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "7752861a3e7e"
         }
       ]
     },
@@ -734,23 +757,10 @@
         "momentum": 0,
         "negative_penalty": 0
       },
-      "evidence_count": 1,
+      "evidence_count": 0,
       "positive_count": 0,
       "negative_count": 0,
-      "evidence": [
-        {
-          "title": "Pimpri-Chinchwad: PCMC’s Rs 500 Crore Waste Management Tender Under Scrutiny; Rahul Kalate Seeks Probe into Alleged Irregularities - Punekar News",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT25EQ1VZQktwUjVwNWg3am9LYUQya1RhQXc4RDIzX2Nkb1dtcmFCbmplTzlxNk9JWGNBSEpaVXRteWotWEVWektLLWdMdmlRS2YwUk1lQUFDQVdBV1dpaFpPcm51UEM2cjlYSHlyVTkwTW54VXNxMWVDWGFGdlJEYnRRR2JHc1ROTXZ4OVdlajE1d2RmRmJVUVVORWhkZmpSNmZGV1FHNDZkWkJkSnRGVFpQQUoyaTNFN2xDWjA4YjNWbXR0Y0JPS1Y2RzJLd1plQW9EaXVOOUVCcmtCQ19mcE1iR3dlRHFJQnhV?oc=5",
-          "published": "Tue, 01 Dec 2026 10:10:57 GMT",
-          "source": "Punekar News",
-          "summary": "Pimpri-Chinchwad: PCMC’s Rs 500 Crore Waste Management Tender Under Scrutiny; Rahul Kalate Seeks Probe into Alleged Irregularities Punekar News",
-          "sector": "Water & waste infrastructure",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 65.22068441555555,
-          "id": "6f743ea5ae25"
-        }
-      ]
+      "evidence": []
     }
   ],
   "candidates": [
@@ -762,513 +772,50 @@
       "beneficiary_type": "DIRECT",
       "linkage": null,
       "status": "WATCHLIST",
-      "confidence": "LOW",
-      "total_score": 38,
-      "sector_score": 10,
-      "catalyst_score": 11,
-      "financial_score": 17,
-      "risk_penalty": 0,
+      "confidence": "HIGH",
+      "total_score": 23,
+      "sector_score": 13,
+      "catalyst_score": 13,
+      "financial_score": 0,
+      "risk_penalty": -3,
       "matched_alias": "cyient",
       "catalyst": {
-        "title": "Cyient Shares Rally 10.32% to 52-Week High of ₹1,352 After European Arm Secures Telecom Order Worth $145 Million - Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX3ZXUmE0MERINDB6YUZ5WUUzM2REVFZtZEhVVXJycHp2S2pIQ3poYVdaQVN4WHVKMGV3UUsteERWbHk0ekUtVHpVOGJNc3RRWEpCbzNHd3h6R1lGUmJLOC0wRFRfeEw3cW5FeFVTLWNSbDBrU0I3RExMektNWE9EeVdHMGR2QVJJbm1RS2FRX1JDVHpsdUJBWV8xUUNSTUJNMFZRbmt4RTNzcjRoSlo2X3c4UTBKOFZEemtrejd5aTdEbkN6RkdTMUZqRVlUOTV1WU5TOTlMRjBSZXNYR1RF?oc=5",
-        "published": "Thu, 03 Dec 2026 09:20:40 GMT",
-        "source": "Kotak Neo",
-        "summary": "Cyient Shares Rally 10.32% to 52-Week High of ₹1,352 After European Arm Secures Telecom Order Worth $145 Million Kotak Neo",
+        "title": "Cyient Bags $145M Telecom Order in Europe - Electronics For You BUSINESS",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVA4Z2NZYUxjenU3Skl6bW9jaG02WVhDT1AxNEV4WU1HYllJZk9PR0M1R1NGS2ZqaWlKc1ZmLW9LMWx5M0Vta3Q2bmJTX3JnT2FtaEdOSFZSTG9DM3dBeEJGUHM2Z055MnYybk5ZRy1CZXloaEsyWmczTWw5R1F1dkRfNDFMN2diUmdtRlNFSUFSQkU?oc=5",
+        "published": "Fri, 04 Dec 2026 07:56:32 GMT",
+        "source": "Electronics For You BUSINESS",
+        "summary": "Cyient Bags $145M Telecom Order in Europe Electronics For You BUSINESS",
         "sector": "Data centres & digital infrastructure",
         "polarity": "positive",
         "source_weight": 2,
-        "age_hours": 18.058739971111113,
-        "id": "2ac6a796b68d"
+        "age_hours": 13.49206059361111,
+        "id": "31751aa237f8"
       },
-      "corroborating_evidence": [],
+      "corroborating_evidence": [
+        {
+          "title": "Cyient Shares Rally 10.32% to 52-Week High of ₹1,352 After European Arm Secures Telecom Order Worth $145 Million - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX3ZXUmE0MERINDB6YUZ5WUUzM2REVFZtZEhVVXJycHp2S2pIQ3poYVdaQVN4WHVKMGV3UUsteERWbHk0ekUtVHpVOGJNc3RRWEpCbzNHd3h6R1lGUmJLOC0wRFRfeEw3cW5FeFVTLWNSbDBrU0I3RExMektNWE9EeVdHMGR2QVJJbm1RS2FRX1JDVHpsdUJBWV8xUUNSTUJNMFZRbmt4RTNzcjRoSlo2X3c4UTBKOFZEemtrejd5aTdEbkN6RkdTMUZqRVlUOTV1WU5TOTlMRjBSZXNYR1RF?oc=5",
+          "published": "Thu, 03 Dec 2026 09:20:40 GMT",
+          "source": "Kotak Neo",
+          "summary": "Cyient Shares Rally 10.32% to 52-Week High of ₹1,352 After European Arm Secures Telecom Order Worth $145 Million Kotak Neo",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 36.089838371388886,
+          "id": "2ac6a796b68d"
+        }
+      ],
       "negative_evidence": [],
-      "financials": {
-        "revenue_cagr_3y": 0.06506330064916233,
-        "profit_cagr_3y": -0.059525317535970346,
-        "roe": 0.07530931554585614,
-        "debt_equity": 0.07587250743589292,
-        "interest_cover": 11.600328947368421,
-        "ocf_pat": 1.8401495676559945,
-        "market_cap_inr": 137658105856.0,
-        "trailing_pe": 38.86959,
-        "price_to_book": 2.7245417,
-        "data_periods": 4
-      },
+      "financials": {},
       "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
         "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
       ],
       "universe_member": true
     }
   ],
   "near_misses": [
-    {
-      "symbol": "ONESOURCE",
-      "company": "Onesource Specialty Pharma Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Onesource Specialty Pharma Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/ONESOURCECDMO_04122026084305_OS_Postal_Ballot_Notice_Intimation.pdf",
-          "published": "04-Dec-2026 08:43:15",
-          "source": "NSE Corporate Announcements",
-          "summary": "Onesource Specialty Pharma Limited has informed the Exchange regarding Notice of Postal Ballot |SUBJECT: Shareholders meeting",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "73d0969560ee"
-        },
-        {
-          "title": "Onesource Specialty Pharma Ltd (544292)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e94ed4c6-5896-41c7-aa84-8675e4a3e831.pdf",
-          "published": "04-Dec-2026 08:31:00",
-          "source": "BSE Corporate Announcements",
-          "summary": "Intimation of notice of Postal Ballot",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "f414fb8ddadb"
-        }
-      ]
-    },
-    {
-      "symbol": "ABSLAMC",
-      "company": "Aditya Birla Sun Life AMC Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Aditya Birla Sun Life MF - Aditya Birla Sun Life BSE Total Market ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life MF - Aditya Birla Sun Life BSE Total Market ETF as on December 03, 2026 is Rs. 11.0434. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "37dcbbf0893d"
-        },
-        {
-          "title": "Aditya Birla Sun Life BSE Sensex ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund - Aditya Birla Sun Life SENSEX ETF as on December 03, 2026 is Rs. 84.208. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "e43f56757e66"
-        },
-        {
-          "title": "Aditya Birla Sun Life CRISIL Liquid Overnight ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life MF - ABSL CRISIL Overnight Fund AI Index ETF as on December 03, 2026 is Rs. 1000. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "9435c5c40959"
-        },
-        {
-          "title": "Aditya Birla Sun Life MF- Aditya Birla Sun Life MSCI India ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "ABSLMSCIN : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life MF- Aditya Birla Sun Life MSCI India ETF as on December 03, 2026 is Rs. 30.7506. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "447b8f0043ea"
-        },
-        {
-          "title": "Aditya Birla Sun Life MF - Aditya Birla Sun Life BSE Top 10 Banks ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life MF - Aditya Birla Sun Life BSE Top 10 Banks ETF as on December 03, 2026 is Rs. 191.654. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "ba20f53ad79b"
-        },
-        {
-          "title": "AdityaBirlaSunLifeMF - Aditya Birla Sun Life CRISIL 10 Year Gilt ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of AdityaBirlaSunLifeMF - Aditya Birla Sun Life CRISIL 10 Year Gilt ETF as on December 03, 2026 is Rs. 111.647. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "224481f4d782"
-        },
-        {
-          "title": "Aditya Birla Sun Life Mutual Fund - Aditya Birla Sun Life Nifty 200 Mo",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "MOMENTUM : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund - Aditya Birla Sun Life Nifty 200 Mo as on December 03, 2026 is Rs. 31.0147. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "143612f4fbfc"
-        },
-        {
-          "title": "Aditya Birla Sun Life Mutual Fund - ABSL Nifty 200 Quality 30 ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund - ABSL Nifty 200 Quality 30 ETF as on December 03, 2026 is Rs. 21.1097. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "d0e3d03b6b3b"
-        },
-        {
-          "title": "Aditya Birla Sun Life Mutual Fund - Aditya Birla Sun Life Nifty IT ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "TECH : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund - Aditya Birla Sun Life Nifty IT ETF as on December 03, 2026 is Rs. 35.4673. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "caa5e71f2d72"
-        },
-        {
-          "title": "Aditya Birla Sun Life Mutual Fund-Aditya Birla Sun Life Nifty PSE ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "ABSLPSE : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund-Aditya Birla Sun Life Nifty PSE ETF as on December 03, 2026 is Rs. 10.0577. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "ee486843dc2d"
-        },
-        {
-          "title": "AdityaBirlaSunLifeMF-Aditya Birla Sun Life CRISIL Broad Based Gilt ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "ABGSEC : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of AdityaBirlaSunLifeMF-Aditya Birla Sun Life CRISIL Broad Based Gilt ETF as on December 03, 2026 is Rs. 113.6888. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "4c9a5ab646cc"
-        },
-        {
-          "title": "Aditya Birla Sun Life Nifty 50 ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "BSLNIFTY : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Birla Sun Life Mutual Fund - Birla Sun Life Nifty ETF - Growth as on December 03, 2026 is Rs. 30.1224. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "954232f66a95"
-        },
-        {
-          "title": "Aditya Birla Sun Life Gold ETF - Growth",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Birla Sun Life Mutual Fund - Birla Sun Life Gold ETF - Growth as on December 03, 2026 is Rs. 111.376. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "5ef00867308b"
-        },
-        {
-          "title": "Aditya Birla Sun Life Nifty Bank ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund - Aditya Birla Sun Life Banking ETF as on December 03, 2026 is Rs. 64.9389. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "9b10c335ca22"
-        },
-        {
-          "title": "Aditya Birla Sun Life Nifty Next 50 ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Nifty Next 50 ETF as on December 03, 2026 is Rs. 77.4904. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "a278ffa40168"
-        },
-        {
-          "title": "ABSL MF- ABSL FMP - Series VB (136 D) - DP-Payout of IDCW",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of ABSL MF- ABSL FMP - Series VB (136 D) - DP-Payout of IDCW as on December 03, 2026 is Rs. 10.0754. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "533ac111ce0a"
-        },
-        {
-          "title": "ABSL MF - ABSL FMP- Series VB (136 D) - DPG",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of ABSL MF - ABSL FMP- Series VB (136 D) - DPG as on December 03, 2026 is Rs. 10.0755. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "589e006e5841"
-        },
-        {
-          "title": "ABSL MF - ABSL FMP - Ser VB (136 D) - RP -Payout of IDCW",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of ABSL MF - ABSL FMP - Ser VB (136 D) - RP -Payout of IDCW as on December 03, 2026 is Rs. 10.0744. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "4ce14a6aaafc"
-        },
-        {
-          "title": "ABSL MF - ABSL FMP - Ser VB (136 D) - RP - Growth",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of ABSL MF - ABSL FMP - Ser VB (136 D) - RP - Growth as on December 03, 2026 is Rs. 10.0744. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "b8cda7c862c4"
-        },
-        {
-          "title": "ABSL Mutual Fund-ABSL Fixed Maturity Plan-Series VC (114 Days)-DP-POIO",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of ABSL Mutual Fund-ABSL Fixed Maturity Plan-Series VC (114 Days)-DP-POIO as on December 03, 2026 is Rs. 10.0231. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "0b0db7fb79af"
-        },
-        {
-          "title": "ABSL Mutual Fund-ABSL Fixed Maturity Plan-Series VC (114 Days)-DP-GO",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of ABSL Mutual Fund-ABSL Fixed Maturity Plan-Series VC (114 Days)-DP-GO as on December 03, 2026 is Rs. 10.0231. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "a67f472801fc"
-        },
-        {
-          "title": "ABSL Mutual Fund-ABSL Fixed Maturity Plan-Series VC (114 Days)-RP-POIO",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of ABSL Mutual Fund-ABSL Fixed Maturity Plan-Series VC (114 Days)-RP-POIO as on December 03, 2026 is Rs. 10.0227. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "6e969be29d27"
-        },
-        {
-          "title": "ABSL Mutual Fund-ABSL Fixed Maturity Plan-Series VC (114 Days)-RP-GO",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of ABSL Mutual Fund-ABSL Fixed Maturity Plan-Series VC (114 Days)-RP-GO as on December 03, 2026 is Rs. 10.0227. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "6aadc6f1c662"
-        },
-        {
-          "title": "Aditya Birla Sun Life Mutual Fund - ABSL FTP Sr TQ 1879 days-DP-G",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund - ABSL FTP Sr TQ 1879 days-DP-G as on December 03, 2026 is Rs. 13.4537. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "a6de491ea08d"
-        },
-        {
-          "title": "Aditya Birla Sun Life Mutual Fund - ABSL FTP Sr TQ 1879 days-RP-IDCW",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund - ABSL FTP Sr TQ 1879 days-RP-IDCW as on December 03, 2026 is Rs. 13.4024. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "1562485cc329"
-        },
-        {
-          "title": "Aditya Birla Sun Life Mutual Fund - ABSL FTP Sr TQ 1879 days-RP-G",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund - ABSL FTP Sr TQ 1879 days-RP-G as on December 03, 2026 is Rs. 13.4026. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "3307530450d8"
-        },
-        {
-          "title": "Aditya Birla Sun Life Mutual Fund - Aditya Birla Sun Life Silver ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "SILVER : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund - Aditya Birla Sun Life Silver ETF as on December 03, 2026 is Rs. 158.245. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "8da87b450254"
-        },
-        {
-          "title": "Aditya Birla Sun Life MF-Aditya Birla Sun Life Nifty Healthcare ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "HEALTHY : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life MF-Aditya Birla Sun Life Nifty Healthcare ETF as on December 03, 2026 is Rs. 18.8442. |SUBJECT: Declaration of NAV",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "8738505c502a"
-        }
-      ]
-    },
-    {
-      "symbol": "INDIACEM",
-      "company": "India Cements Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Groww Mutual Fund - Groww Nifty Cements ETF",
-          "url": "",
-          "published": "04-Dec-2026 07:00:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Groww Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Groww Mutual Fund - Groww Nifty Cements ETF as on December 03, 2026 is Rs. 14.265. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "e1e2dde3572c"
-        }
-      ]
-    },
-    {
-      "symbol": "ZFCVINDIA",
-      "company": "ZF Commercial Vehicle Control Systems India Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "ZF Commercial Vehicle Control Systems India Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/WABCOINDIA_04122026060554_sdSEPresentation.pdf",
-          "published": "04-Dec-2026 06:06:05",
-          "source": "NSE Corporate Announcements",
-          "summary": "ZF Commercial Vehicle Control Systems India Limited has informed the Exchange about Investor Presentation |SUBJECT: Investor Presentation",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "00ceda3998b7"
-        },
-        {
-          "title": "ZF Commercial Vehicle Control Systems India Ltd (533023)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/027b79e6-e3e0-4faa-831b-8ea4bd8cb87c.pdf",
-          "published": "04-Dec-2026 06:03:07",
-          "source": "BSE Corporate Announcements",
-          "summary": "Presentation to be made at Analysts/Investor visit to proving grounds (test track)",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "a88f8efa2978"
-        }
-      ]
-    },
-    {
-      "symbol": "PINELABS",
-      "company": "Pine Labs Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Pine Labs Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_26410_WebXMLFile_20261204_003431643.xml",
-          "published": "04-Dec-2026 00:34:32",
-          "source": "NSE Corporate Announcements",
-          "summary": "Pine Labs Limited has informed the Exchange about Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B) |SUBJECT: Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B)",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "6d82a790e721"
-        },
-        {
-          "title": "Pine Labs Limited",
-          "url": "https://nsearchives.nseindia.com/corporate/PINELABS_04122026002918_SEBI_Disclosure_-_TPO_Order.pdf",
-          "published": "04-Dec-2026 00:30:14",
-          "source": "NSE Corporate Announcements",
-          "summary": "Pine Labs Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company |SUBJECT: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "94c33b93e667"
-        },
-        {
-          "title": "Pine Labs Ltd (544606)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/aa0e0d83-c9a0-480e-b014-10d102a998a4.pdf",
-          "published": "04-Dec-2026 00:24:36",
-          "source": "BSE Corporate Announcements",
-          "summary": "As per the enclosed file",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "c11cac7a62d2"
-        }
-      ]
-    },
     {
       "symbol": "KAYNES",
       "company": "Kaynes Technology India Ltd.",
@@ -1283,27 +830,8 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 43.56096219333333,
+          "age_hours": 61.59206059361111,
           "id": "3dd3660cf91a"
-        }
-      ]
-    },
-    {
-      "symbol": "APOLLOTYRE",
-      "company": "Apollo Tyres Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "10 Mid & Smallcap Stocks To Buy: Brokerage sees up to 37% upside in Apollo Tyres, Bharat Forge, BEML & others - Zee Business",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU0tHd2RZM25wWVhXQkNoTENpVVJBRmNlU2lGb0tyUzF1VjVzWk9KNU13X3A5bzItRjBLYV8zMERjQlJkMU5vWkFTQTN5ZkZIM2E4eGFYa1JxRm1fTHJmN1hTQXZsVERFenQ3YnhmdUwwR3FmYXB0elV2ZjdlRXZ0SUFNOGZiTUVnbFdISzh5SWZ2UUZUalZCeFVCZHFUVkp0eW1CNEM1VTZienZGVVNMYVNiRE9lTUxBXzQzZ0VOZGFZX19zVTczYmdJRjNPWXZPT0o5Nmg2VTJkbkdsUm4tV241VDlaUlp6dWk4?oc=5",
-          "published": "Wed, 02 Dec 2026 11:47:55 GMT",
-          "source": "Zee Business",
-          "summary": "10 Mid & Smallcap Stocks To Buy: Brokerage sees up to 37% upside in Apollo Tyres, Bharat Forge, BEML & others Zee Business",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 39.60457330444444,
-          "id": "588195e0c0f0"
         }
       ]
     },
@@ -1321,8 +849,27 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 23.524017748888888,
+          "age_hours": 41.555116149166665,
           "id": "9f024f7a3e74"
+        }
+      ]
+    },
+    {
+      "symbol": "APOLLOTYRE",
+      "company": "Apollo Tyres Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "10 Mid & Smallcap Stocks To Buy: Brokerage sees up to 37% upside in Apollo Tyres, Bharat Forge, BEML & others - Zee Business",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU0tHd2RZM25wWVhXQkNoTENpVVJBRmNlU2lGb0tyUzF1VjVzWk9KNU13X3A5bzItRjBLYV8zMERjQlJkMU5vWkFTQTN5ZkZIM2E4eGFYa1JxRm1fTHJmN1hTQXZsVERFenQ3YnhmdUwwR3FmYXB0elV2ZjdlRXZ0SUFNOGZiTUVnbFdISzh5SWZ2UUZUalZCeFVCZHFUVkp0eW1CNEM1VTZienZGVVNMYVNiRE9lTUxBXzQzZ0VOZGFZX19zVTczYmdJRjNPWXZPT0o5Nmg2VTJkbkdsUm4tV241VDlaUlp6dWk4?oc=5",
+          "published": "Wed, 02 Dec 2026 11:47:55 GMT",
+          "source": "Zee Business",
+          "summary": "10 Mid & Smallcap Stocks To Buy: Brokerage sees up to 37% upside in Apollo Tyres, Bharat Forge, BEML & others Zee Business",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 57.63567170472222,
+          "id": "588195e0c0f0"
         }
       ]
     },
@@ -1340,8 +887,32 @@
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 39.184295526666666,
+          "age_hours": 57.215393926944444,
           "id": "1571afd24e91"
+        },
+        {
+          "title": "India’s Clean Energy Manufacturing: Strengthening the Domestic Supply Chain - www.pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bHZ2WjJ0Z2JoOVBGNV8yMU1jQWZqQzRsWEwzSHA3eDVucHlXUjFjSVJYQnh6N1FEc3RadnlmWkRaLU16UngwMU91VndjODFGV0VwUENzTW92TTJ1MDh1T3lxeUNFUVJKMDBaVXQ4LWRCS3NqTWlwNVVUcw?oc=5",
+          "published": "Fri, 04 Dec 2026 07:12:00 GMT",
+          "source": "www.pib.gov.in",
+          "summary": "India’s Clean Energy Manufacturing: Strengthening the Domestic Supply Chain www.pib.gov.in",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 14.234282815833334,
+          "id": "3ae3378d3d3f"
+        },
+        {
+          "title": "India Strengthens Clean Energy Manufacturing with Push for Domestic Supply Chains - Dainik Jagran MP CG",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXVXV1luRm9MeDlJNjlnZUQyaUh5U2xiV0tDTTVTbDJDbm93SGttRHJvdElTWjhIOVI5UHRuQkxfUElFZ2JUdVk2UnVWLW9GTUwxRjBKNWxFelpEQ1VySHBRU2YtbDJkWHRGQ0l5V0gtcnhwdzlaWkNnWlNMMDZFUzhKSjNfSXowc1ZndThnN2taSVQ0Y1VQaE9WMzRybFk3UmdJT2pNdmFON1RzNGM2Z0RyY1VmQlpsNHoyNENQck9vRnltZXRZNG1HV3htUnc?oc=5",
+          "published": "Fri, 04 Dec 2026 12:24:20 GMT",
+          "source": "Dainik Jagran MP CG",
+          "summary": "India Strengthens Clean Energy Manufacturing with Push for Domestic Supply Chains Dainik Jagran MP CG",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.028727260277778,
+          "id": "9893e16e6583"
         },
         {
           "title": "22 European Industrial Groups Urge EU to Protect €38bn in Clean Manufacturing Investment - CEO Magazyn",
@@ -1352,7 +923,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 31.854573304444443,
+          "age_hours": 49.88567170472222,
           "id": "90ce14e37996"
         }
       ]
@@ -1371,8 +942,39 @@
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 42.986517748888886,
+          "age_hours": 61.01761614916666,
           "id": "15f85e9a2d7c"
+        }
+      ]
+    },
+    {
+      "symbol": "URBANCO",
+      "company": "Urban Company Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Zetwerk’s OGO deal expands India battery-storage capabilities - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yTWljX2FoYVVwMmdWbUJoRW04N21nWDNpSTZ2MXR6WnZzVFBybmd3WlEwMVhnTFFiUElxdlJjTFYyNlE3elcteDhGSTZxNjVPeWVtb2FidmtrTDlwM0xkT1hOaUVmUFBZTENWQXFEejNLSzlGbG4wVTBR?oc=5",
+          "published": "Fri, 04 Dec 2026 15:23:47 GMT",
+          "source": "Urban Acres",
+          "summary": "Zetwerk’s OGO deal expands India battery-storage capabilities Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 6.037893926944444,
+          "id": "fc61d20c2ea0"
+        },
+        {
+          "title": "Zetwerk expands battery storage reach with OGO deal - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mV2gzeWh2MXA3RVBIdm5yMmZ5Tk5IUUxaSXNfenk1SjQ5ZUlhU2pNcDFJZktzdFBrdjUtTV9JN25RRFFLUGk3aDdPcGo2NjBZY003OW1MLWhSYmZtZHpETjF6R3NMWkxzWjlKWkdUNC1xMjJLOWZPSUZn?oc=5",
+          "published": "Fri, 04 Dec 2026 09:21:54 GMT",
+          "source": "Urban Acres",
+          "summary": "Zetwerk expands battery storage reach with OGO deal Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 12.069282815833333,
+          "id": "271687445afb"
         }
       ]
     }
