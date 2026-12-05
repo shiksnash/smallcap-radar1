@@ -1,0 +1,898 @@
+{
+  "meta": {
+    "version": "2.1",
+    "generated_at_utc": "2026-12-05T21:13:11.150191+00:00",
+    "generated_at_ist": "2026-12-06T02:43:11.150191+05:30",
+    "universe_count": 250,
+    "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "news_items_seen": 89,
+    "candidate_count": 2,
+    "flagged_count": 0,
+    "direct_count": 2,
+    "adjacent_count": 0,
+    "value_chain_mappings_loaded": 14,
+    "company_match_evidence_count": 11,
+    "source_health": [
+      {
+        "source": "NSE Corporate Announcements",
+        "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+        "status": "FAILED",
+        "items": 0,
+        "message": "Feed returned no usable items: NSE Corporate Announcements"
+      },
+      {
+        "source": "BSE Corporate Announcements",
+        "url": "https://www.bseindia.com/data/xml/announcements.xml",
+        "status": "FAILED",
+        "items": 0,
+        "message": "Feed returned no usable items: BSE Corporate Announcements"
+      },
+      {
+        "source": "Google News · Defence & aerospace",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 118,
+        "message": ""
+      },
+      {
+        "source": "Google News · Electronics & semiconductors",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 95,
+        "message": ""
+      },
+      {
+        "source": "Google News · Power-grid equipment & capital goods",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 56,
+        "message": ""
+      },
+      {
+        "source": "Google News · Renewable energy & storage",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 141,
+        "message": ""
+      },
+      {
+        "source": "Google News · Railways & transport infrastructure",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 51,
+        "message": "Feed returned no usable items: Google News · Railways & transport infrastructure"
+      },
+      {
+        "source": "Google News · Industrial manufacturing",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 100,
+        "message": ""
+      },
+      {
+        "source": "Google News · Healthcare & pharmaceuticals",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 106,
+        "message": ""
+      },
+      {
+        "source": "Google News · Data centres & digital infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 10,
+        "message": ""
+      },
+      {
+        "source": "Google News · Water & waste infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 47,
+        "message": ""
+      }
+    ],
+    "collection_stats": {
+      "raw_items": 724,
+      "deduplicated_items": 129,
+      "india_relevant_items": 89,
+      "irrelevant_items_filtered": 40,
+      "stale_items_filtered": 594,
+      "exchange_items": 0,
+      "google_items": 724
+    },
+    "warnings": [
+      "Feed returned no usable items: NSE Corporate Announcements",
+      "Feed returned no usable items: BSE Corporate Announcements",
+      "Google News discovery had 1 failed/empty sector queries; see source health.",
+      "Both exchange announcement feeds returned zero items; corporate-filing coverage is incomplete."
+    ],
+    "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
+  },
+  "score_guide": {
+    "sector_score": "0-25 opportunity score: volume 0-7 + source quality 0-5 + breadth 0-5 + recency 0-4 + momentum 0-4 - negative penalty 0-10. Higher means stronger, fresher, broader and more credible positive catalyst evidence; it is not a probability of return.",
+    "candidate_score": "0-85 before technical analysis: sector 25 + company catalyst 25 + financial quality 35 + risk penalties."
+  },
+  "sectors": [
+    {
+      "name": "Defence & aerospace",
+      "score": 22,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 7,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 4,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 36,
+      "positive_count": 19,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "BEML Bags Rs 767.54 Crore Defence Ministry Contract to Manufacture Specialised Military Equipment in... - The Uttam Hindu",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaWlpeU1VYnduUkwtYjlZTGo3NjkwelBuVEZ2NjROVnhLcFY4YnNRbDNCeWMybVYxZmlUSF9rZ1F2YlJ6R2kzazN3TEk3czl6YlJxS0x2T2ZGQThlaThwOVFHT0F2d2hXcHlzTVluVnR4QkJyQXQ1dlVRNzdnb2lURHFxQUNXdkIzNmlCNDJiaU1TXzdfSFhlMEtraU5vV1VLSnFNUjJfN3FZMS0xUG4zTXVEVlFUVFNER1pDTVhrWmdYZVNra1lROWRTWThORDhNV3MxZlBvYnIwLVdmeFBXUERGSkh6bDVHWWE0MzRhcW5ERnd4UXBYdXR30gH_AUFVX3lxTE9XOFUzeXlPWVEydTN6eVRTSGhoMUY4ak9JMXJNMVZBWmhQOGZGNmtOak00TjhXS0pxanlXTlprU0o5em14UGdRempPNzJRZzZOTW13ckVWY3Z0TEtOYThIUExlbU9jVllRLWhvcjZUSUotRnFLTVM1Y2lRel9ITFlsR3J0aHZnRW9yUEg5azVuLVNRT2w2SmNoMkRXd0ZlTnFvOS1DVGVxa1R3VVFTQ0owZGViY2Roa1hUMHpOdG5USXZzWVFCODNfT3hyRnhuQ1RlRGtTdVg4MWRiNnc1WXYyYml5aFJXLW02UGtFa3ZMd215UlZkQ0xDNkFoQTdiVQ?oc=5",
+          "published": "Sat, 05 Dec 2026 12:39:03 GMT",
+          "source": "The Uttam Hindu",
+          "summary": "BEML Bags Rs 767.54 Crore Defence Ministry Contract to Manufacture Specialised Military Equipment in... The Uttam Hindu",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 8.568930608611112,
+          "id": "8512fad26d1f"
+        },
+        {
+          "title": "INDIAN AIR FORCE CONDUCTS EIGHT INDUSTRY OUTREACH EVENT AT LUCKNOW - pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82VWxBRVYzc2thajFPdkxYOHVKUUllNUU1UVdlRklKM0tDdlRGQVhSQmRuV1ZiZVBIY2xPMXNNeVoxZU1Ma3V2QjN4cTN0UWUzMllEZW9lSkN5WkNEUVp1a2c0QQ?oc=5",
+          "published": "Sat, 05 Dec 2026 06:37:00 GMT",
+          "source": "pib.gov.in",
+          "summary": "INDIAN AIR FORCE CONDUCTS EIGHT INDUSTRY OUTREACH EVENT AT LUCKNOW pib.gov.in",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 14.603097275277777,
+          "id": "b03837539315"
+        },
+        {
+          "title": "Paras Defence signs exclusive Airbus drone partnership for Indian forces - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2tQMEl6Y1BwQmxKS2d4VVB5Mk95b3Y2eHBvRTRTODdaNlM0VTc5NEtJVW12QUNnRzNMZENLR1gwVEZGTzNVQl9YdUF2TURNMzgwYUkwd0NIVGhWR2pDTWtBZFljU05aMWFOZUgyMWNWVE1jUnZ0LXB4UlM3dWhxQjhfWUNuaDlCZkFuSjZIUFlCVnhycTdWRnMyQjczWDZWa2xOdVFNNVNKT0tFOU95ZF8yQklreGNsUl9FWmdrazVHSHc?oc=5",
+          "published": "Fri, 04 Dec 2026 20:34:58 GMT",
+          "source": "scanx.trade",
+          "summary": "Paras Defence signs exclusive Airbus drone partnership for Indian forces scanx.trade",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 24.636986164166665,
+          "id": "2aca4003485b"
+        },
+        {
+          "title": "India's Defence Strength Powering National Security through Self-Reliance - pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
+          "published": "Fri, 04 Dec 2026 17:01:07 GMT",
+          "source": "pib.gov.in",
+          "summary": "India's Defence Strength Powering National Security through Self-Reliance pib.gov.in",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 28.201152830833333,
+          "id": "f4503c2d811e"
+        },
+        {
+          "title": "Why India And Tanzania Talking Drone Co-production Is Bigger Than Jaipur - ИФЗ РАН",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHNkQWFzUWU2eDdQalU5UUFRQklkbW5ETUNzeDc1bUJndl9TakFIU2haYWZFNVBVUnluSVlEWFQ1T3JpOTFNaWJvSEFNandaa29LTXpKeF9VTHBsQU53eFEtNTg4RmlyZTZRc0M3QlVKWFgya19CMGNNX2sxOEFHUG10YUcxeGdr?oc=5",
+          "published": "Fri, 04 Dec 2026 14:27:34 GMT",
+          "source": "ИФЗ РАН",
+          "summary": "Why India And Tanzania Talking Drone Co-production Is Bigger Than Jaipur ИФЗ РАН",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 30.7603194975,
+          "id": "b74d007d2983"
+        },
+        {
+          "title": "Raksha Mantri invites senior leadership of friendly countries and global industry representatives to participate in Aero India 2027; calls for co-creation, co-production and resilient partnerships for a secure & peaceful world - pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqMHdlN1dGQkMxZXBrRWF6a01vQnFFRlBxRHExSkRJaTl4TDRnRmJBdWRZUjQ4a0dHc0Zic3d5ZXVjUlRsc25NeC10ZHB4U1hIVmFkQTZic2E5am5UN1RFMFRhQQ?oc=5",
+          "published": "Fri, 04 Dec 2026 13:42:00 GMT",
+          "source": "pib.gov.in",
+          "summary": "Raksha Mantri invites senior leadership of friendly countries and global industry representatives to participate in Aero India 2027; calls for co-creation, co-production and resilient partnerships for a secure & peaceful world pib.gov.in",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 31.519763941944444,
+          "id": "b85ede8d4c2e"
+        },
+        {
+          "title": "Paras Defence partners Airbus for Uncrewed Aerial Systems in India - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcDNOVUtCUVowVlhDOW1LV0xySjFKSFNnRzhXNDBicHZBSmpOWUREX3ZXZV94VksxSnNjQTBOb3FVcURTdWxqOE0wQmJmWi14dGx0YUNsVzBIVmV3aU03dERkX3JXVmZZdFA0S2p0V2FNd1luLWxvSmotOXlDOTdfLTNlTVRQUVpSeTVEWklRcW1uNEYtZUFmdWpMNDZ0UW54ZW1uRHA5Vmd0QnlaandGUkFtWllqeGhfYnp6eFMyckwyX0Fj0gHLAUFVX3lxTFBuSUphS0RkWjVzUi12em5hdDJyT29YQ3dwMmhDOUIwUVFqWXBRWXMxc2V6ME1BczR4V2t1UzRpSkVXX0ZtUmNET2VlZ0dOVjhKVGx0NmNlX2Z4d0dJRVRJQi1XM0ZDeTBoeTJLRWlyVzNLcHpIbURmRkxwdGY4UjFDLTM2ZnhUMjIyZHFfSWNVSXY4WmFMSk83VEZVVmxNc1gyb21FTGNNR3d6amNRMFJSUlc5dnMxcEpIR19pTDdVdG0yUkowczFSTVRr?oc=5",
+          "published": "Fri, 04 Dec 2026 11:57:04 GMT",
+          "source": "The Financial Express",
+          "summary": "Paras Defence partners Airbus for Uncrewed Aerial Systems in India The Financial Express",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 33.26865283083333,
+          "id": "07671dfc6d71"
+        },
+        {
+          "title": "Airbus selects Paras Defence for Uncrewed Aerial Systems partnership in India - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbS1ocFprV0JsTzVaSnNBNnNFQTJwdjJ6a3NxVkJwbHdIN3pLRG1aYkdYTXNLRlBMd0NZSXhYb2hoaGlrLXhBTFptRjFSNVVMVXJwYlZmMlJQcmpjYy1rMlZLakk4RmlfWGhLVkFnS0NEOTUzb3A2QVU4U2M2TmJvUG9rTmdRdVFBeDhISjFDVHJlVTk1SzF2dy1HZmNfUTJTWXltYWtUUHNJWUU0NG1oVFM4dEQ?oc=5",
+          "published": "Fri, 04 Dec 2026 10:30:39 GMT",
+          "source": "Business Upturn",
+          "summary": "Airbus selects Paras Defence for Uncrewed Aerial Systems partnership in India Business Upturn",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 34.70893060861111,
+          "id": "6d65090ef5a8"
+        }
+      ]
+    },
+    {
+      "name": "Renewable energy & storage",
+      "score": 16,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 4,
+        "source_quality": 2,
+        "breadth": 3,
+        "recency": 4,
+        "momentum": 3,
+        "negative_penalty": 0
+      },
+      "evidence_count": 23,
+      "positive_count": 3,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Crompton Greaves MSEDCL Solar Order Worth Rs 36.78 Crore - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaU1BMXBBRXg2Vm9ldzVBVUk5SzZudC1vU0NCNmxSM2RIakFXTkhTX1ZTeUJUdkRaOWxvZnY4MTRhcDJIZktwSnBhVGxPSGhDZXJlTWVmUXFWNm5jYm9IQ1gzYmF0RFFjbV9hdEpvYUh4ZWdDMUxVempsUFF5Zlo5ZmZxQWV2V0lFNndfTmxSRmZkMXRfMjNJNHRheU5LTUUxdUM3V0JrU1k0eXRDRUpNRUhkT0JwZGlwT2UyMHVB?oc=5",
+          "published": "Sat, 05 Dec 2026 13:31:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Crompton Greaves MSEDCL Solar Order Worth Rs 36.78 Crore Kalkine India",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 7.703097275277778,
+          "id": "ae7426ed5060"
+        },
+        {
+          "title": "Indian Oil Corporation Clears ₹16,649 Crore Green Projects - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWtTcWpidzVudkNDZjZtb2hEdUhyNmVBZ0tlZGZOcHJ5SmZfZWRiQjBqYTI0dDZIMEdlRW9oamw2TmxBN2VlbmdvUWpoNXpkZ3FSZ1ZZRldNdjZ4eWhDbmlJVFluWU51aHRCR3RfVDQyUUVZdGcyNVdQUjBzV0xXYi1mOEhKNlFWdHhSZzE2UjhHNDdFRXg0TEJUOGwzQ3JxaDFqNDZZTXBkUjYxT2p2YzFfQQ?oc=5",
+          "published": "Sat, 05 Dec 2026 11:31:05 GMT",
+          "source": "Multibagg AI",
+          "summary": "Indian Oil Corporation Clears ₹16,649 Crore Green Projects Multibagg AI",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.701708386388889,
+          "id": "9823d6c7ec31"
+        },
+        {
+          "title": "SBI Sanctions Rs 2,175 Crore to Godawari New Energy for 20 GWh Battery Storage Plant in Maharashtra - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXlySGQ0OHhwSm9FS1h4b2xra0lBa2NrWllBODNoaDJ6dGlLV05fVG5wT3N4S05CcUNqWUJSQ2ZCTlJxRE9iRFpaWUtxc01ZNm92UUIxQ2J2b002LUN6c3NOYV8zalpTOW1JWklneGIzakpnLXk1dTNyV3JDS1p2UnlTRDdjLWhYRmxPcnFfS0xkcVZzblZzd1pnalRqSDJSaVBIWDJMWEdBaW1SQUdZamIyR25qODZLdnhR?oc=5",
+          "published": "Sat, 05 Dec 2026 10:51:11 GMT",
+          "source": "Indian Masterminds",
+          "summary": "SBI Sanctions Rs 2,175 Crore to Godawari New Energy for 20 GWh Battery Storage Plant in Maharashtra Indian Masterminds",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.36670838638889,
+          "id": "e25fd4bc36df"
+        },
+        {
+          "title": "Once fugitives, India's Sandesara brothers build oil empire in Nigeria - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZnYybXlLY1o0cjdzSXJUa1FMSUZvTENBaGxsNm93VlV0WGUxT29pQTRaZHBMSWVoZEVzOWdVeEhaLTNWY0Z0RlhTa1otenpPMkVzQXpBZUE5czFGSnNFV0d4WEpfWXRUTzJSaE1GWVVwdXFHckNGVVpUMklIUnZ3Um5iZC1aemhYRktJVGtyYW5nWGR3bkJOZVptUUhIUFlUX0NVOFJzT2k5QzhiM0lBMnZLMU9BaTR6SVhING90M3pNTGFJRGtVamJFUnlpSll5Q3BCR9IB2gFBVV95cUxOTkdPYWhfXzNTVTB0em9zbGVVNHFOSnJMVk94RDZkSFVSMHU0dkpSQ0hZLXFJYUEteFRTa3hlY3hpTmdpTVdTVzBvdG5pX0hteDFNZXRhZ3VFTXFOSzFnSWdHWmdQV0RwM3F1NGsxcFAtZ0dNdWxBdmViVjMyUGRRdDNnRW1zd1dwMUprV0liaUVsRWhRczdBNWRhRy16Y1NhajlmRVZuRlUxQXRrMzZ0aUxWb0tKcFpsbF9HdW80NmJQZHgwUzBwd2lVdE8tLXBIMWx5MFNHQTRJZw?oc=5",
+          "published": "Sat, 05 Dec 2026 07:55:53 GMT",
+          "source": "Business Standard",
+          "summary": "Once fugitives, India's Sandesara brothers build oil empire in Nigeria Business Standard",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 13.288375053055555,
+          "id": "74666d8fc5fd"
+        },
+        {
+          "title": "Zetwerk Acquires OGO Energy India to Strengthen Battery Storage Business - Chemical Industry Digest",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkt2VFk3Uy04Wm5OM2dSSk03SEk5VjQyVTdOdXV4LWRaTE1PWndiMFBJZjZiSlpRTG1vbG9hUmhYalJOQkE3dlRfV1BrT2lfWnZ4bHk0SVhFSXZnVDhiOERTRTBMNHJCNHZaUDN0Vm1vVmk4eHE3RHBHUVFGSWhDN1Naa01PZ0RYYlFEYUdGWHZlYW9qTDEweTFJeWw4NWM?oc=5",
+          "published": "Sat, 05 Dec 2026 05:29:46 GMT",
+          "source": "Chemical Industry Digest",
+          "summary": "Zetwerk Acquires OGO Energy India to Strengthen Battery Storage Business Chemical Industry Digest",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 15.723652830833334,
+          "id": "b7286ef03c25"
+        },
+        {
+          "title": "Zetwerk battery storage deal expands energy capabilities - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yTWljX2FoYVVwMmdWbUJoRW04N21nWDNpSTZ2MXR6WnZzVFBybmd3WlEwMVhnTFFiUElxdlJjTFYyNlE3elcteDhGSTZxNjVPeWVtb2FidmtrTDlwM0xkT1hOaUVmUFBZTENWQXFEejNLSzlGbG4wVTBR?oc=5",
+          "published": "Fri, 04 Dec 2026 15:23:47 GMT",
+          "source": "Urban Acres",
+          "summary": "Zetwerk battery storage deal expands energy capabilities Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 29.823375053055553,
+          "id": "0b8054e2e2e8"
+        },
+        {
+          "title": "Zetwerk deepens battery storage play with ₹8-crore OGO Energy acquisition - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMkdYNmpSNVBTdWhEaHM1c0JTUGs1TUN1aTlaSTEtOE9vU1lMaF9DRjNqUXpYSnhNdEt5UUpkRjZvdTNWTlFrX0pPdFVrWnJibzdEWHEyd2RJalJRa0o3OENBMXZvXzhMRWFrYnhWQU5oZFpfY3djZnRqN2E3d2REbkRuTjFrUlg1MEYydXZLM0hxN0NZZ0p3VlZPUWVzTy10eW1PWktEdnVYV3lualBrWndSZzd3Q1RVdWN2SXRrVnNlbTh4alVGdg?oc=5",
+          "published": "Fri, 04 Dec 2026 15:21:00 GMT",
+          "source": "TradingView",
+          "summary": "Zetwerk deepens battery storage play with ₹8-crore OGO Energy acquisition TradingView",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 29.86976394194444,
+          "id": "788462802210"
+        },
+        {
+          "title": "Zetwerk deepens battery storage play with ₹8-crore OGO Energy acquisition - BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ1lWM3VrZDZVV2JobmEzRWpWRmhzT2ZiTlVpeGluMXh3SDZsSzFNTlhKbE0weDU1LWJjbWNIVkR6S3AwWkw5YjAyWG53TW04N003V2Z4aFF4bENIWW9DQi1RR1NBZDMxZ3JEV05CZU9GQVAxYVNWMWE0dGctQnQ0Y3NTTUFzMnFLX0xTWFhqUE9GeS1ZWDBoU2FUREJYQnFURVRkd3J2Ri1JSzF4dnRObHNmNzR2TUhoTEZpR0RTcUhxdTV3bWVvNnRQdFk4Q2RZTkx5OEhDaTVZeXZu0gHcAUFVX3lxTE1nWVYzdWtkNlVXYmhuYTNFalZGaHNPZmJOVWl4aW4xeHdINmxLMU1OWEpsTTB4NTUtYmNtY0hWRHpLcDBaTDliMDJYbndNbTg3TTdXZnhoUXhsQ0hZb0NCLVFHU0FkMzFnckRXTkJlT0ZBUDFhU1YxYTR0Zy1CdDRjc1NNQXMycUtfTFNYWGpQT0Z5LVlYMGhTYVREQlhCcVRFVGR3cnZGLUlLMXh2dE5sc2Y3NHZNSGhMRmlHRFNxSHF1NXdtZW82dFB0WThDZFlOTHk4SENpNVl5dm4?oc=5",
+          "published": "Fri, 04 Dec 2026 15:00:53 GMT",
+          "source": "BusinessLine",
+          "summary": "Zetwerk deepens battery storage play with ₹8-crore OGO Energy acquisition BusinessLine",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 30.20504171972222,
+          "id": "a1739b79a165"
+        }
+      ]
+    },
+    {
+      "name": "Data centres & digital infrastructure",
+      "score": 11,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 3,
+        "source_quality": 2,
+        "breadth": 2,
+        "recency": 2,
+        "momentum": 2,
+        "negative_penalty": 0
+      },
+      "evidence_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Cyient Bags $145M Telecom Order in Europe - Electronics For You BUSINESS",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVA4Z2NZYUxjenU3Skl6bW9jaG02WVhDT1AxNEV4WU1HYllJZk9PR0M1R1NGS2ZqaWlKc1ZmLW9LMWx5M0Vta3Q2bmJTX3JnT2FtaEdOSFZSTG9DM3dBeEJGUHM2Z055MnYybk5ZRy1CZXloaEsyWmczTWw5R1F1dkRfNDFMN2diUmdtRlNFSUFSQkU?oc=5",
+          "published": "Fri, 04 Dec 2026 07:56:32 GMT",
+          "source": "Electronics For You BUSINESS",
+          "summary": "Cyient Bags $145M Telecom Order in Europe Electronics For You BUSINESS",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 37.27754171972222,
+          "id": "31751aa237f8"
+        },
+        {
+          "title": "Cyient Shares Rally 10.32% to 52-Week High of ₹1,352 After European Arm Secures Telecom Order Worth $145 Million - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX3ZXUmE0MERINDB6YUZ5WUUzM2REVFZtZEhVVXJycHp2S2pIQ3poYVdaQVN4WHVKMGV3UUsteERWbHk0ekUtVHpVOGJNc3RRWEpCbzNHd3h6R1lGUmJLOC0wRFRfeEw3cW5FeFVTLWNSbDBrU0I3RExMektNWE9EeVdHMGR2QVJJbm1RS2FRX1JDVHpsdUJBWV8xUUNSTUJNMFZRbmt4RTNzcjRoSlo2X3c4UTBKOFZEemtrejd5aTdEbkN6RkdTMUZqRVlUOTV1WU5TOTlMRjBSZXNYR1RF?oc=5",
+          "published": "Thu, 03 Dec 2026 09:20:40 GMT",
+          "source": "Kotak Neo",
+          "summary": "Cyient Shares Rally 10.32% to 52-Week High of ₹1,352 After European Arm Secures Telecom Order Worth $145 Million Kotak Neo",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 59.8753194975,
+          "id": "2ac6a796b68d"
+        }
+      ]
+    },
+    {
+      "name": "Electronics & semiconductors",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 11,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Industry flags gaps in India’s electronics manufacturing push - The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTEIwTnBXaXpQMTk2Z2JPZXpXMzkxWnU5Tk9ycllsTktHT0RsTVdZc3VGY0ZmT0RwekVDeFB5dlEyVmNkVHhiY2F1bHdCcHdwVnl3TEhIREZ6YXFiVzhLd0NtU24weEdDNVFjdG5iWVVDQ3h2dHBwRHI5cVFuVkZFa0xfRHhaZDNZT3BvMFNDa2RabFJlYVJrNFRPa2J1a19KenJWYm5NTm1rLUJ0d1ZEeTIzTGzSAbsBQVVfeXFMT1J3Z0EzaFYxbFNKblZ3clpTZW5BSUJHck04OW1XemFUcUJoSmM0S3EyOXJ6anhDNjM0RXZOeGtZdHR6ZjN2amdnR0FMcFNfcVAxd04wZjhUbkowelJ1QWxxV2JwTXdMVFZYVWY2b0dDM1JkdDVyeVg0ZkZpS0VKOUhsVkVMTkhvdWc0ZmZBQlhVTGRrSlA2V3BGYzVmR1lRbmVmY3V3R2k0N0R2dmV2SHFiWldXbWZHV2FXWQ?oc=5",
+          "published": "Sat, 05 Dec 2026 14:23:44 GMT",
+          "source": "The Hindu",
+          "summary": "Industry flags gaps in India’s electronics manufacturing push The Hindu",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 6.824208386388889,
+          "id": "3d3c938269d4"
+        },
+        {
+          "title": "Semiconductor Stocks in India 2026 - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MTmpiVjNTZEdKY1VuYVVBQWRDODZSTko0NW1Wd2t5MV9hMS01c2psaFR6dlJ1bktsV0JNZjBhd1FmQmlhSm51VktSRkNla3J3TzJfaXlXWk9NOU9WWDFCckM5WHlDQQ?oc=5",
+          "published": "Fri, 04 Dec 2026 17:02:29 GMT",
+          "source": "HDFC Sky",
+          "summary": "Semiconductor Stocks in India 2026 HDFC Sky",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 28.178375053055554,
+          "id": "8116c3f551d5"
+        },
+        {
+          "title": "BlogDescription - pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjNjZPVUQzckJkWWFneTFMNnU4dkNzMDV5eWpzZFlYZ0pSVlNTQ2M3RUVwUmJ1RmNjbjhiWmlKOGlld2hMZUhYNkJWSE9ZOHRKTVQxdjRUUHhxNjNvUGlZcHBrUE5DOGdGWE1QelU1dw?oc=5",
+          "published": "Fri, 04 Dec 2026 14:28:03 GMT",
+          "source": "pib.gov.in",
+          "summary": "BlogDescription pib.gov.in",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 30.75226394194444,
+          "id": "376be10266c6"
+        },
+        {
+          "title": "Dixon Technologies DIXON Institutional Meet DAM Capital Dec 2026 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOG1qRHZQQThVZTY1Q2FGckV4QkRXaFdXUkV4VDE3SlpnX1g5T3A3M3JtbFM0VXRrMzFzNFFPZ1djbXZjd3dNaWF6X3d3NnpnZ2xhQ2p3Qk1CanZIU3h0QUZzN0dDZGczQzdrMXNnSFkxcUUxeldIejl3MDNBd1FJOS1yM2l5ZzkxS3hxUzFzUFZrTjFqU3R0Y201SDBqbTNRNE9qaHBJS0FkYVFVNWx2NVdQR2dDRHUtUE1Gejk3X0RNWFE?oc=5",
+          "published": "Fri, 04 Dec 2026 12:39:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Dixon Technologies DIXON Institutional Meet DAM Capital Dec 2026 Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 32.569763941944444,
+          "id": "b1145f8abfc8"
+        },
+        {
+          "title": "PM Modi launches HCL-Foxconn semiconductor unit in UP, says India moving towards chip self-reliance - DD News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMHZTOHFWak11cXBub0lwX0k2azVXbFhwa1NBOFhFR1ZJTVU4Qm1kTlhWT01FalRNZk1PWFFHUV9rSjRPOTViNnBCbkU4SHVWbWZHRFRnNFJwWnhQdWdTVEd6VXJUTkhFNVMwTmRwclEtYlktNW9jcllfUXREUGVORnp4TFE5T0VsRW03cWZEZlltTF9TX2wySFJHQkhRT0RlWU5vZVFrTFZLb3hvUkU2bGxETzdCUkJ6SjFnU1JVYjBIUQ?oc=5",
+          "published": "Fri, 04 Dec 2026 08:58:05 GMT",
+          "source": "DD News",
+          "summary": "PM Modi launches HCL-Foxconn semiconductor unit in UP, says India moving towards chip self-reliance DD News",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 36.251708386388884,
+          "id": "87e21ab2ba4f"
+        },
+        {
+          "title": "Global Partners line up for Tata Electronics' Dholera Fab as India's semicon city takes shape - Big News Network.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRGFZemlTcnhENlFQMHBreDNhSTF2NGFPYUJpQ21ENWtNbjRWNHgzN01zVDA2NlF1V3hpazdqeTdXaXl3LTBmcDdYZjRKdk1PSE80dTR0N0Fmcm16dk5GS3Zua0sxUTdfc3dqd2x3QS1wRTcxTHRYZlVlZUcxZWpiM0s2RTJZMGNSM3lXOF9wdW9DbGdoaXlOOXIyUGNCczJINEdZcWVVS1pYYzE2alQ0dW81T0Vaem1Rc0FZaUNfNWZQX0dvblZ0TllFR0ZLbnZWVXc?oc=5",
+          "published": "Thu, 03 Dec 2026 10:45:00 GMT",
+          "source": "Big News Network.com",
+          "summary": "Global Partners line up for Tata Electronics' Dholera Fab as India's semicon city takes shape Big News Network.com",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 58.46976394194444,
+          "id": "c60711fa3137"
+        },
+        {
+          "title": "Sanford Plans Larger Electronics Manufacturing Unit In India Amid Pan-India Expansion - Electronics For You BUSINESS",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbXZCUTg3ZC1qOG81bm1UeFVZRklOZlNKSllFMF9rOGZycGZXb2p2TXVUWFBFY1ZFM295dGIxcHFMRGRNS013NjlvNUdMdTdraGxubmFXWVo0Z2pCZ0hRa2pLOENsTDNuSE8wRHFrbkdaTGFUaTdnLUZCMXhsNHFiTGNVUGZpU3NGV05kejE0N1FBR0VPMjIxa2dBdmhuR3c2TnF1SkViaEJaUkxqQURvVVhZbkZoN3lBRG9EVTNCRWhkTWlXWEVmNTVhdkdUcVU?oc=5",
+          "published": "Thu, 03 Dec 2026 07:49:14 GMT",
+          "source": "Electronics For You BUSINESS",
+          "summary": "Sanford Plans Larger Electronics Manufacturing Unit In India Amid Pan-India Expansion Electronics For You BUSINESS",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 61.399208386388885,
+          "id": "adaadedda98e"
+        },
+        {
+          "title": "SEMICON India 2026: India’s semiconductor push moves from ambition to ecosystem - DD News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2JVeFRFLXo1RmttWEh5aXczb0pRaHFJUm9SOFFHVms2eDZVdzlCVUFXX1Njc2JSbUtiVURvUkRxNEdKLVdCWmdsYXJNcGN6RlZmdzRoS09WXzZsRmQ1QlpybGZmR1Vlanc2VEpUQTkwUUQ4LWRNSlJGNUUyV2xmcDFFWEZvellqVG4zVHUxa2p4TFRqR2FKdDQ0UEFSYjFQMEdCdjZB?oc=5",
+          "published": "Thu, 03 Dec 2026 06:34:09 GMT",
+          "source": "DD News",
+          "summary": "SEMICON India 2026: India’s semiconductor push moves from ambition to ecosystem DD News",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 62.650597275277775,
+          "id": "23c55ae1748b"
+        }
+      ]
+    },
+    {
+      "name": "Power-grid equipment & capital goods",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 17,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Manufacturing Momentum:Building a Self-Reliant India - www.pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRmtvLV9MbC1nX2RudWdiZ2xQUnpCRmtTTU0xNkF2eV96Zi1kUUhkVjlrMWNGUkVKZzZXRUdEQjN0eGZRS3AxSm1BWC0tbnVHOXU2LUJDNlR1eDVpY1B0N09Ga01xUG9XSzVRejNpOHRvREdBS3c?oc=5",
+          "published": "Sat, 05 Dec 2026 12:11:56 GMT",
+          "source": "www.pib.gov.in",
+          "summary": "Manufacturing Momentum:Building a Self-Reliant India www.pib.gov.in",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 9.020875053055557,
+          "id": "2bf5670f062a"
+        },
+        {
+          "title": "Electronics Components Manufacturing Scheme - pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44bktNV3VBQklqdFpqTVczRHpnSzY4b2NVTS1WT2ViUklfWWRrY3JoTUxqU2NVdVlkWEF1ZXl1Y24xU3IyczNOQ0tmSzlvRmJVWml2MG0wS0Jha2xfUnhNUFVkVE93bmpEd2hfVWM5a1BOOXFXbXBz?oc=5",
+          "published": "Sat, 05 Dec 2026 10:08:52 GMT",
+          "source": "pib.gov.in",
+          "summary": "Electronics Components Manufacturing Scheme pib.gov.in",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 11.071986164166667,
+          "id": "693ff0373b8e"
+        },
+        {
+          "title": "Iceberg Organic targets Rs 750 crore revenue with 100+ outlets by 2029; plans Rs 100 crore manufacturing inv.. - ET Retail",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQb0twQ1RQdmM4WWhtbW9HVnhxbzdUdXhneDdZaUdQaXJEQ3VVdFRUWl82WEgzdzRRUjhrMHFzNHByZHE0ZG4wYzZ3QU1Xa3FPWENxQ2hTYVd5YnpjUVRUY3hDZjVCNnMtdkxHRExuQXpxdzNtd1dxT21GRWs5Q0thWkZhUWlOYm00RFFMcGpfR1IzWGdaVUpKT1BVeWttdXBNdTJTVlhTc1NxUEJtdnFBemRfWENGcjFNbzNtemVObkt3cVpjRk9xNnFGMFg5OUViaG1XOEJLU2ZxVWVXY1RGdUdTQi1IZjZtQXVwc2tJeFU0cEZEVGQxSzUzbUd1U01lOTJJU0UycVo2aUd3WkRYc3JkblA0eGpjZjFYSGZmUnd6U3I3enZwTnNZbzJiTE9zOFdB0gGzAkFVX3lxTFBvS3BDVFB2YzhZaG1tb0dWeHFvN1R1eGd4N1lpR1BpckRDdVV0VFRaXzZYSDN3NFFSOGswcXM0cHJkcTRkbjBjNndBTVdrcU9YQ3FDaFNhV3liemNRVFRjeENmNUI2cy12TEdETG5BenF3M213V3FPbUZFazlDS2FaRmFRaU5ibTREUUxwal9HUjNYZ1pVSkpPUFV5a211cE11MlNWWFNzU3FQQm12cUF6ZF9YQ0ZyMU1vM216ZU5uS3dxWmNGT3E2cUYwWDk5RWJobVc4QktTZnFVZVdjVEZ1R1NCLUhmNm1BdXBza0l4VTRwRkRUZDFLNTNtR3VTTWU5MklTRTJxWjZpR3daRFhzcmRuUDR4amNmMVhIZmZSd3pTcjd6dnBOc1lvMmJMT3M4V0E?oc=5",
+          "published": "Sat, 05 Dec 2026 03:23:36 GMT",
+          "source": "ET Retail",
+          "summary": "Iceberg Organic targets Rs 750 crore revenue with 100+ outlets by 2029; plans Rs 100 crore manufacturing inv.. ET Retail",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.826430608611112,
+          "id": "cc49cb5f2b29"
+        },
+        {
+          "title": "India Boosts Clean Energy Manufacturing And Domestic Supply Chains - Sarkaritel.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWVpqNWlvRkFscWZNQzJ4MldhTkVRZXg5MDlvYlRtQVdJZEZnb3JfakZ3UHB6YUx4d1BNNXd3aU5QZ1Y4bnBRNmV0bG1nRHhVdEQtUzd0NDRTbHM0dXdYNWtHbjNJNmpFS0p2OUU4UFZaUUUwWTh5YzM4VHl1VjhsRkdlNnEwd1JYcGc?oc=5",
+          "published": "Sat, 05 Dec 2026 00:57:14 GMT",
+          "source": "Sarkaritel.com",
+          "summary": "India Boosts Clean Energy Manufacturing And Domestic Supply Chains Sarkaritel.com",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 20.265875053055552,
+          "id": "7a722f080844"
+        },
+        {
+          "title": "Electronic Manufacturing Stocks in India 2026 - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jd1RSbVkwcURGUFdxSHV5UWd1UU1pNlBkMzA0N1pqNXBrYnFuMGVhMTd1OEZZdlFMNzFGN1c2Z0JfYzVoelFhOHVaYkt1ck5JX21aOVp0ckRwalNtZ1NvcWJCV0JXVVlwM3MxRC1GZW1CenZI?oc=5",
+          "published": "Fri, 04 Dec 2026 14:58:08 GMT",
+          "source": "HDFC Sky",
+          "summary": "Electronic Manufacturing Stocks in India 2026 HDFC Sky",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 30.250875053055555,
+          "id": "94deca3090a2"
+        },
+        {
+          "title": "OECD raises India FY27 growth forecast to 7.5% - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVJLTkg3YXhBdmxBVzY3c2tLM2R6bk0wakZYSERQWU9lYWg5N0lhMHA3S2cwejlxUzI5MEp3c3RsZ3dqZklHTHAzZ2d0SEtDaGJwQjhza3JXbWVkUEUtdThEWm9zOUVUcUpWM2Jxd1YwUEFOUFVsY1RfTVBVbVViZThEdVM0U0lldlUwd1MzT0FiQ2tyZG1tV0VGQjNvcXpucXRqeTFjMDFCVlXSAasBQVVfeXFMT0FSS05IN2F4QXZsQVc2N3NrSzNkem5NMGpGWEhEUFlPZWFoOTdJYTBwN0tnMHo5cVMyOTBKd3N0bGd3amZJR0xwM2dndEhLQ2hicEI4c2tyV21lZFBFLXU4RFpvczlFVHFKVjNicXdWMFBBTlBVbGNUX01QVW1VYmU4RHVTNFNJZXZVMHdTM09BYkNrcmRtbVdFRkIzb3F6bnF0ankxYzAxQlZV?oc=5",
+          "published": "Fri, 04 Dec 2026 13:10:32 GMT",
+          "source": "The Financial Express",
+          "summary": "OECD raises India FY27 growth forecast to 7.5% The Financial Express",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 32.04420838638889,
+          "id": "1893d7a5ce22"
+        },
+        {
+          "title": "India Strengthens Clean Energy Manufacturing with Push for Domestic Supply Chains - Dainik Jagran MP CG",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXVXV1luRm9MeDlJNjlnZUQyaUh5U2xiV0tDTTVTbDJDbm93SGttRHJvdElTWjhIOVI5UHRuQkxfUElFZ2JUdVk2UnVWLW9GTUwxRjBKNWxFelpEQ1VySHBRU2YtbDJkWHRGQ0l5V0gtcnhwdzlaWkNnWlNMMDZFUzhKSjNfSXowc1ZndThnN2taSVQ0Y1VQaE9WMzRybFk3UmdJT2pNdmFON1RzNGM2Z0RyY1VmQlpsNHoyNENQck9vRnltZXRZNG1HV3htUnc?oc=5",
+          "published": "Fri, 04 Dec 2026 12:24:20 GMT",
+          "source": "Dainik Jagran MP CG",
+          "summary": "India Strengthens Clean Energy Manufacturing with Push for Domestic Supply Chains Dainik Jagran MP CG",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 32.814208386388884,
+          "id": "9893e16e6583"
+        },
+        {
+          "title": "Government Notifies ₹62,500 Crore Mobile Phone Manufacturing Scheme to Boost Domestic Value Addition - DD News",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQzViN01PNm1DZkxad1VBcGpSOUctczk1aGFvY1gyY2RTVVF6bEVvTXZ3TXd0SXFBZFBPVkZSbWRvVnotd0w4eXIwc2NhSDJXNEhQVS1lU3cwc0NFNFQ1X20xTzVfbUpwNVFvOEE1YjBZWng2Rzl2bzZ6TVVHNnltZmY0VjR4a1hud2x5djhKVnNZNl8zVWV0cDVCOUV6c0dQV2t5ZzMyWmQyeWNqRy1vd2FRTmRqc1VlZ3F1cmlpMlFHSlRsQi1IajY1Z3Z6UQ?oc=5",
+          "published": "Fri, 04 Dec 2026 08:31:58 GMT",
+          "source": "DD News",
+          "summary": "Government Notifies ₹62,500 Crore Mobile Phone Manufacturing Scheme to Boost Domestic Value Addition DD News",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 36.68698616416666,
+          "id": "6a1806f59d0c"
+        }
+      ]
+    },
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Water & waste infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "CROMPTON",
+      "company": "Crompton Greaves Consumer Electricals Ltd.",
+      "industry": "Consumer Durables",
+      "sector": "Renewable energy & storage",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 25,
+      "sector_score": 16,
+      "catalyst_score": 12,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "crompton greaves",
+      "catalyst": {
+        "title": "Crompton Greaves MSEDCL Solar Order Worth Rs 36.78 Crore - Kalkine India",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaU1BMXBBRXg2Vm9ldzVBVUk5SzZudC1vU0NCNmxSM2RIakFXTkhTX1ZTeUJUdkRaOWxvZnY4MTRhcDJIZktwSnBhVGxPSGhDZXJlTWVmUXFWNm5jYm9IQ1gzYmF0RFFjbV9hdEpvYUh4ZWdDMUxVempsUFF5Zlo5ZmZxQWV2V0lFNndfTmxSRmZkMXRfMjNJNHRheU5LTUUxdUM3V0JrU1k0eXRDRUpNRUhkT0JwZGlwT2UyMHVB?oc=5",
+        "published": "Sat, 05 Dec 2026 13:31:00 GMT",
+        "source": "Kalkine India",
+        "summary": "Crompton Greaves MSEDCL Solar Order Worth Rs 36.78 Crore Kalkine India",
+        "sector": "Renewable energy & storage",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 7.703097275277778,
+        "id": "ae7426ed5060"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "CYIENT",
+      "company": "Cyient Ltd.",
+      "industry": "Information Technology",
+      "sector": "Data centres & digital infrastructure",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "HIGH",
+      "total_score": 20,
+      "sector_score": 11,
+      "catalyst_score": 12,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "cyient",
+      "catalyst": {
+        "title": "Cyient Bags $145M Telecom Order in Europe - Electronics For You BUSINESS",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVA4Z2NZYUxjenU3Skl6bW9jaG02WVhDT1AxNEV4WU1HYllJZk9PR0M1R1NGS2ZqaWlKc1ZmLW9LMWx5M0Vta3Q2bmJTX3JnT2FtaEdOSFZSTG9DM3dBeEJGUHM2Z055MnYybk5ZRy1CZXloaEsyWmczTWw5R1F1dkRfNDFMN2diUmdtRlNFSUFSQkU?oc=5",
+        "published": "Fri, 04 Dec 2026 07:56:32 GMT",
+        "source": "Electronics For You BUSINESS",
+        "summary": "Cyient Bags $145M Telecom Order in Europe Electronics For You BUSINESS",
+        "sector": "Data centres & digital infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 37.27754171972222,
+        "id": "31751aa237f8"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "Cyient Shares Rally 10.32% to 52-Week High of ₹1,352 After European Arm Secures Telecom Order Worth $145 Million - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX3ZXUmE0MERINDB6YUZ5WUUzM2REVFZtZEhVVXJycHp2S2pIQ3poYVdaQVN4WHVKMGV3UUsteERWbHk0ekUtVHpVOGJNc3RRWEpCbzNHd3h6R1lGUmJLOC0wRFRfeEw3cW5FeFVTLWNSbDBrU0I3RExMektNWE9EeVdHMGR2QVJJbm1RS2FRX1JDVHpsdUJBWV8xUUNSTUJNMFZRbmt4RTNzcjRoSlo2X3c4UTBKOFZEemtrejd5aTdEbkN6RkdTMUZqRVlUOTV1WU5TOTlMRjBSZXNYR1RF?oc=5",
+          "published": "Thu, 03 Dec 2026 09:20:40 GMT",
+          "source": "Kotak Neo",
+          "summary": "Cyient Shares Rally 10.32% to 52-Week High of ₹1,352 After European Arm Secures Telecom Order Worth $145 Million Kotak Neo",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 59.8753194975,
+          "id": "2ac6a796b68d"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    }
+  ],
+  "near_misses": [
+    {
+      "symbol": "AMBER",
+      "company": "Amber Enterprises India Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Dixon Technologies, Amber Enterprises shares in focus as electronics brands cut features, use cheaper components to protect margins amid rising costs - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNd2tIX0VfNUVRR1UxRDVLMDdjTWxPSktLWm1JY1hNclJGOWgtQ2hnRWFXMFJhTVJQbEhKS2tvOWpIVkRhcGgyWXlDa1VfLUtDOUlLVlpPVGNQaUc3emwyV0tqNmNMYXZKdUwzbk80d1VidWJRVGZ3dU45ZHlpYm9oeVBqNDFacU5yV2hRUmgwaXg2XzFscTVrRlJlTFFKRl9uZl92MElMYm1xMC1ITXE5MWlEemg3dC1JS0cxSDVtVlA2ODY0a2pfMEhobmdRY05nTHhjMFVBM1o3MlpUQXM3b2c3UjBOOUFSV0h5TkdZb053UE43OG9PTm9pNkR6bjNXSi1MR0FDNFRjVlM5dWJuSTJwTnliWXVLbk5kNWJyamZSZw?oc=5",
+          "published": "Thu, 03 Dec 2026 03:52:45 GMT",
+          "source": "Business Upturn",
+          "summary": "Dixon Technologies, Amber Enterprises shares in focus as electronics brands cut features, use cheaper components to protect margins amid rising costs Business Upturn",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 65.34059727527777,
+          "id": "9f024f7a3e74"
+        }
+      ]
+    },
+    {
+      "symbol": "CLEAN",
+      "company": "Clean Science and Technology Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "India’s Clean Energy Manufacturing: Strengthening the Domestic Supply Chain - www.pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bHZ2WjJ0Z2JoOVBGNV8yMU1jQWZqQzRsWEwzSHA3eDVucHlXUjFjSVJYQnh6N1FEc3RadnlmWkRaLU16UngwMU91VndjODFGV0VwUENzTW92TTJ1MDh1T3lxeUNFUVJKMDBaVXQ4LWRCS3NqTWlwNVVUcw?oc=5",
+          "published": "Fri, 04 Dec 2026 07:12:00 GMT",
+          "source": "www.pib.gov.in",
+          "summary": "India’s Clean Energy Manufacturing: Strengthening the Domestic Supply Chain www.pib.gov.in",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 38.01976394194444,
+          "id": "3ae3378d3d3f"
+        },
+        {
+          "title": "India Boosts Clean Energy Manufacturing And Domestic Supply Chains - Sarkaritel.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWVpqNWlvRkFscWZNQzJ4MldhTkVRZXg5MDlvYlRtQVdJZEZnb3JfakZ3UHB6YUx4d1BNNXd3aU5QZ1Y4bnBRNmV0bG1nRHhVdEQtUzd0NDRTbHM0dXdYNWtHbjNJNmpFS0p2OUU4UFZaUUUwWTh5YzM4VHl1VjhsRkdlNnEwd1JYcGc?oc=5",
+          "published": "Sat, 05 Dec 2026 00:57:14 GMT",
+          "source": "Sarkaritel.com",
+          "summary": "India Boosts Clean Energy Manufacturing And Domestic Supply Chains Sarkaritel.com",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 20.265875053055552,
+          "id": "7a722f080844"
+        },
+        {
+          "title": "India Strengthens Clean Energy Manufacturing with Push for Domestic Supply Chains - Dainik Jagran MP CG",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXVXV1luRm9MeDlJNjlnZUQyaUh5U2xiV0tDTTVTbDJDbm93SGttRHJvdElTWjhIOVI5UHRuQkxfUElFZ2JUdVk2UnVWLW9GTUwxRjBKNWxFelpEQ1VySHBRU2YtbDJkWHRGQ0l5V0gtcnhwdzlaWkNnWlNMMDZFUzhKSjNfSXowc1ZndThnN2taSVQ0Y1VQaE9WMzRybFk3UmdJT2pNdmFON1RzNGM2Z0RyY1VmQlpsNHoyNENQck9vRnltZXRZNG1HV3htUnc?oc=5",
+          "published": "Fri, 04 Dec 2026 12:24:20 GMT",
+          "source": "Dainik Jagran MP CG",
+          "summary": "India Strengthens Clean Energy Manufacturing with Push for Domestic Supply Chains Dainik Jagran MP CG",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 32.814208386388884,
+          "id": "9893e16e6583"
+        },
+        {
+          "title": "India Builds Domestic Clean Energy Supply Chain With Major Push in Solar, Wind and Battery Manufacturing - Content Media Solution",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYUJCT3Y2OGxJTFFIUHFyRWROUlBBc3p2dnYwVW1qUjNSMlRPcnJhZUVQTnB6UmNFbnBKYk5xbjBVdGdwVXpmVy1hOHNIVloydnppQTdMdExGakFyZWhtdDdFeEhwN0dsbFJ1TWNNb0Q0N3ZMZXZZQzA2NGlSeGd6c0U1Wm5qZTZNN0tpOGxuTnFVWi1aa2RhSFBVb1BuMU5KY2VNRG5sRU5MY0hFV3hLYkVpSkJYM1JmT2RhWHpBMm1BVmNLSmlKcTRJM2MtZ0s0NE1fcUpKNUhjSS1JOTJFRUp2cFbSAeQBQVVfeXFMTWFCQk92NjhsSUxRSFBxckVkTlJQQXN6dnZ2MFVtalIzUjJUT3JyYWVFUE5welJjRW5wSmJOcW4wVXRncFV6ZlctYThzSFZaMnZ6aUE3THRMRmpBcmVobXQ3RXhIcDdHbGxSdU1jTW9ENDd2TGV2WUMwNjRpUnhnenNFNVpuamU2TTdLaThsbk5xVVotWmtkYUhQVW9QbjFOSmNlTURubEVOTGNIRVd4S2JFaUpCWDNSZk9kYVh6QTJtQVZjS0ppSnE0STNjLWdLNDRNX3FKSjVIY0ktSTkyRUVKdnBW?oc=5",
+          "published": "Fri, 04 Dec 2026 07:31:47 GMT",
+          "source": "Content Media Solution",
+          "summary": "India Builds Domestic Clean Energy Supply Chain With Major Push in Solar, Wind and Battery Manufacturing Content Media Solution",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 37.69004171972222,
+          "id": "51b3b74865c1"
+        }
+      ]
+    },
+    {
+      "symbol": "GRAPHITE",
+      "company": "Graphite India Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "NITI Aayog Flags Silicon Graphite Anodes to Boost India's Battery Storage - Industry Odisha",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYm1DMmJuS2lEbFVPc2FZMXBZbC1YTW9iYXg4M1lPSlhxVHNnOHFkMlp3eFo3VUxmT2dkM1lZaDdKQmw3ck5ER2NZZFAyV1ladmYxWm1JeXNqT0oyZU1WSjA4R0M5UWtGQThHOUI4NjFmZEhJTjhVeUJDUlBmaXVtWUtfNjNidzl6aTAydHBCa2I3bFRVZG84OUM2YnNyb1hlNW1uUWxVeFF5WENhTGdv?oc=5",
+          "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+          "source": "Industry Odisha",
+          "summary": "NITI Aayog Flags Silicon Graphite Anodes to Boost India's Battery Storage Industry Odisha",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 61.21976394194444,
+          "id": "1f9f9eba5c9e"
+        }
+      ]
+    },
+    {
+      "symbol": "URBANCO",
+      "company": "Urban Company Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Zetwerk battery storage deal expands energy capabilities - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yTWljX2FoYVVwMmdWbUJoRW04N21nWDNpSTZ2MXR6WnZzVFBybmd3WlEwMVhnTFFiUElxdlJjTFYyNlE3elcteDhGSTZxNjVPeWVtb2FidmtrTDlwM0xkT1hOaUVmUFBZTENWQXFEejNLSzlGbG4wVTBR?oc=5",
+          "published": "Fri, 04 Dec 2026 15:23:47 GMT",
+          "source": "Urban Acres",
+          "summary": "Zetwerk battery storage deal expands energy capabilities Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 29.823375053055553,
+          "id": "0b8054e2e2e8"
+        },
+        {
+          "title": "Zetwerk expands battery storage reach with OGO deal - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mV2gzeWh2MXA3RVBIdm5yMmZ5Tk5IUUxaSXNfenk1SjQ5ZUlhU2pNcDFJZktzdFBrdjUtTV9JN25RRFFLUGk3aDdPcGo2NjBZY003OW1MLWhSYmZtZHpETjF6R3NMWkxzWjlKWkdUNC1xMjJLOWZPSUZn?oc=5",
+          "published": "Fri, 04 Dec 2026 09:21:54 GMT",
+          "source": "Urban Acres",
+          "summary": "Zetwerk expands battery storage reach with OGO deal Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 35.85476394194444,
+          "id": "271687445afb"
+        }
+      ]
+    }
+  ]
+}
