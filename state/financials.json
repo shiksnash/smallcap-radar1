@@ -116,5 +116,19 @@
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
+  },
+  "BLS": {
+    "fetched_at": "2026-12-05T10:58:41.539954+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "UCOBANK": {
+    "fetched_at": "2026-12-05T10:58:43.811574+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   }
 }

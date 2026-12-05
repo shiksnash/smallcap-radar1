@@ -1,23 +1,23 @@
 {
   "meta": {
     "version": "2.1",
-    "generated_at_utc": "2026-12-04T21:26:03.418137+00:00",
-    "generated_at_ist": "2026-12-05T02:56:03.418137+05:30",
+    "generated_at_utc": "2026-12-05T10:58:21.925911+00:00",
+    "generated_at_ist": "2026-12-05T16:28:21.925911+05:30",
     "universe_count": 250,
     "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
-    "news_items_seen": 344,
-    "candidate_count": 1,
+    "news_items_seen": 588,
+    "candidate_count": 3,
     "flagged_count": 0,
-    "direct_count": 1,
+    "direct_count": 3,
     "adjacent_count": 0,
     "value_chain_mappings_loaded": 14,
-    "company_match_evidence_count": 12,
+    "company_match_evidence_count": 95,
     "source_health": [
       {
         "source": "NSE Corporate Announcements",
         "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
         "status": "OK",
-        "items": 5,
+        "items": 250,
         "message": ""
       },
       {
@@ -31,28 +31,28 @@
         "source": "Google News · Defence & aerospace",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 120,
+        "items": 118,
         "message": ""
       },
       {
         "source": "Google News · Electronics & semiconductors",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 107,
+        "items": 97,
         "message": ""
       },
       {
         "source": "Google News · Power-grid equipment & capital goods",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 60,
+        "items": 56,
         "message": ""
       },
       {
         "source": "Google News · Renewable energy & storage",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 145,
+        "items": 138,
         "message": ""
       },
       {
@@ -66,42 +66,42 @@
         "source": "Google News · Industrial manufacturing",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 105,
+        "items": 99,
         "message": ""
       },
       {
         "source": "Google News · Healthcare & pharmaceuticals",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 108,
+        "items": 107,
         "message": ""
       },
       {
         "source": "Google News · Data centres & digital infrastructure",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 11,
+        "items": 10,
         "message": ""
       },
       {
         "source": "Google News · Water & waste infrastructure",
         "url": "Google News RSS",
-        "status": "PARTIAL",
+        "status": "OK",
         "items": 48,
-        "message": "Feed returned no usable items: Google News · Water & waste infrastructure"
+        "message": ""
       }
     ],
     "collection_stats": {
-      "raw_items": 1010,
-      "deduplicated_items": 399,
-      "india_relevant_items": 344,
-      "irrelevant_items_filtered": 55,
-      "stale_items_filtered": 610,
-      "exchange_items": 255,
-      "google_items": 755
+      "raw_items": 1224,
+      "deduplicated_items": 628,
+      "india_relevant_items": 588,
+      "irrelevant_items_filtered": 40,
+      "stale_items_filtered": 593,
+      "exchange_items": 500,
+      "google_items": 724
     },
     "warnings": [
-      "Google News discovery had 2 failed/empty sector queries; see source health."
+      "Google News discovery had 1 failed/empty sector queries; see source health."
     ],
     "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
   },
@@ -112,20 +112,32 @@
   "sectors": [
     {
       "name": "Defence & aerospace",
-      "score": 21,
+      "score": 20,
       "direction": "BULLISH",
       "score_components": {
         "volume": 7,
         "source_quality": 2,
         "breadth": 5,
-        "recency": 3,
+        "recency": 2,
         "momentum": 4,
         "negative_penalty": 0
       },
-      "evidence_count": 43,
-      "positive_count": 21,
+      "evidence_count": 38,
+      "positive_count": 20,
       "negative_count": 0,
       "evidence": [
+        {
+          "title": "Paras Defence signs exclusive Airbus drone partnership for Indian forces - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2tQMEl6Y1BwQmxKS2d4VVB5Mk95b3Y2eHBvRTRTODdaNlM0VTc5NEtJVW12QUNnRzNMZENLR1gwVEZGTzNVQl9YdUF2TURNMzgwYUkwd0NIVGhWR2pDTWtBZFljU05aMWFOZUgyMWNWVE1jUnZ0LXB4UlM3dWhxQjhfWUNuaDlCZkFuSjZIUFlCVnhycTdWRnMyQjczWDZWa2xOdVFNNVNKT0tFOU95ZF8yQklreGNsUl9FWmdrazVHSHc?oc=5",
+          "published": "Fri, 04 Dec 2026 20:34:58 GMT",
+          "source": "scanx.trade",
+          "summary": "Paras Defence signs exclusive Airbus drone partnership for Indian forces scanx.trade",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.389979419722222,
+          "id": "2aca4003485b"
+        },
         {
           "title": "India's Defence Strength Powering National Security through Self-Reliance - pib.gov.in",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
@@ -135,32 +147,44 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 5,
-          "age_hours": 4.4156717047222225,
+          "age_hours": 17.95414608638889,
           "id": "f4503c2d811e"
         },
         {
           "title": "Why India And Tanzania Talking Drone Co-production Is Bigger Than Jaipur - ИФЗ РАН",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHNkQWFzUWU2eDdQalU5UUFRQklkbW5ETUNzeDc1bUJndl9TakFIU2haYWZFNVBVUnluSVlEWFQ1T3JpOTFNaWJvSEFNandaa29LTXpKeF9VTHBsQU53eFEtNTg4RmlyZTZRc0M3QlVKWFgya19CMGNNX2sxOEFHUG10YUcxeGdr?oc=5",
-          "published": "Fri, 04 Dec 2026 12:24:29 GMT",
+          "published": "Fri, 04 Dec 2026 14:27:34 GMT",
           "source": "ИФЗ РАН",
           "summary": "Why India And Tanzania Talking Drone Co-production Is Bigger Than Jaipur ИФЗ РАН",
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 9.026227260277778,
+          "age_hours": 20.513312753055555,
           "id": "b74d007d2983"
         },
         {
+          "title": "Raksha Mantri invites senior leadership of friendly countries and global industry representatives to participate in Aero India 2027; calls for co-creation, co-production and resilient partnerships for a secure & peaceful world - pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqMHdlN1dGQkMxZXBrRWF6a01vQnFFRlBxRHExSkRJaTl4TDRnRmJBdWRZUjQ4a0dHc0Zic3d5ZXVjUlRsc25NeC10ZHB4U1hIVmFkQTZic2E5am5UN1RFMFRhQQ?oc=5",
+          "published": "Fri, 04 Dec 2026 13:42:00 GMT",
+          "source": "pib.gov.in",
+          "summary": "Raksha Mantri invites senior leadership of friendly countries and global industry representatives to participate in Aero India 2027; calls for co-creation, co-production and resilient partnerships for a secure & peaceful world pib.gov.in",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 21.2727571975,
+          "id": "b85ede8d4c2e"
+        },
+        {
           "title": "Paras Defence partners Airbus for Uncrewed Aerial Systems in India - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbklKYUtEZFo1c1ItdnpuYXQyck9vWEN3cDJoQzlCMFFRallwUVlzMXNlejBNQXM0eFdrdVM0aUpFV19GbVJjRE9lZWdHTlY4SlRsdDZjZV9meHdHSUVUSUItVzNGQ3kwaHkyS0VpclczS3B6SG1EZkZMcHRmOFIxQy0zNmZ4VDIyMmRxX0ljVUl2OFphTEpPN1RGVVZsTXNYMm9tRUxjTUd3empjUTBSUlJXOXZzMXBKSEdfaUw3VXRtMlJKMHMxUk1Ua9IBywFBVV95cUxQbklKYUtEZFo1c1ItdnpuYXQyck9vWEN3cDJoQzlCMFFRallwUVlzMXNlejBNQXM0eFdrdVM0aUpFV19GbVJjRE9lZWdHTlY4SlRsdDZjZV9meHdHSUVUSUItVzNGQ3kwaHkyS0VpclczS3B6SG1EZkZMcHRmOFIxQy0zNmZ4VDIyMmRxX0ljVUl2OFphTEpPN1RGVVZsTXNYMm9tRUxjTUd3empjUTBSUlJXOXZzMXBKSEdfaUw3VXRtMlJKMHMxUk1Uaw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcDNOVUtCUVowVlhDOW1LV0xySjFKSFNnRzhXNDBicHZBSmpOWUREX3ZXZV94VksxSnNjQTBOb3FVcURTdWxqOE0wQmJmWi14dGx0YUNsVzBIVmV3aU03dERkX3JXVmZZdFA0S2p0V2FNd1luLWxvSmotOXlDOTdfLTNlTVRQUVpSeTVEWklRcW1uNEYtZUFmdWpMNDZ0UW54ZW1uRHA5Vmd0QnlaandGUkFtWllqeGhfYnp6eFMyckwyX0Fj0gHLAUFVX3lxTFBuSUphS0RkWjVzUi12em5hdDJyT29YQ3dwMmhDOUIwUVFqWXBRWXMxc2V6ME1BczR4V2t1UzRpSkVXX0ZtUmNET2VlZ0dOVjhKVGx0NmNlX2Z4d0dJRVRJQi1XM0ZDeTBoeTJLRWlyVzNLcHpIbURmRkxwdGY4UjFDLTM2ZnhUMjIyZHFfSWNVSXY4WmFMSk83VEZVVmxNc1gyb21FTGNNR3d6amNRMFJSUlc5dnMxcEpIR19pTDdVdG0yUkowczFSTVRr?oc=5",
           "published": "Fri, 04 Dec 2026 11:57:04 GMT",
           "source": "The Financial Express",
           "summary": "Paras Defence partners Airbus for Uncrewed Aerial Systems in India The Financial Express",
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 9.483171704722222,
-          "id": "f8e0199fc89a"
+          "age_hours": 23.021646086388888,
+          "id": "07671dfc6d71"
         },
         {
           "title": "Airbus selects Paras Defence for Uncrewed Aerial Systems partnership in India - Business Upturn",
@@ -171,32 +195,8 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 10.9234494825,
+          "age_hours": 24.461923864166668,
           "id": "6d65090ef5a8"
-        },
-        {
-          "title": "BEML Share Price: Rs 767 Crore Mine Burier Order Explained - Univest",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQjhhbFFoaWxURWF3Sm95eFVxdU8ySkVVT1dCMkRTaXBMQm9yWXJzS29pb3V0VVVvd3NWX1c0eVZsYzBkOVlQUjBtZ05BOVZJZmtHNnY3aF9iTTNEN3h3UDlkTDBybWNMQjdjYm5zdWJBbUNScXoyYktCbXo0Z0RqMDRlNVFJWGhLdlJUN3ZnTkpwSlBCSklZZWxLZGNFNHB3aEJmZ0U1WVJYeTJsUm5MenJvR2hEM1EwTE9QR1c0ZUtNVFk?oc=5",
-          "published": "Fri, 04 Dec 2026 04:32:00 GMT",
-          "source": "Univest",
-          "summary": "BEML Share Price: Rs 767 Crore Mine Burier Order Explained Univest",
-          "sector": "Defence & aerospace",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 16.9009494825,
-          "id": "95d0288db70b"
-        },
-        {
-          "title": "BEML (NSE:BEML) Unveils Record Domestic and Export Order Books in December 2026 Investor Presentation - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU1hVN3ZUV095TUJhVkxMRHlOWEktbGFENHM2c2xGeEgxLVI1WFBFcGVPQk92ZlRUMzJNSDF3QzBZX25UMTlNeTc1REk5VDltQVNUUVVzVmJKYjJqbW0xRnROOUlrMXUya013S0dGSWlLbWpRZ0FaNVcyM2VFVHJhMGRYemtybWdKTkRpN2FMcU54RkEtal92RUFJZTVxWVU4VU56RVVKRkw4SnNoRE1nUWZIbHlBei1JekpZYlFicUhrN0RxNHRoTW9rb1JPNWxEQjJWZnltQkk5NzZGVkE?oc=5",
-          "published": "Fri, 04 Dec 2026 03:47:00 GMT",
-          "source": "Kalkine Media",
-          "summary": "BEML (NSE:BEML) Unveils Record Domestic and Export Order Books in December 2026 Investor Presentation Kalkine Media",
-          "sector": "Defence & aerospace",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 17.6509494825,
-          "id": "435479fa2232"
         },
         {
           "title": "BEML NSE:BEML Investor Meet December 2026 Key Highlights - Kalkine India",
@@ -207,32 +207,122 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 17.6509494825,
+          "age_hours": 31.189423864166667,
           "id": "c752fe590c9c"
         },
         {
-          "title": "Larsen & Toubro to build two corvettes for the Indian Navy - Asian Military Review",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOME0wT2xtalpnSk5MaEZiTVYzVVFkZ25WV2hSbWdySWlHUUVhR0o0a3JESk5nUUVYUEdNdVY3ZHcyZzdlVWxnR2gya2xtM1dYOWhGRmZVME1STzUzaGwwWjdrVGVJeFpqTHlRVVJkUXdMSVVVX0RmbURaZDRiMEVBRHBtNWdadUZJbjg1dzJZUk93a3o2TTRJWW5uY3Bac2pRWndzZXB0dzc?oc=5",
-          "published": "Fri, 04 Dec 2026 02:19:50 GMT",
-          "source": "Asian Military Review",
-          "summary": "Larsen & Toubro to build two corvettes for the Indian Navy Asian Military Review",
+          "title": "BEML (NSE:BEML) Unveils Record Domestic and Export Order Books in December 2026 Investor Presentation - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU1hVN3ZUV095TUJhVkxMRHlOWEktbGFENHM2c2xGeEgxLVI1WFBFcGVPQk92ZlRUMzJNSDF3QzBZX25UMTlNeTc1REk5VDltQVNUUVVzVmJKYjJqbW0xRnROOUlrMXUya013S0dGSWlLbWpRZ0FaNVcyM2VFVHJhMGRYemtybWdKTkRpN2FMcU54RkEtal92RUFJZTVxWVU4VU56RVVKRkw4SnNoRE1nUWZIbHlBei1JekpZYlFicUhrN0RxNHRoTW9rb1JPNWxEQjJWZnltQkk5NzZGVkE?oc=5",
+          "published": "Fri, 04 Dec 2026 03:47:00 GMT",
+          "source": "Kalkine Media",
+          "summary": "BEML (NSE:BEML) Unveils Record Domestic and Export Order Books in December 2026 Investor Presentation Kalkine Media",
           "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 31.189423864166667,
+          "id": "435479fa2232"
+        }
+      ]
+    },
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 12,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 3,
+        "source_quality": 5,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 6,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Groww Mutual Fund - Groww Nifty India Railways PSU ETF",
+          "url": "",
+          "published": "05-Dec-2026 07:00:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "GROWWRAIL : Groww Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Groww Mutual Fund - Groww Nifty India Railways PSU ETF as on December 04, 2026 is Rs. 25.725. |SUBJECT: Declaration of NAV",
+          "sector": "Railways & transport infrastructure",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 19.10372726027778,
-          "id": "82ed6ae47a01"
+          "age_hours": 999.0,
+          "id": "c2a2001dbe81"
+        },
+        {
+          "title": "Vans Electroengineerings Ltd (544971)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a0c8d5ac-cb83-4552-aaa6-cc69a54b736a.pdf",
+          "published": "05-Dec-2026 13:28:54",
+          "source": "BSE Corporate Announcements",
+          "summary": "The Company received an order of Rs. 7,54,52,740/- (inclusive of all Duties and taxes) from Delhi Metro Rail Corporation Limited for testing and supply of 25KV Vacuum Circuit Breakers and Vacuum Interrupters.",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f15a7fcbcf25"
+        },
+        {
+          "title": "L&T Metro Rail (Hyderabad) Ltd (976645)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/18759c45-0cca-4555-9b68-410c38b8d241.pdf",
+          "published": "05-Dec-2026 11:36:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Enclosed intimation u/r 51",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "3f3e030cb030"
+        },
+        {
+          "title": "L&T Metro Rail (Hyderabad) Ltd (973698)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/18759c45-0cca-4555-9b68-410c38b8d241.pdf",
+          "published": "05-Dec-2026 11:36:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Enclosed intimation u/r 51",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "7f5c11c5f067"
+        },
+        {
+          "title": "L&T Metro Rail (Hyderabad) Ltd (973697)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/18759c45-0cca-4555-9b68-410c38b8d241.pdf",
+          "published": "05-Dec-2026 11:36:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Enclosed intimation u/r 51",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1dff308783e3"
+        },
+        {
+          "title": "L&T Metro Rail (Hyderabad) Ltd (953370)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/18759c45-0cca-4555-9b68-410c38b8d241.pdf",
+          "published": "05-Dec-2026 11:36:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Enclosed intimation u/r 51",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "6f2fde783de3"
         }
       ]
     },
     {
       "name": "Data centres & digital infrastructure",
-      "score": 13,
+      "score": 11,
       "direction": "BULLISH",
       "score_components": {
-        "volume": 4,
+        "volume": 3,
         "source_quality": 2,
         "breadth": 2,
-        "recency": 3,
+        "recency": 2,
         "momentum": 2,
         "negative_penalty": 0
       },
@@ -249,7 +339,7 @@
           "sector": "Data centres & digital infrastructure",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 13.49206059361111,
+          "age_hours": 27.030534975277778,
           "id": "31751aa237f8"
         },
         {
@@ -261,38 +351,74 @@
           "sector": "Data centres & digital infrastructure",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 36.089838371388886,
+          "age_hours": 49.62831275305555,
           "id": "2ac6a796b68d"
         }
       ]
     },
     {
       "name": "Renewable energy & storage",
-      "score": 11,
+      "score": 10,
       "direction": "BULLISH",
       "score_components": {
         "volume": 3,
         "source_quality": 2,
         "breadth": 1,
-        "recency": 4,
+        "recency": 3,
         "momentum": 1,
         "negative_penalty": 0
       },
-      "evidence_count": 20,
+      "evidence_count": 24,
       "positive_count": 1,
       "negative_count": 0,
       "evidence": [
         {
-          "title": "Zetwerk’s OGO deal expands India battery-storage capabilities - Urban Acres",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yTWljX2FoYVVwMmdWbUJoRW04N21nWDNpSTZ2MXR6WnZzVFBybmd3WlEwMVhnTFFiUElxdlJjTFYyNlE3elcteDhGSTZxNjVPeWVtb2FidmtrTDlwM0xkT1hOaUVmUFBZTENWQXFEejNLSzlGbG4wVTBR?oc=5",
-          "published": "Fri, 04 Dec 2026 15:23:47 GMT",
-          "source": "Urban Acres",
-          "summary": "Zetwerk’s OGO deal expands India battery-storage capabilities Urban Acres",
+          "title": "SBI Sanctions Rs 2,175 Crore to Godawari New Energy for 20 GWh Battery Storage Plant in Maharashtra - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXlySGQ0OHhwSm9FS1h4b2xra0lBa2NrWllBODNoaDJ6dGlLV05fVG5wT3N4S05CcUNqWUJSQ2ZCTlJxRE9iRFpaWUtxc01ZNm92UUIxQ2J2b002LUN6c3NOYV8zalpTOW1JWklneGIzakpnLXk1dTNyV3JDS1p2UnlTRDdjLWhYRmxPcnFfS0xkcVZzblZzd1pnalRqSDJSaVBIWDJMWEdBaW1SQUdZamIyR25qODZLdnhR?oc=5",
+          "published": "Sat, 05 Dec 2026 10:51:11 GMT",
+          "source": "Indian Masterminds",
+          "summary": "SBI Sanctions Rs 2,175 Crore to Godawari New Energy for 20 GWh Battery Storage Plant in Maharashtra Indian Masterminds",
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 6.037893926944444,
-          "id": "fc61d20c2ea0"
+          "age_hours": 0.11970164194444444,
+          "id": "e25fd4bc36df"
+        },
+        {
+          "title": "Zetwerk Acquires OGO Energy India to Strengthen Battery Storage Business - Chemical Industry Digest",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkt2VFk3Uy04Wm5OM2dSSk03SEk5VjQyVTdOdXV4LWRaTE1PWndiMFBJZjZiSlpRTG1vbG9hUmhYalJOQkE3dlRfV1BrT2lfWnZ4bHk0SVhFSXZnVDhiOERTRTBMNHJCNHZaUDN0Vm1vVmk4eHE3RHBHUVFGSWhDN1Naa01PZ0RYYlFEYUdGWHZlYW9qTDEweTFJeWw4NWM?oc=5",
+          "published": "Sat, 05 Dec 2026 05:29:46 GMT",
+          "source": "Chemical Industry Digest",
+          "summary": "Zetwerk Acquires OGO Energy India to Strengthen Battery Storage Business Chemical Industry Digest",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.476646086388889,
+          "id": "b7286ef03c25"
+        },
+        {
+          "title": "NITI Aayog Flags Silicon Graphite Anodes to Boost India's Battery Storage - Industry Odisha",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYm1DMmJuS2lEbFVPc2FZMXBZbC1YTW9iYXg4M1lPSlhxVHNnOHFkMlp3eFo3VUxmT2dkM1lZaDdKQmw3ck5ER2NZZFAyV1ladmYxWm1JeXNqT0oyZU1WSjA4R0M5UWtGQThHOUI4NjFmZEhJTjhVeUJDUlBmaXVtWUtfNjNidzl6aTAydHBCa2I3bFRVZG84OUM2YnNyb1hlNW1uUWxVeFF5WENhTGdv?oc=5",
+          "published": "Sat, 05 Dec 2026 01:00:05 GMT",
+          "source": "Industry Odisha",
+          "summary": "NITI Aayog Flags Silicon Graphite Anodes to Boost India's Battery Storage Industry Odisha",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.97136830861111,
+          "id": "1f9f9eba5c9e"
+        },
+        {
+          "title": "Zetwerk battery storage deal expands energy capabilities - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yTWljX2FoYVVwMmdWbUJoRW04N21nWDNpSTZ2MXR6WnZzVFBybmd3WlEwMVhnTFFiUElxdlJjTFYyNlE3elcteDhGSTZxNjVPeWVtb2FidmtrTDlwM0xkT1hOaUVmUFBZTENWQXFEejNLSzlGbG4wVTBR?oc=5",
+          "published": "Fri, 04 Dec 2026 15:23:47 GMT",
+          "source": "Urban Acres",
+          "summary": "Zetwerk battery storage deal expands energy capabilities Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 19.576368308611112,
+          "id": "0b8054e2e2e8"
         },
         {
           "title": "Zetwerk deepens battery storage play with ₹8-crore OGO Energy acquisition - TradingView",
@@ -303,7 +429,7 @@
           "sector": "Renewable energy & storage",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 6.084282815833333,
+          "age_hours": 19.6227571975,
           "id": "788462802210"
         },
         {
@@ -315,7 +441,7 @@
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 11.200393926944445,
+          "age_hours": 24.73886830861111,
           "id": "802eb257c5a6"
         },
         {
@@ -327,7 +453,7 @@
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 11.203727260277779,
+          "age_hours": 24.742201641944444,
           "id": "2cd64eaae833"
         },
         {
@@ -339,74 +465,8 @@
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 11.362338371388889,
+          "age_hours": 24.900812753055554,
           "id": "51e26b334927"
-        },
-        {
-          "title": "Zetwerk expands battery storage reach with OGO deal - Urban Acres",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mV2gzeWh2MXA3RVBIdm5yMmZ5Tk5IUUxaSXNfenk1SjQ5ZUlhU2pNcDFJZktzdFBrdjUtTV9JN25RRFFLUGk3aDdPcGo2NjBZY003OW1MLWhSYmZtZHpETjF6R3NMWkxzWjlKWkdUNC1xMjJLOWZPSUZn?oc=5",
-          "published": "Fri, 04 Dec 2026 09:21:54 GMT",
-          "source": "Urban Acres",
-          "summary": "Zetwerk expands battery storage reach with OGO deal Urban Acres",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 12.069282815833333,
-          "id": "271687445afb"
-        },
-        {
-          "title": "India's Green Hydrogen Initiatives: Targeting a 10% Shift in Refinery Hydrogen Supply - Hydrogen Fuel News",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXN0d2hoMWswM0RCOVZfeTEyN2xBUFlQcGg4ampkLTlpSmpIeDRyb0hvWGJNc19aMGdVODM4QkhDa2pjenpXYVVnak1ndVVPLTFyNlZzNEhRX3MyUVFUeXZianVncjB1dFBHOFNLTWhiMlBhdnFpbmdqRlpPTHFoNFJ0VHM4eVVDYnVORlJDWm8wdUhiZ1VOR19MVTc2NFVQaFNWdEFabkFrd1NNc0FGQnJ4Qlk0eDk1Y05XaUlNVQ?oc=5",
-          "published": "Fri, 04 Dec 2026 08:54:05 GMT",
-          "source": "Hydrogen Fuel News",
-          "summary": "India's Green Hydrogen Initiatives: Targeting a 10% Shift in Refinery Hydrogen Supply Hydrogen Fuel News",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 12.532893926944444,
-          "id": "4004b634364d"
-        },
-        {
-          "title": "Government unveils roadmap for green urea production, pushes 7.24 lakh MT green ammonia procurement under National Green Hydrogen Mission | DD News - DD News",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdlhsZ2c3QWxqNHRTU1ZiVm15YUdiVnE0bTFoMTBTQmFvSVpKT04tNjVVUTVkS0dmX1ZFd1lLbHdrOVotNXpPYzI5d3NoUXV3ZjYwcC1ETUFRaHVfVlllYjFBd3BrdVk0YjQ5akVSMGNNY3ZLUml4eDNUQ0ZFZi1ma2ZsbDRQajNKQzZWdUwxSklUR1VQUU1pc21jclpfME5RWlk2UWRmcXpSR0gtX0JyN3F1RlFFeVFyajJDOWdpby1VbGRJanNnY0I4SzRwM0Q2ZGhwLV9nMG9KMnA3a0NmSHRPR0dNeFdGN05PMkxDdjNDWDlk?oc=5",
-          "published": "Fri, 04 Dec 2026 08:06:44 GMT",
-          "source": "DD News",
-          "summary": "Government unveils roadmap for green urea production, pushes 7.24 lakh MT green ammonia procurement under National Green Hydrogen Mission | DD News DD News",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 13.322060593611111,
-          "id": "6319e6c10409"
-        }
-      ]
-    },
-    {
-      "name": "Power-grid equipment & capital goods",
-      "score": 8,
-      "direction": "BULLISH",
-      "score_components": {
-        "volume": 2,
-        "source_quality": 2,
-        "breadth": 1,
-        "recency": 2,
-        "momentum": 1,
-        "negative_penalty": 0
-      },
-      "evidence_count": 1,
-      "positive_count": 1,
-      "negative_count": 0,
-      "evidence": [
-        {
-          "title": "Siemens Energy India Limited says parent directs export orders - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVzU0WjNJck9hY0pWRVhZUXZqQ3JaU2h1ODFNMkZTTnBUWGQyNVRjZnA2RTFQUlY4SVlLYy1ZLUtIbGxteVVSNk83RkxlV1huOXFqOWxCV1llZWNqZmlubXpkVFdMaTJxSV9YU1RsbHVsVmFyOVd0cWZidUZjUTc3Sm9WNE4zQV94cElNV1V1TmZkZUZoQTVYanBNdURackNibXZaZzhfODJ2RkpJUk5udXV4bm5tUQ?oc=5",
-          "published": "Wed, 02 Dec 2026 10:22:56 GMT",
-          "source": "Multibagg AI",
-          "summary": "Siemens Energy India Limited says parent directs export orders Multibagg AI",
-          "sector": "Power-grid equipment & capital goods",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 59.05206059361111,
-          "id": "3264ee2b04be"
         }
       ]
     },
@@ -422,7 +482,7 @@
         "momentum": 0,
         "negative_penalty": 0
       },
-      "evidence_count": 13,
+      "evidence_count": 12,
       "positive_count": 0,
       "negative_count": 0,
       "evidence": [
@@ -435,7 +495,7 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 4.392893926944445,
+          "age_hours": 17.93136830861111,
           "id": "8116c3f551d5"
         },
         {
@@ -447,7 +507,7 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 5,
-          "age_hours": 6.966782815833334,
+          "age_hours": 20.5052571975,
           "id": "376be10266c6"
         },
         {
@@ -459,8 +519,32 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 8.784282815833334,
+          "age_hours": 22.3227571975,
           "id": "b1145f8abfc8"
+        },
+        {
+          "title": "PM Modi launches HCL-Foxconn semiconductor unit in UP, says India moving towards chip self-reliance - DD News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMHZTOHFWak11cXBub0lwX0k2azVXbFhwa1NBOFhFR1ZJTVU4Qm1kTlhWT01FalRNZk1PWFFHUV9rSjRPOTViNnBCbkU4SHVWbWZHRFRnNFJwWnhQdWdTVEd6VXJUTkhFNVMwTmRwclEtYlktNW9jcllfUXREUGVORnp4TFE5T0VsRW03cWZEZlltTF9TX2wySFJHQkhRT0RlWU5vZVFrTFZLb3hvUkU2bGxETzdCUkJ6SjFnU1JVYjBIUQ?oc=5",
+          "published": "Fri, 04 Dec 2026 08:58:05 GMT",
+          "source": "DD News",
+          "summary": "PM Modi launches HCL-Foxconn semiconductor unit in UP, says India moving towards chip self-reliance DD News",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 26.004701641944443,
+          "id": "87e21ab2ba4f"
+        },
+        {
+          "title": "Sanford Plans Larger Electronics Manufacturing Unit In India Amid Pan-India Expansion - Electronics For You BUSINESS",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbXZCUTg3ZC1qOG81bm1UeFVZRklOZlNKSllFMF9rOGZycGZXb2p2TXVUWFBFY1ZFM295dGIxcHFMRGRNS013NjlvNUdMdTdraGxubmFXWVo0Z2pCZ0hRa2pLOENsTDNuSE8wRHFrbkdaTGFUaTdnLUZCMXhsNHFiTGNVUGZpU3NGV05kejE0N1FBR0VPMjIxa2dBdmhuR3c2TnF1SkViaEJaUkxqQURvVVhZbkZoN3lBRG9EVTNCRWhkTWlXWEVmNTVhdkdUcVU?oc=5",
+          "published": "Thu, 03 Dec 2026 07:49:14 GMT",
+          "source": "Electronics For You BUSINESS",
+          "summary": "Sanford Plans Larger Electronics Manufacturing Unit In India Amid Pan-India Expansion Electronics For You BUSINESS",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 51.152201641944444,
+          "id": "adaadedda98e"
         },
         {
           "title": "SEMICON India 2026: India’s semiconductor push moves from ambition to ecosystem - DD News",
@@ -471,7 +555,7 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 38.86511614916667,
+          "age_hours": 52.403590530833334,
           "id": "23c55ae1748b"
         },
         {
@@ -483,7 +567,7 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 39.184282815833335,
+          "age_hours": 52.7227571975,
           "id": "c17321a15433"
         },
         {
@@ -495,37 +579,13 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 41.555116149166665,
+          "age_hours": 55.09359053083333,
           "id": "9f024f7a3e74"
-        },
-        {
-          "title": "India–Taiwan Bilateral Trade May Touch $18–19 Billion in 2026: TCCI - Asian Community News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSFRQY05YR1dORmVaQ1dra2JNdTJtME9sODZYZm9fd0NuR0lEdGtETFk1M0NHSjFQdWMtbDNhU3dsY251Zi1GZTYzb2I5Q181dHlVTVdncUpmS0w2aUJ6eXVXRlQzWElhM0ZpSlFNcWJKajVkQV9rc1dJQkJPWFI0RThyaUpjUmw3TXo2YTNLZXFZeElVN1FvLXBYWE1wUGw1SDRZ?oc=5",
-          "published": "Thu, 03 Dec 2026 03:07:45 GMT",
-          "source": "Asian Community News",
-          "summary": "India–Taiwan Bilateral Trade May Touch $18–19 Billion in 2026: TCCI Asian Community News",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 42.305116149166665,
-          "id": "426e561142b8"
-        },
-        {
-          "title": "India, Taiwan Get Closer Via Delhi–Taipei Direct Flights After Six Years - Asian Community News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMUZsck9UNVVuZExHVlRZMk5rc2NjaENlc1Q4OGVQWHZNeWREVXJDbmY5bDgzTllqNVF6Uy1kb083SHRiQ3JUTmFjT2pZN1ZwOWI2akhNVnh6NVRFdGtmbzc3Mm5hbUJ3Qy1fUm5TRTZvNWxhMXVHUzNZTU5VM1F5a040YzRDWlZHc2txeDhTaVpxaTkxV3Izb01TdTdKVGRBVkwxSFRwYWd5SVU?oc=5",
-          "published": "Thu, 03 Dec 2026 02:40:49 GMT",
-          "source": "Asian Community News",
-          "summary": "India, Taiwan Get Closer Via Delhi–Taipei Direct Flights After Six Years Asian Community News",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 42.75400503805555,
-          "id": "b9bea3d59ea3"
         }
       ]
     },
     {
-      "name": "Railways & transport infrastructure",
+      "name": "Power-grid equipment & capital goods",
       "score": 0,
       "direction": "NEUTRAL",
       "score_components": {
@@ -553,10 +613,34 @@
         "momentum": 0,
         "negative_penalty": 0
       },
-      "evidence_count": 22,
+      "evidence_count": 16,
       "positive_count": 0,
       "negative_count": 0,
       "evidence": [
+        {
+          "title": "Iceberg Organic targets Rs 750 crore revenue with 100+ outlets by 2029; plans Rs 100 crore manufacturing inv.. - ET Retail",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQb0twQ1RQdmM4WWhtbW9HVnhxbzdUdXhneDdZaUdQaXJEQ3VVdFRUWl82WEgzdzRRUjhrMHFzNHByZHE0ZG4wYzZ3QU1Xa3FPWENxQ2hTYVd5YnpjUVRUY3hDZjVCNnMtdkxHRExuQXpxdzNtd1dxT21GRWs5Q0thWkZhUWlOYm00RFFMcGpfR1IzWGdaVUpKT1BVeWttdXBNdTJTVlhTc1NxUEJtdnFBemRfWENGcjFNbzNtemVObkt3cVpjRk9xNnFGMFg5OUViaG1XOEJLU2ZxVWVXY1RGdUdTQi1IZjZtQXVwc2tJeFU0cEZEVGQxSzUzbUd1U01lOTJJU0UycVo2aUd3WkRYc3JkblA0eGpjZjFYSGZmUnd6U3I3enZwTnNZbzJiTE9zOFdB0gGzAkFVX3lxTFBvS3BDVFB2YzhZaG1tb0dWeHFvN1R1eGd4N1lpR1BpckRDdVV0VFRaXzZYSDN3NFFSOGswcXM0cHJkcTRkbjBjNndBTVdrcU9YQ3FDaFNhV3liemNRVFRjeENmNUI2cy12TEdETG5BenF3M213V3FPbUZFazlDS2FaRmFRaU5ibTREUUxwal9HUjNYZ1pVSkpPUFV5a211cE11MlNWWFNzU3FQQm12cUF6ZF9YQ0ZyMU1vM216ZU5uS3dxWmNGT3E2cUYwWDk5RWJobVc4QktTZnFVZVdjVEZ1R1NCLUhmNm1BdXBza0l4VTRwRkRUZDFLNTNtR3VTTWU5MklTRTJxWjZpR3daRFhzcmRuUDR4amNmMVhIZmZSd3pTcjd6dnBOc1lvMmJMT3M4V0E?oc=5",
+          "published": "Sat, 05 Dec 2026 03:23:36 GMT",
+          "source": "ET Retail",
+          "summary": "Iceberg Organic targets Rs 750 crore revenue with 100+ outlets by 2029; plans Rs 100 crore manufacturing inv.. ET Retail",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 7.5794238641666665,
+          "id": "cc49cb5f2b29"
+        },
+        {
+          "title": "Electronic Manufacturing Stocks in India 2026 - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jd1RSbVkwcURGUFdxSHV5UWd1UU1pNlBkMzA0N1pqNXBrYnFuMGVhMTd1OEZZdlFMNzFGN1c2Z0JfYzVoelFhOHVaYkt1ck5JX21aOVp0ckRwalNtZ1NvcWJCV0JXVVlwM3MxRC1GZW1CenZI?oc=5",
+          "published": "Fri, 04 Dec 2026 14:58:08 GMT",
+          "source": "HDFC Sky",
+          "summary": "Electronic Manufacturing Stocks in India 2026 HDFC Sky",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 20.00386830861111,
+          "id": "94deca3090a2"
+        },
         {
           "title": "OECD raises India FY27 growth forecast to 7.5% - The Financial Express",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVJLTkg3YXhBdmxBVzY3c2tLM2R6bk0wakZYSERQWU9lYWg5N0lhMHA3S2cwejlxUzI5MEp3c3RsZ3dqZklHTHAzZ2d0SEtDaGJwQjhza3JXbWVkUEUtdThEWm9zOUVUcUpWM2Jxd1YwUEFOUFVsY1RfTVBVbVViZThEdVM0U0lldlUwd1MzT0FiQ2tyZG1tV0VGQjNvcXpucXRqeTFjMDFCVlXSAasBQVVfeXFMT0FSS05IN2F4QXZsQVc2N3NrSzNkem5NMGpGWEhEUFlPZWFoOTdJYTBwN0tnMHo5cVMyOTBKd3N0bGd3amZJR0xwM2dndEhLQ2hicEI4c2tyV21lZFBFLXU4RFpvczlFVHFKVjNicXdWMFBBTlBVbGNUX01QVW1VYmU4RHVTNFNJZXZVMHdTM09BYkNrcmRtbVdFRkIzb3F6bnF0ankxYzAxQlZV?oc=5",
@@ -566,7 +650,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 8.258727260277778,
+          "age_hours": 21.797201641944444,
           "id": "1893d7a5ce22"
         },
         {
@@ -578,8 +662,20 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 9.028727260277778,
+          "age_hours": 22.567201641944443,
           "id": "9893e16e6583"
+        },
+        {
+          "title": "Government Notifies ₹62,500 Crore Mobile Phone Manufacturing Scheme to Boost Domestic Value Addition - DD News",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQzViN01PNm1DZkxad1VBcGpSOUctczk1aGFvY1gyY2RTVVF6bEVvTXZ3TXd0SXFBZFBPVkZSbWRvVnotd0w4eXIwc2NhSDJXNEhQVS1lU3cwc0NFNFQ1X20xTzVfbUpwNVFvOEE1YjBZWng2Rzl2bzZ6TVVHNnltZmY0VjR4a1hud2x5djhKVnNZNl8zVWV0cDVCOUV6c0dQV2t5ZzMyWmQyeWNqRy1vd2FRTmRqc1VlZ3F1cmlpMlFHSlRsQi1IajY1Z3Z6UQ?oc=5",
+          "published": "Fri, 04 Dec 2026 08:31:58 GMT",
+          "source": "DD News",
+          "summary": "Government Notifies ₹62,500 Crore Mobile Phone Manufacturing Scheme to Boost Domestic Value Addition DD News",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 26.43997941972222,
+          "id": "6a1806f59d0c"
         },
         {
           "title": "India’s Clean Energy Manufacturing: Strengthening the Domestic Supply Chain - www.pib.gov.in",
@@ -590,7 +686,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 5,
-          "age_hours": 14.234282815833334,
+          "age_hours": 27.7727571975,
           "id": "3ae3378d3d3f"
         },
         {
@@ -602,7 +698,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 14.741227260277778,
+          "age_hours": 28.279701641944445,
           "id": "6e41e2e628a2"
         },
         {
@@ -614,44 +710,8 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 14.784282815833334,
+          "age_hours": 28.3227571975,
           "id": "1fdf4baf5c87"
-        },
-        {
-          "title": "Airbus selects Paras Defence & Space Technologies as Industrial Partner for Unmanned Aerial Systems in India - Bisinfotech",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSUMxQV9RRFNRUVVHeHUzRDdZZXg3dEN4bXdySE1PcHlCNjJjRkV3Vk5DWmNZQWM2QU54TmNEeHg4dXdHWU9nU0h5ZGxkVl9IZUxzSE1ZRnc2aUtXMjh6dmYyTDdqUTJwU1VBbGhqekxuNVZxX1lCaE9mLU9Mb0VUdjdVUWZCTGtTdllybXMxT0xVWTN4MEFtRzY5RThZTHU1c1BRX3lkUnV2SVpVNlF0ZklVem9hTi1uNXJMN3dGN2FQRDdabTdyRmtHdWtPbVM4?oc=5",
-          "published": "Fri, 04 Dec 2026 06:35:43 GMT",
-          "source": "Bisinfotech",
-          "summary": "Airbus selects Paras Defence & Space Technologies as Industrial Partner for Unmanned Aerial Systems in India Bisinfotech",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 14.839005038055555,
-          "id": "c0058e6fd743"
-        },
-        {
-          "title": "Paras Defence Partners With Airbus for Drone Manufacturing in India; Shares Rise 11.74% - HDFC Sky",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcmFlRzZpUGRnTkJrQlhCLU50WTkxNEsyemdpSWNPV20tZjE5OHB0SUY5NnVtQXNSaGFLUUVyTDc5bnV0LTRwRF9obFNiVEdhLVVhTVFaWi1hWm1UYlJlRmxFZUtIVGt1S1NOdkdpTmw5azEtSWlwME1uYnpycXh5ZXpNQQ?oc=5",
-          "published": "Fri, 04 Dec 2026 06:02:38 GMT",
-          "source": "HDFC Sky",
-          "summary": "Paras Defence Partners With Airbus for Drone Manufacturing in India; Shares Rise 11.74% HDFC Sky",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 15.390393926944444,
-          "id": "06df78ec92d9"
-        },
-        {
-          "title": "Electronics Components Manufacturing Scheme - www.pib.gov.in",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12VUkzTklPM1ZFQ2pob1VOT0hrbEpKUFNRSVo3V2ctVFRXNGhCU3V3a2FHUTlCT0RHdVllT2VxYmpJdFUtbXYycFk3NnMxc3VJbUQtaWtXSFY1eXR5TVFJN3FhZzdPQ2hNZ2s4QVJ4R0tOVWZpOW5n?oc=5",
-          "published": "Fri, 04 Dec 2026 05:11:14 GMT",
-          "source": "www.pib.gov.in",
-          "summary": "Electronics Components Manufacturing Scheme www.pib.gov.in",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 16.24706059361111,
-          "id": "7bb4308df026"
         }
       ]
     },
@@ -667,81 +727,69 @@
         "momentum": 0,
         "negative_penalty": 0
       },
-      "evidence_count": 6,
+      "evidence_count": 5,
       "positive_count": 0,
       "negative_count": 0,
       "evidence": [
         {
-          "title": "HDFC Pharma and Healthcare Fund Direct IDCW Reinvestment (9006284)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
-          "published": "05-Dec-2026 00:51:02",
-          "source": "BSE Corporate Announcements",
-          "summary": "Unit Capital Movement as on 04 Dec 2026",
+          "title": "Orchid Pharma Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/ORCHPHARMA_05122026151322_stock_exchange_letter__signed.pdf",
+          "published": "05-Dec-2026 15:15:17",
+          "source": "NSE Corporate Announcements",
+          "summary": "Investor Roadshow Scheduled To Be Held In Mumbai |SUBJECT: General Updates",
           "sector": "Healthcare & pharmaceuticals",
           "polarity": "neutral",
-          "source_weight": 5,
+          "source_weight": 2,
           "age_hours": 999.0,
-          "id": "b1d264f21be0"
+          "id": "659d3ce969cd"
         },
         {
-          "title": "HDFC Pharma and Healthcare Fund Regular Growth (9006283)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
-          "published": "05-Dec-2026 00:51:02",
-          "source": "BSE Corporate Announcements",
-          "summary": "Unit Capital Movement as on 04 Dec 2026",
+          "title": "Yatharth Hospital & Trauma Care Services Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_20643_WebXMLFile_20261205_130306926.xml",
+          "published": "05-Dec-2026 13:03:08",
+          "source": "NSE Corporate Announcements",
+          "summary": "Yatharth Hospital & Trauma Care Services Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
           "sector": "Healthcare & pharmaceuticals",
           "polarity": "neutral",
-          "source_weight": 5,
+          "source_weight": 2,
           "age_hours": 999.0,
-          "id": "bcf0d0615797"
+          "id": "e9d86e8fb46d"
         },
         {
-          "title": "HDFC Pharma and Healthcare Fund Regular IDCW Option (9006282)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
-          "published": "05-Dec-2026 00:51:02",
-          "source": "BSE Corporate Announcements",
-          "summary": "Unit Capital Movement as on 04 Dec 2026",
+          "title": "Yatharth Hospital & Trauma Care Services Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/YATHARTH_05122026130138_Intimation.pdf",
+          "published": "05-Dec-2026 13:01:50",
+          "source": "NSE Corporate Announcements",
+          "summary": "We hereby submit intimation regarding Schedule of Analyst/Investor Meet. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
           "sector": "Healthcare & pharmaceuticals",
           "polarity": "neutral",
-          "source_weight": 5,
+          "source_weight": 2,
           "age_hours": 999.0,
-          "id": "9b1a44a71dbe"
+          "id": "8af356e251bb"
         },
         {
-          "title": "HDFC Pharma and Healthcare Fund Regular IDCW Reinvestment (9006281)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
-          "published": "05-Dec-2026 00:51:02",
+          "title": "Orchid Pharma Ltd (524372)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/62f3ed56-fcd4-483f-a11b-b42fea78869a.pdf",
+          "published": "05-Dec-2026 15:03:28",
           "source": "BSE Corporate Announcements",
-          "summary": "Unit Capital Movement as on 04 Dec 2026",
+          "summary": "Investor Roadshow scheduled to be held in Mumbai",
           "sector": "Healthcare & pharmaceuticals",
           "polarity": "neutral",
           "source_weight": 5,
           "age_hours": 999.0,
-          "id": "973fb5852064"
+          "id": "1529bbd59511"
         },
         {
-          "title": "HDFC Pharma and Healthcare Fund Direct IDCW Option (9006280)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
-          "published": "05-Dec-2026 00:51:02",
+          "title": "Yatharth Hospital & Trauma Care Services Ltd (543950)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e32be8a7-0e02-43e5-b060-a3b6bb8404aa.pdf",
+          "published": "05-Dec-2026 13:00:30",
           "source": "BSE Corporate Announcements",
-          "summary": "Unit Capital Movement as on 04 Dec 2026",
+          "summary": "We hereby submit intimation regarding Schedule of Analyst/Investor Meet.",
           "sector": "Healthcare & pharmaceuticals",
           "polarity": "neutral",
           "source_weight": 5,
           "age_hours": 999.0,
-          "id": "fa698d64ac78"
-        },
-        {
-          "title": "HDFC Pharma and Healthcare Fund Direct Growth (9006279)",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/223c3653-2053-4101-9043-09db64807482.pdf",
-          "published": "05-Dec-2026 00:51:02",
-          "source": "BSE Corporate Announcements",
-          "summary": "Unit Capital Movement as on 04 Dec 2026",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 5,
-          "age_hours": 999.0,
-          "id": "7752861a3e7e"
+          "id": "1e9d89d91553"
         }
       ]
     },
@@ -773,9 +821,9 @@
       "linkage": null,
       "status": "WATCHLIST",
       "confidence": "HIGH",
-      "total_score": 23,
-      "sector_score": 13,
-      "catalyst_score": 13,
+      "total_score": 20,
+      "sector_score": 11,
+      "catalyst_score": 12,
       "financial_score": 0,
       "risk_penalty": -3,
       "matched_alias": "cyient",
@@ -788,7 +836,7 @@
         "sector": "Data centres & digital infrastructure",
         "polarity": "positive",
         "source_weight": 2,
-        "age_hours": 13.49206059361111,
+        "age_hours": 27.030534975277778,
         "id": "31751aa237f8"
       },
       "corroborating_evidence": [
@@ -801,10 +849,97 @@
           "sector": "Data centres & digital infrastructure",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 36.089838371388886,
+          "age_hours": 49.62831275305555,
           "id": "2ac6a796b68d"
         }
       ],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "UCOBANK",
+      "company": "UCO Bank",
+      "industry": "Financial Services",
+      "sector": "Other / unclassified",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "HIGH",
+      "total_score": 11,
+      "sector_score": 0,
+      "catalyst_score": 14,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "uco bank",
+      "catalyst": {
+        "title": "RDB Infrastructure And Power Ltd (533285)",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5e9c23f1-49c5-44dd-8b8e-15757df52f37.pdf",
+        "published": "05-Dec-2026 12:30:56",
+        "source": "BSE Corporate Announcements",
+        "summary": "Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (\"SEBI Listing Regulations\"), we hereby inform you that Board of Directors of the Company at its Meeting held today i.e. 05th December, 2026, has considered and approved the issuance of Corporate Guarantee in favor of UCO Bank (\"Lender\") for securing a term loan facility of Rs. 20 Crore (Rupees Twenty Crore only) availed by M/s. Arankam Green Energy Solution ('Borrower'), a partnership firm in which the RDB Infrastructure and Power Limited (\"the Company\") holds 49% partnership interest.",
+        "sector": "",
+        "polarity": "positive",
+        "source_weight": 5,
+        "age_hours": 999.0,
+        "id": "f1ab4d8db9fd"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "RDB Infrastructure And Power Ltd (533285)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ed6a84db-d663-4736-9efb-885290296863.pdf",
+          "published": "05-Dec-2026 12:36:24",
+          "source": "BSE Corporate Announcements",
+          "summary": "Issuance of Corporate Guarantee in favor of UCO Bank (\"Lender\") for securing a term loan facility of Rs. 20 Crore availed by M/s. Arankam Green Energy Solution (\"Borrower\")",
+          "sector": "",
+          "polarity": "positive",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "857a78816d8f"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "BLS",
+      "company": "BLS International Services Ltd.",
+      "industry": "Consumer Services",
+      "sector": "Other / unclassified",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 6,
+      "sector_score": 0,
+      "catalyst_score": 9,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "bls international services",
+      "catalyst": {
+        "title": "BLS International Services Limited",
+        "url": "https://nsearchives.nseindia.in/corporate/BLS_05122026160644_BLS_Reply_NSEQuery.pdf",
+        "published": "05-Dec-2026 16:07:09",
+        "source": "NSE Corporate Announcements",
+        "summary": "Significant increase in volume has been observed in BLS International Services Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. BLS International Services Limited has submitted their response. |SUBJECT: Spurt in Volume",
+        "sector": "",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 999.0,
+        "id": "6b898fd87ca8"
+      },
+      "corroborating_evidence": [],
       "negative_evidence": [],
       "financials": {},
       "risks": [
@@ -817,21 +952,1018 @@
   ],
   "near_misses": [
     {
+      "symbol": "CHOICEIN",
+      "company": "Choice International Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Choice International Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/CHOICE_05122026160747_Upload.pdf",
+          "published": "05-Dec-2026 16:08:13",
+          "source": "NSE Corporate Announcements",
+          "summary": "Choice International Limited has informed the Exchange regarding the Amendment to AOA/MOA of the company. |SUBJECT: Amendment to AOA/MOA",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "9a02906d273d"
+        },
+        {
+          "title": "Choice International Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/CHOICE_05122026160547_upload.pdf",
+          "published": "05-Dec-2026 16:06:09",
+          "source": "NSE Corporate Announcements",
+          "summary": "Proceedings of the Extra-Ordinary General Meeting of the Company held on December 05, 2026. |SUBJECT: Shareholders meeting",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "95b9f1eb289d"
+        },
+        {
+          "title": "Choice International Ltd (531358)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d5f52e90-38bd-439c-8308-3123f54fb142.pdf",
+          "published": "05-Dec-2026 16:03:39",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation under Regulation 30 of SEBI (LODR), pursuant ot the alteration in the \"Capital Clause\" of the \"Memorandum of Association\" of the Company on increase in the Authorised Capital of the Company.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "cae008857436"
+        },
+        {
+          "title": "Choice International Ltd (531358)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5b27a53d-f9cd-47a4-8f96-91377840247d.pdf",
+          "published": "05-Dec-2026 15:51:24",
+          "source": "BSE Corporate Announcements",
+          "summary": "Proceedings of the Extra-Ordinary General Meeting of the Company held on December 05, 2026.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "84c5e15ae5d0"
+        }
+      ]
+    },
+    {
       "symbol": "KAYNES",
       "company": "Kaynes Technology India Ltd.",
       "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
       "evidence": [
         {
-          "title": "Kaynes, Dixon to Syrma: Why Jefferies flags higher capex & backs component plays - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWp4NXZjS1FmZjlZUGpFTU9odE1LMUJka1V3NnhVMnR5Zm5xS0hiaVlKUkNIN0hmRFJWWjMyYnN2dW9jampDcTRRRDZ1LWFRQldIenV6WTVTRGtNTUliUnZPTG9UQ0dITG9vTzBnLVplQk5MeFI5N1BtYlhfQ3BkbHdyMjBWdER6bU5YN0tqdms1RjV4bjZLRkdRNUthVWRkVVQtWUJ6NThfbU9XcHFiT0FDT2N2Y0hWY3NTQkQyNHpJbnpIck9CStIBzwFBVV95cUxPNnBNV3VLU0J6U2M0c1lEb0JFXzUtUHhTeVp1WUtEaVNwcW1jSUo5dHpKNUZQTTI2Z2ZZN21tdTRmaVdJYlBTWC0xS2xLWHpLSDBSZkg5dmdPR0Z4UFZOOFRUMC1zRDVYVHBwNEMtWFJBbjJ5ZFQxZ3NSbWpfMDRUTGFJNVdjQmMwVThlY1RDZjZIcUVRMXhSTDlNaWdWRUxVUVRhYVZTLUtRODd6Y2RqWG96RTdjcVRlYTB6MktGZ3liWElLOU9LbV94eXFBQkk?oc=5",
-          "published": "Wed, 02 Dec 2026 07:50:32 GMT",
-          "source": "The Financial Express",
-          "summary": "Kaynes, Dixon to Syrma: Why Jefferies flags higher capex & backs component plays The Financial Express",
-          "sector": "Industrial manufacturing",
+          "title": "Kaynes Technology India Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_05122026151605_CreditRating.pdf",
+          "published": "05-Dec-2026 15:16:36",
+          "source": "NSE Corporate Announcements",
+          "summary": "Kaynes Technology India Limited has informed the Exchange about Credit Rating- Affirmation and Withdrawal |SUBJECT: Credit Rating- Others",
+          "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 61.59206059361111,
-          "id": "3dd3660cf91a"
+          "age_hours": 999.0,
+          "id": "5a3a2ffc860f"
+        },
+        {
+          "title": "Kaynes Technology India Ltd (543664)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/647d1952-6ec5-40af-afca-8c2c28d51912.pdf",
+          "published": "05-Dec-2026 15:19:54",
+          "source": "BSE Corporate Announcements",
+          "summary": "Credit rating affirmation and Withdrawal",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b50b79a1ba2a"
+        }
+      ]
+    },
+    {
+      "symbol": "USHAMART",
+      "company": "Usha Martin Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Usha Martin Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/USHAMART_05122026134258_SESubmissionNewspaper.pdf",
+          "published": "05-Dec-2026 13:43:41",
+          "source": "NSE Corporate Announcements",
+          "summary": "USHAMART: Usha Martin Limited has informed the Exchange about Copy of Newspaper Publication regarding \"Special Window for Transfer and Dematerialization of Physical Securities\". |SUBJECT: Copy of Newspaper Publication",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "4d3e62156c2b"
+        },
+        {
+          "title": "Usha Martin Ltd (517146)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/21f12fe3-22f3-470b-96ad-5c57304148a2.pdf",
+          "published": "05-Dec-2026 13:38:04",
+          "source": "BSE Corporate Announcements",
+          "summary": "Copy of Newspaper Publication regarding \"Special Window for Transfer and Dematerialisation of Physical Securities\".",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "df3d6bf314d5"
+        }
+      ]
+    },
+    {
+      "symbol": "CGCL",
+      "company": "Capri Global Capital Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Capri Global Capital Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/CGCL_05122026133501_NewsPaperNotice1819SE_Intimation.pdf",
+          "published": "05-Dec-2026 13:35:18",
+          "source": "NSE Corporate Announcements",
+          "summary": "Copy of Newspaper Publication regarding IEPF transfer published on 05.12.2026 in Business Standard (English) and Mumbai Lakshadeep (Marathi) |SUBJECT: Copy of Newspaper Publication",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "eb6ba3afecd8"
+        },
+        {
+          "title": "Capri Global Capital Ltd (750770)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "5380b206bb66"
+        },
+        {
+          "title": "Capri Global Capital Ltd (531595)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "7deba7a07145"
+        },
+        {
+          "title": "Capri Global Capital Ltd (978320)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b90bd6dbe8ac"
+        },
+        {
+          "title": "Capri Global Capital Ltd (977691)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "06ff81c88fc9"
+        },
+        {
+          "title": "Capri Global Capital Ltd (977690)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "c7f9adff86eb"
+        },
+        {
+          "title": "Capri Global Capital Ltd (977510)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "2fceff08752a"
+        },
+        {
+          "title": "Capri Global Capital Ltd (977340)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f782880548d9"
+        },
+        {
+          "title": "Capri Global Capital Ltd (977314)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "249ac38da1f0"
+        },
+        {
+          "title": "Capri Global Capital Ltd (976901)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b98ea52200a7"
+        },
+        {
+          "title": "Capri Global Capital Ltd (976655)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ea6dcff3eb01"
+        },
+        {
+          "title": "Capri Global Capital Ltd (976593)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1a4103a3da83"
+        },
+        {
+          "title": "Capri Global Capital Ltd (958916)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "930203e6d13d"
+        },
+        {
+          "title": "Capri Global Capital Ltd (941045)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "9216b512c382"
+        },
+        {
+          "title": "Capri Global Capital Ltd (941043)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "d4a3d87fe1c5"
+        },
+        {
+          "title": "Capri Global Capital Ltd (941041)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "7289f7991c95"
+        },
+        {
+          "title": "Capri Global Capital Ltd (941039)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "87561da7d4ee"
+        },
+        {
+          "title": "Capri Global Capital Ltd (941037)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "2572c2feb8b4"
+        },
+        {
+          "title": "Capri Global Capital Ltd (941035)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "4bc2607fcda4"
+        },
+        {
+          "title": "Capri Global Capital Ltd (940699)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "99870c576bfd"
+        },
+        {
+          "title": "Capri Global Capital Ltd (940697)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e8a92ad52d3a"
+        },
+        {
+          "title": "Capri Global Capital Ltd (940695)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "fea9e57e201c"
+        },
+        {
+          "title": "Capri Global Capital Ltd (940693)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ff2f317f51c6"
+        },
+        {
+          "title": "Capri Global Capital Ltd (940691)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a6914ec053b7"
+        },
+        {
+          "title": "Capri Global Capital Ltd (940689)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "21a332c20c02"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732715)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "2559aa3ca427"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732608)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1e5edcf83b00"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732478)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "48bf3d5dc0c9"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732435)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "01c759953c7a"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732249)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "85bb4f97daf1"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732248)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "29f9ea72b303"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732232)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a9835bdb0837"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732220)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e5996508acca"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732188)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "2d486ec1cefd"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732147)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b523b57807bd"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732146)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "58c9836dbe4b"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732141)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e112af602df6"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732048)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "afd5c70f1cc6"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732015)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "57ffa8aed012"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732012)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a71ecbdfeaf9"
+        },
+        {
+          "title": "Capri Global Capital Ltd (732006)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "555d7f2252ee"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731645)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ce8f6f0686f7"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731629)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "2736ed9fb9ca"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731579)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "111fe5c1027e"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731528)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f56da34a699d"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731500)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b4f8803369b4"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731497)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "44e8ca686850"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731483)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "3996dc151f98"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731482)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f289bb513653"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731458)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "669f2e941b78"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731451)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:14",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "52841d90348b"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731407)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "bfffc7d12183"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731400)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "fc4910f64e5c"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731379)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "8fe853b120df"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731362)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "63c4114763d1"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731356)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "d09a9eb8901b"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731286)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1fa7ddcd7356"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731210)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "5660c2483ecb"
+        },
+        {
+          "title": "Capri Global Capital Ltd (731172)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f8fe725167fe"
+        },
+        {
+          "title": "Capri Global Capital Ltd (730881)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "73b0035c2889"
+        },
+        {
+          "title": "Capri Global Capital Ltd (730813)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a5f29e136cd4"
+        },
+        {
+          "title": "Capri Global Capital Ltd (730794)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "fc1288f00cb4"
+        },
+        {
+          "title": "Capri Global Capital Ltd (730683)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "8d5e7d2616cf"
+        },
+        {
+          "title": "Capri Global Capital Ltd (730017)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "49bce6ab8301"
+        },
+        {
+          "title": "Capri Global Capital Ltd (729542)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "0a190844eb5a"
+        },
+        {
+          "title": "Capri Global Capital Ltd (729439)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583b4627-85d8-4a42-b900-29f12819bc78.pdf",
+          "published": "05-Dec-2026 13:28:13",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Advertisement published on 05.12.2026 regarding IEPF transfer in Business Standard (English) and Mumbai Lakshadeep (Marathi)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "94eec427ddc2"
+        }
+      ]
+    },
+    {
+      "symbol": "KEC",
+      "company": "Kec International Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "KEC International Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KEC_05122026131527_SE_Intimation.pdf",
+          "published": "05-Dec-2026 13:16:03",
+          "source": "NSE Corporate Announcements",
+          "summary": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, read with SEBI Circular dated January 30, 2026, please find enclosed copies of newspaper advertisements published today, reiterating to the Members on the opening of a special window to facilitate the transfer and dematerialisation of physical securities. |SUBJECT: Copy of Newspaper Publication",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "440a7f75276a"
+        },
+        {
+          "title": "KEC International Ltd (532714)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1da752d5-e731-490d-b514-9feb6a50ae59.pdf",
+          "published": "05-Dec-2026 13:14:16",
+          "source": "BSE Corporate Announcements",
+          "summary": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, read with SEBI Circular dated January 30, 2026, please find enclosed copies of newspaper advertisements published today, reiterating to the Members on the opening of a special window to facilitate the transfer and dematerialisation of physical securities.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f2968b96ed89"
+        }
+      ]
+    },
+    {
+      "symbol": "INDIACEM",
+      "company": "India Cements Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Groww Mutual Fund - Groww Nifty Cements ETF",
+          "url": "",
+          "published": "05-Dec-2026 07:00:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "Groww Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Groww Mutual Fund - Groww Nifty Cements ETF as on December 04, 2026 is Rs. 14.0097. |SUBJECT: Declaration of NAV",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "e1e2dde3572c"
+        }
+      ]
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "company": "Manappuram Finance Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Manappuram Finance Ltd (732979)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/648ffabe-6537-48ac-9a50-240e0335cda9.pdf",
+          "published": "05-Dec-2026 16:01:19",
+          "source": "BSE Corporate Announcements",
+          "summary": "The company has fixed Regulation 60(2) Record Date Interest Payment / Redemption / Dividend for the purpose of",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "6654095b6c41"
+        }
+      ]
+    },
+    {
+      "symbol": "APTUS",
+      "company": "Aptus Value Housing Finance India Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Aptus Value Housing Finance India Ltd (976001)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1e73d410-9cae-4594-b970-8eded9ea32c1.pdf",
+          "published": "05-Dec-2026 12:03:40",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation of Interest and Part- Principal payment",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "bd903c6a9694"
+        },
+        {
+          "title": "Aptus Finance India Pvt Ltd (976481)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b2cd2ed-8d7f-41dd-b9e4-cbee5b8bdf2b.pdf",
+          "published": "05-Dec-2026 11:45:33",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation of Interest and Part - Principal Payment",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "245a47036c89"
         }
       ]
     },
@@ -849,7 +1981,7 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 41.555116149166665,
+          "age_hours": 55.09359053083333,
           "id": "9f024f7a3e74"
         }
       ]
@@ -868,7 +2000,7 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 57.63567170472222,
+          "age_hours": 71.17414608638889,
           "id": "588195e0c0f0"
         }
       ]
@@ -879,18 +2011,6 @@
       "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
       "evidence": [
         {
-          "title": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV - TheWire.in",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmFaT2lhSE9UbkExRUZlajVWaU1tOVF1bFBOc2FMZllMa3lrcXV6aGVBREVPOUpjN2Q3bGV6Z3JHanBhZDdNcTJwbXBHZFZaOTRNVUkxUWhTSFQ0aDd1UDQwU2tzd2p3WW9DMTNNN0NhcldFU1RRTGFKc2pnUjBqMXdoX1VERXV3dE1OdUdMUjIwTFFPb2xnbFBtclNnai1oMVpOU2tNTlBsWnVWc0dMN0ItcldDYjkySjF6ZzEzbW9CRFVvUGZz0gHHAUFVX3lxTFBWYVpPaWFIT1RuQTFFRmVqNVZpTW05UXVsUE5zYUxmWUxreWtxdXpoZUFERU85SmM3ZDdsZXpnckdqcGFkN01xMnBtcEdkVlo5NE1VSTFRaFNIVDRoN3VQNDBTa3N3andZb0MxM003Q2FyV0VTVFFMYUpzamdSMGoxd2hfVURFdXd0TU51R0xSMjBMUU9vbGdsUG1yU2dqLWgxWk5Ta01OUGxadVZzR0w3Qi1yV0NiOTJKMXpnMTNtb0JEVW9QZnM?oc=5",
-          "published": "Wed, 02 Dec 2026 12:13:08 GMT",
-          "source": "TheWire.in",
-          "summary": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV TheWire.in",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 57.215393926944444,
-          "id": "1571afd24e91"
-        },
-        {
           "title": "India’s Clean Energy Manufacturing: Strengthening the Domestic Supply Chain - www.pib.gov.in",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bHZ2WjJ0Z2JoOVBGNV8yMU1jQWZqQzRsWEwzSHA3eDVucHlXUjFjSVJYQnh6N1FEc3RadnlmWkRaLU16UngwMU91VndjODFGV0VwUENzTW92TTJ1MDh1T3lxeUNFUVJKMDBaVXQ4LWRCS3NqTWlwNVVUcw?oc=5",
           "published": "Fri, 04 Dec 2026 07:12:00 GMT",
@@ -899,8 +2019,20 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 5,
-          "age_hours": 14.234282815833334,
+          "age_hours": 27.7727571975,
           "id": "3ae3378d3d3f"
+        },
+        {
+          "title": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV - TheWire.in",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmFaT2lhSE9UbkExRUZlajVWaU1tOVF1bFBOc2FMZllMa3lrcXV6aGVBREVPOUpjN2Q3bGV6Z3JHanBhZDdNcTJwbXBHZFZaOTRNVUkxUWhTSFQ0aDd1UDQwU2tzd2p3WW9DMTNNN0NhcldFU1RRTGFKc2pnUjBqMXdoX1VERXV3dE1OdUdMUjIwTFFPb2xnbFBtclNnai1oMVpOU2tNTlBsWnVWc0dMN0ItcldDYjkySjF6ZzEzbW9CRFVvUGZz0gHHAUFVX3lxTFBWYVpPaWFIT1RuQTFFRmVqNVZpTW05UXVsUE5zYUxmWUxreWtxdXpoZUFERU85SmM3ZDdsZXpnckdqcGFkN01xMnBtcEdkVlo5NE1VSTFRaFNIVDRoN3VQNDBTa3N3andZb0MxM003Q2FyV0VTVFFMYUpzamdSMGoxd2hfVURFdXd0TU51R0xSMjBMUU9vbGdsUG1yU2dqLWgxWk5Ta01OUGxadVZzR0w3Qi1yV0NiOTJKMXpnMTNtb0JEVW9QZnM?oc=5",
+          "published": "Wed, 02 Dec 2026 12:13:08 GMT",
+          "source": "TheWire.in",
+          "summary": "Exovolt Energy acquires majority stake in Austrian clean-energy technology firm my-PV TheWire.in",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 70.75386830861112,
+          "id": "1571afd24e91"
         },
         {
           "title": "India Strengthens Clean Energy Manufacturing with Push for Domestic Supply Chains - Dainik Jagran MP CG",
@@ -911,8 +2043,20 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 9.028727260277778,
+          "age_hours": 22.567201641944443,
           "id": "9893e16e6583"
+        },
+        {
+          "title": "India Builds Domestic Clean Energy Supply Chain With Major Push in Solar, Wind and Battery Manufacturing - Content Media Solution",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYUJCT3Y2OGxJTFFIUHFyRWROUlBBc3p2dnYwVW1qUjNSMlRPcnJhZUVQTnB6UmNFbnBKYk5xbjBVdGdwVXpmVy1hOHNIVloydnppQTdMdExGakFyZWhtdDdFeEhwN0dsbFJ1TWNNb0Q0N3ZMZXZZQzA2NGlSeGd6c0U1Wm5qZTZNN0tpOGxuTnFVWi1aa2RhSFBVb1BuMU5KY2VNRG5sRU5MY0hFV3hLYkVpSkJYM1JmT2RhWHpBMm1BVmNLSmlKcTRJM2MtZ0s0NE1fcUpKNUhjSS1JOTJFRUp2cFbSAeQBQVVfeXFMTWFCQk92NjhsSUxRSFBxckVkTlJQQXN6dnZ2MFVtalIzUjJUT3JyYWVFUE5welJjRW5wSmJOcW4wVXRncFV6ZlctYThzSFZaMnZ6aUE3THRMRmpBcmVobXQ3RXhIcDdHbGxSdU1jTW9ENDd2TGV2WUMwNjRpUnhnenNFNVpuamU2TTdLaThsbk5xVVotWmtkYUhQVW9QbjFOSmNlTURubEVOTGNIRVd4S2JFaUpCWDNSZk9kYVh6QTJtQVZjS0ppSnE0STNjLWdLNDRNX3FKSjVIY0ktSTkyRUVKdnBW?oc=5",
+          "published": "Fri, 04 Dec 2026 07:31:47 GMT",
+          "source": "Content Media Solution",
+          "summary": "India Builds Domestic Clean Energy Supply Chain With Major Push in Solar, Wind and Battery Manufacturing Content Media Solution",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 27.443034975277776,
+          "id": "51b3b74865c1"
         },
         {
           "title": "22 European Industrial Groups Urge EU to Protect €38bn in Clean Manufacturing Investment - CEO Magazyn",
@@ -923,27 +2067,27 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 49.88567170472222,
+          "age_hours": 63.42414608638889,
           "id": "90ce14e37996"
         }
       ]
     },
     {
-      "symbol": "ACMESOLAR",
-      "company": "ACME Solar Holdings Ltd.",
+      "symbol": "GRAPHITE",
+      "company": "Graphite India Ltd.",
       "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
       "evidence": [
         {
-          "title": "ACME Solar Project Funding and Renewable Expansion - Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVVYQTRyRDY1TzM0SzVxdGVDS0RMZlNtN2huQzFTSGZvTE1zdTY1MXk1WTBqWVR3aHdhTHIxQmRjcnk5R0VXMnpwUy1HenM3Y2VYMlZ4YVEtUVpwOS1pWUUycC1GXzBDb3o1UmZfSmIwbURMbFpjR0dEaE5iMkFwaFhNX3FMZzZzaUlhWVZ5c3BxN0pWYTVBU3cxb0p1WW1URHlBVDRwU0JqTlBITjYxNzJzbGM4SHM?oc=5",
-          "published": "Wed, 02 Dec 2026 08:25:00 GMT",
-          "source": "Kalkine India",
-          "summary": "ACME Solar Project Funding and Renewable Expansion Kalkine India",
+          "title": "NITI Aayog Flags Silicon Graphite Anodes to Boost India's Battery Storage - Industry Odisha",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYm1DMmJuS2lEbFVPc2FZMXBZbC1YTW9iYXg4M1lPSlhxVHNnOHFkMlp3eFo3VUxmT2dkM1lZaDdKQmw3ck5ER2NZZFAyV1ladmYxWm1JeXNqT0oyZU1WSjA4R0M5UWtGQThHOUI4NjFmZEhJTjhVeUJDUlBmaXVtWUtfNjNidzl6aTAydHBCa2I3bFRVZG84OUM2YnNyb1hlNW1uUWxVeFF5WENhTGdv?oc=5",
+          "published": "Sat, 05 Dec 2026 01:00:05 GMT",
+          "source": "Industry Odisha",
+          "summary": "NITI Aayog Flags Silicon Graphite Anodes to Boost India's Battery Storage Industry Odisha",
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 61.01761614916666,
-          "id": "15f85e9a2d7c"
+          "age_hours": 9.97136830861111,
+          "id": "1f9f9eba5c9e"
         }
       ]
     },
@@ -953,16 +2097,16 @@
       "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
       "evidence": [
         {
-          "title": "Zetwerk’s OGO deal expands India battery-storage capabilities - Urban Acres",
+          "title": "Zetwerk battery storage deal expands energy capabilities - Urban Acres",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yTWljX2FoYVVwMmdWbUJoRW04N21nWDNpSTZ2MXR6WnZzVFBybmd3WlEwMVhnTFFiUElxdlJjTFYyNlE3elcteDhGSTZxNjVPeWVtb2FidmtrTDlwM0xkT1hOaUVmUFBZTENWQXFEejNLSzlGbG4wVTBR?oc=5",
           "published": "Fri, 04 Dec 2026 15:23:47 GMT",
           "source": "Urban Acres",
-          "summary": "Zetwerk’s OGO deal expands India battery-storage capabilities Urban Acres",
+          "summary": "Zetwerk battery storage deal expands energy capabilities Urban Acres",
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 6.037893926944444,
-          "id": "fc61d20c2ea0"
+          "age_hours": 19.576368308611112,
+          "id": "0b8054e2e2e8"
         },
         {
           "title": "Zetwerk expands battery storage reach with OGO deal - Urban Acres",
@@ -973,7 +2117,7 @@
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 12.069282815833333,
+          "age_hours": 25.6077571975,
           "id": "271687445afb"
         }
       ]
