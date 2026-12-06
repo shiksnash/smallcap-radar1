@@ -130,5 +130,12 @@
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
+  },
+  "URBANCO": {
+    "fetched_at": "2026-12-06T10:40:09.930048+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   }
 }
