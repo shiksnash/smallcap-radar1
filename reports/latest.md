@@ -1,6 +1,6 @@
 # India Small-cap Catalyst Radar
 
-Generated: **2026-12-06T16:09:54.360880+05:30**
+Generated: **2026-12-07T02:40:10.403575+05:30**
 
 > Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision.
 
@@ -10,22 +10,22 @@ Generated: **2026-12-06T16:09:54.360880+05:30**
 
 | Sector | Score / 25 | Direction | + / - evidence |
 |---|---:|---|---:|
-| Defence & aerospace | 21 | BULLISH | 10 / 0 |
-| Renewable energy & storage | 21 | BULLISH | 7 / 0 |
-| Healthcare & pharmaceuticals | 8 | BULLISH | 1 / 0 |
+| Renewable energy & storage | 20 | BULLISH | 7 / 0 |
+| Defence & aerospace | 14 | BULLISH | 3 / 0 |
 | Data centres & digital infrastructure | 8 | BULLISH | 1 / 0 |
 | Electronics & semiconductors | 0 | NEUTRAL | 0 / 0 |
 | Power-grid equipment & capital goods | 0 | NEUTRAL | 0 / 0 |
 | Railways & transport infrastructure | 0 | NEUTRAL | 0 / 0 |
 | Industrial manufacturing | 0 | NEUTRAL | 0 / 0 |
+| Healthcare & pharmaceuticals | 0 | NEUTRAL | 0 / 0 |
 | Water & waste infrastructure | 0 | NEUTRAL | 0 / 0 |
 
 ## Candidate stocks
 
 | Status | Company | Sector | Total / 85 | Catalyst / 25 | Financial / 35 | Risk |
 |---|---|---|---:|---:|---:|---:|
-| WATCHLIST · DIRECT | Urban Company Ltd. (URBANCO) | Renewable energy & storage | 30 | 12 | 0 | -3 |
-| WATCHLIST · DIRECT | Crompton Greaves Consumer Electricals Ltd. (CROMPTON) | Renewable energy & storage | 29 | 11 | 0 | -3 |
+| WATCHLIST · DIRECT | Urban Company Ltd. (URBANCO) | Renewable energy & storage | 28 | 11 | 0 | -3 |
+| WATCHLIST · DIRECT | Crompton Greaves Consumer Electricals Ltd. (CROMPTON) | Renewable energy & storage | 27 | 10 | 0 | -3 |
 | WATCHLIST · DIRECT | Cyient Ltd. (CYIENT) | Data centres & digital infrastructure | 14 | 9 | 0 | -3 |
 
 ### WATCHLIST: Urban Company Ltd. (URBANCO)
@@ -51,20 +51,23 @@ Generated: **2026-12-06T16:09:54.360880+05:30**
 
 ## Run health warnings
 
+- Feed returned no usable items: NSE Corporate Announcements
+- Feed returned no usable items: BSE Corporate Announcements
 - Google News discovery had 1 failed/empty sector queries; see source health.
+- Both exchange announcement feeds returned zero items; corporate-filing coverage is incomplete.
 
 ## Source health
 
 | Source | Status | Items |
 |---|---|---:|
-| NSE Corporate Announcements | OK | 47 |
-| BSE Corporate Announcements | OK | 31 |
-| Google News · Defence & aerospace | OK | 120 |
-| Google News · Electronics & semiconductors | OK | 86 |
-| Google News · Power-grid equipment & capital goods | OK | 53 |
-| Google News · Renewable energy & storage | OK | 145 |
-| Google News · Railways & transport infrastructure | PARTIAL | 49 |
-| Google News · Industrial manufacturing | OK | 95 |
-| Google News · Healthcare & pharmaceuticals | OK | 103 |
+| NSE Corporate Announcements | FAILED | 0 |
+| BSE Corporate Announcements | FAILED | 0 |
+| Google News · Defence & aerospace | OK | 124 |
+| Google News · Electronics & semiconductors | OK | 81 |
+| Google News · Power-grid equipment & capital goods | OK | 54 |
+| Google News · Renewable energy & storage | OK | 140 |
+| Google News · Railways & transport infrastructure | PARTIAL | 48 |
+| Google News · Industrial manufacturing | OK | 90 |
+| Google News · Healthcare & pharmaceuticals | OK | 104 |
 | Google News · Data centres & digital infrastructure | OK | 10 |
 | Google News · Water & waste infrastructure | OK | 47 |
