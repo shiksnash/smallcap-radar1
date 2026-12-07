@@ -132,7 +132,14 @@
     ]
   },
   "URBANCO": {
-    "fetched_at": "2026-12-06T10:40:09.930048+00:00",
+    "fetched_at": "2026-12-07T11:52:12.328498+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "TRIL": {
+    "fetched_at": "2026-12-07T11:52:14.606249+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
