@@ -7,7 +7,7 @@
     ]
   },
   "CROMPTON": {
-    "fetched_at": "2026-12-06T21:10:24.942749+00:00",
+    "fetched_at": "2026-12-08T02:51:59.959980+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
