@@ -132,14 +132,21 @@
     ]
   },
   "URBANCO": {
-    "fetched_at": "2026-12-07T11:52:12.328498+00:00",
+    "fetched_at": "2026-12-08T13:30:36.977177+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
   },
   "TRIL": {
-    "fetched_at": "2026-12-07T11:52:14.606249+00:00",
+    "fetched_at": "2026-12-08T13:30:39.462252+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "ZFCVINDIA": {
+    "fetched_at": "2026-12-08T13:30:34.344614+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
