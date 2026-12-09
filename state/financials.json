@@ -28,7 +28,7 @@
     ]
   },
   "DYNAMATECH": {
-    "fetched_at": "2026-12-02T11:44:38.298564+00:00",
+    "fetched_at": "2026-12-09T15:11:37.215659+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -132,14 +132,14 @@
     ]
   },
   "URBANCO": {
-    "fetched_at": "2026-12-08T13:30:36.977177+00:00",
+    "fetched_at": "2026-12-09T15:11:33.645577+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
   },
   "TRIL": {
-    "fetched_at": "2026-12-08T13:30:39.462252+00:00",
+    "fetched_at": "2026-12-09T15:11:41.321563+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -147,6 +147,41 @@
   },
   "ZFCVINDIA": {
     "fetched_at": "2026-12-08T13:30:34.344614+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "JSWCEMENT": {
+    "fetched_at": "2026-12-09T15:11:15.758604+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "FIRSTCRY": {
+    "fetched_at": "2026-12-09T15:11:19.562552+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "SYRMA": {
+    "fetched_at": "2026-12-09T15:11:22.916888+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "SAMMAANCAP": {
+    "fetched_at": "2026-12-09T15:11:26.452555+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "JAINREC": {
+    "fetched_at": "2026-12-09T15:11:29.834304+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
