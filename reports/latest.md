@@ -1,6 +1,6 @@
 # India Small-cap Catalyst Radar
 
-Generated: **2026-12-10T09:29:34.556646+05:30**
+Generated: **2026-12-10T22:33:28.354730+05:30**
 
 > Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision.
 
@@ -10,13 +10,13 @@ Generated: **2026-12-10T09:29:34.556646+05:30**
 
 | Sector | Score / 25 | Direction | + / - evidence |
 |---|---:|---|---:|
-| Defence & aerospace | 24 | BULLISH | 10 / 0 |
-| Renewable energy & storage | 21 | BULLISH | 5 / 0 |
-| Railways & transport infrastructure | 20 | BULLISH | 6 / 0 |
-| Healthcare & pharmaceuticals | 19 | BULLISH | 6 / 0 |
-| Power-grid equipment & capital goods | 13 | BULLISH | 3 / 0 |
-| Industrial manufacturing | 10 | BULLISH | 1 / 0 |
-| Electronics & semiconductors | 8 | BULLISH | 1 / 0 |
+| Defence & aerospace | 23 | BULLISH | 12 / 0 |
+| Renewable energy & storage | 22 | BULLISH | 10 / 0 |
+| Railways & transport infrastructure | 18 | BULLISH | 6 / 0 |
+| Electronics & semiconductors | 11 | BULLISH | 2 / 0 |
+| Industrial manufacturing | 8 | BULLISH | 1 / 0 |
+| Power-grid equipment & capital goods | 0 | NEUTRAL | 0 / 0 |
+| Healthcare & pharmaceuticals | 0 | NEUTRAL | 0 / 0 |
 | Data centres & digital infrastructure | 0 | NEUTRAL | 0 / 0 |
 | Water & waste infrastructure | 0 | NEUTRAL | 0 / 0 |
 
@@ -24,12 +24,13 @@ Generated: **2026-12-10T09:29:34.556646+05:30**
 
 | Status | Company | Sector | Total / 85 | Catalyst / 25 | Financial / 35 | Risk |
 |---|---|---|---:|---:|---:|---:|
-| WATCHLIST · ADJACENT | Dynamatic Technologies Ltd. (DYNAMATECH) | Defence & aerospace | 36 | 15 | 0 | -3 |
-| WATCHLIST · ADJACENT | Transformers & Rectifiers (India) Ltd. (TRIL) | Power-grid equipment & capital goods | 21 | 11 | 0 | -3 |
-| WATCHLIST · DIRECT | Urban Company Ltd. (URBANCO) | Power-grid equipment & capital goods | 19 | 9 | 0 | -3 |
+| WATCHLIST · ADJACENT | Dynamatic Technologies Ltd. (DYNAMATECH) | Defence & aerospace | 36 | 16 | 0 | -3 |
+| WATCHLIST · DIRECT | PTC Industries Ltd. (PTCIL) | Defence & aerospace | 32 | 12 | 0 | -3 |
+| WATCHLIST · ADJACENT | Kaynes Technology India Ltd. (KAYNES) | Electronics & semiconductors | 15 | 7 | 0 | -3 |
+| WATCHLIST · DIRECT | Carborundum Universal Ltd. (CARBORUNIV) | Other / unclassified | 3 | 6 | 0 | -3 |
 
 ### WATCHLIST: Dynamatic Technologies Ltd. (DYNAMATECH)
-- Catalyst: [Aatmanirbhar Bharat: MoD inks Rs 650 crore contract with HAL for procurement, installation and integration of upgraded Electro-Optical Infra-Red system on 32 ICG Dornier aircraft - ANI News](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPMmZDRDh4QnZidHc0ZjJZbVdPTUhlLVNqMllGSTM4QXhKLVlPYXBVUHhvd2JleHd4RmFJd1dMSUZfaUxkQWlFN1M5aUdGVFY0b05Ma2VTWHF4TC1VMWVfNEY3cTNQaEZ6YnpKc1RSTXh6VUctd1Y1UWk3U2w2eFg1YXBMYVN3SGhLbTJxSG1WUEw1OGFBNXR5bnV5d2hkTHlpSUVtdWVaOHpxR1FSb1dWVk9SY191Tks2emotLUZqcHpPSk9KdFFMZnhvSHQ0Rm5BWUlKbDNwc3hGRGFtdkNQelV0MVRkUUlaTUlBWmFNTklNU05Sci03RElsbHVSclk2RzR5ZjJaOHBSZ1MyUVEzc3FiTEhNTFg4Nk1tQmJ6dk5ueWpxejkycEw3VXJtNlVmMm96TXNiS0FIdFR0TkVxMTd4ZXd1VEUyVFgtcm1ZYWcxemVrNmk5OGJFQzRRZw?oc=5)
+- Catalyst: [Ministry of Defence signs ₹650 crore contract with HAL to upgrade 32 Coast Guard Dornier aircraft - ET Edge Insights](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbVVGMWlfTHk1UEpXcTBicnZwRzRoeGhyNEx5MHRHWXFtd2Fwd0w3UGdqLU81VHZGaWV2QWlkQW50ZDBhQWRCWF83VGNaVTJtVDVEMERCSXY3ZVBkekJWQmRWWXBRQVNlVGFMM1ZTWVZEMDVmajJ6MGFMaUY0TDZaczZiYXBzN3lTVW9VNVhSMHVtQ3VkMVRCLTJIUzlLWjEyWTFYaVBqcnZmRzZQR3Vmc3FfZkdvUmhTWC14bXo1R3FTYzMtOEdoZVEzWFhqaXZKVGpyaXoxQmcyeWZIRXBEa3VCOHJ0WEk?oc=5)
 - Confidence: MEDIUM; matched as: `HAL`
 - Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
 - Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
@@ -38,35 +39,46 @@ Generated: **2026-12-10T09:29:34.556646+05:30**
 - Link evidence: [Dynamatic Technologies aerospace capabilities and annual reports](https://dynamatics.com/annual-reports.aspx)
 - Revenue exposure: undisclosed by trigger program
 
-### WATCHLIST: Transformers & Rectifiers (India) Ltd. (TRIL)
-- Catalyst: [Tata Projects secures ₹4,000 cr power transmission order from Power Grid - Business Standard](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUXFWN245VVI5c09jajlESFRFdDduUXdsU0ZydVEyUXRnTnBOWlZMVEI1amVBTGZuby1GWFV6YnZ5TnpjU0dqdEV3YnNFMnlxLVN0WnZHeks3b3MyZFFRdTNZZWF0aDV2MXNRMWVDSzh0bl9MM1BOcEROcXhucVRhdVBhN0tiOVFUa2VMV09UQmhuNEE5T01IVGliUW1wdmNtMTJqcTZOcU1jbjQ1eE9hMm1nZ2xfS1IwTDdmcHhPUTI3cU5TWGhDelVxS2pGbzlYODkzZnAtYXlvekxS0gHcAUFVX3lxTE5RcVY3bjlVUjlzT2NqOURIVEV0N25Rd2xTRnJ1UTJRdGdOcE5aVkxUQjVqZUFMZm5vLUZYVXpidnlOemNTR2p0RXdic0UyeXEtU3Radkd6SzdvczJkUVF1M1llYXRoNXYxc1ExZUNLOHRuX0wzUE5wRE5xeG5xVGF1UGE3S2I5UVRrZUxXT1RCaG40QTlPTUhUaWJRbXB2Y20xMmpxNk5xTWNuNDV4T2EybWdnbF9LUjBMN2ZweE9RMjdxTlNYaEN6VXFLakZvOVg4OTNmcC1heW96TFI?oc=5)
-- Confidence: MEDIUM; matched as: `sector: transmission order`
-- Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
-- Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
-- Risks: Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.; This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.; Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
-- Adjacent linkage: Supplies grid equipment including transformers to transmission utilities; POWERGRID awards can translate into transformer demand.
-- Link evidence: [Company filing for POWERGRID order](https://nsearchives.nseindia.com/corporate/TRIL_26022024090433_IntimationOrderPGCIL24022024.pdf)
-- Revenue exposure: order-specific value appears in each exchange filing; recurring customer share undisclosed
-
-### WATCHLIST: Urban Company Ltd. (URBANCO)
-- Catalyst: [800 kV HVDC Project Gets ₹4,000 Crore Order - Urban Acres](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDRIQUxtZ3dPVkRVeWE1UHAzaExKaG5JdnJmR3FCQ2JldnEyYVBzcldDTldnYlhFNFB1Ml9tdE1oUnI4YlVyRnRhQzhrUmFEaGtiRUtLZlhEcEtHbU5xY0xRTFoxTUxleWVkNmlwbmVrWEpiWTg4NkRpMUxQMHprT0VwcUQ?oc=5)
-- Confidence: LOW; matched as: `urban`
+### WATCHLIST: PTC Industries Ltd. (PTCIL)
+- Catalyst: [PTC Industries PTCIL Secures IAF 1,000 kg Aerial Bomb Order - Kalkine India](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRk5fZU9WY0V1ek93SXI0dFJuZ2ZpZ0d5OENrNENDcU1Oc3Fidld6czNyMzUzcEtxTWVObUhwNlJ4aTlIX2tPNk1uamNxZWpZeDNMVU80SFgtVlFKWmFEZTN5dDI2cDdPOTZsTWxQVE1IUHI5QzZQQUY4TDQ4ajVsLVJqd2h5VXUtUzFicUFJcVh2ZDlhSGYtZHVSdHFRQTAzRmVWVXgzcG1ZaldhTndMWkFR?oc=5)
+- Confidence: LOW; matched as: `ptcil`
 - Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
 - Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
 - Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
+
+### WATCHLIST: Kaynes Technology India Ltd. (KAYNES)
+- Catalyst: [Rossell Techsys Limited](https://nsearchives.nseindia.in/corporate/9886945009_10122026194443_Receipt_of_Order_SE_Intimation.pdf)
+- Confidence: MEDIUM; matched as: `semiconductor`
+- Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
+- Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
+- Risks: Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.; Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
+- Adjacent linkage: Electronics localisation and OEM outsourcing can pull through EMS and box-build demand.
+- Link evidence: [Kaynes Technology investor relations](https://www.kaynestechnology.co.in/investor-relations/)
+- Revenue exposure: sector mix disclosed; individual policy-event exposure undisclosed
+
+### WATCHLIST: Carborundum Universal Ltd. (CARBORUNIV)
+- Catalyst: [Carborundum Universal Limited](https://nsearchives.nseindia.in/corporate/CARBORUNIV_10122026193936_reg_30_sd.pdf)
+- Confidence: LOW; matched as: `carborundum universal`
+- Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
+- Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
+- Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
+
+## Run health warnings
+
+- Google News discovery had 1 failed/empty sector queries; see source health.
 
 ## Source health
 
 | Source | Status | Items |
 |---|---|---:|
-| NSE Corporate Announcements | OK | 223 |
+| NSE Corporate Announcements | OK | 250 |
 | BSE Corporate Announcements | OK | 250 |
-| Google News · Defence & aerospace | OK | 125 |
-| Google News · Electronics & semiconductors | OK | 97 |
-| Google News · Power-grid equipment & capital goods | OK | 60 |
-| Google News · Renewable energy & storage | OK | 165 |
+| Google News · Defence & aerospace | OK | 130 |
+| Google News · Electronics & semiconductors | OK | 98 |
+| Google News · Power-grid equipment & capital goods | OK | 58 |
+| Google News · Renewable energy & storage | OK | 166 |
 | Google News · Railways & transport infrastructure | OK | 54 |
-| Google News · Industrial manufacturing | OK | 95 |
+| Google News · Industrial manufacturing | OK | 109 |
 | Google News · Healthcare & pharmaceuticals | OK | 108 |
 | Google News · Data centres & digital infrastructure | OK | 10 |
-| Google News · Water & waste infrastructure | OK | 47 |
+| Google News · Water & waste infrastructure | PARTIAL | 47 |
