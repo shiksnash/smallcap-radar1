@@ -7,7 +7,7 @@
     ]
   },
   "CROMPTON": {
-    "fetched_at": "2026-12-08T02:51:59.959980+00:00",
+    "fetched_at": "2026-12-11T18:28:09.095455+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -28,14 +28,14 @@
     ]
   },
   "DYNAMATECH": {
-    "fetched_at": "2026-12-10T17:04:00.378169+00:00",
+    "fetched_at": "2026-12-11T18:28:16.319447+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
   },
   "ASTRAMICRO": {
-    "fetched_at": "2026-12-02T11:44:40.566026+00:00",
+    "fetched_at": "2026-12-11T18:28:19.589783+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -195,7 +195,7 @@
     ]
   },
   "PTCIL": {
-    "fetched_at": "2026-12-10T17:03:58.106184+00:00",
+    "fetched_at": "2026-12-11T18:28:12.184477+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."

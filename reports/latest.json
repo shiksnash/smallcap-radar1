@@ -1,17 +1,17 @@
 {
   "meta": {
     "version": "2.1",
-    "generated_at_utc": "2026-12-11T06:29:00.653138+00:00",
-    "generated_at_ist": "2026-12-11T11:59:00.653138+05:30",
+    "generated_at_utc": "2026-12-11T18:27:44.922303+00:00",
+    "generated_at_ist": "2026-12-11T23:57:44.922303+05:30",
     "universe_count": 250,
     "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
-    "news_items_seen": 625,
-    "candidate_count": 3,
+    "news_items_seen": 570,
+    "candidate_count": 4,
     "flagged_count": 0,
     "direct_count": 2,
-    "adjacent_count": 1,
+    "adjacent_count": 2,
     "value_chain_mappings_loaded": 14,
-    "company_match_evidence_count": 37,
+    "company_match_evidence_count": 41,
     "source_health": [
       {
         "source": "NSE Corporate Announcements",
@@ -31,49 +31,49 @@
         "source": "Google News · Defence & aerospace",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 129,
+        "items": 126,
         "message": ""
       },
       {
         "source": "Google News · Electronics & semiconductors",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 103,
+        "items": 113,
         "message": ""
       },
       {
         "source": "Google News · Power-grid equipment & capital goods",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 55,
+        "items": 54,
         "message": ""
       },
       {
         "source": "Google News · Renewable energy & storage",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 164,
+        "items": 163,
         "message": ""
       },
       {
         "source": "Google News · Railways & transport infrastructure",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 54,
+        "items": 53,
         "message": ""
       },
       {
         "source": "Google News · Industrial manufacturing",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 106,
+        "items": 116,
         "message": ""
       },
       {
         "source": "Google News · Healthcare & pharmaceuticals",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 106,
+        "items": 105,
         "message": ""
       },
       {
@@ -87,18 +87,18 @@
         "source": "Google News · Water & waste infrastructure",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 48,
+        "items": 50,
         "message": ""
       }
     ],
     "collection_stats": {
-      "raw_items": 1275,
-      "deduplicated_items": 697,
-      "india_relevant_items": 625,
-      "irrelevant_items_filtered": 72,
-      "stale_items_filtered": 566,
+      "raw_items": 1290,
+      "deduplicated_items": 632,
+      "india_relevant_items": 570,
+      "irrelevant_items_filtered": 62,
+      "stale_items_filtered": 613,
       "exchange_items": 500,
-      "google_items": 775
+      "google_items": 790
     },
     "warnings": [],
     "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
@@ -125,6 +125,90 @@
       "negative_count": 0,
       "evidence": [
         {
+          "title": "India and Kenya review defence cooperation, focus on training and maritime security - Lokmat Times",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGZ4Nm1uSGhlQlRSb0hIbkVlNEdvNkczMllvS0psNktRRW5udEZDZXdnLVVKV08wY29NdDlFWGFTX3RhTmtkNjdweVM0Ry15WnRSYzQtNVhIM3JSajF6akRGYVJKTFZmNDNtS1JzOEkxdUpPWkdtNnZtMUh6SnVUNmw4RUhxZkdLYlFvcjlFY3RBRVhNR0dDSF9EVndET3BDZl83RkJ3SDBPZ0VEVjRLMVExOS1WN1BRV0FJZWxIcUNGOGJ5NzNhWFdfdkhVNzhEcjhWanc1TdIB1wFBVV95cUxOUGZ4Nm1uSGhlQlRSb0hIbkVlNEdvNkczMllvS0psNktRRW5udEZDZXdnLVVKV08wY29NdDlFWGFTX3RhTmtkNjdweVM0Ry15WnRSYzQtNVhIM3JSajF6akRGYVJKTFZmNDNtS1JzOEkxdUpPWkdtNnZtMUh6SnVUNmw4RUhxZkdLYlFvcjlFY3RBRVhNR0dDSF9EVndET3BDZl83RkJ3SDBPZ0VEVjRLMVExOS1WN1BRV0FJZWxIcUNGOGJ5NzNhWFdfdkhVNzhEcjhWanc1TQ?oc=5",
+          "published": "Fri, 11 Dec 2026 13:32:18 GMT",
+          "source": "Lokmat Times",
+          "summary": "India and Kenya review defence cooperation, focus on training and maritime security Lokmat Times",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.924145084166667,
+          "id": "30c626e06f39"
+        },
+        {
+          "title": "India and Kenya review defence cooperation, focus on training, maritime security - IANS LIVE",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2ZrVFhxcHo2ckpEWVpIRlVkYUxqWVRkanF3MFFqMnJfOUhPRmJkMGlGVGptR3N2cEgxcW5vS2E0d05WVzhrVVY3SnZmNklrWWlSRW0zZTRRT2hId3MzcUNsSFVhMDN6bHUxYUFTZ010X0hvRkFaZG1YLTFkTkdGZDZhV3p6cDFsY3lITUxWSFpQc0d5WmUwZTFTUjFqX2hZWUhaMmh0QW5hOFhCcDc4dTBZVmM?oc=5",
+          "published": "Fri, 11 Dec 2026 13:18:00 GMT",
+          "source": "IANS LIVE",
+          "summary": "India and Kenya review defence cooperation, focus on training, maritime security IANS LIVE",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.1624784175,
+          "id": "2922b3a98b94"
+        },
+        {
+          "title": "5th India–Kenya Joint Defence Cooperation Committee Meeting held in New Delhi - Press Information Bureau",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3WVp6TWRlNFJOcmZrMVRIN3ZxUDBLOTNtSmRqaFc2cnlwYkQ0bmhxRER1bUU0OXI4VWhDTi1JaFYtU3U5bkwteW1GWG5zVXVaVTZnY1RoSmk5SnVJY3hrQWFxRHM1WjZZRDhMbjdYSzR1SW1veU1xYWl5aUc?oc=5",
+          "published": "Fri, 11 Dec 2026 12:27:00 GMT",
+          "source": "Press Information Bureau",
+          "summary": "5th India–Kenya Joint Defence Cooperation Committee Meeting held in New Delhi Press Information Bureau",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 6.0124784175,
+          "id": "3051f6df117d"
+        },
+        {
+          "title": "France Agrees To Offer India-Made Astra, Rudram Missiles To Global Rafale Buyers Amid ₹3.60 Lakh Crore Deal - Free Press Journal",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVkJuenVaMUQyLUxHUXpxbTFsZlVmUHY2V2RvbGtMQlpaUy1hNWxDMjJBeVZmcUdsUFo1V1VFZDFmc29EYTg0T1NQRko3WlMxMWt0dEIyTXlhRE9aNFVfUWhoRzBUSjhSUDNlQ3R3VTg5aHVfR2FMYU1tRDhCR0g3TlZOUUU2MHJHbDZFdHpOUElrdzhxbng5RVVsbHRORGVYR2l3aEZQbmswVTZvQVNrM0FxcExVb0tFS0hMUmZlTWpTdTJPVzJIcVdUQ3B3THdyWWhVMlRJYUdDUdIB3wFBVV95cUxOTDdET0pGTEt4UmZzcW5UN2FCNE9tMWh4MXlFVXFTcnY5VHVsZjd0RTFwSkUwWmFDN1lreGN6SDZubzNEQmJuUklxRFlyYmlmNU1PWGIxUUVZZV9iLTFRelU0WlAyUVFTZE13SXFLNC1FM2dJU3hXcndnRjhaSEZHeVV3UWtaUWpGNzc2bnBJd3ZlTEdwMnVwVzdFdGhITWFaN1R2MUd3YXhkajY4ZFMzbnFhelNQSFNYdFBrRFJpdTlxX0Vvd0lhQjd2S2FWNVh5QXhTNkg5OGN6cVp3SWJN?oc=5",
+          "published": "Fri, 11 Dec 2026 11:13:15 GMT",
+          "source": "Free Press Journal",
+          "summary": "France Agrees To Offer India-Made Astra, Rudram Missiles To Global Rafale Buyers Amid ₹3.60 Lakh Crore Deal Free Press Journal",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 7.241645084166667,
+          "id": "206340ec6e25"
+        },
+        {
+          "title": "PTC Industries trades higher on BSE - Udaipur Kiran",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xWDRXcmFyTkdYWGpiLWI3Si1IZVphR19DVkc1ejh5NUZ5WWIxTzhlNWtORHFhVlRDR2E2TlpoMU5hdEo3OHB1d0YxRmoycGkxN3JLVEpyLTRuVmVITnNhWTgtcEozZ1hfWUhpUnFn?oc=5",
+          "published": "Fri, 11 Dec 2026 07:46:27 GMT",
+          "source": "Udaipur Kiran",
+          "summary": "PTC Industries trades higher on BSE Udaipur Kiran",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.688311750833334,
+          "id": "58053afe5f52"
+        },
+        {
+          "title": "Walchandnagar Industries rises on signing MoU with Timken Gears & Services - Udaipur Kiran",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFU0dWZCMHZKYzg1ZkpZUXNWMkxxR2VLUVMzVU0tRXhjdlVUZmhrX3pkYUtTbjk0TmN6R0E2REF3Y2JTSEZ4eUFhcjlQQTB6eGp5cG5sMjRneEQ5VDRqMWdaUElLR0owMUtSTzlCSXFlSzJJQkFmcWExSHlsVjRwcllVWnZkLWs5S3NNRWlGY1RxRDVQMkZOdDcxYzNobXc?oc=5",
+          "published": "Fri, 11 Dec 2026 06:48:39 GMT",
+          "source": "Udaipur Kiran",
+          "summary": "Walchandnagar Industries rises on signing MoU with Timken Gears & Services Udaipur Kiran",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.651645084166667,
+          "id": "6425284b7d70"
+        },
+        {
+          "title": "Ministry of Defence Signs Rs 650 Crore Contract with HAL for Coast Guard Aircraft Upgrade - Electronics For You BUSINESS",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVFQbWtidkRzOEl4bHFJN1V1dWpYdWxhTzA5Wkpyd3dKd01PYnYydEVMSkpLQjFDTlU2ZXdBWTRpMzhKeExDekJCUjNqWkM3NDBZSHJQNGEzSWc1OTd3RnZWQXA2YV9XNWhycWloa2RKTDZyc3BGaXhrOWRWV1cyZGlGQmtGZlR5TUUwMUhQQjZRZzViS3NhM0NpQU9oT2kydlYySWVNYzVDS0xCTUVRWkRhV0d3Z1k1QlVPS0dWcjkwQjVxSXExR0lMd2xlUVRSX2NKNw?oc=5",
+          "published": "Fri, 11 Dec 2026 06:41:14 GMT",
+          "source": "Electronics For You BUSINESS",
+          "summary": "Ministry of Defence Signs Rs 650 Crore Contract with HAL for Coast Guard Aircraft Upgrade Electronics For You BUSINESS",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 11.775256195277777,
+          "id": "161234d73b1b"
+        },
+        {
           "title": "BEML Appoints Sundaresan S. & Akhilesh Kumar as Directors for Mining & Construction & Finance, Strengthens Leadership Team - Indian Masterminds",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TMDNiLWRzNm1tZHk4TElnQXFTRUN3eVktZm5rNTVyRGs2OVhIdU9KRnc4T2czNlVpLW0wT0pmYmJwQ3hrTDhBbnpjN2JSQzZWOXJvVlAycXJrcGVwX1d4V0U1X0UxMmZjRDB1NzB3?oc=5",
           "published": "Fri, 11 Dec 2026 06:15:02 GMT",
@@ -133,111 +217,51 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 0.232959205,
+          "age_hours": 12.211922861944444,
           "id": "70a42492ccc4"
-        },
-        {
-          "title": "MoD Signs 650 Crore Contract With HAL to Upgrade EO IR Systems on 32 Coast Guard Aircraft - LawStreet Journal",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVZ3Yk43VGZ1bHdNUEtIYW1INVIxZ2pXeU9JeGlFUjVlXzNYZXdNemF1M0ZQUEdiUmJCMW5VdWptX1M4eUVwMWZRczdCaEtJWkx3RnZiWnRHajNTVmtVQ0ctbE9SWTFsVDVEaC1GZHNVY2lUTW12LTM5bXVKUFNKMDE1bU10TjV6NGR5eWxVd0JpN2NUcmRJYzhjZVNETjJoeF90NTVfbTZNQVZDZDlMY25PUVBfeXhja3FQWA?oc=5",
-          "published": "Fri, 11 Dec 2026 05:51:22 GMT",
-          "source": "LawStreet Journal",
-          "summary": "MoD Signs 650 Crore Contract With HAL to Upgrade EO IR Systems on 32 Coast Guard Aircraft LawStreet Journal",
-          "sector": "Defence & aerospace",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 0.6274036494444445,
-          "id": "03a413dc7281"
-        },
-        {
-          "title": "Will 114-Rafale talks with France unlock global markets for Indian missile makers? - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMklMT3BoWE5qaVpKeU8xREtCVTJwS0xscVdIanVGQ2ROU2xZTE9PeFhUQWd6MXViV0s3SFpEZnJTYlk5Zk5US01OWHJNWS1lRmtSd0lCNjc0ZERiSGh0RVpXbXRmWTQxYlRoSVRXSjFHc0pBTlQ5ZmFjNDNvSXBtQm5aOEVxZTRaQjhzUEo5b0JSZlM1THZqSTdtd2FibHF0ajVzd3c5RlRHMDVPTldxTUtfalVhUDFRLTBOenFlRWdYaHBxVUNXVkl6dGdHazUxMS1QWUpSMNIB3gFBVV95cUxPbVVWbTFtMV9Hcmk4ZWs5YkxVb3ZUbk5ab0lwTUxCZzRoQ1dBQUs3MVJvQ3hWUG5fUkY3dWxHX1o4NEJGN0t5cnhPc3NWQ3Jqd1g5UW1MekJhcFQxaVZDeWZyOEp4ZVo3RkwzcGFuT0R2S3B3WWdSWXJsQzVFc3BnWDNqbWM0bE4wX05HUTRneUpvQWZfM3hMUkVPM3JNTFNlQWQ4eXh1a3JSaHFyaEEyR3A5Zl8zRl9zZnFsZ21IdVVDUU1UME9NUGhfd3RiX3JZQ1huSGNsSmNaUXpoeVE?oc=5",
-          "published": "Fri, 11 Dec 2026 04:17:07 GMT",
-          "source": "The Financial Express",
-          "summary": "Will 114-Rafale talks with France unlock global markets for Indian missile makers? The Financial Express",
-          "sector": "Defence & aerospace",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 2.198236982777778,
-          "id": "07ac1ec98b61"
-        },
-        {
-          "title": "Gujarat explores strategic shipbuilding partnership with GRSE to strengthen maritime infrastructure - India Shipping News",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0x6SWR3emZZR3ZldEFWRFlJZG8xcTI1VmV0TWxoQ3VTRGdsLXhYR3ZlMndKeExQOEdJamlsbnp6dUdDRFJPazIzVll1aHloTy16dmhRWTdMTFZvYkE5MGtCVGJ5Q0htU2Fwb0ViWC15eVBQcmxtYU03YnFjVGJUZDB2TVR3YnNPRG8xdHlPVEdiNmZDNy0xX29OdlkyeEhCMzhDOW9RLVgyQ2lBV0ZzVW1BWWRKOTNycjV5cno5dDBZQTBnSHhRVTFxRVFmWGpEZm95dUp3?oc=5",
-          "published": "Fri, 11 Dec 2026 04:14:30 GMT",
-          "source": "India Shipping News",
-          "summary": "Gujarat explores strategic shipbuilding partnership with GRSE to strengthen maritime infrastructure India Shipping News",
-          "sector": "Defence & aerospace",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 2.2418480938888887,
-          "id": "da9ea88c3e18"
-        },
-        {
-          "title": "Hindustan Aeronautics stock: India signs Coast Guard systems deal - ad-hoc-news.de",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc3R6akhUZGxTX3ZFNFIxWUUxa0pzQkY4V1BrUWw5Z0Jxb2RRSmUwZkt1eDJ1VGJ2RUxmbGk0YmFwT01qS3dFdkM2MXpYZ2prd25MY3A0ek9GT0FFWFpET2paeF93TmozS0dVanZybmhpNk81Z1dpYWt5UlFybTNDMkNkZ1lLWlQ2YWJyOXNUbGVibFIzZ0kwMVp6WlNvb0FCZUw4V0ljRndrdDg5ZHVlR2tud2RJT1JtNWw2bFVwdk8?oc=5",
-          "published": "Fri, 11 Dec 2026 01:18:52 GMT",
-          "source": "ad-hoc-news.de",
-          "summary": "Hindustan Aeronautics stock: India signs Coast Guard systems deal ad-hoc-news.de",
-          "sector": "Defence & aerospace",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 5.169070316111111,
-          "id": "9dba2918d2da"
-        },
-        {
-          "title": "New Delhi: India Kenya Hold 5th Joint Defence Cooperation Committee Meeting #Gallery - Social News XYZ",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdHNCYURrZ3VCa2tidnM0UktsZVZjSWppZkotRm9wOERjYlUyT0lfenBtZHFiUHU2QlJaZUNNYlRnY1doRkYzMmJtNTVvdnFIMFRwTVN2UVNoMURCdW1GdmpvT3Q1S25XM2xDZmdaTEpBeTVGLTN6WjRuWUxvZF9EYzRtSzFabmNqYjRGaC1kcmtDdU1weGhjVjlsNWp6ZThfaDJHdFRNUjdqODIyVWg0VGd6dFY1WEJFYk1mdHpB0gG-AUFVX3lxTE50c0JhRGtndUJra2J2czRSS2xlVmNJamlmSi1Gb3A4RGNiVTJPSV96cG1kcWJQdTZCUlplQ01iVGdjV2hGRjMyYm01NW92cUgwVHBNU3ZRU2gxREJ1bUZ2am9PdDVLblczbENmZ1pMSkF5NUYtM3paNG5ZTG9kX0RjNG1LMVpuY2piNEZoLWRya0N1TXB4aGNWOWw1anplOF9oMkd0VE1SN2o4MjJVaDRUZ3p0VjVYQkViTWZ0ekE?oc=5",
-          "published": "Thu, 10 Dec 2026 17:50:51 GMT",
-          "source": "Social News XYZ",
-          "summary": "New Delhi: India Kenya Hold 5th Joint Defence Cooperation Committee Meeting #Gallery Social News XYZ",
-          "sector": "Defence & aerospace",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 12.636014760555556,
-          "id": "453362842598"
-        },
-        {
-          "title": "Leadership Updates: Akhilesh Kumar Takes Charge as Director (Finance) at BEML Limited for Five Years - Indian Masterminds",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN1hpdjNWQ0RiQU96NFFFbTg4aTVqQ0tsZUJGb3lzN0FuNEMtOHJQTnY1ajF2TE0weVdVNlVhUGdIY3dLb2RxelFuc0pRMHFNNl96Y3BUVXlnUnNvQzFyVG5VWGctb1VudmNTcXFCdnlVbElDdzlPWHdOUldXTkMtT3Y3a0luVExiMUgyZ0F3ZHhHWXREU09GejVyTDdqS1dQ?oc=5",
-          "published": "Thu, 10 Dec 2026 14:00:28 GMT",
-          "source": "Indian Masterminds",
-          "summary": "Leadership Updates: Akhilesh Kumar Takes Charge as Director (Finance) at BEML Limited for Five Years Indian Masterminds",
-          "sector": "Defence & aerospace",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 16.47573698277778,
-          "id": "f4dca7e1eb29"
-        },
-        {
-          "title": "BEML Highlights Indigenous Defence Technologies And Mobility Platforms At RAKSHA EXPO 2026 - Indian Masterminds",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2E5OTEzbWJvMVFKUzFKN3ZhYWlvZFE4TXczdFU0V2dZal9tYmdTV1NibzVCZU1aQ2VyV3B0NlhkeE9wRlY4T1ZHRWozc2hKdE9tR0FCS2hVWUhxbHRPZkdQYWZmU1dscm8xVnFka3Z1S3UwWm9tTlRRVHFVaVhTTzVQVVJxOWpfZk1WZWpuX1l2al8yWTRYRkhVa1RjX3UzTmFqMnBpN1RhUQ?oc=5",
-          "published": "Thu, 10 Dec 2026 13:27:30 GMT",
-          "source": "Indian Masterminds",
-          "summary": "BEML Highlights Indigenous Defence Technologies And Mobility Platforms At RAKSHA EXPO 2026 Indian Masterminds",
-          "sector": "Defence & aerospace",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 17.025181427222222,
-          "id": "e445d7ee8bfa"
         }
       ]
     },
     {
       "name": "Renewable energy & storage",
-      "score": 22,
+      "score": 20,
       "direction": "BULLISH",
       "score_components": {
         "volume": 7,
-        "source_quality": 3,
+        "source_quality": 2,
         "breadth": 5,
-        "recency": 3,
+        "recency": 2,
         "momentum": 4,
         "negative_penalty": 0
       },
-      "evidence_count": 43,
+      "evidence_count": 22,
       "positive_count": 11,
       "negative_count": 0,
       "evidence": [
+        {
+          "title": "Indonesia Battery Corporation’s Karawang-made battery storage systems secure Indian demand ahead of 100GW solar rollout - Indonesia Business Post",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQeXlRODJaQmJkOXQ2SVJqMzE4NWNmVHhQaDJYb1ZOWmQ1V0FRU2xTWGJiVDh2WjV4bURPWndJcXZjaEE0MjlLTGo1X0ZfNWgzSVVTd2VZa0ZaQzhLMG5YZnNrQmdBdU1LYWFCVm1mOUYtWE5pYzU2bE1wLTNTQlM4N21MQ2ZqWTk2OGluVHluVnZyZHFfNUs4YjdXTFBCbFYwcy1aM3p5MmJrZktFWlZsaEJWU1lhYmhCU0ctM0NELVRvb3NuVkM3TU1mX0NRbVlUMTVXM19lc2NVU1RsWmkxWEkyMHZSejI3bHBzQzNVdTJIc2VLYzBXX1kzZGpfMTN3VUZfOUlQYTU4dw?oc=5",
+          "published": "Fri, 11 Dec 2026 15:43:48 GMT",
+          "source": "Indonesia Business Post",
+          "summary": "Indonesia Battery Corporation’s Karawang-made battery storage systems secure Indian demand ahead of 100GW solar rollout Indonesia Business Post",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 2.7324784175,
+          "id": "e8ce7609c69b"
+        },
+        {
+          "title": "NLC India subsidiary signs 12-year battery storage deal with SJVN - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEV5Y0xjNDVTMVUxcHd3SXQwdlRQYUZNbzRodG9QYlN1dVVQbzYya2FiNExBckhkS0JwVmlZMFljeVlNSFJfeWIxMDFNc1hzcjB1VWZ1ejNlcVQwdDJCOVpWbVUtZnRrWWlCdEJVbzUxa1oyaUt0V3ZCUjVWeVJqODlxRFJHUUdhdDZQdzlHRG9SZ05HcU1XNDBaSVMzNXBHVW9fX20yUl9icEozVkVXcnZzZkxfTF9aWEw5a2tEb9IBxAFBVV95cUxOdzFDZlUzZGZCRGdRbEp4clVGTmlLOWh2VFlDV045dWRwVXMydnVGNjRHUVhoZzRRYXZpY2FMZHZEWHZEN1RmUGVZSERqd0VsSjlENE5PMmVOeE5Fd0ZlSlhPUmxBZkl0WXBYUGhsRllheVBtZWlzWEt0ZGRPRVFrblNNdl9yZm4yNFpxSGs5dFBGNU9CMGR3WDJfQUdHTjRJUlpwSW9oM0Zkbk1sRC01aGktdVVVdWFKWkdHNVFEeW9CQnFn?oc=5",
+          "published": "Fri, 11 Dec 2026 14:54:46 GMT",
+          "source": "CNBC TV18",
+          "summary": "NLC India subsidiary signs 12-year battery storage deal with SJVN CNBC TV18",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.549700639722222,
+          "id": "619373095c25"
+        },
         {
           "title": "NLC India arm bags 1,000 MW solar project in Rajasthan with battery storage - CNBC TV18",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMFJ5UF8tRkxWTV83VGhKX290MjhORjQyaWNhdzJVXzZFU0F1Ymg0VENSNTlBaU9EaXkwTmV2Q1g3UlNSUjVLeVBaOUZmMHdsZGJpU1FkMUdXOG02a1pEU2lINE9EdURudjBLbEJSV1Q2UENQcDFuamduR1JkNmxleXZ5Ynp0bmJKYmlDRFFBLVlMQ01pMUkyVDAtOWZjMVBYeHB5cFRmN0ViZjYwMDd2ZDg3endGUlhvbkl4LTAyeS0yTFVwVVdsSFlaSQ?oc=5",
@@ -247,7 +271,7 @@
           "sector": "Renewable energy & storage",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 14.644625871666667,
+          "age_hours": 26.62358952861111,
           "id": "4ea9c65a0b22"
         },
         {
@@ -259,7 +283,7 @@
           "sector": "Renewable energy & storage",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 17.628792538333332,
+          "age_hours": 29.607756195277776,
           "id": "1121a105a3f9"
         },
         {
@@ -271,7 +295,7 @@
           "sector": "Renewable energy & storage",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 17.72518142722222,
+          "age_hours": 29.704145084166665,
           "id": "e2a93d461897"
         },
         {
@@ -283,8 +307,20 @@
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 23.50907031611111,
+          "age_hours": 35.48803397305556,
           "id": "f1b19384a48a"
+        },
+        {
+          "title": "Torrent Power Green Hydrogen Partnership Explained - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQalpBNXByanVzTmZZTzlYbUZOTVVsVGpNTzZGYUdPckNlU2h0allqQUxpZkx0QWRDRG03VS0xbGJFN3lhQTdMd0M1cllDWEdBUERtaTZBckM4MlNiSkxKSjE1TWI4WTNqdFVFV0Jva3JPeXJvazl0eTJmX1JTUUh1WWZOWk9wMVRmNEYtU0RJdGdRd2N3SURISzFzSEY1YnE1ejVKZmt3RG1TRC1PcmRLdXdVaWFQbFoxQjEydVhzcWhPalFyYnpfbXR6UQ?oc=5",
+          "published": "Thu, 10 Dec 2026 06:34:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Torrent Power Green Hydrogen Partnership Explained Kalkine India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 35.89581175083333,
+          "id": "92906809b9b8"
         },
         {
           "title": "Coal India bags ₹8,000-cr order for 975-MW solar project with battery storage in Rajasthan - BusinessLine",
@@ -295,44 +331,8 @@
           "sector": "Renewable energy & storage",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 25.641848093888886,
+          "age_hours": 37.62081175083333,
           "id": "3f299d085eea"
-        },
-        {
-          "title": "Coal India Secures 975 MW Solar Project With 2,540 MWh Battery Storage In Rajasthan - SolarQuarter",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzNmVWN5Ty1URmR4SU5FN1Q0b2U3TWdEQmpzb3RkaDVfRU1KZ01nemoxYXNZQ25WOHQ0YnRxdVJ6TVI2TmwtbEFhZnJkMDZyTEh5SGlKVnJnbVNwSVJNM3ZyRml5U1JWcGx4NmtSMzFianhzcDRUUzRVQV9hSFZtQ2xrS0ZFeWFrMjZ2ZFU5VlFHU1RDY0xDOE1KS2ZSWXBMaXRwdWhvTWtWVnhFbkVZTjVxb3QtazVZT0Jj?oc=5",
-          "published": "Thu, 10 Dec 2026 04:49:21 GMT",
-          "source": "SolarQuarter",
-          "summary": "Coal India Secures 975 MW Solar Project With 2,540 MWh Battery Storage In Rajasthan SolarQuarter",
-          "sector": "Renewable energy & storage",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 25.661014760555553,
-          "id": "bfed1cc125dd"
-        },
-        {
-          "title": "Coal India Wins Rs 8,000 Crore Solar and Battery Storage Project in Rajasthan - Dalal Street Investment Journal",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbFZOa1UyVXgyWllsb0JxRzZjUFBtLU80bWVfcXYxWFhfVWhLTlZfNnlvclRUYnkxMGxpR0tvY3o3b0RDRVVTa2ZTX1B3Tnlva0xCdldxS1dkREpJc1FSY2VmRUM3bDVpT18yRnBsQ0c1SGV4THQ0d3VhSk5PWE9teTNfMHdkSWZ0V2NZczJxRkkyQTktMHJaUldaMXVQczhVM25SYzI0U3I4MWZvbzdUdzRXbk1KbFNXVjdR?oc=5",
-          "published": "Thu, 10 Dec 2026 04:38:18 GMT",
-          "source": "Dalal Street Investment Journal",
-          "summary": "Coal India Wins Rs 8,000 Crore Solar and Battery Storage Project in Rajasthan Dalal Street Investment Journal",
-          "sector": "Renewable energy & storage",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 25.845181427222222,
-          "id": "8d1d9dd3a16b"
-        },
-        {
-          "title": "NTPC Board Approves ₹8,995 Crore Investment for Battery Storage and Meja Stage-II - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMURHcVRHZk9qRGpUZERjTEJrU1ljRXFaNnhnWVVLM2FnSmR1U180aUFWMTd0SmZwekU4Ty1XM2FGXzIxOWpWODF0NktwWWFvbUJwd3h6WTRwU0ZtZFVWV2ttN19RZDlJQUxoVVk5LURnN2dFWXdWcFFUTkZUSXdOYmk4ajJ2OUMxM1pabmZkamMtWmZuRzlnWFo2ejIzbnpSLUR3aXZ3c3pfY2h0TnpaMFVZeVAyZmk0ZVJzX0UzaFZUYWlxcjl1c3EtMnVmRWtsQnlweXZIZzYtUUl1ZU9fRWpOSm5lSElBMzlpX0E5a2RXWDhMSkUzRUF6UlpYUEVxQ1VEcw?oc=5",
-          "published": "Thu, 10 Dec 2026 02:33:02 GMT",
-          "source": "scanx.trade",
-          "summary": "NTPC Board Approves ₹8,995 Crore Investment for Battery Storage and Meja Stage-II scanx.trade",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 27.932959205,
-          "id": "25411d8e9de7"
         }
       ]
     },
@@ -348,7 +348,7 @@
         "momentum": 4,
         "negative_penalty": 0
       },
-      "evidence_count": 6,
+      "evidence_count": 7,
       "positive_count": 6,
       "negative_count": 0,
       "evidence": [
@@ -361,7 +361,7 @@
           "sector": "Railways & transport infrastructure",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 40.22407031611111,
+          "age_hours": 52.203033973055554,
           "id": "0bca741d3213"
         },
         {
@@ -373,7 +373,7 @@
           "sector": "Railways & transport infrastructure",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 40.48823698277778,
+          "age_hours": 52.46720063972222,
           "id": "29ffd025f3d2"
         },
         {
@@ -385,7 +385,7 @@
           "sector": "Railways & transport infrastructure",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 46.98212587166667,
+          "age_hours": 58.96108952861111,
           "id": "25fbe83621fc"
         },
         {
@@ -397,7 +397,7 @@
           "sector": "Railways & transport infrastructure",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 49.322959205,
+          "age_hours": 61.30192286194445,
           "id": "36f08b5eb224"
         },
         {
@@ -409,7 +409,7 @@
           "sector": "Railways & transport infrastructure",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 49.55018142722222,
+          "age_hours": 61.529145084166665,
           "id": "884831094c80"
         },
         {
@@ -421,27 +421,291 @@
           "sector": "Railways & transport infrastructure",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 49.60018142722222,
+          "age_hours": 61.57914508416667,
           "id": "d5e53a7d5661"
+        },
+        {
+          "title": "Belding India Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/BELDING_11122026225533_Press_Release.pdf",
+          "published": "11-Dec-2026 22:57:29",
+          "source": "NSE Corporate Announcements",
+          "summary": "Belding India Limited has informed the Exchange regarding a press release dated December 11, 2026, titled \"Successful Deployment of Baggage X- Ray Scanners for Metro Rail Infrastructure\". |SUBJECT: Press Release",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "a91aaa2f5393"
         }
       ]
     },
     {
-      "name": "Industrial manufacturing",
-      "score": 13,
+      "name": "Electronics & semiconductors",
+      "score": 14,
       "direction": "BULLISH",
       "score_components": {
         "volume": 4,
         "source_quality": 2,
         "breadth": 2,
-        "recency": 2,
-        "momentum": 3,
+        "recency": 4,
+        "momentum": 2,
         "negative_penalty": 0
       },
-      "evidence_count": 18,
-      "positive_count": 3,
+      "evidence_count": 29,
+      "positive_count": 2,
       "negative_count": 0,
       "evidence": [
+        {
+          "title": "Cyient DLM Analyst Meet Carnelian Capital December 2026 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWRoeUI0THZzdHhvby1wMXR3cXNYeFBBOWV6ZDlMbG1YRk94WEk3Y1NvbEtjZmtuTEdWS2txYWFhNWRGRDhpU1N2TzBNVFNfZzUwdDVyMjNJVXI1S1N2bExPV2ljeVduQWtUT2I1ZUhfTzR5c0NBX3BYVjk3NS1TcHNOeXY1bXo3QmxNbzMtZ29KdXRyZi1YLWpMUG8xTFBhWFdrSzFDUmJKNUQ4NTYwVFJyV25rdWVHSnM0bkxKRGc5SUk?oc=5",
+          "published": "Fri, 11 Dec 2026 13:48:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Cyient DLM Analyst Meet Carnelian Capital December 2026 Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.6624784175,
+          "id": "0b2cd53749d8"
+        },
+        {
+          "title": "Indian startup Raphe mPhibr raises Rs 175 crore to invest in R&D, develop new products - India's News.Net",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3lmZUpnbzlLQm1jakNGRFVSTnNMbW9SRXBOenc4bExOWnlQamxRYjR3QjRDUzBicWR3cmRDUVg4eXZ0OVYtYW1kZWpKWHN3eFEyNDdYcWFUdUlqUVo0Y0x1aV96ZlVBLV9OSVlTcEstdlg2T3ZHZ0IzLXdIRURUc3NKV29sQ2ptZnpqWHpYVlRyR2dacFl2OHpVTDhYWEdySHdHclRZc3AxVjZkRjJDQXA1elBlUWxiaTBRNFVIMDNpQkk2?oc=5",
+          "published": "Fri, 11 Dec 2026 13:40:00 GMT",
+          "source": "India's News.Net",
+          "summary": "Indian startup Raphe mPhibr raises Rs 175 crore to invest in R&D, develop new products India's News.Net",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.795811750833333,
+          "id": "ef6cf53f4086"
+        },
+        {
+          "title": "Vaishnaw explains intricate mechanics of mobile phone chassis, highlights India's growing electronics manufacturing ecosystem - India's News.Net",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeHFOdGxKaGNEM3hsVzFjaGhJMnFyOWNFVHRrMGNnaFl0R1pfamtaUGl5RnZiOTlUbjFpb0REM19yN0FCMkVYY252MkpnXzIzRHZ6YmJKS3lROFctUXVVcm1aQWxUMXdQNFNmQWQ0eDJ5dFZLLXV2TGRXMERrOEFHSUJ2VG9CREJyX0tqMTFGT2ctamlDeEtXZWY5T002Ulo3YlFRajUwd2NtT05lRlBZR3BMd1RKT0tzRGhzRE01RU1FQTRYNkZkcnVjWXRCclpwTGlRSldpLThMSFpXQmZoc1FPVmV5U3ZSSkNubEkyd2RYc0Z1SjZ3?oc=5",
+          "published": "Fri, 11 Dec 2026 13:39:00 GMT",
+          "source": "India's News.Net",
+          "summary": "Vaishnaw explains intricate mechanics of mobile phone chassis, highlights India's growing electronics manufacturing ecosystem India's News.Net",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.8124784174999995,
+          "id": "b93898ca7143"
+        },
+        {
+          "title": "‘Set up plants in India’: Vaishnaw woos Japanese firms, shares chipmaking journey at SEMICON Japan - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTTRsQTNuRnc0bjVQMkgzREMwamhLZ1NKQWY1SmlMa1EtRVRvRkt4dWVPOUJXcE9PSF9nNWhOLXR6ekRQQlc0ZmhUSmM4T2ZHTWo4Qm9yLU9OQVRKQU9JZlFERzVVV0c5eVhMUzdkRFljY2FZZkE2TGlYcTBDVHNpdlpEME52cENJVWFvbTI4UkdZWkU5dmVLMWFRUFdkbHdlUUZ2cjViT29odU93V3JwTUU4Q0NtUndtUGJoVXFONUM0ZTlnbmFvTkxiUW9reWg4MHFhRWxLTHU3V3I5aXpnWmU3TXlFaHhKNEEtQUNB0gHzAUFVX3lxTE8zTEY1ZTBYY2tHRVVna01jN3p5eDNoNkhvQjVucFVjZmVlQjVOQnZWbkhWVXM2al9HY1IwdnM0cURoTDBaUUE2MVJzRmZaa0RZX3BrNTAtZGRXQlNiMGdZc3RYZXF0S241RmxiS1cwUEpBeGh5ZUtPVUlMZUNmSnVKbS1VQVYzUEgxSVhxeno1VFNxU3hCbzJLaGV4VUJUcG9ENHJTSnVSbmVscGNpbV9FU292WU1PWWZYbi1rV1VDeHVPQmlLRUJLMDRkRWgzXzc5VVNEUm5PbHNDNzIyYzNXZ2F3bWJRUVNQQnkyUUFGQks2aw?oc=5",
+          "published": "Fri, 11 Dec 2026 13:29:16 GMT",
+          "source": "The Economic Times",
+          "summary": "‘Set up plants in India’: Vaishnaw woos Japanese firms, shares chipmaking journey at SEMICON Japan The Economic Times",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.974700639722222,
+          "id": "336497ef89f0"
+        },
+        {
+          "title": "India's Electronics Manufacturing Boom & Export Growth in 2026 - Business Outreach Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBid0lnSjJxUkg2MUNITmo3X2NkQWxmTGxhUWQ3WFphbmVrRkRMRHprYkZYYzI2SGFWSVFmQnFNTllFZk9XNzBUTjBJcTdYOTBQZG13bHMwLTVELXR4T0ZTc09McG1aRHgyMWRYNjUtd3k2b2NmSGk4SVBR?oc=5",
+          "published": "Fri, 11 Dec 2026 13:13:19 GMT",
+          "source": "Business Outreach Magazine",
+          "summary": "India's Electronics Manufacturing Boom & Export Growth in 2026 Business Outreach Magazine",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.240533973055555,
+          "id": "d7785db661e0"
+        },
+        {
+          "title": "India Inc's next growth challenge lies beyond strong balance sheets: S&P - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZWRmRmtxcVFzdHRseEpuRkN0NGliRFp6UUxTQ0RyVU8tamNnM2JDdGlHa3FnNnF1ekxZaURLQUJVRnFsY2ZOV2FkVnYzWHd1REYxZUpsVTRiaHZPa2lFLUk0MEl1QWVrZWpkRzZFdjRqaFhXUEtOVTd1VnViaHFFN1dJek1QVDl0WkIwNXZPTl9OdVgzd3AyUnZVelRKZVl2U0tCakJsa29RcTVtQjBIWU5aYVJFOUFILVhXT3NGZk9MdjRENlVOVm9tV05rV1R4MzNoQ0U3RkhqeWZKTlJsWlpiSHlVZw?oc=5",
+          "published": "Fri, 11 Dec 2026 09:57:56 GMT",
+          "source": "Business Standard",
+          "summary": "India Inc's next growth challenge lies beyond strong balance sheets: S&P Business Standard",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.496922861944444,
+          "id": "c8549a7f1956"
+        },
+        {
+          "title": "Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
+          "published": "Fri, 11 Dec 2026 06:51:15 GMT",
+          "source": "Samco",
+          "summary": "Top 6 Semiconductor Stocks In India To Invest In December 2026 Samco",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.608311750833334,
+          "id": "5b77e4770fdc"
+        },
+        {
+          "title": "Bharat Electronics inches up on securing additional orders worth Rs 755 crore - Udaipur Kiran",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmJlcVYyLVpOTThJZUhJUmtmUHpVRFNQUlZmdTRNMWU4MUpkdXBfWERTSWN3THJFMmtDamJWVWYyYXUyNG9hODJ0TUQySUxzSzdKQVlWYWZEMGQtUTdGU2xaTTdIUEQ2cnF1WlA5dy0weUVDQUZLS3hSaGM0RVVZRkxUOHNoVl9iVTBqNHk1WU1EYlRqb282Z2kzRnk0R0ZKTjdQSmxR?oc=5",
+          "published": "Fri, 11 Dec 2026 06:47:08 GMT",
+          "source": "Udaipur Kiran",
+          "summary": "Bharat Electronics inches up on securing additional orders worth Rs 755 crore Udaipur Kiran",
+          "sector": "Electronics & semiconductors",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 11.676922861944444,
+          "id": "27b9abfdba49"
+        }
+      ]
+    },
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 13,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 4,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 21,
+      "positive_count": 4,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "AI can discover new drugs faster, but India has a bigger pharma problem to solve - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeGFXRV9tRml0X0FVU1FWRl9NOExDellFSWhEcU9KOVJBSlVjNkIyZENZNTRqRmNNcUtZREZpLTR2eFM5ZHg3UC1GRmFxa0FwcXBsTTB6dmlTV3RNTFd0aEd2WWVmQmJ0MzVZNjR1TUQ3S1BwaF9ZZVdPSWhmcF90dHNzcV85bkpaM3J2b3RRNVNCRmhnekN3cnlBMVF0OGhvdk9vZGVHeEpVeDU0Q2hfWUpSYWt0a1VmWFh0cVc3Qm9Pd3dmVDQ1RXcySUZmVldCWHJsYkNzQzJES1NWSlZ5bGdyVzBRcVZleVhOWllDWW9JS19LZy13MW5ZNzJVRGlEREw0RExzbkTSAY4CQVVfeXFMTkpHei1mUmlvOVg1ek8wa1N6Wi1uZTZFWHFyc0hST3hpRU9zTjlqbGJKSFpYMmJudWpwdGlGeHNhLVpTaU9nMDNfVmYtN2pmWjJyR0E1N3FaV2I2MWVPQUhwa2N6THZfS3plWTVVWUtiQVkxQnlwVUxiOVlRQlhiS1haX3lEbzcybUtjMUd5cTNTMW8wdm16VENIU09RYzgzUHZySHVmbE0yYzJOeGlXUDJSbzN1RUJIWkotd2RuWGJhV3hGbkRYX095VmtuRWg5Sl9lSzUybWZHekViZ3hjZnphVFB6RGRKM0FsNGZ0ODVuQmFVNjFhblZqc3k5S2tMa2pLLVdNNUNZa3lTYUhR?oc=5",
+          "published": "Fri, 11 Dec 2026 07:11:14 GMT",
+          "source": "The Economic Times",
+          "summary": "AI can discover new drugs faster, but India has a bigger pharma problem to solve The Economic Times",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.275256195277777,
+          "id": "1c5030ed76d9"
+        },
+        {
+          "title": "Where Quadria Capital sees healthcare investment opportunities in India and Southeast Asia - BioSpectrum Asia",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMlI4UFlIdl9YR3ZLQUduYUxuMUxXZnlZQzdqcUp4Z1V0eTdobDFIbk5MTTZmMVU5WVFaVEhURi1tbVIyOHFiQndQeXRVSnNqYi0tOFBGU2F6a09EWF9zRC0tcTNzR2RLUFkyeUpvdnNoREx0RXhVM2ZUalZ0WkNUVXJoVnNFa19zLTVOaUZhZFJfZVdvanRlMlJYUVhhTTZGdVRUMmlJLVRMcjlSaERjMDNOZkRLc0YtRzNzS014YTFoaEFHMVlSc1pwNjYycEF4WjJnUGo4elU?oc=5",
+          "published": "Thu, 10 Dec 2026 02:58:29 GMT",
+          "source": "BioSpectrum Asia",
+          "summary": "Where Quadria Capital sees healthcare investment opportunities in India and Southeast Asia BioSpectrum Asia",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 39.487756195277775,
+          "id": "a95d1779a9b6"
+        },
+        {
+          "title": "Medi Assist Healthcare Services Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026225153_MAHSIntimationOnExtinguishmentOfSharessd.pdf",
+          "published": "11-Dec-2026 22:52:06",
+          "source": "NSE Corporate Announcements",
+          "summary": "Medi Assist Healthcare Services Limited has informed the Exchange regarding Closure of Buy Back with effect from December 11, 2026 |SUBJECT: Closure of Buy Back",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "8f6c847ab924"
+        },
+        {
+          "title": "Aurobindo Pharma Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_11122026215117_LtrToSEsPressReleaseCurateq11122026.pdf",
+          "published": "11-Dec-2026 21:52:12",
+          "source": "NSE Corporate Announcements",
+          "summary": "Aurobindo Pharma Limited has informed the Exchange regarding a press release dated December 11, 2026, titled \"Press Release - CuraTeQ Biologics receives positive opinion from CHMP / EMA for Bevqolva , a bevacizumab biosimilar\". |SUBJECT: Press Release",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "2d03768d70d4"
+        },
+        {
+          "title": "Entero Healthcare Solutions Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_22516_WebXMLFile_20261211_212358149.xml",
+          "published": "11-Dec-2026 21:23:59",
+          "source": "NSE Corporate Announcements",
+          "summary": "ENTERO HEALTHCARE SOLUTIONS LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "209630a50983"
+        },
+        {
+          "title": "Yatharth Hospital & Trauma Care Services Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/YATHARTH_11122026205741_Outcome.pdf",
+          "published": "11-Dec-2026 20:58:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "We hereby submit intimation for Appointment of Directors. |SUBJECT: Change in Management",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "d28cafb1112a"
+        },
+        {
+          "title": "Yatharth Hospital & Trauma Care Services Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/YATHARTH_11122026204300_Outcome.pdf",
+          "published": "11-Dec-2026 20:46:27",
+          "source": "NSE Corporate Announcements",
+          "summary": "We hereby submit Allotment of 1,30,26,516 Equity Shares and 1,89,47,664 Warrants on a Preferential basis to Rasmalai Limited. |SUBJECT: Allotment of Securities",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "eb50cdc4e20f"
+        },
+        {
+          "title": "Sun Pharmaceutical Industries Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026204547_SE_Intimation_update_on_subsidiary_company.pdf",
+          "published": "11-Dec-2026 20:46:04",
+          "source": "NSE Corporate Announcements",
+          "summary": "Update about Subsidiary Company |SUBJECT: General Updates",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "033f03f39d8a"
+        }
+      ]
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 19,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Japan Eyes a Bigger Role in India’s Industrial Growth: ₹5.7… - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3JOZHpyMFhyV1RNYXpZeVhTanpsZ1lUMnJhWENwZm94Yk9MaTNLVW1ocWJuaXJCV3puam5HWW5zc2g3VkE2cmkxY29BMEF1RHhYbEc5UEZWUnZaam9kMGVaVDJDand0SWxqMkpBT19LcVdoMlJzT2NTczhlS1V0bHFLT09XN3ljT1pRV1FQS2hXdTgtanI1RDZ3UmctZU5j?oc=5",
+          "published": "Fri, 11 Dec 2026 09:29:00 GMT",
+          "source": "theopenpress.in",
+          "summary": "Japan Eyes a Bigger Role in India’s Industrial Growth: ₹5.7… theopenpress.in",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.979145084166667,
+          "id": "3ff0da672d56"
+        },
+        {
+          "title": "$141 Million Semiconductor Manufacturing Facility Planned in India Through CUMI and Infineon Partnership - Prittle Prattle News",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbG0xMnBnUmpwaEFfOE9VdlZBdlhPTllQWnM2VDBVMTRVX0w0eUZhY2dKbFhnR3RhRjdwdFozLVZKc1g2NUoyOV9QREk3ajlEa2JRMjZJZEpYTFpqYnUtZjdNdUNEUWR1dTdhdlRsTklTV214bGdRd0QxaTR0Ul9xSW9YNDQ4VE4tb2Mtd3VIZDJPejhpVFVXVGRBWlhBbUZHZXZuTlZheW5CXzFVX2NUY3piNk5uT0cwWUkzT1ZBSEZUUHhVbU44Yi11ZHUxa0xkSkR0dnNJUGFMM2FaZUE?oc=5",
+          "published": "Fri, 11 Dec 2026 08:05:48 GMT",
+          "source": "Prittle Prattle News",
+          "summary": "$141 Million Semiconductor Manufacturing Facility Planned in India Through CUMI and Infineon Partnership Prittle Prattle News",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.365811750833332,
+          "id": "bddc5bbf0ef4"
+        },
         {
           "title": "India now making precision manufacturing: Ashwini Vaishnaw shows how India is manufacturing complex electr - The Economic Times",
           "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQcnRCZEhxU3ZEai1YRzFRb1NsVmpVYU03QkE2T1ZOMmFTVkdQZFJIWWtFd3ZXX2F5UVlhRE9QNW54MlIxd3NVekx4V1F2a2h3QVJEVWZteTNadHgzeUVFOUZ1MUROQ2Q5OTB2RWtIOWRsY29ubXFUdG15UXlXVU5LVFd4eGo0NktXdXVxTzQ3Z1llSWNra2tUcG90dFhZVktyX2VLUUEyZEdrQi1Eb2Y1TUdRR1V6Q3BVRHk3dXdVYlRESFkwQmxfNmJsWGhfN3U5ODVCMGRKWEtSVVNOVl9nMjhhVHBZdTJKOVFoTzhKM0FlUjd3Z1VmRnFORm1VbjdyRE9ocmtyM1g1alhEYlRFNHppaWLSAZoCQVVfeXFMTVlqalNNNG1lWnQ3MHVCZE1hemZaRm9uS1d0anZjWGRTbHBTeGRRNHM4YzVjX0xscDdlTTB6aFJLZzFscWMyaFhtN1A0SHpoWlBYVlRPODQxUmpuQURVNFk3RU1xQVVlUmFSREVVdks4X1ZXcmRKbzVwUUxxMzZOa2JtWHFvalE5T2lYUmlNeHdaQTY5VzFlMUdyal9Xc3hqQTQ5ZkNuR2RaeExJQVhzdTVLVzZHaGVjRExFYXVRN1JhUHVWRmt5bmF3d1VOdUpMQlFsVXhCYjAyZS1ScTZ6V2VpaGVleThyYXZzb3laVWJOalRtRjRIWmlXY18weVFMV05HTHYwQ2lKX1c5YVRRU3kzMEcyOVF2UFh3?oc=5",
@@ -451,7 +715,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 2.495459205,
+          "age_hours": 14.474422861944443,
           "id": "969eb274c98e"
         },
         {
@@ -463,20 +727,8 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 20.369903649444442,
+          "age_hours": 32.34886730638889,
           "id": "4ecf795f7475"
-        },
-        {
-          "title": "Foxconn Eyes Entering Indian AI Server Manufacturing Market - Inc42",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb2dXUTVLOTNTR0VOMjNrQ05oeVpaQVRUYlM0aDVPNW00c1B0eng2WkFOaU5manFfRklIc2VHUktFOEZFLWhjcThUcGFVOGpDbVgtMkNDeGc4RDBuTkFUVHUxTDZlcm9WVlB4MDluWjU0REM5ZXJTUnBpZGVjX2ZIOHBpSDNhR1RDeC1j?oc=5",
-          "published": "Thu, 10 Dec 2026 08:38:10 GMT",
-          "source": "Inc42",
-          "summary": "Foxconn Eyes Entering Indian AI Server Manufacturing Market Inc42",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 21.84740364944444,
-          "id": "e19154c951e1"
         },
         {
           "title": "James Walker Group Moves Standard Elastomer Production to India as Accounts Confirm Transfer - Wisevoter",
@@ -487,8 +739,20 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 22.46684809388889,
+          "age_hours": 34.445811750833336,
           "id": "c839fc5a34bc"
+        },
+        {
+          "title": "HPE Expands Make in India Server Manufacturing as AI Infrastructure Demand Accelerates - Siliconindia",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUVJ2RUFSMktuSnBBekc5ZGZBbkFRdkc4d0d3bUY0OHpabjdnMWtTeHgwTTUzTXV5bzM4VnY0cFB2eGJRTGZvVlNhekRMS0dGUDc4TjllYlRnZDJoUERaSWs2Y2tKS29OVU9ZcE1LNC1ES3Y3VkJoOC16ckV0dy04aHFNUU53YzhBZ2FWbnRpV2FaQ1BpM2FVOF9JNHZWX0JEUXYtWnhQcmN4X0lZRl9QTENrVk5GdE52elc5RkkzSExxQkFQQUFkdHE4OTg5ZXBxekxJOUJKaXBjR2tNWGpwWmFHXzM?oc=5",
+          "published": "Thu, 10 Dec 2026 06:07:46 GMT",
+          "source": "Siliconindia",
+          "summary": "HPE Expands Make in India Server Manufacturing as AI Infrastructure Demand Accelerates Siliconindia",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 36.33303397305556,
+          "id": "05394bd069c5"
         },
         {
           "title": "Exclusive: Forvia Hella to invest €100 million in manufacturing in India; to enter the OEM lighting busine.. - ET Auto",
@@ -499,7 +763,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 39.10018142722222,
+          "age_hours": 51.07914508416667,
           "id": "3da5c1d0267e"
         },
         {
@@ -511,146 +775,8 @@
           "sector": "Industrial manufacturing",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 41.167959204999995,
+          "age_hours": 53.14692286194445,
           "id": "d2131bb29168"
-        },
-        {
-          "title": "India moves beyond smartphone assembly to build a semiconductor manufacturing ecosystem - Firstpost",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPai12TGx2VkpFamcwRlRCQk5lZy1kRWFpMEFGbXhwSDFrd2hsTk03MGxfUFVhLVVwb1dGSkZCMXc4UWtsOTdOSk1vWm9Za0d6dDV5S0RFX3FGXzRNRDBjUldsWkNSX0lOLW5aTnBUREV3TERMN1dqZENOREtMNjV0N2ViVGsxQmF2b0Y3bXVqS2dSNU5xSXNEX0JCUGJ5VkpLQ3RQM25mRmtMNUVTRktoNDJ0Nkg1ZWl3YXBwVlhJVE5HTTR00gHKAUFVX3lxTE9JNGMyZGRnRElzeFM5M1o1MURrUTRMT1pabmVSTzhKb2xfQ3ZIdV9fRHQxOVRlaXZBOHZnaXk5RWZDRTg2STlDb1h2Z2FZX2E0TTBHMDRoZkM2UmFGVXdaVE95TGdvNFA5NWhXdHMyNm0tQ0kxMXdCRzhqUllNSjM0UFNxM1Yzc0xPRlVXMlhkcnV6bllIT3hXbWthNG9QR3BseV9iYXRaekM2ZnlMcW83N2pmLXZDaDE3bnU0blhXa01lSHlJOFJOVWc?oc=5",
-          "published": "Wed, 09 Dec 2026 08:07:48 GMT",
-          "source": "Firstpost",
-          "summary": "India moves beyond smartphone assembly to build a semiconductor manufacturing ecosystem Firstpost",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 46.353514760555555,
-          "id": "ac77d682599d"
-        },
-        {
-          "title": "Moody’s projects India’s GDP growth at 7% in FY27 and FY28, flags rising household debt - Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdFlNLWRfY3I0bjVIUHFKTU5LOHdSZG9Zd0hab3dZU0czYThtMklyczhpYWVQbDBISl9UQ1VpM0VDY3RnamVVT0dIcUhUaXlWemZmOUJPQ0tOTkZHVTRCalVHR0JMckxiSmJwX3BCV3ZvZlR3bUpsbDEwVW5HQnlyRDlpdTYzYV9GOHNZTEFMT0JMMDBHRTd3dzhZdjJFMTJ6VF9Ka3pFVjlRdEZxdWhVNm5NNmpOakJoWHlnTEMyV1lfeU4telFpRkFYVmdwZm50R29ZNVBNNUdkZU5uRVZCQllObnrSAeoBQVVfeXFMTnk5WlRlQzVBamg2OV9zc3lZVG9mQWhGVTZUVWR4SV9LNVRLTnJJSWc0aXlvbXJJODZBTGVTQVVqOEoxamJ0N3JuWUljdHJXUmVPV3NxdnJoQjhmMjVpRTNPMG1wdklLTk1ocWZ1SXJQcURFaDR3c3BCZVBoejZxUU15czRKejk4ak9MTkplbDl1UUE4bGMtU1V2SWlPX0lTZ3RtdXA3clNjMUN0MXVnUUk4VEdZLUdGdS1NODAwS2wzWS0xOHV6LUlhVmtEYzhta1Zsbl9OcVpiUnB3YTB4WlMyZnFIY2h2NzJR?oc=5",
-          "published": "Wed, 09 Dec 2026 07:38:15 GMT",
-          "source": "Moneycontrol.com",
-          "summary": "Moody’s projects India’s GDP growth at 7% in FY27 and FY28, flags rising household debt Moneycontrol.com",
-          "sector": "Industrial manufacturing",
-          "polarity": "neutral",
-          "source_weight": 3,
-          "age_hours": 46.846014760555555,
-          "id": "2ee122834e9d"
-        }
-      ]
-    },
-    {
-      "name": "Electronics & semiconductors",
-      "score": 8,
-      "direction": "BULLISH",
-      "score_components": {
-        "volume": 2,
-        "source_quality": 2,
-        "breadth": 1,
-        "recency": 2,
-        "momentum": 1,
-        "negative_penalty": 0
-      },
-      "evidence_count": 25,
-      "positive_count": 1,
-      "negative_count": 0,
-      "evidence": [
-        {
-          "title": "Dixon Technologies stock cut to Reduce as JM Financial lowers target - ad-hoc-news.de",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkNpOHZOc0ozWVBmZEc0UkpUcWQxUmwzb3NEbEJ5TDFaMEF4b2hVTUdkRVBuRXJwQVVybkE4UzdnSVdMTUN2dFF2cV9TaFpua043amtvT0gzbXZIcmplbm9LVDcxZFpTUWVMak1ya0xtd3djUmJDZkdXYzU2VFprVERzQjJ6RWJvMG9iQmdtb0ZVU2pMSzVuWGRVRWlBdGVEMUVicV85MnRtV2x5RDRxSHNQLTNVTzV6QVN3RDZXay15SXdSdlE?oc=5",
-          "published": "Fri, 11 Dec 2026 00:48:48 GMT",
-          "source": "ad-hoc-news.de",
-          "summary": "Dixon Technologies stock cut to Reduce as JM Financial lowers target ad-hoc-news.de",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 5.670181427222222,
-          "id": "2ad462fc0629"
-        },
-        {
-          "title": "Infineon and LWT India Explore Next-Gen Power Conversion Tech - Bisinfotech",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdmFPdHpqdlVoWmZJQndrVUNRU1NuemlFLVdnWDhsUVNraW9Obld2SDZOYTg1SjR5ZjJ3cE9CYzF5ZEE3WUhSR3NwdmxSNUxucW92MERKUnBnZFBSQ0FjOHoxT01PbkY3WlA4dkxzaXhfeEh5V0x6Y0p4VzUwTnBfc1BhRFY2VEtlZV9xY0E5R05UdnFTbEdsYzlLc0dDWXlvdE1DdEZ4dmFyQ2ltN29OUDYyZDFjcUZRMkhIdzVYb056dGM?oc=5",
-          "published": "Thu, 10 Dec 2026 14:28:45 GMT",
-          "source": "Bisinfotech",
-          "summary": "Infineon and LWT India Explore Next-Gen Power Conversion Tech Bisinfotech",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 16.00434809388889,
-          "id": "2f4ebbe8c4ff"
-        },
-        {
-          "title": "India's Electronics Manufacturing Ambition: Can Domestic Manufacturing Become a Global Supply-Chain Alternative? - Bisinfotech",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN1NhY1pkSGVoN1hBUVVWY0pjRlFfSl9HOWl3TnNrZ2E3WkhFM3NHejE3TS0yYXVmamphTTI0cFJJWlhydXhRaXpUNnpmdmV3amJkcHhINVdweHJBemQ5ako5V20wRWNsaFk2UmxmNE5oR29QVkotZy1QS09fTWNDZldpa1I2OUFCZUdtN2VkTDE2djlDVFd5NTZGSDM5bFByTjdnVUxlQmZacHRPYVNtek1OcUlTdkZDWF9rSHIyMWpqeTZZSm1pYmtPM2Q4cU80Q1I2Ug?oc=5",
-          "published": "Thu, 10 Dec 2026 09:58:04 GMT",
-          "source": "Bisinfotech",
-          "summary": "India's Electronics Manufacturing Ambition: Can Domestic Manufacturing Become a Global Supply-Chain Alternative? Bisinfotech",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 20.515736982777778,
-          "id": "79c183ec2af9"
-        },
-        {
-          "title": "Suvarna Innovations Signs Rs 280 Crore MoU with Gujarat for Semiconductor Leadframe Plant - NewsX",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdDhxNkhWX1Ixd0I5Zjk5SDgtUF9HQ1JBY0FCVHoyal9pZnB6cG5XbWRVc2FfdExlVTUzNXV0NTFzWGZtNWZ3SHlfNlN5UFRWSWxsY2Z5d0hsQUl2Rm5Bdi0xRnFxdmRHVlhlbC1tbF93bTB5Qmt3Zl9JSWhwS05TWWcyOU5WZWVWUzZ0aDlMc1F0S0YwdE1KSlRLb0EzbC11VV9yUmE3MGFLUGNrRkhDMkR1ZVItUEdzWnpFOWcxQTk0a3JwVFHSAcsBQVVfeXFMTTlDX0d5QVBTbWg0LTFRRzFqNU5haFpqV0dQamcyczNJYl9tcm1fVVU2RzNIbE85QVhzWnBWR1FWVGVkLWFFX25mSkt2RWVYU1Qtam90bGczSWhMTkFTQ3QtUjluSDROYzVENmZMTUpRa3VJQzZxNDVPNExkVXpWNjc3MEdOWUtyQldPa3BLY2ZhS3NLakpMYjhoZVlVVjdYUUFPMWRlNmdxRGtUUTBvUWQzMzROQURXS1NReHF5akh1UkFzU0RSeVFjWVU?oc=5",
-          "published": "Thu, 10 Dec 2026 09:46:07 GMT",
-          "source": "NewsX",
-          "summary": "Suvarna Innovations Signs Rs 280 Crore MoU with Gujarat for Semiconductor Leadframe Plant NewsX",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 20.714903649444445,
-          "id": "767c6cc591b7"
-        },
-        {
-          "title": "Ashwini Vaishnaw Meets ULVAC and Canon Executives in Tokyo, Invites Firms to Manufacture in India - Dainik Jagran MP CG",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0E0S0NDZ2V2a1NYeTBGYl9CRWdHaWpIc0NJd0MtQ0lVN2g5SmI4VjZRcTlfNldLYXFlUERBeGhNN1RTM2d3a1loaVRjYWQ5QWFEellsakpTaUlnOWtXMlRVU0dfMnRZOVdhWTlUZ2FvOUZGZ0JxYlVHX2IwYmt5RjJ5aG9aaC1FbWFvak8xZFRrU2VFWHJKa3o3Y2NaVUU4UXpMQjg5OHJhallleWE3ak1TV0hQT1ZhMmFBWjg3NGR5LUll?oc=5",
-          "published": "Thu, 10 Dec 2026 09:27:47 GMT",
-          "source": "Dainik Jagran MP CG",
-          "summary": "Ashwini Vaishnaw Meets ULVAC and Canon Executives in Tokyo, Invites Firms to Manufacture in India Dainik Jagran MP CG",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 21.020459204999998,
-          "id": "d685ecfc57e4"
-        },
-        {
-          "title": "Vaishnaw wants printers made in India: After smartphone success, minister asks Canon to manufacture printe - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPUmRPNmVGM1BtcEk5bHNiZHk0TWxfc1VrS0JpQUcydzVsTkxpdmY0cWRNdUdJNkJENzFIdEliclQ1SmVOUWFJb0o3ZFNzXzB3eGNTb1NEN1FKdlhxYXVGbU5aYTZZYUVqUHd3NzNvTVUzVzVIRHlERWd2X0FxTGI2Y1hTWmdJbkM4M0NIS2FBdmR4TV9OQmJuY2JFZGlaRXhwSjUySEYyLVZqZUlUY0wyZERLczNaQlFYTHVDQll2anRtNTFKTDVGMTBMNTlVUkYtOUZ2aWNEZVlWNzFlbnNpLWdVbW5Tbm1XbUQ3cU5seHpwMjlzc2tDaEFlWUdqLTgycDBOSzRDbVk3UHgtRXdKMkVIT0YxR1Y3LVVGVTlqTGlTRms0SXZ4T0dXN05mcmFjdUlQajVheTA1MDVSS09MdVNoNkJTbHFnSjdJMXB2Y3l0X1ZQZldQVkNmaU12YWFzc2IySHZYNWJEMVJuWjNFeG1WaGFscnhTYVNzOU5LTjTSAYYDQVVfeXFMTjl0b3k4aUQ2bmpjTlFkZFR3dXlpR0t1a1pKYk1jZ3FKRjRGc2pHWEUzV0JzdEJjVEJEZE1wZDJJSnNsX296QTYzaElrak9jdC1MZzhUazRVT2ZZUWdsbjJLNU1DN3dlaG80cVFWbWF3Q01HMEVXV05NMmQwakd4bjFfZnNCNHkxSFNxdm9FVHh3UVN0bFB2YnU0aE44RE1OLThPNmo3VUhqeTdQYjAteEx1QWlFRzBlTHVLemhsUlBuUmJsaF9HN0RwaHBtem12bVlydnV2TUFHbDlwVGFxSnMwTkdqVVRTcEx4QVpfU0RvazhVUDBwNEkxcmEyaWlTVFhvYjVBVmJyQjk4dHA5TGluUHZ0eDF4X2R1bXBCUUdJM2hxUGpjQVZaZDExQ3hyNDBqOG9JckRMYnFueUlZUk8zemRxS2tpU0k3bWdqNFpobFRheEhkbVlyb1lpYV8zVVcweDl3Rk5iZ1QxaE9RbUo5VG5xalRHSmZwWnBpYW1qUWVacU1R?oc=5",
-          "published": "Thu, 10 Dec 2026 08:53:41 GMT",
-          "source": "The Economic Times",
-          "summary": "Vaishnaw wants printers made in India: After smartphone success, minister asks Canon to manufacture printe The Economic Times",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 21.588792538333333,
-          "id": "60be996aa8e6"
-        },
-        {
-          "title": "After iPhone success, India now makes a grab for the heart of AI infra - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUUFCMkpZcUdDcDhvVXpDdTdad0RRb0NsbEVZa2dHeXBQLVd2UE5ocWx2ZUg0LTlhZ2NhaU1qTFVMc3JOV0ZOVU9MMjd2Z0dmVTVBOVFSb2kyOERLREYtZ0hlbHV0eFRxakpSQUFlYktHMXVNNEJYdXBmc1lBZVhXZ3JKLUVTRzhjek4zRnMwVnlwb3cxMlpzQzgtN1REcW4ybk90S18tdEJ0NXNFSzdqVkpYb0FEM3RzaVRMbjRtYVZ3ZWlRdlp1LXhTT25qNWQwVVhrVl9YdVZWYlVIblNpbXNlOUVtNXRTZjk2MkdSaU1ZZllLSWVxTUdDU1BuZXZkOWhaemgzcVlMTGJnV3Q5Q3NPN2UtdTJMMHdJakdOcFM5Zk1KWDU0czd2ZlduRlFTOGpqQXU5d0JtUFQ5X0p0c9IBugJBVV95cUxQTnRWZk5VNE1BZjR3SHVqd20zNDZRV3lVQjAzanoyTzF0aldpUVh0RUFzbF94UE1TWmdHS0RCZDFXeXJCWWxGdjZRZHRqR1B4NjdrZDdONURGT25sRkdMOTlhclpDNFdCdWRpWW5iSDE2VzdLZkxiZUduekI2LUMwR1IwY3JTWElBSHhBSF9sb3k2S2d0eTJTUlR4T255SjZ1Z3BrdzVKZFh6Snpsc2thWW5vOEFyNUZoY1d6VmswSk13RFZvZGkwMUtGNDc2dGhTS3BVbEtYZkpqSGtkdGd4SC1RNkUtRXRxaHUxMzR2NEJqeE54Yms2NGRweHVsRHBqMlJQcmVXUFhDUEt0LWU2aGd0WGJ3bk8tT0RJUlFxc3R0LU9hYWF6dmJpM2JEQlZOZVdaUWNtamhBUQ?oc=5",
-          "published": "Thu, 10 Dec 2026 08:33:08 GMT",
-          "source": "The Economic Times",
-          "summary": "After iPhone success, India now makes a grab for the heart of AI infra The Economic Times",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 21.93129253833333,
-          "id": "a7196651f257"
-        },
-        {
-          "title": "Ebara and Tata Electronics sign MoU to strengthen India's semiconductor manufacturing ecosystem - Business Upturn",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMmRIWUsxNmxxVTZ6UlFxWlJrZ19QWng5dWVmTFBrVExxMTdrT0g1QXlsM1hVM1RINi16RENtRDExWGVXTi1EQ2RVMHdKUjF2cWh3YkhseXB1ZWI4cnVIWkFkczNxYUVNME9FR3RKblp5OGR3TjVIN1dOdFVxalRieG56WUNDdTRxdmVicXZBa3RmOVhFTk9sOXNacEN3Zlc1dmUwREVYSF9pSGNxbXF2QmkweThVRzM2QzE5VU50ODkwVzF5LWc1REhNSQ?oc=5",
-          "published": "Thu, 10 Dec 2026 07:58:29 GMT",
-          "source": "Business Upturn",
-          "summary": "Ebara and Tata Electronics sign MoU to strengthen India's semiconductor manufacturing ecosystem Business Upturn",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 22.50879253833333,
-          "id": "d3c8d75bdb21"
         }
       ]
     },
@@ -679,7 +805,7 @@
           "sector": "Power-grid equipment & capital goods",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 19.37907031611111,
+          "age_hours": 31.358033973055555,
           "id": "c4106328af0c"
         },
         {
@@ -691,7 +817,7 @@
           "sector": "Power-grid equipment & capital goods",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 25.21157031611111,
+          "age_hours": 37.19053397305556,
           "id": "65476029fd71"
         },
         {
@@ -703,98 +829,8 @@
           "sector": "Power-grid equipment & capital goods",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 40.55490364944444,
+          "age_hours": 52.53386730638889,
           "id": "0aadd33bd377"
-        }
-      ]
-    },
-    {
-      "name": "Healthcare & pharmaceuticals",
-      "score": 0,
-      "direction": "NEUTRAL",
-      "score_components": {
-        "volume": 0,
-        "source_quality": 0,
-        "breadth": 0,
-        "recency": 0,
-        "momentum": 0,
-        "negative_penalty": 0
-      },
-      "evidence_count": 6,
-      "positive_count": 0,
-      "negative_count": 0,
-      "evidence": [
-        {
-          "title": "Where Quadria Capital sees healthcare investment opportunities in India and Southeast Asia - BioSpectrum Asia",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMlI4UFlIdl9YR3ZLQUduYUxuMUxXZnlZQzdqcUp4Z1V0eTdobDFIbk5MTTZmMVU5WVFaVEhURi1tbVIyOHFiQndQeXRVSnNqYi0tOFBGU2F6a09EWF9zRC0tcTNzR2RLUFkyeUpvdnNoREx0RXhVM2ZUalZ0WkNUVXJoVnNFa19zLTVOaUZhZFJfZVdvanRlMlJYUVhhTTZGdVRUMmlJLVRMcjlSaERjMDNOZkRLc0YtRzNzS014YTFoaEFHMVlSc1pwNjYycEF4WjJnUGo4elU?oc=5",
-          "published": "Thu, 10 Dec 2026 02:58:29 GMT",
-          "source": "BioSpectrum Asia",
-          "summary": "Where Quadria Capital sees healthcare investment opportunities in India and Southeast Asia BioSpectrum Asia",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 27.50879253833333,
-          "id": "a95d1779a9b6"
-        },
-        {
-          "title": "BRICS Biosimilars: Alexey Ivanov On How India Could Make Cancer Drugs More Affordable - Republic World",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWmgzS1psUWlMQlhVcnRmMWNSbEt1YTRfYllMTXdBakI1X205ZUJldFFCbEVEelgwdE9razhzaURIam5SZHZYTEhhQmR5Wm9EYkd4UG1BdVI4YWg2eEp4Mm9aV1ZlTDdTdmkwVkhwSlgtaVNabmowdlBPcXNVSnhBTkNZdmZNUGpRZkN2c3FScV9NLWNVV2xNbm9sWjdvV01Ybmpwdks0WlNrdlBPcGczZXg5OFlKZm1qeVVQNEtMRzlmdGFzOHdnQUFwcGlCNUl1ZTVnTXhOWXnSAd4BQVVfeXFMUHNsdkRPbWJsNDJPTm5kelFTSlpHMkI0RlN1ZElOMlJuR1k4M3NzSVFfcmhCVzlwSUN5c0xXZFNfMnhDaE83ZElXSm9CaFZvQThfOFhjU1hHVlNnRnVLaE1tR3h5d0l1LXZOdWZpa1hSRXZWQU1lcjNMQzdfUElMa1JSaU5mclJuRmI2YUVlVmNsUFh4SE9TX1czV1FCdkFucEhZaFJ0T3BxS1p5U2FfU0xWclZ4aF91LW9iYUVQTTJRbmVOeURqS3dmOS1KbnhCVHJMYl9oeWFXMXNTTHVR?oc=5",
-          "published": "Tue, 08 Dec 2026 11:51:12 GMT",
-          "source": "Republic World",
-          "summary": "BRICS Biosimilars: Alexey Ivanov On How India Could Make Cancer Drugs More Affordable Republic World",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 66.63018142722223,
-          "id": "cc831b34a41c"
-        },
-        {
-          "title": "Shilpa Medicare Limited",
-          "url": "https://nsearchives.nseindia.in/corporate/SHILPAMED_11122026103830_Intimation_PR.pdf",
-          "published": "11-Dec-2026 10:38:52",
-          "source": "NSE Corporate Announcements",
-          "summary": "Shilpa Medicare Limited has informed the Exchange regarding a press release dated December 11, 2026, titled \"Shilpa Pharma Lifesciences Signs Strategic MOU with Fujifilm and ITOCHU to Explore Supply of Semiconductor Materials.\". |SUBJECT: Press Release",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "e82c133d3007"
-        },
-        {
-          "title": "Nippon India Mutual Fund - Nippon India Nifty Pharma ETF",
-          "url": "",
-          "published": "11-Dec-2026 09:46:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Nippon India Mutual Fund - Nippon India Nifty Pharma ETF as on December 10, 2026 is Rs. 31.1071. |SUBJECT: Declaration of NAV",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "fc53d38fb671"
-        },
-        {
-          "title": "Motilal Oswal Mutual Fund - Motilal Oswal S&P BSE Healthcare ETF",
-          "url": "",
-          "published": "11-Dec-2026 09:31:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "MOHEALTH : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal S&P BSE Healthcare ETF as on December 10, 2026 is Rs. 56.73. |SUBJECT: Declaration of NAV",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "204e0812af9f"
-        },
-        {
-          "title": "Mirae Asset Mutual Fund - Mirae Asset Nifty 500 Healthcare ETF",
-          "url": "",
-          "published": "11-Dec-2026 09:31:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset Nifty 500 Healthcare ETF as on December 10, 2026 is Rs. 24.0016. |SUBJECT: Declaration of NAV",
-          "sector": "Healthcare & pharmaceuticals",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "406fc2f5a983"
         }
       ]
     },
@@ -810,7 +846,7 @@
         "momentum": 0,
         "negative_penalty": 0
       },
-      "evidence_count": 4,
+      "evidence_count": 3,
       "positive_count": 0,
       "negative_count": 0,
       "evidence": [
@@ -823,7 +859,7 @@
           "sector": "Data centres & digital infrastructure",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 24.933514760555553,
+          "age_hours": 36.9124784175,
           "id": "7de04166eed9"
         },
         {
@@ -835,7 +871,7 @@
           "sector": "Data centres & digital infrastructure",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 29.05684809388889,
+          "age_hours": 41.03581175083333,
           "id": "57d02312811a"
         },
         {
@@ -847,20 +883,8 @@
           "sector": "Data centres & digital infrastructure",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 46.34629253833333,
+          "age_hours": 58.32525619527778,
           "id": "390f82a64eaa"
-        },
-        {
-          "title": "Uniinfo Telecom Services Limited",
-          "url": "",
-          "published": "11-Dec-2026 10:37:12",
-          "source": "NSE Corporate Announcements",
-          "summary": "The Exchange has sought clarification from Uniinfo Telecom Services Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited. |SUBJECT: Clarification - Financial Results",
-          "sector": "Data centres & digital infrastructure",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "e286eb9a8844"
         }
       ]
     },
@@ -898,16 +922,16 @@
       "risk_penalty": -3,
       "matched_alias": "HAL",
       "catalyst": {
-        "title": "MoD Signs 650 Crore Contract With HAL to Upgrade EO IR Systems on 32 Coast Guard Aircraft - LawStreet Journal",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVZ3Yk43VGZ1bHdNUEtIYW1INVIxZ2pXeU9JeGlFUjVlXzNYZXdNemF1M0ZQUEdiUmJCMW5VdWptX1M4eUVwMWZRczdCaEtJWkx3RnZiWnRHajNTVmtVQ0ctbE9SWTFsVDVEaC1GZHNVY2lUTW12LTM5bXVKUFNKMDE1bU10TjV6NGR5eWxVd0JpN2NUcmRJYzhjZVNETjJoeF90NTVfbTZNQVZDZDlMY25PUVBfeXhja3FQWA?oc=5",
-        "published": "Fri, 11 Dec 2026 05:51:22 GMT",
-        "source": "LawStreet Journal",
-        "summary": "MoD Signs 650 Crore Contract With HAL to Upgrade EO IR Systems on 32 Coast Guard Aircraft LawStreet Journal",
+        "title": "Ministry of Defence Signs Rs 650 Crore Contract with HAL for Coast Guard Aircraft Upgrade - Electronics For You BUSINESS",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVFQbWtidkRzOEl4bHFJN1V1dWpYdWxhTzA5Wkpyd3dKd01PYnYydEVMSkpLQjFDTlU2ZXdBWTRpMzhKeExDekJCUjNqWkM3NDBZSHJQNGEzSWc1OTd3RnZWQXA2YV9XNWhycWloa2RKTDZyc3BGaXhrOWRWV1cyZGlGQmtGZlR5TUUwMUhQQjZRZzViS3NhM0NpQU9oT2kydlYySWVNYzVDS0xCTUVRWkRhV0d3Z1k1QlVPS0dWcjkwQjVxSXExR0lMd2xlUVRSX2NKNw?oc=5",
+        "published": "Fri, 11 Dec 2026 06:41:14 GMT",
+        "source": "Electronics For You BUSINESS",
+        "summary": "Ministry of Defence Signs Rs 650 Crore Contract with HAL for Coast Guard Aircraft Upgrade Electronics For You BUSINESS",
         "sector": "Defence & aerospace",
         "polarity": "positive",
         "source_weight": 2,
-        "age_hours": 0.6274036494444445,
-        "id": "03a413dc7281"
+        "age_hours": 11.775256195277777,
+        "id": "161234d73b1b"
       },
       "corroborating_evidence": [
         {
@@ -919,7 +943,7 @@
           "sector": "Defence & aerospace",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 39.383514760555556,
+          "age_hours": 51.3624784175,
           "id": "8b585744e74d"
         },
         {
@@ -931,32 +955,32 @@
           "sector": "Defence & aerospace",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 18.47907031611111,
+          "age_hours": 30.458033973055556,
           "id": "ee5b4b5c37d7"
         },
         {
+          "title": "MoD Signs 650 Crore Contract With HAL to Upgrade EO IR Systems on 32 Coast Guard Aircraft - LawStreet Journal",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVZ3Yk43VGZ1bHdNUEtIYW1INVIxZ2pXeU9JeGlFUjVlXzNYZXdNemF1M0ZQUEdiUmJCMW5VdWptX1M4eUVwMWZRczdCaEtJWkx3RnZiWnRHajNTVmtVQ0ctbE9SWTFsVDVEaC1GZHNVY2lUTW12LTM5bXVKUFNKMDE1bU10TjV6NGR5eWxVd0JpN2NUcmRJYzhjZVNETjJoeF90NTVfbTZNQVZDZDlMY25PUVBfeXhja3FQWA?oc=5",
+          "published": "Fri, 11 Dec 2026 05:51:22 GMT",
+          "source": "LawStreet Journal",
+          "summary": "MoD Signs 650 Crore Contract With HAL to Upgrade EO IR Systems on 32 Coast Guard Aircraft LawStreet Journal",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 12.606367306388888,
+          "id": "03a413dc7281"
+        },
+        {
           "title": "HAL shares jump over 4% to 29-month high after Rs 650 crore defence order - Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObkhzbFZ5NUFydTFYVlEyNU9Ic29HTkNOOElQZDk2M19uVnlxSnJjdGJlT3drUm8wV1psRzJxVVUzUFNmaXZpZHFVX25YakhIU3ZwZGw5TzlTdzhlRHdVcW5RV1hyMHd6STZaZm1WdEJ2NkxLbktmd203M1ZuVDhRSEtHdkIxcDhGSTNkNldqc3RFak4tdmhtM0JvNzA5b0x6VF9qTXozdmhMLVpPWVk1WGUtbWEtOUcxRlZETmJfQUdMNHk2aVNsQkdvNWxrSDZCQ1VpY1p1NWU3UHB5U2ZfbzRGNGxFMVhoa256SXhjd9IB7wFBVV95cUxObkhzbFZ5NUFydTFYVlEyNU9Ic29HTkNOOElQZDk2M19uVnlxSnJjdGJlT3drUm8wV1psRzJxVVUzUFNmaXZpZHFVX25YakhIU3ZwZGw5TzlTdzhlRHdVcW5RV1hyMHd6STZaZm1WdEJ2NkxLbktmd203M1ZuVDhRSEtHdkIxcDhGSTNkNldqc3RFak4tdmhtM0JvNzA5b0x6VF9qTXozdmhMLVpPWVk1WGUtbWEtOUcxRlZETmJfQUdMNHk2aVNsQkdvNWxrSDZCQ1VpY1p1NWU3UHB5U2ZfbzRGNGxFMVhoa256SXhjdw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUXlVSzdZcGUxU3d1UXRTTnNlelU4MW5fMFZzY0ZuQUtXQUJOQUl2RTBRTUlrakU0WGhXSTRYd2tqdXdWa1E1dFJXVFNHOFhhSTdHQmpRSDA4YWNmREVyZE4yb2J2NlBUQ1IyVTZuM29QQklMZEc3cC04alprTFhUS25ZMXZHa3BGaXBKaEc3bnRlNFQtYmhuYmc3UEsxS1NYblF3Z1dVTXE2TVNreEEwNEZyb2oydzliNkk2NUpfSEFCa1R2ZXZ1NE1zU1hPbXpxSVdYVEpNTjlIOUdXcDlqbHphZHFBYV83d2fSAe8BQVVfeXFMTm5Ic2xWeTVBcnUxWFZRMjVPSHNvR05DTjhJUGQ5NjNfblZ5cUpyY3RiZU93a1JvMFdabEcycVVVM1BTZml2aWRxVV9uWGpISFN2cGRsOU85U3c4ZUR3VXFuUVdYcjB3ekk2WmZtVnRCdjZMS25LZndtNzNWblQ4UUhLR3ZCMXA4RkkzZDZXanN0RWpOLXZobTNCbzcwOW9MelRfak16M3ZoTC1aT1lZNVhlLW1hLTlHMUZWRE5iX0FHTDR5NmlTbEJHbzVsa0g2QkNVaWNadTVlN1BweVNmX280RjRsRTFYaGtuekl4Y3c?oc=5",
           "published": "Thu, 10 Dec 2026 04:30:06 GMT",
           "source": "Moneycontrol.com",
           "summary": "HAL shares jump over 4% to 29-month high after Rs 650 crore defence order Moneycontrol.com",
           "sector": "Defence & aerospace",
           "polarity": "positive",
           "source_weight": 3,
-          "age_hours": 25.98184809388889,
-          "id": "f0e7aa661ed9"
-        },
-        {
-          "title": "HAL Bags Rs 650-Crore Contract For Upgrading Electro-Optical Infra-Red System On 32 Dornier Aircraft - ETV Bharat",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMDZ0WG8ycGh5em5CNmlLY0ZNUHk5SUx5VXJFaWVaV2lCbHhZcmJ2cDktNUlxUDBMU3NndjhpNG43YlhYYVFNaTZMZDlISi01RjgyZHlGTmNSUWVrM3dIZF9rSTAxTkdQdW96VGI4VDNrX2dKUlZwNE9TY2RET3FSTWNTZ3RVM3VZYi1JbDkyTlhGdjlWdV9EWGM2TW1Ud2lMMmczckZGaXY4dkd6YW9GelM0MWpLTTlVcFkzaF90ZXV2Nkk1RXZfdEVNaG1TQUZnaTdOS255VzdzalVTNEV2RmRhOHhUZ9IB6wFBVV95cUxQdTdabWdid1FlYk50Q3BLRnQ3M2tLaW5OZmNlQUs4eVY4Q1JrU1FFV3ZFZ0ZQOFowR1J4Qm1HaFdhVzBEdG0taUp3Wi1ZNlpCd1V4cXFFM2swcS1pMzl2N3BQd1Y5RHJramt2d01IaXA4N1VxZzZLTmtNRjl0UHpUaGlST2V0Zm1NN2RFZWN3RDlUZ080eU5Ya2dmWldnb1NRSDN4ZU10NVdpSWNXbVRhZGp3bnowd2pBMGpyVFRzVkd5enZrSkN4bm1VZEhYN1J0VXVEQlA4b0NZWXlwU21lOE50MXdsenFYNGhn?oc=5",
-          "published": "Wed, 09 Dec 2026 11:50:28 GMT",
-          "source": "ETV Bharat",
-          "summary": "HAL Bags Rs 650-Crore Contract For Upgrading Electro-Optical Infra-Red System On 32 Dornier Aircraft ETV Bharat",
-          "sector": "Defence & aerospace",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 42.64240364944444,
-          "id": "f79ac4f989c4"
+          "age_hours": 37.96081175083334,
+          "id": "e73d7355c726"
         }
       ],
       "negative_evidence": [],
@@ -980,6 +1004,53 @@
       "universe_member": false
     },
     {
+      "symbol": "ASTRAMICRO",
+      "company": "Astra Microwave Products Ltd.",
+      "industry": "RF and microwave modules, radar and electronic-warfare subsystems",
+      "sector": "Defence & aerospace",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 31,
+      "sector_score": 23,
+      "catalyst_score": 11,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "Bharat Electronics",
+      "catalyst": {
+        "title": "Bharat Electronics inches up on securing additional orders worth Rs 755 crore - Udaipur Kiran",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmJlcVYyLVpOTThJZUhJUmtmUHpVRFNQUlZmdTRNMWU4MUpkdXBfWERTSWN3THJFMmtDamJWVWYyYXUyNG9hODJ0TUQySUxzSzdKQVlWYWZEMGQtUTdGU2xaTTdIUEQ2cnF1WlA5dy0weUVDQUZLS3hSaGM0RVVZRkxUOHNoVl9iVTBqNHk1WU1EYlRqb282Z2kzRnk0R0ZKTjdQSmxR?oc=5",
+        "published": "Fri, 11 Dec 2026 06:47:08 GMT",
+        "source": "Udaipur Kiran",
+        "summary": "Bharat Electronics inches up on securing additional orders worth Rs 755 crore Udaipur Kiran",
+        "sector": "Electronics & semiconductors",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 11.676922861944444,
+        "id": "27b9abfdba49"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "Bharat Electronics",
+        "role": "RF and microwave modules, radar and electronic-warfare subsystems",
+        "relationship": "Defence-electronics subsystem supplier; large radar/electronic-warfare awards can pull through RF and microwave content.",
+        "evidence_title": "Astra Microwave FY2024-25 annual report",
+        "evidence_url": "https://astramwp.com/wp-content/uploads/2025/08/Astra-Annual-Report-FY25.pdf",
+        "revenue_exposure": "disclosed at defence/space/meteorology segment level; customer-program exposure not separately disclosed",
+        "mapping_confidence": 4
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": false
+    },
+    {
       "symbol": "PTCIL",
       "company": "PTC Industries Ltd.",
       "industry": "Capital Goods",
@@ -988,9 +1059,9 @@
       "linkage": null,
       "status": "WATCHLIST",
       "confidence": "LOW",
-      "total_score": 31,
+      "total_score": 30,
       "sector_score": 23,
-      "catalyst_score": 11,
+      "catalyst_score": 10,
       "financial_score": 0,
       "risk_penalty": -3,
       "matched_alias": "ptcil",
@@ -1003,7 +1074,7 @@
         "sector": "Defence & aerospace",
         "polarity": "positive",
         "source_weight": 2,
-        "age_hours": 21.666848093888888,
+        "age_hours": 33.64581175083333,
         "id": "209093d20e71"
       },
       "corroborating_evidence": [],
@@ -1017,9 +1088,9 @@
       "universe_member": true
     },
     {
-      "symbol": "RAILTEL",
-      "company": "Railtel Corporation Of India Ltd.",
-      "industry": "Telecommunication",
+      "symbol": "CROMPTON",
+      "company": "Crompton Greaves Consumer Electricals Ltd.",
+      "industry": "Consumer Durables",
       "sector": "Other / unclassified",
       "beneficiary_type": "DIRECT",
       "linkage": null,
@@ -1030,31 +1101,31 @@
       "catalyst_score": 11,
       "financial_score": 0,
       "risk_penalty": -3,
-      "matched_alias": "railtel",
+      "matched_alias": "crompton greaves consumer electricals",
       "catalyst": {
-        "title": "Railtel Corporation Of India Limited",
-        "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_18826_WebXMLFile_20261211_111906284.xml",
-        "published": "11-Dec-2026 11:19:07",
+        "title": "Crompton Greaves Consumer Electricals Limited",
+        "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_13786_WebXMLFile_20261211_191400637.xml",
+        "published": "11-Dec-2026 19:14:01",
         "source": "NSE Corporate Announcements",
-        "summary": "RailTel Corporation of India Limited has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+        "summary": "CROMPTON GREAVES CONSUMER ELECTRICALS LIMITED has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
         "sector": "",
         "polarity": "positive",
         "source_weight": 2,
         "age_hours": 999.0,
-        "id": "f04c49ddc935"
+        "id": "f0dbcd5456a3"
       },
       "corroborating_evidence": [
         {
-          "title": "Railtel Corporation Of India Limited",
-          "url": "https://nsearchives.nseindia.in/corporate/RAILTEL_11122026110917_Railtel_Order_Book_Company_Rep_101226.pdf",
-          "published": "11-Dec-2026 11:09:33",
+          "title": "Crompton Greaves Consumer Electricals Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/Crompton123_11122026191221_SEIntimation.pdf",
+          "published": "11-Dec-2026 19:12:33",
           "source": "NSE Corporate Announcements",
-          "summary": "Railtel Corporation Of India Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+          "summary": "Crompton Greaves Consumer Electricals Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
           "sector": "",
           "polarity": "positive",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "cfb6d1997f79"
+          "id": "352fe1987d02"
         }
       ],
       "negative_evidence": [],
@@ -1069,366 +1140,508 @@
   ],
   "near_misses": [
     {
-      "symbol": "ARE&M",
-      "company": "Amara Raja Energy & Mobility Ltd.",
+      "symbol": "ABREL",
+      "company": "Aditya Birla Real Estate Ltd.",
       "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
       "evidence": [
         {
-          "title": "Amara Raja Energy & Mobility Limited",
-          "url": "https://nsearchives.nseindia.in/corporate/AMARARAJA_11122026110951_Reg30-Investorconcall-11122026_Resch.pdf",
-          "published": "11-Dec-2026 11:10:00",
+          "title": "Aditya Birla Fashion and Retail Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/ABFRL_11122026230502_ESOPSE.pdf",
+          "published": "11-Dec-2026 23:07:30",
           "source": "NSE Corporate Announcements",
-          "summary": "Amara Raja Energy & Mobility Limited has informed the Exchange about Intimation for rescheduled meeting of December 11, 2026 |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+          "summary": "Aditya Birla Fashion and Retail Limited has informed the Exchange about grant of Employee Stock Options |SUBJECT: General Updates",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "73549853241d"
+          "id": "4f4202c1a4a9"
         },
         {
-          "title": "Amara Raja Energy & Mobility Limited",
-          "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_421_WebXMLFile_20261211_105731232.xml",
-          "published": "11-Dec-2026 10:57:33",
+          "title": "Aditya Birla Money Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/BIRLAMONEY_11122026203042_combined_scrutinzer_-_sgd.pdf",
+          "published": "11-Dec-2026 20:33:13",
           "source": "NSE Corporate Announcements",
-          "summary": "Amara Raja Energy & Mobility Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+          "summary": "Document has been re-submitted with DSC clearly visible as it was not clearly visible in the earlier submission. Please note that there is no change in data |SUBJECT: Shareholders meeting",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "85cec953d090"
+          "id": "9832c51637eb"
+        },
+        {
+          "title": "Aditya Birla Money Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/BIRLAMONEY_11122026201305_combined_scrutinzer_-_sgd.pdf",
+          "published": "11-Dec-2026 20:13:20",
+          "source": "NSE Corporate Announcements",
+          "summary": "Aditya Birla Money Limited has submitted the Exchange a copy Srutinizers report of Extraordinary General Meeting held on December 11, 2026. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "45e32315d537"
         }
       ]
     },
     {
-      "symbol": "ENGINERSIN",
-      "company": "Engineers India Ltd.",
+      "symbol": "SAMMAANCAP",
+      "company": "Sammaan Capital Ltd.",
       "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
       "evidence": [
         {
-          "title": "Konstelec Engineers Limited",
-          "url": "",
-          "published": "11-Dec-2026 10:34:58",
+          "title": "Sammaan Capital Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_7057_WebXMLFile_20261211_224930456.xml",
+          "published": "11-Dec-2026 22:49:31",
           "source": "NSE Corporate Announcements",
-          "summary": "The Exchange has sought clarification from Konstelec Engineers Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited. |SUBJECT: Clarification - Financial Results",
+          "summary": "SAMMAAN CAPITAL LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "dcf6dfc73adc"
+          "id": "fa216fa23536"
+        },
+        {
+          "title": "Sammaan Capital Limited",
+          "url": "https://nsearchives.nseindia.in/content/debt/WDM/IHFL_11122026223819_SCL_Exchange_Intimation_Appointment_of_Independent_Directors.pdf",
+          "published": "11-Dec-2026 22:38:32",
+          "source": "NSE Corporate Announcements",
+          "summary": "Updates |SUBJECT: Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "07456f212f3a"
+        },
+        {
+          "title": "Sammaan Capital Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/IHFL_11122026223636_SCL_Exchange_Intimation_Appointment_of_Independent_Directors.pdf",
+          "published": "11-Dec-2026 22:36:46",
+          "source": "NSE Corporate Announcements",
+          "summary": "Sammaan Capital Limited has informed the Exchange regarding the Amendment to AOA/MOA of the company. |SUBJECT: Amendment to AOA/MOA",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "2d84c0e8faad"
+        },
+        {
+          "title": "Sammaan Capital Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/IHFL_11122026223502_SCL_Exchange_Intimation_Appointment_of_Independent_Directors.pdf",
+          "published": "11-Dec-2026 22:35:24",
+          "source": "NSE Corporate Announcements",
+          "summary": "Sammaan Capital Limited has informed the Exchange regarding Appointment of Mr. Anil Kumar Sharma and Mr. Matam Venkata Rao as Non- Executive Independent Director of the company w.e.f. December 11, 2026. |SUBJECT: Appointment",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "21ca4e7ac71b"
         }
       ]
     },
     {
-      "symbol": "ANGELONE",
-      "company": "Angel One Ltd.",
+      "symbol": "J&KBANK",
+      "company": "Jammu & Kashmir Bank Ltd.",
       "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
       "evidence": [
         {
-          "title": "Angel One Mutual Fund - Angel One Silver ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "The Jammu & Kashmir Bank Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/TUFAIL_11122026224408_GST_Demand.pdf",
+          "published": "11-Dec-2026 22:44:43",
           "source": "NSE Corporate Announcements",
-          "summary": "Angel One Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Angel One Mutual Fund - Angel One Silver ETF as on December 10, 2026 is Rs. 6.0024. |SUBJECT: Declaration of NAV",
+          "summary": "The Jammu & Kashmir Bank Limited has informed the Exchange about GST Demand |SUBJECT: General Updates",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "c4b3b3ad20fb"
-        },
-        {
-          "title": "Angel One Mutual Fund - Angel One Nifty 50 ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "AONENIFTY : Angel One Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Angel One Mutual Fund - Angel One Nifty 50 ETF as on December 10, 2026 is Rs. 10.64. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "a075c02b67fb"
-        },
-        {
-          "title": "Angel One Mutual Fund - Angel One Nifty 1D Rate Liquid ETF - Growth",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Angel One Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Angel One Mutual Fund - Angel One Nifty 1D Rate Liquid ETF - Growth as on December 10, 2026 is Rs. 1090.0681. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "2e3447467b65"
-        },
-        {
-          "title": "Angel One Mutual Fund - Angel One Gold ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "AONEGOLD : Angel One Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Angel One Mutual Fund - Angel One Gold ETF as on December 10, 2026 is Rs. 11.9598. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "26c0abba2f96"
-        },
-        {
-          "title": "Angel One Mutual Fund - Angel One Nifty Total Market ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "AONETOTAL : Angel One Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Angel One Mutual Fund - Angel One Nifty Total Market ETF as on December 10, 2026 is Rs. 12.3035. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "bf7cdbbd2810"
-        },
-        {
-          "title": "Angel One MF - Angel One Nifty Total Market Momentum Quality 50 ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "Angel One Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Angel One MF - Angel One Nifty Total Market Momentum Quality 50 ETF as on December 10, 2026 is Rs. 10.4776. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "36e42045a51e"
+          "id": "83c32b5ce90b"
         }
       ]
     },
     {
-      "symbol": "UTIAMC",
-      "company": "UTI Asset Management Company Ltd.",
+      "symbol": "RUBICON",
+      "company": "Rubicon Research Ltd.",
       "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
       "evidence": [
         {
-          "title": "UTI Mutual Fund - UTI Gold Exchange Traded Fund",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "Rubicon Research Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/9823522970_11122026205640_RRLSEintimationSatarasiteUSFDAinspectionupdate11Dec2026.pdf",
+          "published": "11-Dec-2026 20:57:42",
           "source": "NSE Corporate Announcements",
-          "summary": "GOLDBETA : UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Gold Exchange Traded Fund as on December 10, 2026 is Rs. 107.4681. |SUBJECT: Declaration of NAV",
+          "summary": "Rubicon Research Limited has informed the Exchange about receipt of EIR report from USFDA for the Manufacturing Facility of the Company located at Satara. |SUBJECT: General Updates",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "452a12e3cf7e"
+        }
+      ]
+    },
+    {
+      "symbol": "KFINTECH",
+      "company": "Kfin Technologies Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Kfin Technologies Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_11122026202100_Intimation.pdf",
+          "published": "11-Dec-2026 20:21:13",
+          "source": "NSE Corporate Announcements",
+          "summary": "KFINTECH: KFin Technologies Limited has informed the Exchange regarding enhancement and change in Roles and Designations of Senior Management Personnel. |SUBJECT: Change in Management",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "246b75e29e34"
+          "id": "2f9ba3f56ed0"
         },
         {
-          "title": "UTI BSE Sensex Next 50 ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "Kfin Technologies Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_11122026190451_Intimation.pdf",
+          "published": "11-Dec-2026 19:05:01",
           "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI S&P BSE Sensex Next 50 ETF as on December 10, 2026 is Rs. 95.0956. |SUBJECT: Declaration of NAV",
+          "summary": "KFINTECH: KFin Technologies Limited has informed the Exchange regarding Intimation of Schedule of Analyst / Institutional Investors' Meet. |SUBJECT: Updates",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "1871af89a508"
+          "id": "1e7b0b88b7a7"
+        }
+      ]
+    },
+    {
+      "symbol": "HEGAM",
+      "company": "HEG Advanced Materials Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "HEG Advanced Materials Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1202_WebXMLFile_20261211_201728035.xml",
+          "published": "11-Dec-2026 20:17:28",
+          "source": "NSE Corporate Announcements",
+          "summary": "HEG Advanced Materials Limited has informed the Exchange about Giving of guarantees or indemnity (Sub-para 11-Para B) |SUBJECT: Giving of guarantees or indemnity (Sub-para 11-Para B)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "bd5192addd1d"
         },
         {
-          "title": "UTI Nifty Bank ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "HEG Advanced Materials Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1202_WebXMLFile_20261211_201646619.xml",
+          "published": "11-Dec-2026 20:16:47",
           "source": "NSE Corporate Announcements",
-          "summary": "BANKBETA : UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Bank Exchange Traded Fund as on December 10, 2026 is Rs. 66.1324. |SUBJECT: Declaration of NAV",
+          "summary": "HEG Advanced Materials Limited has informed the Exchange about Agreements (Sub-para 5-Para B) |SUBJECT: Agreements (Sub-para 5-Para B)",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "8d0b9aaa45f5"
+          "id": "a364c7210e20"
         },
         {
-          "title": "UTI Nifty 50 ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "HEG Advanced Materials Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1202_WebXMLFile_20261211_201535405.xml",
+          "published": "11-Dec-2026 20:15:36",
           "source": "NSE Corporate Announcements",
-          "summary": "NIFTYBETA : UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI-Nifty Exchange Traded Fund as on December 10, 2026 is Rs. 285.6621. |SUBJECT: Declaration of NAV",
+          "summary": "HEG Advanced Materials Limited has informed the Exchange about Agreements (Sub-para 5-Para B) |SUBJECT: Agreements (Sub-para 5-Para B)",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "75445fc8c593"
+          "id": "e2564c58c505"
         },
         {
-          "title": "UTI BSE Sensex ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "HEG Advanced Materials Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/HEGAM_11122026191008_HEGAMBMoutcome_11122026.pdf",
+          "published": "11-Dec-2026 19:10:38",
           "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI-Sensex Exchange Traded Fund as on December 10, 2026 is Rs. 930.5591. |SUBJECT: Declaration of NAV",
+          "summary": "HEG Advanced Materials Limited has informed the Exchange regarding Outcome of Board Meeting held on December 11, 2026. |SUBJECT: Outcome of Board Meeting",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "6b2ef344689e"
+          "id": "6df0b9972d77"
+        }
+      ]
+    },
+    {
+      "symbol": "JMFINANCIL",
+      "company": "JM Financial Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "JM Financial Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/JMFINANCIL_11122026193916_Advertisementspecialwindowforrelodgementphysicalsharesupload.pdf",
+          "published": "11-Dec-2026 19:39:38",
+          "source": "NSE Corporate Announcements",
+          "summary": "JM Financial Limited has informed the Exchange about Copy of Newspaper Publication relating to special window for transfer requests of equity shares held in physical mode |SUBJECT: Copy of Newspaper Publication",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "4870fbf9eba2"
         },
         {
-          "title": "UTI Mutual Fund - UTI NIfty Next 50 Exchange Traded Fund - UTI NIFTY N",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "Dixon Technologies stock cut to Reduce as JM Financial lowers target - ad-hoc-news.de",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkNpOHZOc0ozWVBmZEc0UkpUcWQxUmwzb3NEbEJ5TDFaMEF4b2hVTUdkRVBuRXJwQVVybkE4UzdnSVdMTUN2dFF2cV9TaFpua043amtvT0gzbXZIcmplbm9LVDcxZFpTUWVMak1ya0xtd3djUmJDZkdXYzU2VFprVERzQjJ6RWJvMG9iQmdtb0ZVU2pMSzVuWGRVRWlBdGVEMUVicV85MnRtV2x5RDRxSHNQLTNVTzV6QVN3RDZXay15SXdSdlE?oc=5",
+          "published": "Fri, 11 Dec 2026 00:48:48 GMT",
+          "source": "ad-hoc-news.de",
+          "summary": "Dixon Technologies stock cut to Reduce as JM Financial lowers target ad-hoc-news.de",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.649145084166665,
+          "id": "2ad462fc0629"
+        }
+      ]
+    },
+    {
+      "symbol": "CUPID",
+      "company": "Cupid Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Cupid Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/CUPID_11122026193031_Disclosure_under_Reg_30_Letter_of_Intent_WB.pdf",
+          "published": "11-Dec-2026 19:30:52",
           "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI NIfty Next 50 Exchange Traded Fund - UTI NIFTY N as on December 10, 2026 is Rs. 79.4426. |SUBJECT: Declaration of NAV",
+          "summary": "Cupid Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI LODR, 2015 regarding receipt of Provisional Letter of Intent (LOI) from WBIDC, Government of West Bengal for the allotment of plot measuring 9.287 acres (Plot no. 82) in Rishi Bankim Shilpaudyan, Naihati for setting up of an Integrated Healthcare Manufacturing Unit along with Logistics Hub. |SUBJECT: General Updates",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "d6729448c0de"
+        }
+      ]
+    },
+    {
+      "symbol": "CANFINHOME",
+      "company": "Can Fin Homes Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Can Fin Homes Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/CANFINHOME_11122026192227_SE_Board_meeting_Trading_window.pdf",
+          "published": "11-Dec-2026 19:23:13",
+          "source": "NSE Corporate Announcements",
+          "summary": "Can Fin Homes Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "9f2378978c58"
+          "id": "91fc8f0cf5a8"
         },
         {
-          "title": "UTI Mutual Fund - UTI Nifty 10 yr Benchmark G-Sec ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "Can Fin Homes Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_760_WebXMLFile_20261211_191632752.xml",
+          "published": "11-Dec-2026 19:16:33",
           "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty 10 yr Benchmark G-Sec ETF as on December 10, 2026 is Rs. 26.4579. |SUBJECT: Declaration of NAV",
+          "summary": "CAN FIN HOMES LIMITED has informed the Exchange about Board Meeting to be held on 22-Dec-2026 to consider Dividend. |SUBJECT: Board Meeting Intimation",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "c8fe29170305"
+          "id": "0d2cbbb038b4"
         },
         {
-          "title": "UTI Mutual Fund - UTI BSE India Sector Leaders Exchange Traded Fund",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "Can Fin Homes Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_760_WebXMLFile_20261211_190358331.xml",
+          "published": "11-Dec-2026 19:03:59",
           "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI BSE India Sector Leaders Exchange Traded Fund as on December 10, 2026 is Rs. 15.406. |SUBJECT: Declaration of NAV",
+          "summary": "CAN FIN HOMES LIMITED has informed the Exchange about Board Meeting to be held on 22-Dec-2026 to consider Dividend. |SUBJECT: Board Meeting Intimation",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "7a831ac7dc72"
+          "id": "ead2005f53e3"
+        }
+      ]
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "company": "Karur Vysya Bank Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Karur Vysya Bank Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_11122026192221_Investor_meet_16122026_DSC.pdf",
+          "published": "11-Dec-2026 19:22:50",
+          "source": "NSE Corporate Announcements",
+          "summary": "Karur Vysya Bank Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "25b5e8b8ef6a"
+        }
+      ]
+    },
+    {
+      "symbol": "VISL",
+      "company": "Vedanta Iron and Steel Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Vedanta Iron and Steel Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/VEDANTAIRONSTEEL_11122026192138_sAVED.pdf",
+          "published": "11-Dec-2026 19:21:56",
+          "source": "NSE Corporate Announcements",
+          "summary": "Please refer the enclosed intimation. |SUBJECT: Press Release",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "281ef3cc716e"
         },
         {
-          "title": "UTI Mutual Fund - UTI Nifty 500 Exchange Traded Fund",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "Vedanta Iron and Steel Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/VEDANTAIRONSTEEL_11122026191924_sAVED.pdf",
+          "published": "11-Dec-2026 19:19:42",
           "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty 500 Exchange Traded Fund as on December 10, 2026 is Rs. 38.8184. |SUBJECT: Declaration of NAV",
+          "summary": "Vedanta Iron and Steel Limited has informed the Exchange about Investor Presentation |SUBJECT: Investor Presentation",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "2d293aee1df4"
+          "id": "1c4e0002e0ba"
         },
         {
-          "title": "UTI Mutual Fund - UTI Nifty Midcap 150 Exchange Traded Fund (ETF)",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "Vedanta Iron and Steel Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/VEDANTAIRONSTEEL_11122026191348_sAVED.pdf",
+          "published": "11-Dec-2026 19:14:13",
           "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty Midcap 150 Exchange Traded Fund (ETF) as on December 10, 2026 is Rs. 230.6991. |SUBJECT: Declaration of NAV",
+          "summary": "Please find enclosed the intimation under Regulation 30 of LODR. |SUBJECT: Amalgamation/Merger",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "5696842b18aa"
+          "id": "64613967ba47"
+        }
+      ]
+    },
+    {
+      "symbol": "KIRLOSENG",
+      "company": "Kirloskar Oil Eng Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Kirloskar Oil Engines Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_3845_WebXMLFile_20261211_192146923.xml",
+          "published": "11-Dec-2026 19:21:48",
+          "source": "NSE Corporate Announcements",
+          "summary": "Kirloskar Oil Engines Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "e63e0afa62d1"
         },
         {
-          "title": "UTI Mutual Fund - UTI Silver Exchange Traded Fund (UTI Silver ETF)",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "Kirloskar Oil Engines Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KIRLOSENG_11122026190515_SE_Intimation_11Dec26.pdf",
+          "published": "11-Dec-2026 19:11:32",
           "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Silver Exchange Traded Fund (UTI Silver ETF) as on December 10, 2026 is Rs. 150.4797. |SUBJECT: Declaration of NAV",
+          "summary": "Kirloskar Oil Engines Limited has informed the Exchange about Schedule of meet on 16th December 2026 at 10.00 AM. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "49ae28478316"
+          "id": "639cab85be20"
         },
         {
-          "title": "UTI Mutual Fund - UTI Nifty IT ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "Kirloskar Oil Engines Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KIRLOSENG_11122026190810_SE_Intimation_11Dec26.pdf",
+          "published": "11-Dec-2026 19:11:32",
           "source": "NSE Corporate Announcements",
-          "summary": "ITBETA : UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty IT ETF as on December 10, 2026 is Rs. 364.184. |SUBJECT: Declaration of NAV",
+          "summary": "Kirloskar Oil Engines Limited has informed the Exchange about Schedule of meet on 17th December 2026 at 11.30 AM. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "096c38d1ead3"
+          "id": "e33d50548979"
         },
         {
-          "title": "UTI Mutual Fund - UTI Nifty 1D Rate Liquid ETF - Growth",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "Kirloskar Oil Engines Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KIRLOSENG_11122026190703_SE_Intimation_11Dec26.pdf",
+          "published": "11-Dec-2026 19:11:32",
           "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty 1D Rate Liquid ETF - Growth as on December 10, 2026 is Rs. 1020.5843. |SUBJECT: Declaration of NAV",
+          "summary": "Kirloskar Oil Engines Limited has informed the Exchange about Schedule of meet on 17th December 2026 at 9.00 AM |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "639301360865"
+          "id": "bfc2651a9fb4"
         },
         {
-          "title": "UTI Mutual Fund - UTI Nifty 5 yr Benchmark G-Sec ETF",
-          "url": "",
-          "published": "11-Dec-2026 10:32:00",
+          "title": "Kirloskar Oil Engines Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KIRLOSENG_11122026190616_SE_Intimation_11Dec26.pdf",
+          "published": "11-Dec-2026 19:11:32",
           "source": "NSE Corporate Announcements",
-          "summary": "GILT5BETA : UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty 5 yr Benchmark G-Sec ETF as on December 10, 2026 is Rs. 66.375. |SUBJECT: Declaration of NAV",
+          "summary": "Kirloskar Oil Engines Limited has informed the Exchange about Schedule of meet on 16th December 2026 at 4.00 PM. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "1dfdba92b9c9"
+          "id": "43bd65c51800"
         },
         {
-          "title": "UTI Annual Interval Fund - I",
-          "url": "",
-          "published": "11-Dec-2026 10:17:00",
+          "title": "Kirloskar Oil Engines Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KIRLOSENG_11122026190338_SE_Intimation_11Dec26.pdf",
+          "published": "11-Dec-2026 19:11:31",
           "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund -UTI Fixed Income Interval Fund - AIP I -RG as on December 10, 2026 is Rs. 36.9851. |SUBJECT: Declaration of NAV",
+          "summary": "Kirloskar Oil Engines Limited has informed the Exchange about Schedule of meet on 16th December 2026 at 9.00 AM. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
           "sector": "",
           "polarity": "neutral",
           "source_weight": 2,
           "age_hours": 999.0,
-          "id": "12090793ad19"
+          "id": "c1e26cb10c47"
+        }
+      ]
+    },
+    {
+      "symbol": "CYIENT",
+      "company": "Cyient Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Cyient DLM Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/9880504433_11122026191746_Schedule_of_Analyst_Investor_Meet_16Dec_signed.pdf",
+          "published": "11-Dec-2026 19:18:27",
+          "source": "NSE Corporate Announcements",
+          "summary": "Cyient Dlm Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "e86799f5a099"
         },
         {
-          "title": "UTI Mutual Fund - UTI FTIF - Sr XXXVI - I (1574 D) - DP-IDCWPO",
-          "url": "",
-          "published": "11-Dec-2026 10:17:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI FTIF - Sr XXXVI - I (1574 D) - DP-IDCWPO as on December 10, 2026 is Rs. 12.6152. |SUBJECT: Declaration of NAV",
-          "sector": "",
+          "title": "Cyient DLM Analyst Meet Carnelian Capital December 2026 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWRoeUI0THZzdHhvby1wMXR3cXNYeFBBOWV6ZDlMbG1YRk94WEk3Y1NvbEtjZmtuTEdWS2txYWFhNWRGRDhpU1N2TzBNVFNfZzUwdDVyMjNJVXI1S1N2bExPV2ljeVduQWtUT2I1ZUhfTzR5c0NBX3BYVjk3NS1TcHNOeXY1bXo3QmxNbzMtZ29KdXRyZi1YLWpMUG8xTFBhWFdrSzFDUmJKNUQ4NTYwVFJyV25rdWVHSnM0bkxKRGc5SUk?oc=5",
+          "published": "Fri, 11 Dec 2026 13:48:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Cyient DLM Analyst Meet Carnelian Capital December 2026 Kalkine India",
+          "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "164d3d50d67d"
-        },
+          "age_hours": 4.6624784175,
+          "id": "0b2cd53749d8"
+        }
+      ]
+    },
+    {
+      "symbol": "TIMKEN",
+      "company": "Timken India Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
         {
-          "title": "UTI Mutual Fund - UTI FTIF - Sr XXXVI - I (1574 D) - RP-IDCWPO",
-          "url": "",
-          "published": "11-Dec-2026 10:17:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI FTIF - Sr XXXVI - I (1574 D) - RP-IDCWPO as on December 10, 2026 is Rs. 12.4264. |SUBJECT: Declaration of NAV",
-          "sector": "",
+          "title": "Walchandnagar Industries rises on signing MoU with Timken Gears & Services - Udaipur Kiran",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFU0dWZCMHZKYzg1ZkpZUXNWMkxxR2VLUVMzVU0tRXhjdlVUZmhrX3pkYUtTbjk0TmN6R0E2REF3Y2JTSEZ4eUFhcjlQQTB6eGp5cG5sMjRneEQ5VDRqMWdaUElLR0owMUtSTzlCSXFlSzJJQkFmcWExSHlsVjRwcllVWnZkLWs5S3NNRWlGY1RxRDVQMkZOdDcxYzNobXc?oc=5",
+          "published": "Fri, 11 Dec 2026 06:48:39 GMT",
+          "source": "Udaipur Kiran",
+          "summary": "Walchandnagar Industries rises on signing MoU with Timken Gears & Services Udaipur Kiran",
+          "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "7549fd7f256b"
-        },
-        {
-          "title": "UTI Mutual Fund - UTI FTIF - Sr XXXVI - I (1574 D) - DP-GO",
-          "url": "",
-          "published": "11-Dec-2026 10:17:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI FTIF - Sr XXXVI - I (1574 D) - DP-GO as on December 10, 2026 is Rs. 13.1908. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "ef77ddf6a54e"
-        },
-        {
-          "title": "UTI Mutual Fund - UTI FTIF - Sr XXXVI - I (1574 D) - RP-GO",
-          "url": "",
-          "published": "11-Dec-2026 10:17:00",
-          "source": "NSE Corporate Announcements",
-          "summary": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI FTIF - Sr XXXVI - I (1574 D) - RP-GO as on December 10, 2026 is Rs. 12.9959. |SUBJECT: Declaration of NAV",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "b288579e4505"
+          "age_hours": 11.651645084166667,
+          "id": "6425284b7d70"
         }
       ]
     },
@@ -1446,7 +1659,7 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 41.00018142722222,
+          "age_hours": 52.97914508416667,
           "id": "a30c392943ed"
         }
       ]
@@ -1465,27 +1678,8 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 49.30018142722222,
+          "age_hours": 61.279145084166665,
           "id": "5212877842ea"
-        }
-      ]
-    },
-    {
-      "symbol": "JMFINANCIL",
-      "company": "JM Financial Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Dixon Technologies stock cut to Reduce as JM Financial lowers target - ad-hoc-news.de",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkNpOHZOc0ozWVBmZEc0UkpUcWQxUmwzb3NEbEJ5TDFaMEF4b2hVTUdkRVBuRXJwQVVybkE4UzdnSVdMTUN2dFF2cV9TaFpua043amtvT0gzbXZIcmplbm9LVDcxZFpTUWVMak1ya0xtd3djUmJDZkdXYzU2VFprVERzQjJ6RWJvMG9iQmdtb0ZVU2pMSzVuWGRVRWlBdGVEMUVicV85MnRtV2x5RDRxSHNQLTNVTzV6QVN3RDZXay15SXdSdlE?oc=5",
-          "published": "Fri, 11 Dec 2026 00:48:48 GMT",
-          "source": "ad-hoc-news.de",
-          "summary": "Dixon Technologies stock cut to Reduce as JM Financial lowers target ad-hoc-news.de",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 5.670181427222222,
-          "id": "2ad462fc0629"
         }
       ]
     },
@@ -1503,7 +1697,7 @@
           "sector": "Power-grid equipment & capital goods",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 25.21157031611111,
+          "age_hours": 37.19053397305556,
           "id": "65476029fd71"
         }
       ]
@@ -1522,20 +1716,8 @@
           "sector": "Power-grid equipment & capital goods",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 19.37907031611111,
+          "age_hours": 31.358033973055555,
           "id": "c4106328af0c"
-        },
-        {
-          "title": "Green hydrogen projects planned by L&T and Torrent Power - Urban Acres",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lZ1FYUnpEdy1VMVdMeVpKVmd1SmxmWGl1MXpsV1BjUVpUN1ZHLVVuRnJEMDFwVFJjNHBPNEd2UTBpcGJVWHVLN19JN2c3SHBTbGZqUVJ6clF5NkNPdG1OZVdpazFXM29BTm5nM1Q3OVBBM3BhMnFzaQ?oc=5",
-          "published": "Wed, 09 Dec 2026 08:11:58 GMT",
-          "source": "Urban Acres",
-          "summary": "Green hydrogen projects planned by L&T and Torrent Power Urban Acres",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 46.28407031611111,
-          "id": "649ab41536e8"
         }
       ]
     }
