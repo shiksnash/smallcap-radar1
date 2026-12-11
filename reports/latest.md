@@ -1,6 +1,6 @@
 # India Small-cap Catalyst Radar
 
-Generated: **2026-12-10T22:33:28.354730+05:30**
+Generated: **2026-12-11T11:59:00.653138+05:30**
 
 > Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision.
 
@@ -11,10 +11,10 @@ Generated: **2026-12-10T22:33:28.354730+05:30**
 | Sector | Score / 25 | Direction | + / - evidence |
 |---|---:|---|---:|
 | Defence & aerospace | 23 | BULLISH | 12 / 0 |
-| Renewable energy & storage | 22 | BULLISH | 10 / 0 |
+| Renewable energy & storage | 22 | BULLISH | 11 / 0 |
 | Railways & transport infrastructure | 18 | BULLISH | 6 / 0 |
-| Electronics & semiconductors | 11 | BULLISH | 2 / 0 |
-| Industrial manufacturing | 8 | BULLISH | 1 / 0 |
+| Industrial manufacturing | 13 | BULLISH | 3 / 0 |
+| Electronics & semiconductors | 8 | BULLISH | 1 / 0 |
 | Power-grid equipment & capital goods | 0 | NEUTRAL | 0 / 0 |
 | Healthcare & pharmaceuticals | 0 | NEUTRAL | 0 / 0 |
 | Data centres & digital infrastructure | 0 | NEUTRAL | 0 / 0 |
@@ -25,12 +25,11 @@ Generated: **2026-12-10T22:33:28.354730+05:30**
 | Status | Company | Sector | Total / 85 | Catalyst / 25 | Financial / 35 | Risk |
 |---|---|---|---:|---:|---:|---:|
 | WATCHLIST · ADJACENT | Dynamatic Technologies Ltd. (DYNAMATECH) | Defence & aerospace | 36 | 16 | 0 | -3 |
-| WATCHLIST · DIRECT | PTC Industries Ltd. (PTCIL) | Defence & aerospace | 32 | 12 | 0 | -3 |
-| WATCHLIST · ADJACENT | Kaynes Technology India Ltd. (KAYNES) | Electronics & semiconductors | 15 | 7 | 0 | -3 |
-| WATCHLIST · DIRECT | Carborundum Universal Ltd. (CARBORUNIV) | Other / unclassified | 3 | 6 | 0 | -3 |
+| WATCHLIST · DIRECT | PTC Industries Ltd. (PTCIL) | Defence & aerospace | 31 | 11 | 0 | -3 |
+| WATCHLIST · DIRECT | Railtel Corporation Of India Ltd. (RAILTEL) | Other / unclassified | 8 | 11 | 0 | -3 |
 
 ### WATCHLIST: Dynamatic Technologies Ltd. (DYNAMATECH)
-- Catalyst: [Ministry of Defence signs ₹650 crore contract with HAL to upgrade 32 Coast Guard Dornier aircraft - ET Edge Insights](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbVVGMWlfTHk1UEpXcTBicnZwRzRoeGhyNEx5MHRHWXFtd2Fwd0w3UGdqLU81VHZGaWV2QWlkQW50ZDBhQWRCWF83VGNaVTJtVDVEMERCSXY3ZVBkekJWQmRWWXBRQVNlVGFMM1ZTWVZEMDVmajJ6MGFMaUY0TDZaczZiYXBzN3lTVW9VNVhSMHVtQ3VkMVRCLTJIUzlLWjEyWTFYaVBqcnZmRzZQR3Vmc3FfZkdvUmhTWC14bXo1R3FTYzMtOEdoZVEzWFhqaXZKVGpyaXoxQmcyeWZIRXBEa3VCOHJ0WEk?oc=5)
+- Catalyst: [MoD Signs 650 Crore Contract With HAL to Upgrade EO IR Systems on 32 Coast Guard Aircraft - LawStreet Journal](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVZ3Yk43VGZ1bHdNUEtIYW1INVIxZ2pXeU9JeGlFUjVlXzNYZXdNemF1M0ZQUEdiUmJCMW5VdWptX1M4eUVwMWZRczdCaEtJWkx3RnZiWnRHajNTVmtVQ0ctbE9SWTFsVDVEaC1GZHNVY2lUTW12LTM5bXVKUFNKMDE1bU10TjV6NGR5eWxVd0JpN2NUcmRJYzhjZVNETjJoeF90NTVfbTZNQVZDZDlMY25PUVBfeXhja3FQWA?oc=5)
 - Confidence: MEDIUM; matched as: `HAL`
 - Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
 - Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
@@ -46,26 +45,12 @@ Generated: **2026-12-10T22:33:28.354730+05:30**
 - Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
 - Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
 
-### WATCHLIST: Kaynes Technology India Ltd. (KAYNES)
-- Catalyst: [Rossell Techsys Limited](https://nsearchives.nseindia.in/corporate/9886945009_10122026194443_Receipt_of_Order_SE_Intimation.pdf)
-- Confidence: MEDIUM; matched as: `semiconductor`
-- Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
-- Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
-- Risks: Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.; Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
-- Adjacent linkage: Electronics localisation and OEM outsourcing can pull through EMS and box-build demand.
-- Link evidence: [Kaynes Technology investor relations](https://www.kaynestechnology.co.in/investor-relations/)
-- Revenue exposure: sector mix disclosed; individual policy-event exposure undisclosed
-
-### WATCHLIST: Carborundum Universal Ltd. (CARBORUNIV)
-- Catalyst: [Carborundum Universal Limited](https://nsearchives.nseindia.in/corporate/CARBORUNIV_10122026193936_reg_30_sd.pdf)
-- Confidence: LOW; matched as: `carborundum universal`
+### WATCHLIST: Railtel Corporation Of India Ltd. (RAILTEL)
+- Catalyst: [Railtel Corporation Of India Limited](https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_18826_WebXMLFile_20261211_111906284.xml)
+- Confidence: HIGH; matched as: `railtel`
 - Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
 - Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
 - Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
-
-## Run health warnings
-
-- Google News discovery had 1 failed/empty sector queries; see source health.
 
 ## Source health
 
@@ -73,12 +58,12 @@ Generated: **2026-12-10T22:33:28.354730+05:30**
 |---|---|---:|
 | NSE Corporate Announcements | OK | 250 |
 | BSE Corporate Announcements | OK | 250 |
-| Google News · Defence & aerospace | OK | 130 |
-| Google News · Electronics & semiconductors | OK | 98 |
-| Google News · Power-grid equipment & capital goods | OK | 58 |
-| Google News · Renewable energy & storage | OK | 166 |
+| Google News · Defence & aerospace | OK | 129 |
+| Google News · Electronics & semiconductors | OK | 103 |
+| Google News · Power-grid equipment & capital goods | OK | 55 |
+| Google News · Renewable energy & storage | OK | 164 |
 | Google News · Railways & transport infrastructure | OK | 54 |
-| Google News · Industrial manufacturing | OK | 109 |
-| Google News · Healthcare & pharmaceuticals | OK | 108 |
+| Google News · Industrial manufacturing | OK | 106 |
+| Google News · Healthcare & pharmaceuticals | OK | 106 |
 | Google News · Data centres & digital infrastructure | OK | 10 |
-| Google News · Water & waste infrastructure | PARTIAL | 47 |
+| Google News · Water & waste infrastructure | OK | 48 |
