@@ -28,18 +28,36 @@
     ]
   },
   "DYNAMATECH": {
-    "fetched_at": "2026-12-11T18:28:16.319447+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-12T17:06:27.373419+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.07243153581213635,
+      "profit_cagr_3y": -0.08845331745174478,
+      "roe": 0.04084333098094566,
+      "debt_equity": 0.8038738784151628,
+      "interest_cover": 1.8894205209994683,
+      "ocf_pat": 2.941684665226782,
+      "market_cap_inr": 98000519168.0,
+      "trailing_pe": 159.09593,
+      "price_to_book": 11.643877,
+      "data_periods": 4
+    },
+    "warnings": []
   },
   "ASTRAMICRO": {
-    "fetched_at": "2026-12-11T18:28:19.589783+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-12T17:06:28.151341+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.1263204952157817,
+      "profit_cagr_3y": 0.403301173257965,
+      "roe": 0.14679372254618084,
+      "debt_equity": 0.21882975984868677,
+      "interest_cover": 6.767762385172962,
+      "ocf_pat": 2.0041058025359275,
+      "market_cap_inr": 173944258560.0,
+      "trailing_pe": 76.04917,
+      "price_to_book": 12.557662,
+      "data_periods": 4
+    },
+    "warnings": []
   },
   "PWL": {
     "fetched_at": "2026-12-02T11:44:31.175952+00:00",
@@ -195,11 +213,20 @@
     ]
   },
   "PTCIL": {
-    "fetched_at": "2026-12-11T18:28:12.184477+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-12T17:06:26.652456+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.40679711434372656,
+      "profit_cagr_3y": 0.5786327455141151,
+      "roe": 0.06738639298965524,
+      "debt_equity": 0.17340606680375464,
+      "interest_cover": 20.731045416394664,
+      "ocf_pat": -0.6760602489003896,
+      "market_cap_inr": 394755014656.0,
+      "trailing_pe": 273.1761,
+      "price_to_book": 25.089577,
+      "data_periods": 4
+    },
+    "warnings": []
   },
   "KAYNES": {
     "fetched_at": "2026-12-10T17:04:02.596317+00:00",
@@ -214,5 +241,37 @@
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
+  },
+  "PFOCUS": {
+    "fetched_at": "2026-12-12T17:06:25.409043+00:00",
+    "data": {
+      "revenue_cagr_3y": -0.0029465177577256974,
+      "profit_cagr_3y": 0.14091068782825023,
+      "roe": 0.10473395163105151,
+      "debt_equity": 2.737202721531412,
+      "interest_cover": 1.7430368773201148,
+      "ocf_pat": 4.681631160281613,
+      "market_cap_inr": 189140811776.0,
+      "trailing_pe": 105.59565,
+      "price_to_book": 8.573496,
+      "data_periods": 4
+    },
+    "warnings": []
+  },
+  "AFFLE": {
+    "fetched_at": "2026-12-12T17:06:25.996122+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.23629443820006224,
+      "profit_cagr_3y": 0.2297327638844202,
+      "roe": 0.1245412028268888,
+      "debt_equity": 0.004054801842061238,
+      "interest_cover": 175.91139636819037,
+      "ocf_pat": 1.104425405242596,
+      "market_cap_inr": 223840354304.0,
+      "trailing_pe": 44.808743,
+      "price_to_book": 5.1799693,
+      "data_periods": 4
+    },
+    "warnings": []
   }
 }
