@@ -1,6 +1,6 @@
 # India Small-cap Catalyst Radar
 
-Generated: **2026-12-12T22:36:07.828847+05:30**
+Generated: **2026-12-13T10:37:35.978442+05:30**
 
 > Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision.
 
@@ -10,13 +10,13 @@ Generated: **2026-12-12T22:36:07.828847+05:30**
 
 | Sector | Score / 25 | Direction | + / - evidence |
 |---|---:|---|---:|
-| Defence & aerospace | 23 | BULLISH | 10 / 0 |
-| Renewable energy & storage | 22 | BULLISH | 11 / 0 |
-| Healthcare & pharmaceuticals | 10 | BULLISH | 2 / 0 |
+| Renewable energy & storage | 20 | BULLISH | 9 / 0 |
+| Defence & aerospace | 19 | BULLISH | 6 / 0 |
 | Electronics & semiconductors | 8 | BULLISH | 1 / 0 |
-| Industrial manufacturing | 8 | BULLISH | 1 / 0 |
 | Power-grid equipment & capital goods | 0 | NEUTRAL | 0 / 0 |
 | Railways & transport infrastructure | 0 | NEUTRAL | 0 / 0 |
+| Industrial manufacturing | 0 | NEUTRAL | 0 / 0 |
+| Healthcare & pharmaceuticals | 0 | NEUTRAL | 0 / 0 |
 | Data centres & digital infrastructure | 0 | NEUTRAL | 0 / 0 |
 | Water & waste infrastructure | 0 | NEUTRAL | 0 / 0 |
 
@@ -24,11 +24,9 @@ Generated: **2026-12-12T22:36:07.828847+05:30**
 
 | Status | Company | Sector | Total / 85 | Catalyst / 25 | Financial / 35 | Risk |
 |---|---|---|---:|---:|---:|---:|
-| WATCHLIST · ADJACENT | Astra Microwave Products Ltd. (ASTRAMICRO) | Defence & aerospace | 62 | 9 | 30 | 0 |
-| WATCHLIST · DIRECT | PTC Industries Ltd. (PTCIL) | Defence & aerospace | 52 | 9 | 25 | -5 |
-| WATCHLIST · DIRECT | Affle 3i Ltd. (AFFLE) | Other / unclassified | 44 | 11 | 33 | 0 |
-| WATCHLIST · ADJACENT | Dynamatic Technologies Ltd. (DYNAMATECH) | Defence & aerospace | 43 | 14 | 11 | -5 |
-| WATCHLIST · DIRECT | Prime Focus Ltd. (PFOCUS) | Other / unclassified | 6 | 6 | 10 | -10 |
+| WATCHLIST · ADJACENT | Astra Microwave Products Ltd. (ASTRAMICRO) | Defence & aerospace | 58 | 9 | 30 | 0 |
+| WATCHLIST · DIRECT | PTC Industries Ltd. (PTCIL) | Defence & aerospace | 48 | 9 | 25 | -5 |
+| WATCHLIST · ADJACENT | Dynamatic Technologies Ltd. (DYNAMATECH) | Defence & aerospace | 38 | 13 | 11 | -5 |
 
 ### WATCHLIST: Astra Microwave Products Ltd. (ASTRAMICRO)
 - Catalyst: [Bharat Electronics inches up on securing additional orders worth Rs 755 crore - Udaipur Kiran](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmJlcVYyLVpOTThJZUhJUmtmUHpVRFNQUlZmdTRNMWU4MUpkdXBfWERTSWN3THJFMmtDamJWVWYyYXUyNG9hODJ0TUQySUxzSzdKQVlWYWZEMGQtUTdGU2xaTTdIUEQ2cnF1WlA5dy0weUVDQUZLS3hSaGM0RVVZRkxUOHNoVl9iVTBqNHk1WU1EYlRqb282Z2kzRnk0R0ZKTjdQSmxR?oc=5)
@@ -47,13 +45,6 @@ Generated: **2026-12-12T22:36:07.828847+05:30**
 - Debt/equity: 0.17340606680375464; Interest cover: 20.731045416394664; OCF/PAT: -0.6760602489003896
 - Risks: Weak cash conversion: OCF/PAT -0.68x.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
 
-### WATCHLIST: Affle 3i Ltd. (AFFLE)
-- Catalyst: [Affle 3I Ltd (542752)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/0317ebff-3057-44d6-9d47-887aa67c4716.pdf)
-- Confidence: HIGH; matched as: `affle 3i ltd`
-- Revenue CAGR: 23.6%; Profit CAGR: 23.0%; ROE: 12.5%
-- Debt/equity: 0.004054801842061238; Interest cover: 175.91139636819037; OCF/PAT: 1.104425405242596
-- Risks: Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
-
 ### WATCHLIST: Dynamatic Technologies Ltd. (DYNAMATECH)
 - Catalyst: [MoD Signs 650 Crore Contract With HAL to Upgrade EO IR Systems on 32 Coast Guard Aircraft - LawStreet Journal](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVZ3Yk43VGZ1bHdNUEtIYW1INVIxZ2pXeU9JeGlFUjVlXzNYZXdNemF1M0ZQUEdiUmJCMW5VdWptX1M4eUVwMWZRczdCaEtJWkx3RnZiWnRHajNTVmtVQ0ctbE9SWTFsVDVEaC1GZHNVY2lUTW12LTM5bXVKUFNKMDE1bU10TjV6NGR5eWxVd0JpN2NUcmRJYzhjZVNETjJoeF90NTVfbTZNQVZDZDlMY25PUVBfeXhja3FQWA?oc=5)
 - Confidence: MEDIUM; matched as: `HAL`
@@ -64,25 +55,22 @@ Generated: **2026-12-12T22:36:07.828847+05:30**
 - Link evidence: [Dynamatic Technologies aerospace capabilities and annual reports](https://dynamatics.com/annual-reports.aspx)
 - Revenue exposure: undisclosed by trigger program
 
-### WATCHLIST: Prime Focus Ltd. (PFOCUS)
-- Catalyst: [Prime Focus Limited](https://nsearchives.nseindia.in/corporate/PFOCUS_12122026204846_Brahma_AI_Disclosure.pdf)
-- Confidence: LOW; matched as: `prime focus`
-- Revenue CAGR: -0.3%; Profit CAGR: 14.1%; ROE: 10.5%
-- Debt/equity: 2.737202721531412; Interest cover: 1.7430368773201148; OCF/PAT: 4.681631160281613
-- Risks: High debt/equity (2.74x).; Weak interest cover (1.74x).; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
+## Run health warnings
+
+- Feed returned no usable items: BSE Corporate Announcements
 
 ## Source health
 
 | Source | Status | Items |
 |---|---|---:|
-| NSE Corporate Announcements | OK | 250 |
-| BSE Corporate Announcements | OK | 250 |
+| NSE Corporate Announcements | OK | 4 |
+| BSE Corporate Announcements | FAILED | 0 |
 | Google News · Defence & aerospace | OK | 125 |
-| Google News · Electronics & semiconductors | OK | 111 |
+| Google News · Electronics & semiconductors | OK | 106 |
 | Google News · Power-grid equipment & capital goods | OK | 53 |
-| Google News · Renewable energy & storage | OK | 153 |
-| Google News · Railways & transport infrastructure | OK | 51 |
-| Google News · Industrial manufacturing | OK | 108 |
+| Google News · Renewable energy & storage | OK | 157 |
+| Google News · Railways & transport infrastructure | OK | 50 |
+| Google News · Industrial manufacturing | OK | 101 |
 | Google News · Healthcare & pharmaceuticals | OK | 107 |
 | Google News · Data centres & digital infrastructure | OK | 11 |
 | Google News · Water & waste infrastructure | OK | 50 |
