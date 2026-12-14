@@ -1,23 +1,23 @@
 {
   "meta": {
     "version": "2.1",
-    "generated_at_utc": "2026-12-13T16:19:58.182115+00:00",
-    "generated_at_ist": "2026-12-13T21:49:58.182115+05:30",
+    "generated_at_utc": "2026-12-14T04:15:35.962609+00:00",
+    "generated_at_ist": "2026-12-14T09:45:35.962609+05:30",
     "universe_count": 250,
     "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
-    "news_items_seen": 125,
-    "candidate_count": 6,
+    "news_items_seen": 153,
+    "candidate_count": 4,
     "flagged_count": 0,
-    "direct_count": 2,
-    "adjacent_count": 4,
+    "direct_count": 1,
+    "adjacent_count": 3,
     "value_chain_mappings_loaded": 14,
-    "company_match_evidence_count": 12,
+    "company_match_evidence_count": 3,
     "source_health": [
       {
         "source": "NSE Corporate Announcements",
         "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
         "status": "OK",
-        "items": 82,
+        "items": 86,
         "message": ""
       },
       {
@@ -30,23 +30,23 @@
       {
         "source": "Google News · Defence & aerospace",
         "url": "Google News RSS",
-        "status": "OK",
-        "items": 124,
-        "message": ""
+        "status": "PARTIAL",
+        "items": 50,
+        "message": "Feed failed for Google News · Defence & aerospace: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+%28%22defence+order%22+OR+%22aerospace+order%22+OR+%22Ministry+of+Defence%22+OR+%22defence+procurement%22%29+%28%22order+received%22+OR+%22wins+order%22+OR+contract+OR+tender+OR+approval+OR+commissioning+OR+capex+OR+investment+OR+cancellation+OR+downgrade%29+when%3A4d&hl=en-IN&gl=IN&ceid=IN:en"
       },
       {
         "source": "Google News · Electronics & semiconductors",
         "url": "Google News RSS",
-        "status": "OK",
-        "items": 94,
-        "message": ""
+        "status": "PARTIAL",
+        "items": 32,
+        "message": "Feed failed for Google News · Electronics & semiconductors: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+%28%22electronics+manufacturing%22+OR+%22semiconductor+India%22+OR+%22electronics+PLI%22+OR+%22component+localisation%22%29+%28%22order+received%22+OR+%22wins+order%22+OR+contract+OR+tender+OR+approval+OR+commissioning+OR+capex+OR+investment+OR+cancellation+OR+downgrade%29+when%3A4d&hl=en-IN&gl=IN&ceid=IN:en"
       },
       {
         "source": "Google News · Power-grid equipment & capital goods",
         "url": "Google News RSS",
-        "status": "OK",
-        "items": 53,
-        "message": ""
+        "status": "PARTIAL",
+        "items": 2,
+        "message": "Feed failed for Google News · Power-grid equipment & capital goods: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+%28%22power+transmission+order%22+OR+%22grid+equipment%22+OR+%22transformer+order%22+OR+%22power+capex%22%29+%28%22order+received%22+OR+%22wins+order%22+OR+contract+OR+tender+OR+approval+OR+commissioning+OR+capex+OR+investment+OR+cancellation+OR+downgrade%29+when%3A4d&hl=en-IN&gl=IN&ceid=IN:en"
       },
       {
         "source": "Google News · Renewable energy & storage",
@@ -66,7 +66,7 @@
         "source": "Google News · Industrial manufacturing",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 95,
+        "items": 93,
         "message": ""
       },
       {
@@ -80,7 +80,7 @@
         "source": "Google News · Data centres & digital infrastructure",
         "url": "Google News RSS",
         "status": "OK",
-        "items": 12,
+        "items": 10,
         "message": ""
       },
       {
@@ -92,17 +92,17 @@
       }
     ],
     "collection_stats": {
-      "raw_items": 820,
-      "deduplicated_items": 177,
-      "india_relevant_items": 125,
-      "irrelevant_items_filtered": 52,
-      "stale_items_filtered": 612,
-      "exchange_items": 82,
-      "google_items": 738
+      "raw_items": 633,
+      "deduplicated_items": 196,
+      "india_relevant_items": 153,
+      "irrelevant_items_filtered": 43,
+      "stale_items_filtered": 437,
+      "exchange_items": 86,
+      "google_items": 547
     },
     "warnings": [
       "Feed returned no usable items: BSE Corporate Announcements",
-      "Google News discovery had 1 failed/empty sector queries; see source health."
+      "Google News discovery had 4 failed/empty sector queries; see source health."
     ],
     "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
   },
@@ -118,15 +118,27 @@
       "score_components": {
         "volume": 5,
         "source_quality": 2,
-        "breadth": 5,
-        "recency": 3,
+        "breadth": 4,
+        "recency": 4,
         "momentum": 4,
         "negative_penalty": 0
       },
-      "evidence_count": 19,
-      "positive_count": 5,
+      "evidence_count": 20,
+      "positive_count": 4,
       "negative_count": 0,
       "evidence": [
+        {
+          "title": "Coal India bags INR 8,000 crore order for 975 MW solar project with battery storage in Rajasthan - PropNewsTime",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZEkwRWc4eFIzWGN6a0VydmlNVWFMQjM0dUo5RHA5c2dQS056TVNiam5seXBvbmRCR2EwQWMxSkppMGNGel9DNW56cTU2R1VYNzdVLXVMdHA0T2pwU3lBS2t6SzNXekk3V1d0cmJIc3lFUkd6VEY2dVgtTFNFMHRhZ29rSkgwaVpxSF9zcG5LV19NYWM4V0prS0oxMGNQY21vR0t1NnBTcll2TkJFWFVsTWpkeVFZX1M4eXlpVVN6c2puT2hXTUV2ME84eUdEMlVFejZVbVhyQ1FBQ2ZoSDQwOGtB?oc=5",
+          "published": "Sun, 13 Dec 2026 16:34:58 GMT",
+          "source": "PropNewsTime",
+          "summary": "Coal India bags INR 8,000 crore order for 975 MW solar project with battery storage in Rajasthan PropNewsTime",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 11.677211835833333,
+          "id": "613ed07fd4e6"
+        },
         {
           "title": "Avudari Engineering gets Rs 81.60 crore Bondada solar order - Multibagg AI",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGFsT1RLMG9HdEROeHhDem5JX1BCTTdyejlteXlCZERLZFdiZjJiMzNWbklXNUJ6NGpXSmNNT3RXeEU4WFpyOHVvbV83bHJIR0pLLWFpLTVhQUFBU3JxZWVlS0FoekZuMDdUbEJZYWNab2VCdlZwSXFFTExEeXAxUklkdkFfcEFQMWh6cnZJMFF6dElkTERvMi1ydm5rSWJPbjRYdGR5UVBIWW9yeV83MVdBS0NKLVdwMndvOXlxdnpXT2s?oc=5",
@@ -136,7 +148,7 @@
           "sector": "Renewable energy & storage",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 23.721995031944445,
+          "age_hours": 35.64915628027778,
           "id": "556a8aa1105c"
         },
         {
@@ -148,20 +160,20 @@
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 28.297272809722223,
+          "age_hours": 40.22443405805556,
           "id": "4727d3afd44e"
         },
         {
           "title": "India’s Battery Storage Pipeline Set to Expand 13-Fold to 198 GWh: Report - KNN India",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUVFFZFExZDFDTWZDNWp6RmNJZEZ6R05Tc0tfazVhMFZBNG5nTHUxMDNkOWZ2eDRkYU1YdE5tQXBmNGFDS3U1ekNURGVlSTRzZjFyZ3hKck5VTEE5RS1MM0hDUWlfQjR0WnlSbHVkazMxaldYTUd4OW1LLS1ER291MEduZ1BRX3MzRDRBbTlxMUNZRm5iVDIybmRsRGZuQW12Mk1TMmpvSVhvWHNXNGh4NEZJT3lxZktPTUtj?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZTBQQ0pMdTNvTVVLUlE4YzZnTDc0VllGQkRWc1Q2WE9IUXFIcGM2ODYyRVRFZDhIeUZteENXTXlwY2xZZk0xMnpidVlQZWZBbndndnY2bnZ1OFo3bzlTeGFOTTUzR3pZcTAxRjZiMFQybzMyajRHUld0eWV0STZWX2lRZ3hEWjkzTm5MNTZKemZndG5PM1NhWWxPMEJobmxjUHFUWUsyaTFOZlZyd1kwQW1wNDdpa1FaQVVQTzVUU241Zksw?oc=5",
           "published": "Sat, 12 Dec 2026 11:28:21 GMT",
           "source": "KNN India",
           "summary": "India’s Battery Storage Pipeline Set to Expand 13-Fold to 198 GWh: Report KNN India",
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 28.86032836527778,
-          "id": "4e9162bab3f2"
+          "age_hours": 40.787489613611115,
+          "id": "7da63107a63a"
         },
         {
           "title": "NLC India Subsidiary Signs Agreement for 265 MW/530 MWh Battery Storage Project - TipRanks",
@@ -172,7 +184,7 @@
           "sector": "Renewable energy & storage",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 32.139772809722224,
+          "age_hours": 44.06693405805556,
           "id": "abad6c93fedb"
         },
         {
@@ -184,8 +196,20 @@
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 35.87393947638889,
+          "age_hours": 47.801100724722225,
           "id": "e1baaf0a1121"
+        },
+        {
+          "title": "KSEB nod for battery storage at 50 substations - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYk0wS09CWnBWYmY0d1dIM1BPYTY0ZzJNLW1VYUxTcWJZRDJmTWo3ZFlJTUs1T1ZJcVBQS2VFWEgtSURHVlkyZFJ3QVVrbkVFWFAyd1I2UHNnc1FwUmhTcFlSZnpqMTZ5d08yRkpYekpGbm1IaWJxQUhLZTUzZ0M2Q25tdUZ5RWctMWZDd3I3bXVlMWJYc1NIYTZaZWtUN0ZQa3MyRkNOaTZyclVTTjhHQUsyRDNHM2wtdkE3TnQwQTZiX2tMUzNHVG8tTU3SAdIBQVVfeXFMUHVBZXJYWUgwQVMxZmk2clpQaVFhVXVTUEtIMV9LNExQLWpMMEZteFZMajM3c29PSEhtbVJyNzI4VkxxRU1mS0pDZF9aWG9RdGwwbDFOeFZKMW5CSmpzd1Q0M2RKWEROTHVCeG1nb1RZdUw0Tnk0bGFrU3NpUGZQdDNZWk5hdnNDZ0M2RW5Td0NwQ3NDbGN0Q21OQmMzdTA3bEw5ODJENklQa1g0eDNlallWdEhaRkZBeTl3YkV2QlROb2ZMcDNkOGhMeEI5RC1oekZR?oc=5",
+          "published": "Fri, 11 Dec 2026 19:51:00 GMT",
+          "source": "The Times of India",
+          "summary": "KSEB nod for battery storage at 50 substations The Times of India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 56.40998961361112,
+          "id": "1e9682b35a9a"
         },
         {
           "title": "L&T and Torrent Power promote green hydrogen projects in India - Inspenet",
@@ -196,51 +220,39 @@
           "sector": "Renewable energy & storage",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 45.34588392083334,
+          "age_hours": 57.27304516916667,
           "id": "b0787c39f416"
-        },
-        {
-          "title": "Indonesia Battery Corporation’s Karawang-made battery storage systems secure Indian demand ahead of 100GW solar rollout - Indonesia Business Post",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQeXlRODJaQmJkOXQ2SVJqMzE4NWNmVHhQaDJYb1ZOWmQ1V0FRU2xTWGJiVDh2WjV4bURPWndJcXZjaEE0MjlLTGo1X0ZfNWgzSVVTd2VZa0ZaQzhLMG5YZnNrQmdBdU1LYWFCVm1mOUYtWE5pYzU2bE1wLTNTQlM4N21MQ2ZqWTk2OGluVHluVnZyZHFfNUs4YjdXTFBCbFYwcy1aM3p5MmJrZktFWlZsaEJWU1lhYmhCU0ctM0NELVRvb3NuVkM3TU1mX0NRbVlUMTVXM19lc2NVU1RsWmkxWEkyMHZSejI3bHBzQzNVdTJIc2VLYzBXX1kzZGpfMTN3VUZfOUlQYTU4dw?oc=5",
-          "published": "Fri, 11 Dec 2026 15:43:48 GMT",
-          "source": "Indonesia Business Post",
-          "summary": "Indonesia Battery Corporation’s Karawang-made battery storage systems secure Indian demand ahead of 100GW solar rollout Indonesia Business Post",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 48.60282836527778,
-          "id": "e8ce7609c69b"
-        },
-        {
-          "title": "India's Kinetic Engineering eyes Nepal entry for its electric two-wheelers - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDZvU2l5cU5laTFDbG5MZkFJckNZOEdiNVlONGtjd0FuQ3FlNTNEcmlKUVBwaFdibEoxUHFjbG5ya3dsaUR3ZHV0elFwM29zM0I0dE40d0FteHFpdnAybmNIa2UxT1NwT1h6OWFfaGRRcXJJUFQ0aU0zbXU0akI2VWtrZloyNkJVaXAxRE83V194N2RoVzJ1SjlBeUdvMm5pUjhZM1dRUldQV2F1RlBoTFBacGp6Mkl2Tml3d1o3RzB4U0o0VVZ6WGtWR0lwVF9mRFREbmhYaVdvTGJ3N0k3TNIB5gFBVV95cUxPRXhBOXc3ZTZEajU2czJ2cHU4aGFpT0dJNk11cmlFbktnckNLUnVJWk1oWmluX2Z2TjQ4QXIyaFRhd0RLYXlIdndraGlDQzI5YUxodjQxeUtFTlRBNWtWQXlYeFh4UzJIZGluMXpod3BKeUlaMml5WEIxMk5GMmExaHlmOHRRM2tPckVIZFRyUFhBVHpLMUNNSWNaLU9CNlpqSkJxU01OWUVFU1QwVUhWQS1neUpGaTBiVk93WWpVS1VsS2JhOVAzRXRhY0NEOFZqdDFkaTZ1N2dsZkM4Vjdzc0NCNjN6UQ?oc=5",
-          "published": "Fri, 11 Dec 2026 11:03:52 GMT",
-          "source": "The Economic Times",
-          "summary": "India's Kinetic Engineering eyes Nepal entry for its electric two-wheelers The Economic Times",
-          "sector": "Renewable energy & storage",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 53.26838392083334,
-          "id": "dd95f8195417"
         }
       ]
     },
     {
       "name": "Defence & aerospace",
-      "score": 11,
+      "score": 14,
       "direction": "BULLISH",
       "score_components": {
-        "volume": 3,
+        "volume": 4,
         "source_quality": 2,
-        "breadth": 2,
+        "breadth": 3,
         "recency": 2,
-        "momentum": 2,
+        "momentum": 3,
         "negative_penalty": 0
       },
-      "evidence_count": 30,
-      "positive_count": 2,
+      "evidence_count": 31,
+      "positive_count": 3,
       "negative_count": 0,
       "evidence": [
+        {
+          "title": "India Unveils 100% Indigenous AK-203 Rifle SHER Powered by Nearly 100 MSMEs - Trak.in",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LRnhlZVpHZ1hKaHZJRC1PN2FFeVByWm9neTdpdkVLeWs1LTgxQXRRTUczVkM0UnFmVndCLUxxRU12ODBWeDczeXQwd1RrZ0JlYjdrVmwzTGR3WVNWb1dTRlNSQUdHMVN6SFk0SE15ZG9tQzZkVHMtU21DNTJiZw?oc=5",
+          "published": "Mon, 14 Dec 2026 03:09:46 GMT",
+          "source": "Trak.in",
+          "summary": "India Unveils 100% Indigenous AK-203 Rifle SHER Powered by Nearly 100 MSMEs Trak.in",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 1.0972118358333334,
+          "id": "6edb899b1635"
+        },
         {
           "title": "India Launches National Military Drone Technology Hub At IIT Kanpur With Rs 500 Crore Initial Funding - Swarajya",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbVZuVWpTaVUyZ3JLdy1NRDkzQXJURGMxVElEeEFfUUFRTk9PcXowbk5yTmtoOENTTkV4WlBXTkFZMXNkb0FiNk4yem1SdGxEbmFOQzA0MlNHYWFZVmYwa014c2wydi1BcHE4WFRmS1dSZXVaRUdYTWhEaEdQSlhFQzcyc0hlRTBnOGU1QkdKUUJxRG1qMnNDMS1zMWJ1MjhsVTM3T3RSdms1RGRVTEpfVGM3Snp6cUhSNTNwdWVEX1o3STc5TzZlZ3pOeFN5QdIB3gFBVV95cUxPV3hBX1d0dVprZWRYUVZVMVE2ZElyWnROMFFTbExndUlDMU1vd2o0Qkc4TDFCQjNoWWJtZ0Y3ZG9EVm5rZW1PSnQ2WHNjUkk0R2Rkb0F6Q256c2t6RGRZeUJkMklNc3F2UVJydlNmcnI4QUljVjE0MEpmamJseUVLRm5fYmJUejFyeW5UY3RseEQxTy1mNFB1ZFlhZmNDOVBWUHZoU01nenN6dy1aVWNPS1hVdGRnTnd1Rkd1eXctTWhheUd3cUVUbUNJUEhsemZ1MThhcmdoNnhJUUFiUGc?oc=5",
@@ -250,7 +262,7 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 6.116161698611111,
+          "age_hours": 18.043322946944446,
           "id": "e115cc11ae20"
         },
         {
@@ -262,20 +274,8 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 7.116161698611111,
+          "age_hours": 19.043322946944443,
           "id": "0cae698a2d51"
-        },
-        {
-          "title": "Raksha Mantri & UP Chief Minister launch National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding - Press Information Bureau",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FZGJZYU1aZ0hsZkM3YXdpTk5TelBXdEljSVNMbnR4b1lxdVN0TFFIV3k1LTdfak5vWXhudk42WVRoQ3RBMkJjSTBhYWxiUnVKcXdVaXE5OW1JYUJ1LWpjaUMwdG95LTB4UDZUTGNUa2J6U21XTWE5dC16eDg?oc=5",
-          "published": "Sun, 13 Dec 2026 09:13:00 GMT",
-          "source": "Press Information Bureau",
-          "summary": "Raksha Mantri & UP Chief Minister launch National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding Press Information Bureau",
-          "sector": "Defence & aerospace",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 7.116161698611111,
-          "id": "e5507c9e9f88"
         },
         {
           "title": "Rajnath Singh Opens India’s First Military Drone Hub Today - The Avenue Mail",
@@ -286,7 +286,7 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 11.794495031944445,
+          "age_hours": 23.721656280277777,
           "id": "d04cdb3dafc2"
         },
         {
@@ -298,7 +298,7 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 12.90393947638889,
+          "age_hours": 24.83110072472222,
           "id": "919d9312fa5b"
         },
         {
@@ -310,7 +310,7 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 16.484495031944444,
+          "age_hours": 28.411656280277775,
           "id": "c19129f15070"
         },
         {
@@ -322,7 +322,7 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 22.659495031944445,
+          "age_hours": 34.58665628027778,
           "id": "db1cb0b550ca"
         },
         {
@@ -334,122 +334,8 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 28.640883920833335,
+          "age_hours": 40.568045169166666,
           "id": "7c46d3f33dd1"
-        }
-      ]
-    },
-    {
-      "name": "Electronics & semiconductors",
-      "score": 11,
-      "direction": "BULLISH",
-      "score_components": {
-        "volume": 3,
-        "source_quality": 2,
-        "breadth": 2,
-        "recency": 2,
-        "momentum": 2,
-        "negative_penalty": 0
-      },
-      "evidence_count": 15,
-      "positive_count": 2,
-      "negative_count": 0,
-      "evidence": [
-        {
-          "title": "‘Set up plants in India’: Vaishnaw woos Japanese firms, shares chipmaking journey at SEMICON Japan - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zZ1ZkS21uWnI0bjE1NmJOak9CTWdybF9zVVBTNFltaXJwcjhXS3dpcm5WU3RiTDJtd2NldDB4Nzl2aU9RWngtdXRRR254V2I0Q1pxR3lIajJWNjJCS2RJM05R?oc=5",
-          "published": "Sat, 12 Dec 2026 01:16:23 GMT",
-          "source": "The Economic Times",
-          "summary": "‘Set up plants in India’: Vaishnaw woos Japanese firms, shares chipmaking journey at SEMICON Japan The Economic Times",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 39.059772809722226,
-          "id": "92726b1b3b67"
-        },
-        {
-          "title": "India benefits from supply chain diversifications - Maritime Gateway",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMHV2WklqMWFyOGtCaUtkYXgtZzJDdlA5OFFiMGU3Yl81WHNxbG9xSjhiWnFLdmJyY2dRbFUyQ2FodHZtSGQxUnhmWHJZZUgxN2NDV0VuVENCZDZnZVJKWUlHVGNzaDhqNFd6Tm9xQnMwYldBS0ltSzUxMnUzb0tNV3c4Yzk1bjQ1YTJiQXFkQQ?oc=5",
-          "published": "Fri, 11 Dec 2026 17:31:45 GMT",
-          "source": "Maritime Gateway",
-          "summary": "India benefits from supply chain diversifications Maritime Gateway",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 46.80366169861111,
-          "id": "bf10072adc46"
-        },
-        {
-          "title": "Cyient DLM Analyst Meet Carnelian Capital December 2026 - Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWRoeUI0THZzdHhvby1wMXR3cXNYeFBBOWV6ZDlMbG1YRk94WEk3Y1NvbEtjZmtuTEdWS2txYWFhNWRGRDhpU1N2TzBNVFNfZzUwdDVyMjNJVXI1S1N2bExPV2ljeVduQWtUT2I1ZUhfTzR5c0NBX3BYVjk3NS1TcHNOeXY1bXo3QmxNbzMtZ29KdXRyZi1YLWpMUG8xTFBhWFdrSzFDUmJKNUQ4NTYwVFJyV25rdWVHSnM0bkxKRGc5SUk?oc=5",
-          "published": "Fri, 11 Dec 2026 13:48:00 GMT",
-          "source": "Kalkine India",
-          "summary": "Cyient DLM Analyst Meet Carnelian Capital December 2026 Kalkine India",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 50.53282836527778,
-          "id": "0b2cd53749d8"
-        },
-        {
-          "title": "Indian startup Raphe mPhibr raises Rs 175 crore to invest in R&D, develop new products - India's News.Net",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3lmZUpnbzlLQm1jakNGRFVSTnNMbW9SRXBOenc4bExOWnlQamxRYjR3QjRDUzBicWR3cmRDUVg4eXZ0OVYtYW1kZWpKWHN3eFEyNDdYcWFUdUlqUVo0Y0x1aV96ZlVBLV9OSVlTcEstdlg2T3ZHZ0IzLXdIRURUc3NKV29sQ2ptZnpqWHpYVlRyR2dacFl2OHpVTDhYWEdySHdHclRZc3AxVjZkRjJDQXA1elBlUWxiaTBRNFVIMDNpQkk2?oc=5",
-          "published": "Fri, 11 Dec 2026 13:40:00 GMT",
-          "source": "India's News.Net",
-          "summary": "Indian startup Raphe mPhibr raises Rs 175 crore to invest in R&D, develop new products India's News.Net",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 50.66616169861111,
-          "id": "ef6cf53f4086"
-        },
-        {
-          "title": "Highway Infrastructure secures INR 108.08 crore toll contract from AUDA, boosting order book to Rs 1,518.67 cr - India's News.Net",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTTYtZWg4U29vblpRa3lzTFIwY2l2MS0wRlVHbGoycGtkYWNUdGxnaHhIRi1ZdDdna2hLclRWVGhIUkp2OEROcnU2VjFJS0xpZUVvLUl2X3RpLWZacHZ1QnFEUWRTRDY3YVlqWTJGYVVtWWNnZ3hfX3Q5dE05X2p3UERZeXMzcVdpQ3lObUhVTUgwUjFBS0VxTHV3SGJXdjRkam11cC0wV2x2UkZOMHJKRVUyMjFRQl9VeUFNZVR5dk1EVnA2cmh4eGc2dDhhSlB3R0g4V3BiOVY2Rnc4czhyaWF3?oc=5",
-          "published": "Fri, 11 Dec 2026 13:38:00 GMT",
-          "source": "India's News.Net",
-          "summary": "Highway Infrastructure secures INR 108.08 crore toll contract from AUDA, boosting order book to Rs 1,518.67 cr India's News.Net",
-          "sector": "Electronics & semiconductors",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 50.699495031944444,
-          "id": "d8f8e63a6ce5"
-        },
-        {
-          "title": "FM Sitharaman rejects Rahul Gandhi's forced Tata Sons listing charge, says govt cannot interfere in RBI decisions - India's News.Net",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWkpwTVQ2QkxReDBwcmQ4c1ZSX09xS2xjaXFKNEQ4bXdDV2hPRXVRc0VINWNqZnpVRFplVTFXclo2VmlBR2RJTVlaTEZ0aHh4TjRfSll6cmVfWDZaVEJCSXoxMXVramJxYU9wUEgwcklNX1QyRUZDVGNJUjZUaHR5cnU5cHRhYkFMbTBXcno2VU1mYk80N1I4MDdQa0ZHN2hRS0UtMlhabkFjZUd6eU5pakZvSUZJbXVidktJUEdPNW9jYUwwaVU0dEVLd0g3SGhKTXlGSDU2dXZ0U1VMam91U1BTS2JUS1U?oc=5",
-          "published": "Fri, 11 Dec 2026 13:37:00 GMT",
-          "source": "India's News.Net",
-          "summary": "FM Sitharaman rejects Rahul Gandhi's forced Tata Sons listing charge, says govt cannot interfere in RBI decisions India's News.Net",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 50.71616169861111,
-          "id": "2e232f9c81c3"
-        },
-        {
-          "title": "‘Set up plants in India’: Vaishnaw woos Japanese firms, shares chipmaking journey at SEMICON Japan - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTTRsQTNuRnc0bjVQMkgzREMwamhLZ1NKQWY1SmlMa1EtRVRvRkt4dWVPOUJXcE9PSF9nNWhOLXR6ekRQQlc0ZmhUSmM4T2ZHTWo4Qm9yLU9OQVRKQU9JZlFERzVVV0c5eVhMUzdkRFljY2FZZkE2TGlYcTBDVHNpdlpEME52cENJVWFvbTI4UkdZWkU5dmVLMWFRUFdkbHdlUUZ2cjViT29odU93V3JwTUU4Q0NtUndtUGJoVXFONUM0ZTlnbmFvTkxiUW9reWg4MHFhRWxLTHU3V3I5aXpnWmU3TXlFaHhKNEEtQUNB0gHzAUFVX3lxTE8zTEY1ZTBYY2tHRVVna01jN3p5eDNoNkhvQjVucFVjZmVlQjVOQnZWbkhWVXM2al9HY1IwdnM0cURoTDBaUUE2MVJzRmZaa0RZX3BrNTAtZGRXQlNiMGdZc3RYZXF0S241RmxiS1cwUEpBeGh5ZUtPVUlMZUNmSnVKbS1VQVYzUEgxSVhxeno1VFNxU3hCbzJLaGV4VUJUcG9ENHJTSnVSbmVscGNpbV9FU292WU1PWWZYbi1rV1VDeHVPQmlLRUJLMDRkRWgzXzc5VVNEUm5PbHNDNzIyYzNXZ2F3bWJRUVNQQnkyUUFGQks2aw?oc=5",
-          "published": "Fri, 11 Dec 2026 13:29:16 GMT",
-          "source": "The Economic Times",
-          "summary": "‘Set up plants in India’: Vaishnaw woos Japanese firms, shares chipmaking journey at SEMICON Japan The Economic Times",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 50.8450505875,
-          "id": "336497ef89f0"
-        },
-        {
-          "title": "India's Electronics Manufacturing Boom & Export Growth in 2026 - Business Outreach Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBid0lnSjJxUkg2MUNITmo3X2NkQWxmTGxhUWQ3WFphbmVrRkRMRHprYkZYYzI2SGFWSVFmQnFNTllFZk9XNzBUTjBJcTdYOTBQZG13bHMwLTVELXR4T0ZTc09McG1aRHgyMWRYNjUtd3k2b2NmSGk4SVBR?oc=5",
-          "published": "Fri, 11 Dec 2026 13:13:19 GMT",
-          "source": "Business Outreach Magazine",
-          "summary": "India's Electronics Manufacturing Boom & Export Growth in 2026 Business Outreach Magazine",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 51.11088392083333,
-          "id": "d7785db661e0"
         }
       ]
     },
@@ -478,8 +364,122 @@
           "sector": "Power-grid equipment & capital goods",
           "polarity": "positive",
           "source_weight": 2,
-          "age_hours": 41.41616169861111,
+          "age_hours": 53.34332294694445,
           "id": "c26379b06d5c"
+        }
+      ]
+    },
+    {
+      "name": "Electronics & semiconductors",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 10,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
+          "published": "Sun, 13 Dec 2026 06:51:05 GMT",
+          "source": "Samco",
+          "summary": "Top 6 Semiconductor Stocks In India To Invest In December 2026 Samco",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 21.40860072472222,
+          "id": "5b77e4770fdc"
+        },
+        {
+          "title": "India’s Electronics Manufacturing: The Challenge of Creating More Value at Home - MarketExpress",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSFNMbGpPbmFwRmNBdzZSeUp0MzZfbURTQ0FReHVVeG5mOHJPd2k5OWN3Zm1fM2pmczd6UkxyTVFLaTFyOWgwVXNCczFHNXYtTm9JWS1hYmVobEJuS1BoOXl6T25ETFBHMFR1RjNmX1luSmxsOS1hcjIzUDBpMGdiT2J3RHI2Yktpa0M2bGVpLWh6Q2ZmUmhma015dVJ6Z9IBowFBVV95cUxQdG83YmVyODl4aTVKTXRkckJBbXk3b0VoZ0hsOGJtZjA4cmtrZUxWY3VJelZfU3JDaHdTcm5ualU0WlZCS0toLUh1SWNUcGJKdEhabnBMYTNjNFRjZDVNV21DdE95VUpiU1VoMVVUUEg0YnNVU2RmazE3QkREWXVqNnNZdl9GTkFyQXNON192X3VIYkpHWnhOZFo5UmtsTEo0QXR3?oc=5",
+          "published": "Sat, 12 Dec 2026 05:30:48 GMT",
+          "source": "MarketExpress",
+          "summary": "India’s Electronics Manufacturing: The Challenge of Creating More Value at Home MarketExpress",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 46.74665628027778,
+          "id": "0b22a6f5507b"
+        },
+        {
+          "title": "‘Set up plants in India’: Vaishnaw woos Japanese firms, shares chipmaking journey at SEMICON Japan - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zZ1ZkS21uWnI0bjE1NmJOak9CTWdybF9zVVBTNFltaXJwcjhXS3dpcm5WU3RiTDJtd2NldDB4Nzl2aU9RWngtdXRRR254V2I0Q1pxR3lIajJWNjJCS2RJM05R?oc=5",
+          "published": "Sat, 12 Dec 2026 01:16:23 GMT",
+          "source": "The Economic Times",
+          "summary": "‘Set up plants in India’: Vaishnaw woos Japanese firms, shares chipmaking journey at SEMICON Japan The Economic Times",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 50.98693405805556,
+          "id": "92726b1b3b67"
+        },
+        {
+          "title": "Cyient DLM Analyst Meet Carnelian Capital December 2026 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWRoeUI0THZzdHhvby1wMXR3cXNYeFBBOWV6ZDlMbG1YRk94WEk3Y1NvbEtjZmtuTEdWS2txYWFhNWRGRDhpU1N2TzBNVFNfZzUwdDVyMjNJVXI1S1N2bExPV2ljeVduQWtUT2I1ZUhfTzR5c0NBX3BYVjk3NS1TcHNOeXY1bXo3QmxNbzMtZ29KdXRyZi1YLWpMUG8xTFBhWFdrSzFDUmJKNUQ4NTYwVFJyV25rdWVHSnM0bkxKRGc5SUk?oc=5",
+          "published": "Fri, 11 Dec 2026 13:48:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Cyient DLM Analyst Meet Carnelian Capital December 2026 Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 62.459989613611114,
+          "id": "0b2cd53749d8"
+        },
+        {
+          "title": "Indian startup Raphe mPhibr raises Rs 175 crore to invest in R&D, develop new products - India's News.Net",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3lmZUpnbzlLQm1jakNGRFVSTnNMbW9SRXBOenc4bExOWnlQamxRYjR3QjRDUzBicWR3cmRDUVg4eXZ0OVYtYW1kZWpKWHN3eFEyNDdYcWFUdUlqUVo0Y0x1aV96ZlVBLV9OSVlTcEstdlg2T3ZHZ0IzLXdIRURUc3NKV29sQ2ptZnpqWHpYVlRyR2dacFl2OHpVTDhYWEdySHdHclRZc3AxVjZkRjJDQXA1elBlUWxiaTBRNFVIMDNpQkk2?oc=5",
+          "published": "Fri, 11 Dec 2026 13:40:00 GMT",
+          "source": "India's News.Net",
+          "summary": "Indian startup Raphe mPhibr raises Rs 175 crore to invest in R&D, develop new products India's News.Net",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 62.59332294694445,
+          "id": "ef6cf53f4086"
+        },
+        {
+          "title": "FM Sitharaman rejects Rahul Gandhi's forced Tata Sons listing charge, says govt cannot interfere in RBI decisions - India's News.Net",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWkpwTVQ2QkxReDBwcmQ4c1ZSX09xS2xjaXFKNEQ4bXdDV2hPRXVRc0VINWNqZnpVRFplVTFXclo2VmlBR2RJTVlaTEZ0aHh4TjRfSll6cmVfWDZaVEJCSXoxMXVramJxYU9wUEgwcklNX1QyRUZDVGNJUjZUaHR5cnU5cHRhYkFMbTBXcno2VU1mYk80N1I4MDdQa0ZHN2hRS0UtMlhabkFjZUd6eU5pakZvSUZJbXVidktJUEdPNW9jYUwwaVU0dEVLd0g3SGhKTXlGSDU2dXZ0U1VMam91U1BTS2JUS1U?oc=5",
+          "published": "Fri, 11 Dec 2026 13:37:00 GMT",
+          "source": "India's News.Net",
+          "summary": "FM Sitharaman rejects Rahul Gandhi's forced Tata Sons listing charge, says govt cannot interfere in RBI decisions India's News.Net",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 62.643322946944444,
+          "id": "2e232f9c81c3"
+        },
+        {
+          "title": "‘Set up plants in India’: Vaishnaw woos Japanese firms, shares chipmaking journey at SEMICON Japan - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTTRsQTNuRnc0bjVQMkgzREMwamhLZ1NKQWY1SmlMa1EtRVRvRkt4dWVPOUJXcE9PSF9nNWhOLXR6ekRQQlc0ZmhUSmM4T2ZHTWo4Qm9yLU9OQVRKQU9JZlFERzVVV0c5eVhMUzdkRFljY2FZZkE2TGlYcTBDVHNpdlpEME52cENJVWFvbTI4UkdZWkU5dmVLMWFRUFdkbHdlUUZ2cjViT29odU93V3JwTUU4Q0NtUndtUGJoVXFONUM0ZTlnbmFvTkxiUW9reWg4MHFhRWxLTHU3V3I5aXpnWmU3TXlFaHhKNEEtQUNB0gHzAUFVX3lxTE8zTEY1ZTBYY2tHRVVna01jN3p5eDNoNkhvQjVucFVjZmVlQjVOQnZWbkhWVXM2al9HY1IwdnM0cURoTDBaUUE2MVJzRmZaa0RZX3BrNTAtZGRXQlNiMGdZc3RYZXF0S241RmxiS1cwUEpBeGh5ZUtPVUlMZUNmSnVKbS1VQVYzUEgxSVhxeno1VFNxU3hCbzJLaGV4VUJUcG9ENHJTSnVSbmVscGNpbV9FU292WU1PWWZYbi1rV1VDeHVPQmlLRUJLMDRkRWgzXzc5VVNEUm5PbHNDNzIyYzNXZ2F3bWJRUVNQQnkyUUFGQks2aw?oc=5",
+          "published": "Fri, 11 Dec 2026 13:29:16 GMT",
+          "source": "The Economic Times",
+          "summary": "‘Set up plants in India’: Vaishnaw woos Japanese firms, shares chipmaking journey at SEMICON Japan The Economic Times",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 62.77221183583334,
+          "id": "336497ef89f0"
+        },
+        {
+          "title": "India's Electronics Manufacturing Boom & Export Growth in 2026 - Business Outreach Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBid0lnSjJxUkg2MUNITmo3X2NkQWxmTGxhUWQ3WFphbmVrRkRMRHprYkZYYzI2SGFWSVFmQnFNTllFZk9XNzBUTjBJcTdYOTBQZG13bHMwLTVELXR4T0ZTc09McG1aRHgyMWRYNjUtd3k2b2NmSGk4SVBR?oc=5",
+          "published": "Fri, 11 Dec 2026 13:13:19 GMT",
+          "source": "Business Outreach Magazine",
+          "summary": "India's Electronics Manufacturing Boom & Export Growth in 2026 Business Outreach Magazine",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 63.03804516916667,
+          "id": "d7785db661e0"
         }
       ]
     },
@@ -512,7 +512,7 @@
         "momentum": 0,
         "negative_penalty": 0
       },
-      "evidence_count": 8,
+      "evidence_count": 9,
       "positive_count": 0,
       "negative_count": 0,
       "evidence": [
@@ -525,7 +525,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 5.819495031944444,
+          "age_hours": 17.74665628027778,
           "id": "6cf3fa002e3b"
         },
         {
@@ -537,7 +537,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 10.88282836527778,
+          "age_hours": 22.80998961361111,
           "id": "1abcb64d08cc"
         },
         {
@@ -549,7 +549,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 33.21143947638889,
+          "age_hours": 45.138600724722224,
           "id": "6ecfe56a5377"
         },
         {
@@ -561,7 +561,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 45.748383920833334,
+          "age_hours": 57.67554516916667,
           "id": "6a1806f59d0c"
         },
         {
@@ -573,7 +573,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 46.529772809722225,
+          "age_hours": 58.45693405805556,
           "id": "0d530b622666"
         },
         {
@@ -585,7 +585,7 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 54.84949503194444,
+          "age_hours": 66.77665628027778,
           "id": "3ff0da672d56"
         },
         {
@@ -597,20 +597,20 @@
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 56.23616169861111,
+          "age_hours": 68.16332294694445,
           "id": "bddc5bbf0ef4"
         },
         {
-          "title": "India now making precision manufacturing: Ashwini Vaishnaw shows how India is manufacturing complex electr - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQcnRCZEhxU3ZEai1YRzFRb1NsVmpVYU03QkE2T1ZOMmFTVkdQZFJIWWtFd3ZXX2F5UVlhRE9QNW54MlIxd3NVekx4V1F2a2h3QVJEVWZteTNadHgzeUVFOUZ1MUROQ2Q5OTB2RWtIOWRsY29ubXFUdG15UXlXVU5LVFd4eGo0NktXdXVxTzQ3Z1llSWNra2tUcG90dFhZVktyX2VLUUEyZEdrQi1Eb2Y1TUdRR1V6Q3BVRHk3dXdVYlRESFkwQmxfNmJsWGhfN3U5ODVCMGRKWEtSVVNOVl9nMjhhVHBZdTJKOVFoTzhKM0FlUjd3Z1VmRnFORm1VbjdyRE9ocmtyM1g1alhEYlRFNHppaWLSAZoCQVVfeXFMTVlqalNNNG1lWnQ3MHVCZE1hemZaRm9uS1d0anZjWGRTbHBTeGRRNHM4YzVjX0xscDdlTTB6aFJLZzFscWMyaFhtN1A0SHpoWlBYVlRPODQxUmpuQURVNFk3RU1xQVVlUmFSREVVdks4X1ZXcmRKbzVwUUxxMzZOa2JtWHFvalE5T2lYUmlNeHdaQTY5VzFlMUdyal9Xc3hqQTQ5ZkNuR2RaeExJQVhzdTVLVzZHaGVjRExFYXVRN1JhUHVWRmt5bmF3d1VOdUpMQlFsVXhCYjAyZS1ScTZ6V2VpaGVleThyYXZzb3laVWJOalRtRjRIWmlXY18weVFMV05HTHYwQ2lKX1c5YVRRU3kzMEcyOVF2UFh3?oc=5",
-          "published": "Fri, 11 Dec 2026 03:59:17 GMT",
-          "source": "The Economic Times",
-          "summary": "India now making precision manufacturing: Ashwini Vaishnaw shows how India is manufacturing complex electr The Economic Times",
+          "title": "Motilal Oswal Mutual Fund-Motilal Oswal Nifty India Manufacturing ETF",
+          "url": "",
+          "published": "14-Dec-2026 09:30:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "MOMGF : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund-Motilal Oswal Nifty India Manufacturing ETF as on December 11, 2026 is Rs. 161.22. |SUBJECT: Declaration of NAV",
           "sector": "Industrial manufacturing",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 60.34477280972222,
-          "id": "969eb274c98e"
+          "age_hours": 999.0,
+          "id": "d963402d6e0a"
         }
       ]
     },
@@ -626,7 +626,7 @@
         "momentum": 0,
         "negative_penalty": 0
       },
-      "evidence_count": 1,
+      "evidence_count": 3,
       "positive_count": 0,
       "negative_count": 0,
       "evidence": [
@@ -639,8 +639,32 @@
           "sector": "Healthcare & pharmaceuticals",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 57.14560614305556,
+          "age_hours": 69.0727673913889,
           "id": "1c5030ed76d9"
+        },
+        {
+          "title": "Motilal Oswal Mutual Fund - Motilal Oswal S&P BSE Healthcare ETF",
+          "url": "",
+          "published": "14-Dec-2026 09:30:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "MOHEALTH : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal S&P BSE Healthcare ETF as on December 11, 2026 is Rs. 56.81. |SUBJECT: Declaration of NAV",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "204e0812af9f"
+        },
+        {
+          "title": "Nippon India Mutual Fund - Nippon India Nifty Pharma ETF",
+          "url": "",
+          "published": "14-Dec-2026 08:45:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Nippon India Mutual Fund - Nippon India Nifty Pharma ETF as on December 11, 2026 is Rs. 31.0715. |SUBJECT: Declaration of NAV",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "fc53d38fb671"
         }
       ]
     },
@@ -669,7 +693,7 @@
           "sector": "Data centres & digital infrastructure",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 39.06143947638889,
+          "age_hours": 50.988600724722225,
           "id": "9560eda27304"
         }
       ]
@@ -701,9 +725,9 @@
       "beneficiary_type": "ADJACENT",
       "status": "WATCHLIST",
       "confidence": "MEDIUM",
-      "total_score": 16,
-      "sector_score": 11,
-      "catalyst_score": 8,
+      "total_score": 21,
+      "sector_score": 14,
+      "catalyst_score": 10,
       "financial_score": 0,
       "risk_penalty": -3,
       "matched_alias": "HAL",
@@ -716,10 +740,23 @@
         "sector": "Defence & aerospace",
         "polarity": "positive",
         "source_weight": 2,
-        "age_hours": 58.476717254166665,
+        "age_hours": 70.4038785025,
         "id": "03a413dc7281"
       },
-      "corroborating_evidence": [],
+      "corroborating_evidence": [
+        {
+          "title": "Ministry of Defence Signs Rs 650 Crore Contract with HAL for Coast Guard Aircraft Upgrade - Electronics For You BUSINESS",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVFQbWtidkRzOEl4bHFJN1V1dWpYdWxhTzA5Wkpyd3dKd01PYnYydEVMSkpLQjFDTlU2ZXdBWTRpMzhKeExDekJCUjNqWkM3NDBZSHJQNGEzSWc1OTd3RnZWQXA2YV9XNWhycWloa2RKTDZyc3BGaXhrOWRWV1cyZGlGQmtGZlR5TUUwMUhQQjZRZzViS3NhM0NpQU9oT2kydlYySWVNYzVDS0xCTUVRWkRhV0d3Z1k1QlVPS0dWcjkwQjVxSXExR0lMd2xlUVRSX2NKNw?oc=5",
+          "published": "Fri, 11 Dec 2026 06:41:14 GMT",
+          "source": "Electronics For You BUSINESS",
+          "summary": "Ministry of Defence Signs Rs 650 Crore Contract with HAL for Coast Guard Aircraft Upgrade Electronics For You BUSINESS",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 69.5727673913889,
+          "id": "161234d73b1b"
+        }
+      ],
       "negative_evidence": [],
       "financials": {},
       "linkage": {
@@ -741,53 +778,6 @@
       "universe_member": false
     },
     {
-      "symbol": "ASTRAMICRO",
-      "company": "Astra Microwave Products Ltd.",
-      "industry": "RF and microwave modules, radar and electronic-warfare subsystems",
-      "sector": "Defence & aerospace",
-      "beneficiary_type": "ADJACENT",
-      "status": "WATCHLIST",
-      "confidence": "MEDIUM",
-      "total_score": 16,
-      "sector_score": 11,
-      "catalyst_score": 8,
-      "financial_score": 0,
-      "risk_penalty": -3,
-      "matched_alias": "Bharat Electronics",
-      "catalyst": {
-        "title": "Bharat Electronics inches up on securing additional orders worth Rs 755 crore - Udaipur Kiran",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmJlcVYyLVpOTThJZUhJUmtmUHpVRFNQUlZmdTRNMWU4MUpkdXBfWERTSWN3THJFMmtDamJWVWYyYXUyNG9hODJ0TUQySUxzSzdKQVlWYWZEMGQtUTdGU2xaTTdIUEQ2cnF1WlA5dy0weUVDQUZLS3hSaGM0RVVZRkxUOHNoVl9iVTBqNHk1WU1EYlRqb282Z2kzRnk0R0ZKTjdQSmxR?oc=5",
-        "published": "Fri, 11 Dec 2026 06:47:08 GMT",
-        "source": "Udaipur Kiran",
-        "summary": "Bharat Electronics inches up on securing additional orders worth Rs 755 crore Udaipur Kiran",
-        "sector": "Electronics & semiconductors",
-        "polarity": "positive",
-        "source_weight": 2,
-        "age_hours": 57.54727280972222,
-        "id": "27b9abfdba49"
-      },
-      "corroborating_evidence": [],
-      "negative_evidence": [],
-      "financials": {},
-      "linkage": {
-        "trigger": "Bharat Electronics",
-        "role": "RF and microwave modules, radar and electronic-warfare subsystems",
-        "relationship": "Defence-electronics subsystem supplier; large radar/electronic-warfare awards can pull through RF and microwave content.",
-        "evidence_title": "Astra Microwave FY2024-25 annual report",
-        "evidence_url": "https://astramwp.com/wp-content/uploads/2025/08/Astra-Annual-Report-FY25.pdf",
-        "revenue_exposure": "disclosed at defence/space/meteorology segment level; customer-program exposure not separately disclosed",
-        "mapping_confidence": 4
-      },
-      "risks": [
-        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
-        "This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.",
-        "Insufficient financial history; verify annual reports manually.",
-        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
-        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
-      ],
-      "universe_member": false
-    },
-    {
       "symbol": "TRIL",
       "company": "Transformers & Rectifiers (India) Ltd.",
       "industry": "power transformers and reactors",
@@ -795,9 +785,9 @@
       "beneficiary_type": "ADJACENT",
       "status": "WATCHLIST",
       "confidence": "MEDIUM",
-      "total_score": 15,
+      "total_score": 14,
       "sector_score": 8,
-      "catalyst_score": 10,
+      "catalyst_score": 9,
       "financial_score": 0,
       "risk_penalty": -3,
       "matched_alias": "POWERGRID",
@@ -810,7 +800,7 @@
         "sector": "Power-grid equipment & capital goods",
         "polarity": "positive",
         "source_weight": 2,
-        "age_hours": 41.41616169861111,
+        "age_hours": 53.34332294694445,
         "id": "c26379b06d5c"
       },
       "corroborating_evidence": [],
@@ -842,9 +832,9 @@
       "beneficiary_type": "ADJACENT",
       "status": "WATCHLIST",
       "confidence": "MEDIUM",
-      "total_score": 13,
+      "total_score": 12,
       "sector_score": 8,
-      "catalyst_score": 8,
+      "catalyst_score": 7,
       "financial_score": 0,
       "risk_penalty": -3,
       "matched_alias": "POWERGRID",
@@ -857,7 +847,7 @@
         "sector": "Power-grid equipment & capital goods",
         "polarity": "positive",
         "source_weight": 2,
-        "age_hours": 41.41616169861111,
+        "age_hours": 53.34332294694445,
         "id": "c26379b06d5c"
       },
       "corroborating_evidence": [],
@@ -882,93 +872,31 @@
       "universe_member": false
     },
     {
-      "symbol": "PFOCUS",
-      "company": "Prime Focus Ltd.",
-      "industry": "Media Entertainment & Publication",
-      "sector": "Other / unclassified",
-      "beneficiary_type": "DIRECT",
-      "linkage": null,
-      "status": "WATCHLIST",
-      "confidence": "HIGH",
-      "total_score": 7,
-      "sector_score": 0,
-      "catalyst_score": 10,
-      "financial_score": 0,
-      "risk_penalty": -3,
-      "matched_alias": "prime focus",
-      "catalyst": {
-        "title": "Prime Focus Limited",
-        "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2413_WebXMLFile_20261213_130733085.xml",
-        "published": "13-Dec-2026 13:07:34",
-        "source": "NSE Corporate Announcements",
-        "summary": "PRIME FOCUS LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Sale or disposal of unit(s)/division(s)/subsidiary-XBRL",
-        "sector": "",
-        "polarity": "positive",
-        "source_weight": 2,
-        "age_hours": 999.0,
-        "id": "e38428b77753"
-      },
-      "corroborating_evidence": [
-        {
-          "title": "Prime Focus Limited",
-          "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2413_WebXMLFile_20261213_130416115.xml",
-          "published": "13-Dec-2026 13:04:16",
-          "source": "NSE Corporate Announcements",
-          "summary": "PRIME FOCUS LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Sale or disposal of unit(s)/division(s)/subsidiary-XBRL",
-          "sector": "",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "5e781f2ff0bf"
-        },
-        {
-          "title": "Prime Focus Limited",
-          "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2413_WebXMLFile_20261213_130307156.xml",
-          "published": "13-Dec-2026 13:03:08",
-          "source": "NSE Corporate Announcements",
-          "summary": "PRIME FOCUS LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Acquisition (including agreement to acquire)-XBRL",
-          "sector": "",
-          "polarity": "positive",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "e4f1ef8cfa7b"
-        }
-      ],
-      "negative_evidence": [],
-      "financials": {},
-      "risks": [
-        "Insufficient financial history; verify annual reports manually.",
-        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
-        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
-      ],
-      "universe_member": true
-    },
-    {
-      "symbol": "ANGELONE",
-      "company": "Angel One Ltd.",
-      "industry": "Financial Services",
+      "symbol": "BBOX",
+      "company": "Black Box Ltd.",
+      "industry": "Information Technology",
       "sector": "Other / unclassified",
       "beneficiary_type": "DIRECT",
       "linkage": null,
       "status": "WATCHLIST",
       "confidence": "LOW",
-      "total_score": 4,
+      "total_score": 6,
       "sector_score": 0,
-      "catalyst_score": 7,
+      "catalyst_score": 9,
       "financial_score": 0,
       "risk_penalty": -3,
-      "matched_alias": "angel one",
+      "matched_alias": "black box",
       "catalyst": {
-        "title": "Angel One Limited",
-        "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_13122026165141_Intimation.pdf",
-        "published": "13-Dec-2026 16:54:49",
+        "title": "Black Box Limited",
+        "url": "https://nsearchives.nseindia.in/corporate/BBOX_14122026025559_PR_Disclosure.pdf",
+        "published": "14-Dec-2026 02:56:10",
         "source": "NSE Corporate Announcements",
-        "summary": "Angel One Limited has informed the Exchange regarding Demise of Ms. Naheed Patel, Company Secretary & Compliance Officer of the company on December 13, 2026. |SUBJECT: Demise",
+        "summary": "Black Box Limited has informed the Exchange regarding a press release dated December 14, 2026, titled \"Press release on receipt of large customer order\". |SUBJECT: Press Release",
         "sector": "",
         "polarity": "positive",
         "source_weight": 2,
         "age_hours": 999.0,
-        "id": "f1fbea86fba7"
+        "id": "2bec6b968651"
       },
       "corroborating_evidence": [],
       "negative_evidence": [],
@@ -983,44 +911,6 @@
   ],
   "near_misses": [
     {
-      "symbol": "IIFL",
-      "company": "IIFL Finance Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "IIFL Finance Limited",
-          "url": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/VTPL_13122026214349_SCC.pdf",
-          "published": "13-Dec-2026 21:43:50",
-          "source": "NSE Corporate Announcements",
-          "summary": "Vardhman Trusteeship Private Limited has informed the exchange for IIFL Finance Limited regarding Security Cover Certificate of ISIN INE530B07484 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "d7fad552bda2"
-        }
-      ]
-    },
-    {
-      "symbol": "WELCORP",
-      "company": "Welspun Corp Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Welspun Corp Limited",
-          "url": "https://nsearchives.nseindia.in/corporate/WELCORP_13122026133735_SEIntimationUpdate.pdf",
-          "published": "13-Dec-2026 13:41:26",
-          "source": "NSE Corporate Announcements",
-          "summary": "Welspun Corp Limited has informed the Exchange about General Updates - Foundation Stone Laid for Welspun-Perma-Pipe Facility in Aqaba, Jordan |SUBJECT: General Updates",
-          "sector": "",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 999.0,
-          "id": "303203edc05d"
-        }
-      ]
-    },
-    {
       "symbol": "TIMKEN",
       "company": "Timken India Ltd.",
       "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
@@ -1034,7 +924,7 @@
           "sector": "Defence & aerospace",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 57.52199503194444,
+          "age_hours": 69.44915628027778,
           "id": "6425284b7d70"
         }
       ]
@@ -1053,27 +943,8 @@
           "sector": "Electronics & semiconductors",
           "polarity": "neutral",
           "source_weight": 2,
-          "age_hours": 50.53282836527778,
+          "age_hours": 62.459989613611114,
           "id": "0b2cd53749d8"
-        }
-      ]
-    },
-    {
-      "symbol": "JMFINANCIL",
-      "company": "JM Financial Ltd.",
-      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
-      "evidence": [
-        {
-          "title": "Dixon Technologies stock cut to Reduce as JM Financial lowers target - ad-hoc-news.de",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkNpOHZOc0ozWVBmZEc0UkpUcWQxUmwzb3NEbEJ5TDFaMEF4b2hVTUdkRVBuRXJwQVVybkE4UzdnSVdMTUN2dFF2cV9TaFpua043amtvT0gzbXZIcmplbm9LVDcxZFpTUWVMak1ya0xtd3djUmJDZkdXYzU2VFprVERzQjJ6RWJvMG9iQmdtb0ZVU2pMSzVuWGRVRWlBdGVEMUVicV85MnRtV2x5RDRxSHNQLTNVTzV6QVN3RDZXay15SXdSdlE?oc=5",
-          "published": "Fri, 11 Dec 2026 00:48:48 GMT",
-          "source": "ad-hoc-news.de",
-          "summary": "Dixon Technologies stock cut to Reduce as JM Financial lowers target ad-hoc-news.de",
-          "sector": "Electronics & semiconductors",
-          "polarity": "neutral",
-          "source_weight": 2,
-          "age_hours": 63.519495031944444,
-          "id": "2ad462fc0629"
         }
       ]
     }
