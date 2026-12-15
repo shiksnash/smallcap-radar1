@@ -1,0 +1,902 @@
+{
+  "meta": {
+    "version": "2.1",
+    "generated_at_utc": "2026-12-15T21:55:41.087839+00:00",
+    "generated_at_ist": "2026-12-16T03:25:41.087839+05:30",
+    "universe_count": 250,
+    "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "news_items_seen": 105,
+    "candidate_count": 2,
+    "flagged_count": 0,
+    "direct_count": 2,
+    "adjacent_count": 0,
+    "value_chain_mappings_loaded": 14,
+    "company_match_evidence_count": 12,
+    "source_health": [
+      {
+        "source": "NSE Corporate Announcements",
+        "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+        "status": "OK",
+        "items": 3,
+        "message": ""
+      },
+      {
+        "source": "BSE Corporate Announcements",
+        "url": "https://www.bseindia.com/data/xml/announcements.xml",
+        "status": "FAILED",
+        "items": 0,
+        "message": "Feed returned no usable items: BSE Corporate Announcements"
+      },
+      {
+        "source": "Google News · Defence & aerospace",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 122,
+        "message": ""
+      },
+      {
+        "source": "Google News · Electronics & semiconductors",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 113,
+        "message": ""
+      },
+      {
+        "source": "Google News · Power-grid equipment & capital goods",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 60,
+        "message": ""
+      },
+      {
+        "source": "Google News · Renewable energy & storage",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 161,
+        "message": ""
+      },
+      {
+        "source": "Google News · Railways & transport infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 50,
+        "message": ""
+      },
+      {
+        "source": "Google News · Industrial manufacturing",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 113,
+        "message": ""
+      },
+      {
+        "source": "Google News · Healthcare & pharmaceuticals",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 105,
+        "message": ""
+      },
+      {
+        "source": "Google News · Data centres & digital infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 12,
+        "message": ""
+      },
+      {
+        "source": "Google News · Water & waste infrastructure",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 49,
+        "message": "Feed returned no usable items: Google News · Water & waste infrastructure"
+      }
+    ],
+    "collection_stats": {
+      "raw_items": 788,
+      "deduplicated_items": 182,
+      "india_relevant_items": 105,
+      "irrelevant_items_filtered": 77,
+      "stale_items_filtered": 606,
+      "exchange_items": 3,
+      "google_items": 785
+    },
+    "warnings": [
+      "Feed returned no usable items: BSE Corporate Announcements",
+      "Google News discovery had 1 failed/empty sector queries; see source health."
+    ],
+    "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
+  },
+  "score_guide": {
+    "sector_score": "0-25 opportunity score: volume 0-7 + source quality 0-5 + breadth 0-5 + recency 0-4 + momentum 0-4 - negative penalty 0-10. Higher means stronger, fresher, broader and more credible positive catalyst evidence; it is not a probability of return.",
+    "candidate_score": "0-85 before technical analysis: sector 25 + company catalyst 25 + financial quality 35 + risk penalties."
+  },
+  "sectors": [
+    {
+      "name": "Renewable energy & storage",
+      "score": 21,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 7,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 3,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 38,
+      "positive_count": 17,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Bharat Renewable Expo 2027 to Put India's Renewable Energy, EV and Battery Storage Industries in Focus - The Eastern Herald",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQVZnQVp3UFJjendBS0RoT19aWjQwWnJnbmE5NEczYlFLSWFUcm5hYzhHWWpadVRVbGE2Z3pCV2tXSjJYeXBjRUtOXzR0VHlHaXlfYVh1cDNMT0g3bWFBUmdHUFlZV3hXc0pXSW1Yd21lTi15MXJrR1Z6SXFnNVZiQmg5UjdlbTlZOE1Fa1JFaUJsQmxFNXpaNDI1NzZ1VFo0QzJjMmVsWUh0ZVJvMzdHc3VNNmhEVi1zOU9rTjJ6YzI5T2tvRjVTR2FhVFhTclFsUW8zWFZ4blE?oc=5",
+          "published": "Tue, 15 Dec 2026 18:23:09 GMT",
+          "source": "The Eastern Herald",
+          "summary": "Bharat Renewable Expo 2027 to Put India's Renewable Energy, EV and Battery Storage Industries in Focus The Eastern Herald",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.5422466219444444,
+          "id": "d509f2437e53"
+        },
+        {
+          "title": "Andhra Pradesh summit puts green hydrogen projects in focus - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qa2dEbi1DaVNic2s4YlkySHpMMDBwZXlPMDlKTktIM3VaZGJSTE1QMFptZTBSZld6d2xod3dMUFN4b2psNVNRaU15Ry02emxHdzFLZXdkVVNZeEVpQ1QwM1N2TWJodGVPVlFpd19VY2lYckJEVkNuU2hn?oc=5",
+          "published": "Tue, 15 Dec 2026 17:09:35 GMT",
+          "source": "Urban Acres",
+          "summary": "Andhra Pradesh summit puts green hydrogen projects in focus Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.768357733055556,
+          "id": "bea2473f3e6f"
+        },
+        {
+          "title": "India's Cochin Shipyard launches hydrogen-powered vessel for Dutch company - Quantum Commodity Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWHNucnNfZzJfMmc5UGpuMnJ2QzR3SHdKTW90cHFwbmVYOVhMMzVJQ3JYck5yaGlESjQwYjh3c3EwdzJhNXdPMDdEMzgtZVMtN19oeFZJblFrTmN5bnpXcWFKMzQ1RmgtcVpZZjRjN2NzUkY3cHVxQTlSQVdZR1ZvUzhPN2c5ZDU1c3M5MDZaZmlCOUI2RmphOHZDbUZUZjBWT0lfM0lyekpBUXdDMFdpLWlZbFM4OEk1V0pCcF9mQmRmbWVa?oc=5",
+          "published": "Tue, 15 Dec 2026 16:04:41 GMT",
+          "source": "Quantum Commodity Intelligence",
+          "summary": "India's Cochin Shipyard launches hydrogen-powered vessel for Dutch company Quantum Commodity Intelligence",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.850024399722222,
+          "id": "5b12db83eb33"
+        },
+        {
+          "title": "Rooftop solar economics face a reset as India proposes new storage rules - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSmJSdHhkRDlNMFlhN3UwMDYxcG9wUnFxdHhUSzJEOVNONlFoR2EtbENONzViY1hvODVrdWFLWm05Ujl5SkFmYmR1RnNzV3FEQXk1VS1ER0tUbjU4RFBxcU5TMnlHdWhzU3M0TE5UUk55UFBFV2ptMllZQXllVEdLMDVFaGhiaE1rTzRBakFaTWVZcXl4RkFwY2RhdktBQnF2bkJQYXVRY1NNRTZZUk16RE4tN0NWSGFDc19UbFFLMTNZdDB1c1E1eGplZ2paMnl3YXNRNFhDUdIB3AFBVV95cUxNMGRyN2hKWjFLRlI3VmNDWjU4R1p6S3hQTldaYjNRMVBJYW0xUFRFcU5lcmZLVlVuVDJCN2ZrWFFtUmRRdWlha19JNnZjYldjSlRaM24xZkR5WWZ0d01kOEJqTEFzUEZzNklvOUttWkh1MkZmU1o2anBvZmVrX1dla1hwQjJxekp1c25LcG9KLUVIUXJneHN4UmFrRm5UcVNLMTFTeUVFWmMtc0szZlJrNmw4NEJlOFJ4QUFLMU9vbEdueHMxSndxdEZsdlFVYUxqelZrcFJYSmpKWkc3?oc=5",
+          "published": "Tue, 15 Dec 2026 13:57:25 GMT",
+          "source": "Business Standard",
+          "summary": "Rooftop solar economics face a reset as India proposes new storage rules Business Standard",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 7.971135510833333,
+          "id": "59bcec8095cc"
+        },
+        {
+          "title": "US trade pact to deepen India’s energy ties, diversify import basket - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGVSYTM4OVljc2FteFJwNnBEMjlkOE9XNURucHA5VWJjTGgzWktxUnNWQWw1Y3phZW9tWU1EOEdRMnYwYVBxaVNnR250S0l0V0g0Zl9RX2hObk82RVdPQ1ZNdHlvaW1yakVURDFLdU81VVlFcnRDYjc2djU2UVdsb2Q1bkRINXlpdEl6SzR3dU5UOHppR2lycUkxeEdyUmFKWEwyTTlfMks3VG5HQjc4Qk8yb2FCNzdYdUFXbVR1YWXSAccBQVVfeXFMUGJNN0tnVFNJV1k5RHlEYXM4OG1pSTVwYzVRUXdCaExFVlM1cFVtSEpfdHhyajhKcXJTS1M5dmpNdlZnLTdBVk5Bdm8tYkFTRGVUZ2lOV0I3S0tnWHpSVGtzcnBZVmFycW1hWVZjN1BhMkdYend0QV9uWGhyaEZRYUFoWmZrbzYzcmlOMmU1T0JGRzR3Ym8tMlhwZGZ2RXp6eVQ1UmZ2OUlrMGVhaG9pUE9lUFVRSEU2cExDT09ncnNnWEIzblAtOA?oc=5",
+          "published": "Tue, 15 Dec 2026 12:38:33 GMT",
+          "source": "The Financial Express",
+          "summary": "US trade pact to deepen India’s energy ties, diversify import basket The Financial Express",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.285579955277777,
+          "id": "dedff3a25a73"
+        },
+        {
+          "title": "Vaayum signs pact for 5-GWh battery storage factory in India - Renewables Now",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVd1Wjdoay15bnp2d0xIT2FVbVVOY0VuTDIzUi1SbERKNjRpeWNFMEphLTNTQ21WSVY2UnRidll3UnlPUGI5REtfRVk0YzlrMXZ2ZVhSWVp1ZDVYaUNKUWFoMTJHWGFIQkc3cThZZjd0dWRVTFhfdlJkVHVRaERmZXRRcXlOMGhnb3drTERLQkdUajdOS0pnbEhBTHN1MVFnRFE?oc=5",
+          "published": "Tue, 15 Dec 2026 12:29:28 GMT",
+          "source": "Renewables Now",
+          "summary": "Vaayum signs pact for 5-GWh battery storage factory in India Renewables Now",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.436968844166667,
+          "id": "a648fceed00f"
+        },
+        {
+          "title": "ACME Solar Commissions 102.36 MWh BESS at NHPC FDRE Project - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGl2UVZScUg1Y1ZxVG1UaWM5M05qdS05T3cxTEZhZHpZdzQ0T3hrWUNBRzQtcmZvY09oQjFiNEFraDh2OTBmUldRcWpKVFp2UHl1a2s1YjBnbEJESEdURjdLa1ZGM1JvTTVCYXZtOTQwUGVEZVFnMmhZeWtOY3dTS1hOZVR6cHBUNHQwYjBhTXA0QklQNU9ZRWJSMXRaTmYzWW51UnJONE43bEdDdlYxQlBJV0x3QXp6ekZRYklobVFNdml0cUZEWEJIOV9oZw?oc=5",
+          "published": "Tue, 15 Dec 2026 12:24:00 GMT",
+          "source": "Kalkine India",
+          "summary": "ACME Solar Commissions 102.36 MWh BESS at NHPC FDRE Project Kalkine India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.528079955277777,
+          "id": "99396523b4c3"
+        },
+        {
+          "title": "ACME Solar Commissions More Rajasthan Battery Storage - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEpZcGhvei1yVFlPSDhPaldDZ1FTRlgzeERYS2lSc2ZFZlVwZ2tkNjRFSHZ6akgzZmNDdlJnR3ZBMlBoVHZQWFNSQ2F1SVU2Y2ZSNnZyT25SZWNJMmlFYnlZczktT0FWWXNsdk4ySnFsT2oySjhVdy1CN0RRMS1LZW14ZVlqYjVzeUFMTWNjaE80R2Nodnl1S21Wc3A2QnF0TFgyX3ZKaHVvU0wxNlZvYjdmX3hWRWhhTTlzWWF6Ni0?oc=5",
+          "published": "Tue, 15 Dec 2026 12:19:00 GMT",
+          "source": "Kalkine India",
+          "summary": "ACME Solar Commissions More Rajasthan Battery Storage Kalkine India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.61141328861111,
+          "id": "4963a8711eeb"
+        }
+      ]
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 16,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 4,
+        "source_quality": 2,
+        "breadth": 3,
+        "recency": 4,
+        "momentum": 3,
+        "negative_penalty": 0
+      },
+      "evidence_count": 20,
+      "positive_count": 3,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Rajnath Singh Urges 7 DPSUs to Boost Indigenous R&D, Advanced Manufacturing and Global Competitiveness - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRXVDlidmZieWhJVFBTWEk1ZG9SY0hCNFR5dG5xYmtucGF3MnhGREJDXzJJdlNVb3BMTGJ5VHZjME5vQkU2QXhuRkdXNTRqa2s0RlRkOXhVNFdHQ1J3U3liWHEyYmJERU5FNHVVT0d1cDNHV1ZFUU1PRVE5WWVlTU40Tld5SmV0X0xOZXRlOVJrcWs3SWpSLU8ybXBVZXdJT2RjWm9jbExuMi04Yksyd1RoM1N3Qzg?oc=5",
+          "published": "Tue, 15 Dec 2026 19:20:06 GMT",
+          "source": "Indian Masterminds",
+          "summary": "Rajnath Singh Urges 7 DPSUs to Boost Indigenous R&D, Advanced Manufacturing and Global Competitiveness Indian Masterminds",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 2.5930799552777777,
+          "id": "6592f9befd6d"
+        },
+        {
+          "title": "Indian industry needs to do manthan; US, EU trade agreements open China Plus One opportunity for India:... - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZ0JQUjJmdW9fVTVXZXRXRU5LQWVXWWZtX1dzbXFid1lZUmI0d2RLdTJFYzJVYk1GdFB4TlJDSDFYa0JXaHQtZHFvS3R0Mnp2eVdxZ0RaQ1hPMDJGZmNlWHJaWS1yaEZEdzZuR0NNaGs5VUd5OWgyLV9xT1FhNFdLUks4S1ZyWUkyc0RXWlphNDlXRVhhREJZbS1zOXgxM1FhT2daMWZjTklMdExvdWZldTZ2bU5vajlkY1BvUkpZNFF0ZDNNZWZVVVJsWm14RWpyUGsydXY0LThDa2lUUEQyU2JkVmpTVXZWd1R4eHV0UGM1c2ZxZ2hOT1ZjVll6ZTBSSFlFYVhuSnZ3Y05VQ1VRazFjMUYzenRYSWdF0gGgAkFVX3lxTFAxa2VEb1AxSzJodUgtNzZkQUsxUm1SMXRpVy1RZzN6TVRBYWdfLWpmRnF4VjUtSEhiUHdRdVUtQlFUQW5YVjJYdVZkbjFvYVFHVTlQYVNtVlRvZEp1clZGLUFDLTFrNHpFM1M5WDBzSlFud2FSaExlVGJXcFdVUi00U0RmcXpYaDRZMThPdmp3MmJKRGpIZEtCam9sNFA0djAyNTJqRWJGZ09rSzRWTEFMd3pyeUtxNzBvd0piWDJ2dXBFdnY1Z29ocVliRzBHc0NscGtWNi1ucFVNMEhwUFRxODd2RG5VYngyS2Z0V1IydzVpQjMxUGhvUEpIYkdwZGl4T3dheU9Vbmx3emNUb29QR2VoZGJwaEdpUzkxc2ZMcg?oc=5",
+          "published": "Tue, 15 Dec 2026 17:30:00 GMT",
+          "source": "Moneycontrol.com",
+          "summary": "Indian industry needs to do manthan; US, EU trade agreements open China Plus One opportunity for India:... Moneycontrol.com",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 3,
+          "age_hours": 4.428079955277778,
+          "id": "43874faca8e3"
+        },
+        {
+          "title": "India needs scale, technology and stronger supplier ecosystems to become a preferred manufacturing partner, .. - ET Manufacturing",
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOaHNWZkZNTktKNHREeE9QNzJqMUM3a0VtRGdtM0hvTlNVRXp6cGV2RGN0QVNtcEtGYVdvSDJMZ3Z0VjAzS3dwaE9JbkNveFlJSm42cUZObUFWSnBtYlNGV09zeTdhSDdLVHNOVjhZcDdvVW5CTzJLMC12UkIza0I0SFlhVmNTVnRndWE2YkhyM0dDX3VEd1dBcEtIV19WcWRHV05oZmF5SGxZVkNSTmNPd0RPMUhCdGZaSFotMks4NzV6eERrZjlMakJuSFU2d3ZhUHlpLUhLMVlLRjZUZGxWTkNiam1oX2RjNTJyZjBYTW03elczRTZjU0s4Z0NWQTFKRkczQkZYbjNkVzRzTlVoOEY4T3FmaXo2ZHpqeEFaY09ZTTM0VGI40gGsAkFVX3lxTE9MNHg3TjIzT3dna3NiX0lxU3dXZDM5V1FoX1V4anRRZFgtN1YyaVlHckRFSzdVX25FRDdnYURUX25EZkt2a1NPMmtDcFY1OUZVdG5tdGJHOVRwal9YTEdMSGhlZjVnVXZnMzVMb3JHQWJnMFV5NXllTnJ2OVJEM1lTaUpHR0Vxei1RUUh5UHRCVF83WWs4T0dKRTRjWDAxY3pXaDZiR21nQ2F5MnZ2SWVGbldITzJJUnNCUzF6LVlKZmk2VGFQUkFsVkNvUkZ1WHl0UW1tLWJHaVRwSzl1cFo2STRmS1l1RDktOFVkVmx0VGZCNzNSTVlBbEtGREFGV3VDc2pSSjUzNFJvb2lXakVndTE5Y2lpemFjY1JlTlpTQk5OX0FPUFBfb3BUMQ?oc=5",
+          "published": "Tue, 15 Dec 2026 16:04:38 GMT",
+          "source": "ET Manufacturing",
+          "summary": "India needs scale, technology and stronger supplier ecosystems to become a preferred manufacturing partner, .. ET Manufacturing",
+          "sector": "Industrial manufacturing",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 5.850857733055555,
+          "id": "638bcecd7389"
+        },
+        {
+          "title": "APAR Industries APARINDS First US Plant Spartanburg - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONWdoQUV4X2ZnZV8wZ3BhUVBNczNkTGpicUtkNkx5SkhiOWlqUnc5MmpEazlaRUQzUkUxNDVialZNYjRZT0lnb21VUnU5bjhodjFzeU0zUFNxbEVZb3FBek9OZ0pZRzNjVnJBM09faHV4UTU5aEVDNGwxODVrcjVNMHEtZWRTVHNXOHBrSTJlQk9nZW91QWN1d0M5ZVkzeDdaRG1qaE5falRKYW5MY0VJZXRhdHM3aHBXLVJxSDJDMDBQTDNlOWc?oc=5",
+          "published": "Tue, 15 Dec 2026 15:45:00 GMT",
+          "source": "Kalkine India",
+          "summary": "APAR Industries APARINDS First US Plant Spartanburg Kalkine India",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 6.178079955277778,
+          "id": "f2345f8132a7"
+        },
+        {
+          "title": "India must shift from capacity creation to technology ownership, deeper value addition: Industry leaders - ET Manufacturing",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQjUyTUNJZUQ0MHlaU2JsWXpDXy04YlI1VHIwZ1p1OTI3bDF2SFdKMHhsMkVsZzNLa0VEUzEzWTRZQklXdGtnR2p1dC1iV2JSLTdYcW9LQ2k5T0xxWFVCOG4zYnBTUFQydU0tZncxZHV4bWs1NU5RUDBDWDcwY2lsLWNUc2RZVGpqYnk4VHRWWUFibE1vV1ljdk5MTUM3aXNoZlowdVNzLWNNbVdTcVl3OUJjWmJzTmxFUUtNMzRHWGlsd1NkRzQtV01HUVRsdmFGbmt2Yi1oa2h3dWtGOXhISVNvUmRMbFlXUXF0YTQ2SzlWaDVrZzE4QTJPY0J3TGhOREotV0ZJS1nSAY4CQVVfeXFMUHc3dlNLSE9jS2xMUnZySFBCX3RSSE85aHRlX1p3VDZJMnlpVk90N3lKcE5RaWFEcHIxUHdsb2ZRc21vV2dOemJRV0Z3ek9RdE1NNU1nLXNSNmUteWdJaXhFcUtDZjJIUFhXODdTV250cy1BcGYyRHVYVDh3NERPbHg2MWxFd0tmMkxtMm9EZjZJNTJfUzFhemQzUHdLRnFqZ19HOTN3ckpsSk1BZzJrZlVPYUdhTTc1MURGeG1HQWZxM1FwSHIyX2xHTHd5SWk3cU0tN3dTVld4b2thQVJmQzg4TmhCRzdtM3FJQTdsUm93NTRLR1Fnd0NtdWVpNkZNZ2pScWNyMEItSEFVLXVB?oc=5",
+          "published": "Tue, 15 Dec 2026 15:08:57 GMT",
+          "source": "ET Manufacturing",
+          "summary": "India must shift from capacity creation to technology ownership, deeper value addition: Industry leaders ET Manufacturing",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 6.778913288611111,
+          "id": "b1a2e583cd60"
+        },
+        {
+          "title": "India entering new wave of South Korean manufacturing investment: Dr. Kyunghoon Kim, KIEP - ET Manufacturing",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeUw4TU9rci1RUXU1ckwyT2VLMkNXTi1kUFhKTkFEaHJGcUZoT2ZHUHp4bWEtdWRybHVCdmZueFQtOTBneUZNVnhpaEdMZmluck5NWkNZZTFxdW5yaHZtT2R2RzVGMWxTdURJR3dTRHduMTZlUVEzVlk3YTh0bGt6eVYydHZCVlZaNzhzUEFaaXlLUWREOUE1dHZqUWhJZWRyYm12d0tFNUVaNk96TnZjRUlrYmZaRkNBRHdGamdpaWdJN0g5a0k5R3dVTzNPQzZKWkF6OTFWaHZmc0NEQ1hDWFNFUlZmVzJIU3BSbkx0U04yMG_SAfgBQVVfeXFMTVA4c29SOTNnaVJsbm9xc2NzZWNJYVN2dHZ4Q1BiOVlnMGI1SDdFSml2cmR4c1pycWZ0TE00ejdSS2VIVmdCWUNjcEx6dlNlYXN4V0RKMHExTXF6S0FMclNXWG8ydlZFMDJZdXB4anZZMkpDRTRCU3VIenNBNFZ0ZWU3NFdhbzRObEtYRUkyMHJUd1BQNkRWOE9SeUg5Z1Z4X29kVDUtQzRJT2ZidTR4VzlPRHZNU0NVcGxhWndZUXpnMUljcld5X20wTlFOQjdwZk13RVA5bU9waUNpNlRwU19rT1VCMFRweXloMWcyX2pqRjZhblZWZ3o?oc=5",
+          "published": "Tue, 15 Dec 2026 12:39:22 GMT",
+          "source": "ET Manufacturing",
+          "summary": "India entering new wave of South Korean manufacturing investment: Dr. Kyunghoon Kim, KIEP ET Manufacturing",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.271968844166667,
+          "id": "73015288ac87"
+        },
+        {
+          "title": "EDT-India Inaugurates Advanced Automotive Display Manufacturing Facility in Sri City - Telugu Times",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1pycWNnVXdQbHhYdE93NTEzNkF2dmQwNXBPbVVocmlOazBhcVRZNTFDUFE3emxmUVQxdjhSeWQzZEZaTXdUOF84Q1lZVnkyV1dWNzVodkhYOXlqYnh3RGFiRXR6S0RlUFRjY25Held6N29paUtOZE80ZnBqd2ZWT3p1TnBqV0txVXZTbS1iaDdiSmRBOFJHcFpmbEpsUjVQcGc1U25yNFRSVHVadXFmTm5BOG1zaERsX0FGUUl6VUtNN0huazlYV1dfYUFUSWlTN3BBZTVKekxZcjN0QUNMSg?oc=5",
+          "published": "Tue, 15 Dec 2026 11:07:51 GMT",
+          "source": "Telugu Times",
+          "summary": "EDT-India Inaugurates Advanced Automotive Display Manufacturing Facility in Sri City Telugu Times",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.797246621944444,
+          "id": "1880abcd041e"
+        },
+        {
+          "title": "Lockheed Martin Plans to Set Up C-130J Manufacturing Facility in India - FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLUV2ZzFTbHJTSmZPWE0zY2p3OXJsVi1LSkdZLS00OFlBb2x5VUwwWVFFYzIya3hlVERScXVyZUxyVktNa09CNHM0Z3NlREVpY3UtaEdLSGlQZlg1aTl2bUlQSnZhVWxETTcyQWlTZ1NoRkdrQUc5RTNYbXJ5Z1FXQzN3dk1aUG5zeFRXWmtXZS0wR0VKNkJxeXc3N1ZnZw?oc=5",
+          "published": "Tue, 15 Dec 2026 10:47:12 GMT",
+          "source": "FlipItMoney",
+          "summary": "Lockheed Martin Plans to Set Up C-130J Manufacturing Facility in India FlipItMoney",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.141413288611112,
+          "id": "5a0056641bbb"
+        }
+      ]
+    },
+    {
+      "name": "Defence & aerospace",
+      "score": 14,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 4,
+        "source_quality": 2,
+        "breadth": 3,
+        "recency": 2,
+        "momentum": 3,
+        "negative_penalty": 0
+      },
+      "evidence_count": 19,
+      "positive_count": 3,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "BEML NSE:BEML Appoints Two Senior Leaders in Key Roles - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUlld0R5ZnpOV1R6MXMzZTlzTjZQMUxnMFBIaWR1VFM1a2pXbnJwUFdVVWxRUjQ0RnRzS3ZKd1o1V2pBbEdSaGJUekZPeUtHZnlDN3BmZ3F4bmN6Mk8xQjZEMHNXTGE3el93UWVRc21ySThkWFB3RHhrdF9OMUtxcjZDSG9CMXN4OTZxcG5LaDRyMDFULXhoaHEtUjY5MEZpU2pqcmQ3b0wtV2ljY1lnSE51bDhiNTNy?oc=5",
+          "published": "Tue, 15 Dec 2026 15:30:00 GMT",
+          "source": "Kalkine India",
+          "summary": "BEML NSE:BEML Appoints Two Senior Leaders in Key Roles Kalkine India",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 6.428079955277778,
+          "id": "d9d2071705a5"
+        },
+        {
+          "title": "Truck driver's sons built Rs 20,000-crore drone business: How Mishra brothers took Raphe mPhibr from... - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQM21MUThvM0c4S1dxSzE4OENpTUNVbjBqWGNaUnp1OHJoU3JsR29ZeldHRkpmY1JsYjRTczV4ZHpac25YQkZHWVNQcFNoWFNFaXdJNDRTRmNYcElPdnlSX2MyV1hTZ1hGUi1CRVdVWUpEdFlybzNsTmxaOEFLVndaVjlXRV9MUTZyV3JrTVNvaE5JZTZnS3ZyNTBEWFc3UnlmVHNBaEMzNW5UMEJLTWU5ZU9XNS0yS29qek5GYS1jYTU2bkhyNzdnOFJlaG5WVUFLc1NPVXZ4NHNSbkwtQklpeUpjMUpobHFqRDhQcjdTZm94NGlnRGNPWC1fbnQydnNycXdmSDUtWWF4TUJTcjc4Smc2V0xhSFNxUkY00gGgAkFVX3lxTE9WZTBKUE93WDEtYjFjYjhpUEpaU2tYZVJ0MHFDV0YwTDdQeDJMOTE3aGlNVTB0SVgtU3FuejZhRzUtYk9GR0NGVkNTVjRpT1hGeDNrOEpDUTgyc2x2ZXlJZkhZX0dEc1dJcmtxN1ljbTYzWExwYjItdklxc25WUXo3VUc2dUdlT3lEY0NPZFMzRXZOa2EzXzkya1dPTkRldi11UUhIT0FId1Q4TWFFbDNCSVp5X3FPTEdxTm9KUUNpM0YxZTFBMjlNTXcwQ0F0NVpvbXQtaWtkVkQ1LTZ6dkdqTGdTSG1mcmYxdGs0NVFwcjJINkJvZWtmMF9ScGhKOS1ub084ZFB0dmhHLW94UE9hSllVZl9RX0xneXBhdkJWOA?oc=5",
+          "published": "Tue, 15 Dec 2026 10:05:39 GMT",
+          "source": "Moneycontrol.com",
+          "summary": "Truck driver's sons built Rs 20,000-crore drone business: How Mishra brothers took Raphe mPhibr from... Moneycontrol.com",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 3,
+          "age_hours": 11.833913288611111,
+          "id": "2c6c02812df4"
+        },
+        {
+          "title": "J-35 Stealth Jet Seen as India’s Biggest Challenge - Times of Islamabad",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNU43bkRaU0pzLV83T2ZDVHU5Zlc5T2xXbFdSYzJYSDdJR0l3WDBRdXV5cUV4dlViN2Nmd3htT1B6UmdFNDBmRDN1b0hPWjNZLWFiam5PVGFpQVNPSDAydWpqZWVpS0NGM3JCZWo5TWtwdm5JaUE2ZzU3Z3psbTdKVzhzendhR0JuV2cxNnVmWkRTaEQ1?oc=5",
+          "published": "Tue, 15 Dec 2026 09:34:24 GMT",
+          "source": "Times of Islamabad",
+          "summary": "J-35 Stealth Jet Seen as India’s Biggest Challenge Times of Islamabad",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 12.354746621944445,
+          "id": "e3354a6818e1"
+        },
+        {
+          "title": "India: NSCN-K-YA Sustaining Insurgency – Analysis - Eurasia Review",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXlUV1RzVEZUSWNfOGdJWVF3VUktaGpRR3RtTi1LbXpjQlczM1VvekZaU05Ia3ByLVc5WHpucU1faFlSQVJleDJ1S2JEbEpFaWNHTzg4OWl3ejcxWW1fVW93ZUFRZV9IR0ZQa0stSjRIczVXLWFlNll5dXRRU01RZUpWemNuT0NyYnpBdnhNbw?oc=5",
+          "published": "Tue, 15 Dec 2026 04:25:47 GMT",
+          "source": "Eurasia Review",
+          "summary": "India: NSCN-K-YA Sustaining Insurgency – Analysis Eurasia Review",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.498357733055556,
+          "id": "1b2983681fd9"
+        },
+        {
+          "title": "Hindustan Aeronautics: US Eliminates Extra Section 232 Tariffs on Aircraft and Parts - Sahi",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQjRoR25mMGRUekhkbGFqUDc3QzJWSzE2Rm1IR2l3dUwxSXBIdE5ndWJHcWJkSmg4SzNsMWxJazQ0SmJ6MXBKYk10dENOdVA5ci1tRjlZWkVrSXJoN2lTMUhUTTNQZVpxeVZCcFh0TlBpclg5TUpBVHkyb2Zoc3c0c1pvZ1RYOGktRzNDMWpPd05YYkRxbGNvMHRyOXJ5QV9LZFMwTHJ1WE5jZXFhWVE?oc=5",
+          "published": "Tue, 15 Dec 2026 04:19:32 GMT",
+          "source": "Sahi",
+          "summary": "Hindustan Aeronautics: US Eliminates Extra Section 232 Tariffs on Aircraft and Parts Sahi",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.60252439972222,
+          "id": "7d69eab72904"
+        },
+        {
+          "title": "Russian-Indian joint venture provides update on development progress of new BrahMos-NG missile variant. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1g0QXlEcFZrTC1weG9nMVI1VUNhcm5LRFI1UmJJc1VtQUN2QmQ2RjhYc0xDZlEtV2N2SmFuRkVfb29STnFNTS0xdDlKMDdiZDFFc0s0T1JxY1VXcEpqRi1PNXprM3pFa1Z5dUV4MFhWVmN2dFBDMGpLRTBrMVdmNGhCMmdTTGNCZlpSRll0NWlhSWVfSktCRVF3UUplY1g4YzZjMFBB?oc=5",
+          "published": "Tue, 15 Dec 2026 02:11:38 GMT",
+          "source": "Vietnam.vn",
+          "summary": "Russian-Indian joint venture provides update on development progress of new BrahMos-NG missile variant. Vietnam.vn",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 19.734191066388888,
+          "id": "632cc1e35c32"
+        },
+        {
+          "title": "India’s first fully indigenous AK-203 rifle handed over for Army trials - Army Technology",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sSUNsdklIdkFsMUFBM1pyQVJtckZ3MFU5Qk15YWh2cEhnSXNjeF9pa0hVdmE4QUd2cWF2c2dNbGJmb1Qybk5HOEZ0cEMwcXBfS0RNaTF1VHNYeVRVak9wanpIQ3k1cWlubkowbzBkYw?oc=5",
+          "published": "Mon, 14 Dec 2026 19:30:45 GMT",
+          "source": "Army Technology",
+          "summary": "India’s first fully indigenous AK-203 rifle handed over for Army trials Army Technology",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 26.415579955277778,
+          "id": "a6b4728a5ac3"
+        },
+        {
+          "title": "India and UAE agree to accelerate co-development & co-production of next generation defence equipment at 14th JDCC meeting in Abu Dhabi - Press Information Bureau",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BXzZyWVZJQjRDSnVFeWZHejZOMlR5OVNxU1BDNnBHNFQ0REk4Q3hIeVFmdEVlN1lYTmRla3BpbEFlU1BtZXVCcTVwQ21SNlcwb01OOVJvb0NldWViM1BBdG9QSE1xazZDalUwUUI1OGJCREZG?oc=5",
+          "published": "Mon, 14 Dec 2026 17:32:00 GMT",
+          "source": "Press Information Bureau",
+          "summary": "India and UAE agree to accelerate co-development & co-production of next generation defence equipment at 14th JDCC meeting in Abu Dhabi Press Information Bureau",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 28.394746621944446,
+          "id": "1f5fa46bb789"
+        }
+      ]
+    },
+    {
+      "name": "Electronics & semiconductors",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 20,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "US trade pact opens export opportunities for India’s electronics sector - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSlpSS1l1VmRpNmRHWEpIMGNZYTR3YzhHU3hyTk1fS1lrUVg5Qmd1Y25LS0lCTTR0VzFaUDVVSk5PWXIyaTZGS2dZZmtHOVJ4blUtNTZ1OWtoY2t3YlRPMkRxRXczQjJkRFZIa0ZGZzdlbEtjdGg1S1pIaExTaFRwdDlhZGxXNXJNWDBDRDNxQWVCRzIzZGp5eG0yUzA5c3g3Q0pMM1R5eFhpNThsS0dJNnFydE1EVkZsVU02RFZ3aE9XYlNXQmI5SlZtUHFDQk9ZLXNreE5UbEZpcnVQbEZ4Z0p4eE1rV18xaEpNUkRZcFDSAfYBQVVfeXFMTUNjOGRsaDZYSE5YM3BnSDlvVjVzeWxFYjdSQVphU0pweXdqenROUC16dmJYUUt2VDFjNnpFY1k0Y242eXMzSnpvNUFZYjZaMW5xMy10WkVabksxVHhFMmZURFQ1VEQxb0daZjZKYlItVFpxX0RldXN1OEJHTFkwNXpldGhSWTFtNlVUbG8wYmJfb0xzRDlJQ1I0VzEzN0lkU0tneTc0dmJMeDNXVUdQNG1rQXQ2dk9aajh3Qmt4eTR3MWNVWS1XX0hwQTRsdmNoZ3NXUTNUN1J0cWVNVkp3VGlSZVM0TzBRVk9fN1ZReW1ZT1Rvc2tn?oc=5",
+          "published": "Tue, 15 Dec 2026 19:06:19 GMT",
+          "source": "The Economic Times",
+          "summary": "US trade pact opens export opportunities for India’s electronics sector The Economic Times",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 2.8228021775,
+          "id": "499d8988ff8e"
+        },
+        {
+          "title": "India-US Trade Deal: AI, semiconductors, space & advanced computing—How India gains big in global deeptech value chain! - Organiser",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYzJ6SWVFUUpxWi1GY2MxNnl2dDVzcjk0S1BvTHhGR0hGTnQyb1hrOXIzVndhYTMzRTg4S1pVNjQwRkpNbFRLZVBJbm5SSEJfSG1uN3dIYUhoYW5uSU9hNjR4OElUZS0zcjBJOGVxZ2FhOTNUM0tSbHhZZTllQm8yUk50TkFkR2Q2QkhSSEhqQ2Y5eHJFRERmTmRkSm9ndnVBVmwycWdqaF9PdFQ3UEpfcFVMUnNaNTduMy1FSllhdG1KZlRtSHFLSXo5RE5ldmdKeWlJMks5LXI0THBnbFlpdUY4Umw1WHZDVFhqajRtbUhvZ9IB9wFBVV95cUxNaUhPd3lRelJqOWlYSkxZYXhPUFhFX3VxQUZ0WWJxSmk1OTlTeXkzOWMwSUdmYUx0U3FhcGNQRDE1WHdDTFFISzNQeHN1Y002ZHp0SVdHNEF0OTVza2d2R2dmYUhxVVpHdW52QlNwSVNGNzc4d3RGQTdfdWtnX1Zqcnl0TVZ0c1lNWFFrUXFBWTVTajFMclJpTXRFWlZPV3pSMWNzZFhGZzE2NnhzSi1Zamw2SnNkN1lKZHN0UGMtX0ExLWlKQ003VVFyekpLUW1ESGx4MDNRcGt5ZE9CbWhVSnBqOTY0eWotWWFZeVFOYzRSTUtYLWJv?oc=5",
+          "published": "Tue, 15 Dec 2026 12:53:30 GMT",
+          "source": "Organiser",
+          "summary": "India-US Trade Deal: AI, semiconductors, space & advanced computing—How India gains big in global deeptech value chain! Organiser",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.036413288611111,
+          "id": "10fac70ac270"
+        },
+        {
+          "title": "F&O Ban List December 15: Five Stocks Under Restriction - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRTdWTG9IMHcxTDVOUHZOVUptRVptblo4NUw2WkpZZkFEU3RWcDJETTkyUEc3UHMxY1pLdWQ1ZUU0MEZsQnhycHI3enRHSWpnQkdQVFFDaEFycTJwSmc4Tkh3MnVSSmF3MGlvVmpTakU1c250RXREZWZPZjhqQ0llNFZpSmUtRXNYbExLSkFaQXh4TnVoRmVwQWtSNWhGTHdWVEVDWXdCX0JEbHhVcmhEWE9sekdmZTNoTENjd0p4d2dwUkE4WjloZlNMQ1YwR2FVSWc?oc=5",
+          "published": "Tue, 15 Dec 2026 12:23:00 GMT",
+          "source": "Kalkine India",
+          "summary": "F&O Ban List December 15: Five Stocks Under Restriction Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.544746621944444,
+          "id": "3e56338ed4d2"
+        },
+        {
+          "title": "US trade deal gives India strategic GPU, electronics fillip - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXVxV1AwQVFGdERrdXhwczZ2c0pxTFR4X0hTWnc1azdWTU1Gc09PblhaaUlJSWw0eVZiY0Zib21JdE1TYjJZVi16M09mejdpWXZUVnlVcGQ5dHVILVhQdkFNeUUtM3dPaDZvS3hJZjRrTEhBbzM1cDhybk9KVnQtN2doSUtrazhxdnduOTZ2QTI4eEhPdW80VEdnSkhCOXJIOGRGcjlnN3VNR2NCQk9RRnpR0gG3AUFVX3lxTFBiNWRrVDk3ay1FRFp4MW5HNC1zc1V3MlQwX0o0dHVkeVJwYWlrRC13VTFjd0JoSDAwYjhxY3lITHlSTjZscnJoelY4SkwtRndtSWVWbEdIbkhyVDRRTU94bm9RSmQ3Rlp2UmJyYUo2S3ljRmZhZjlMd2NoTi1HUkhELUtTMWwyOVA4Q1dSVGlvMDIzUDc0TWR1dUUtTnRLeVRKdFQ5VXctTDJzV19pdW1ld0pXY0xzQQ?oc=5",
+          "published": "Tue, 15 Dec 2026 10:57:18 GMT",
+          "source": "Livemint",
+          "summary": "US trade deal gives India strategic GPU, electronics fillip Livemint",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.973079955277777,
+          "id": "0043923ec8f6"
+        },
+        {
+          "title": "Dixon Technologies DIXON Analyst Meet Philip Capital Dec 2026 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbW1fWXBHY1ladVpyWFhmUVhXeEllSU9LNEFnOFZBbkxDOWl2WkxqeWZsdU92ZTVURjE3TDVOZXlJVEkwM2hVT0I5TXdkd0V6TVNkOGUyV0Fzd2FPd2s0Ym5fY084Y2JEeG5aNG9DVjUzOWlLbWh4c3h1bVV1LVdvaXRCNERxSHdxY1oxdUxZZ2lfdWZYTnpyNURIQ2lraWJMc2pnMTVPUXBPX01nNDFwY19RYy1wRDlrYldXU0JCSUpLbWtReTV2bW5WVnY?oc=5",
+          "published": "Tue, 15 Dec 2026 10:46:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Dixon Technologies DIXON Analyst Meet Philip Capital Dec 2026 Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.161413288611111,
+          "id": "b2c45ffd11fb"
+        },
+        {
+          "title": "'I Love PM Modi, He Is Incredible': Tim Cook's Big Remark After G20 Meet Puts Apple's India Push - Newstrack English",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQmlHV05qTkptTkVEd280eG9WcmtsSTdCRUdWUXFPR0Z2ZTF1YmdQWm9aQnFrMEE1SU9QM24teUNQbExtSGNlVkdkNlM0TkVIbFlOZ2dla1Z0QUFkcmNydURiTWZoWVlrQVZjNUdNcWdHUmVhaGtPQUcyVHpnMFVfdE00am1WTjc0d3hlQlZKUHlUNmpWTlozZEJxUjZPUWhJVGN4OXZJdzV1U3lvQVRHbUppWTFyUdIBuwFBVV95cUxQVy1LalB3c2RNdlZhVlUwU0FkUmlsdGwzS3Q1M1RPWWhZMFVlU3diUG1ZV2RxbGFxVzY1ZERjUjQ3UTVac0hkUUVHYlRGWDI4ZDRLWVFoSllGX3ZPRGp4WjRPeUtQa3o0Q0Vrb3N4d1NvWDZUcXFTQ3ZIRnlOTm9ycFd6QmZFSkRhaklOZzZRLVZmdktnQk4zZDJjd2hHaGFqbUFWZnBCYUhQeEY2b0c5UVFsTE9qRHF2ZGhB?oc=5",
+          "published": "Tue, 15 Dec 2026 07:50:00 GMT",
+          "source": "Newstrack English",
+          "summary": "'I Love PM Modi, He Is Incredible': Tim Cook's Big Remark After G20 Meet Puts Apple's India Push Newstrack English",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.094746621944445,
+          "id": "d30f9f61ccb1"
+        },
+        {
+          "title": "NSE Most Active Stocks: SJVN, Vodafone Idea, Ola Electric - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1FmYnNLVWxjVEJBY2xBcGdUYnJjaVFnTFRTWUd1MXkxcE1PZmFpZXhOVnRHLUlzaGFaMXBicjZQdVhDbjRYei10Z2RhejZ1dm9YNk5sUGRFYzFrODhhLTdpSEd4eWp3ejk1OWN3aFdUSUZoWTl6Ym5PNExtOExUTFFfVk55ZkNmRkU2VlRvZmJ2aVI3OEpESEdzYmVsWE04UUpxT3I5WXhNUEYxRkxvMWF0UkotQmVuOWpJS053dzFod1hwVkRzS3RTekxEWjVoenhOemJ6V1F1dw?oc=5",
+          "published": "Tue, 15 Dec 2026 07:23:27 GMT",
+          "source": "HDFC Sky",
+          "summary": "NSE Most Active Stocks: SJVN, Vodafone Idea, Ola Electric HDFC Sky",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.537246621944444,
+          "id": "f299825ee5e1"
+        },
+        {
+          "title": "India-US Trade Deal Puts Semiconductors, AI Infrastructure and Electronics Manufacturing in Focus - digital terminal",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTGV3RnA2SlVsQ2VtLUx6Z2ZKaGpIa25uTGxDeGNyalhoTm11WEY2U0lUdld0RTUyNDk3bWV5ckVEUm9UUEpVMVgzX3dxdXZqUzF1ZEpQYkltS01ZanpybEZrU182ZzZEeU04bkttM09EbFJyOW5aM09kV3JnaFNfZmlyNUx6Nkd3ek4zQ2xXTEswbVBrWUwtWW1OZHluUEJsWDZCN3RZaGdaNEpiX1BIb1JRTmcxVGM3MnRQQkxYUGMyUHkxUW5KWWt2S03SAdoBQVVfeXFMT191ME9uU18yR0V6bHE1SkRFc3JfaEVOVzV2UEdzQkhOMlVMd295LXVtWW9qamVNYUZCVFl0bmpscUl1eFBZcjZwM2pIYklmalZfc0JGUFVOSHA5ODU4LV9seE12MXkyU0I5YXE3Mk5IYzFZcV9GcFJyZ1U1d3FrT3ZYVWVLLXdYT200WnJfTnFzUDJlX2VMeWF2cll2OE5UMkhVQWVVaWxHWlBPQ3dJS1kwY2RvMWotTzlOQ0Z0UEIwbC1FVXgzLTNSU25pczFaTnNtV185Unl2QWc?oc=5",
+          "published": "Tue, 15 Dec 2026 06:18:00 GMT",
+          "source": "digital terminal",
+          "summary": "India-US Trade Deal Puts Semiconductors, AI Infrastructure and Electronics Manufacturing in Focus digital terminal",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 15.628079955277778,
+          "id": "7d1a878c62da"
+        }
+      ]
+    },
+    {
+      "name": "Power-grid equipment & capital goods",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 3,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "PM Modi Proposes G20 Partnerships on Clean Cooking, Grid Equipment and AI - DD India",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQkROcG43NFVHRFZ6a0RBMWxaa1FuWF9sdW1zaWhGYXpvNmpSRDI4VmRCTC1HVVZhQjFYdG1pTWVvUlFnWnJZb2ZxWUlvdkVBUVJWTjhfc1VEaFFsNnV6ZUxENExGZHd1U211cV9EM1JMamdfaEpDZTlCSXpxQy1hRENWN1NOZWFHUVM3dUdUd2NCd0g5MEIzV1NDSGE5ZHA2Q2xweFlR?oc=5",
+          "published": "Tue, 15 Dec 2026 19:47:00 GMT",
+          "source": "DD India",
+          "summary": "PM Modi Proposes G20 Partnerships on Clean Cooking, Grid Equipment and AI DD India",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 2.1447466219444444,
+          "id": "bf941f113c98"
+        },
+        {
+          "title": "PM Modi's Big G20 Energy Push: 100 GW Nuclear Target By 2047, Clean Cooking Alliance And Transformer Supply Chain Plan - The Daily Jagran",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXNKRzBOUVZhQnVLTUZxVk1pUlYyN29SSFlMaFFBQTBzb18xRnlWNWxkbmE2UVpvemVIRzVtY2w0QkQzOU9RaGdrVWQ0dUJ4dDdGU0xpWmVjbVptekpLNHJtSGJjOGI0YzBsa3M3TEhwQ0p2LUNVWTBfT0tPOFNlWTVqM1kzSHRjNEk3c3RrWkFMUGxZTnNKekhoQk5GbklZRWNrbk5LVzNMY3FNeEZ3b1A5Z1Byb29leXNWS0FTMEpUbzROejl0b1hPUnVRczk1bi1XcdIB2wFBVV95cUxNLVdlcnhLekdrM0JnaWNLRDMzZkR6WHNibWt2NWFvbm9JVjdmN2ZScDYyQzRaempKbG1HU2tFT1BhV28xYXBHNVlmTEFsMVVBeDQ2VVZVdmhiUWhlSl8yM2tJa0dnTHJQQloydkU3YXhfQ0MyQnZ2TUwzYzg4Y2dYOFMxWDhYMURRd2pQUmsydHgxc1ZtM195T3F1cHRtb0F0UnQ2OXJub1JEUi1RS2RpZWFzQ2x5MG9FWkRORVJQVEhDRHlmbC0tNjhzdnAwU1paWDVuUHplY1c5XzA?oc=5",
+          "published": "Tue, 15 Dec 2026 18:35:00 GMT",
+          "source": "The Daily Jagran",
+          "summary": "PM Modi's Big G20 Energy Push: 100 GW Nuclear Target By 2047, Clean Cooking Alliance And Transformer Supply Chain Plan The Daily Jagran",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.3447466219444446,
+          "id": "a10d35a08ce8"
+        },
+        {
+          "title": "‘India’s energy security important for entire humanity’: PM Modi proposes G20 clean cooking partnership - The Hawk",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdllXQkVYSHprM0ZJMEFYU2JiUWhDdjVXX1UwV1drQ3dzcW8zQTcyWWdkQXNxQmtrWDhHQ3dXZDR3LXE0cTh5WFRvV0VFaGNnRmJOMXU2VGRKd0Y2UHI2QzJ2UUxWMTE3cGNBQVVkb2ZpSDluUGhSa3JKbkhMUEhzWHZlNEk3YnBzUkRaa3ZwSVktc3pHWUdEd2p1WS04T3dFU2wzZ0o2NkRCcWM2bHZFc3d6Wnp3SWNOd0s3dEtMN3hGUS1aZXFBYlpNT1g4Zw?oc=5",
+          "published": "Tue, 15 Dec 2026 18:11:32 GMT",
+          "source": "The Hawk",
+          "summary": "‘India’s energy security important for entire humanity’: PM Modi proposes G20 clean cooking partnership The Hawk",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.7358577330555556,
+          "id": "a5cf100f9697"
+        }
+      ]
+    },
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Pune defence land unlocks metro, airport and river projects - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zZVNuQURIRXNnM0k0M204ZlZUVV81SVliZUJDSnNiYml4RDdtZW5MRmY0UGdQbU81bGozbjdIX283a0oycDRjWmhYaFpNZ3JTWFZzU2xYaUVWMVladEo0T3pudmswWURPWDl1V1BfVmNaNC1JWWFvT3VR?oc=5",
+          "published": "Tue, 15 Dec 2026 11:52:50 GMT",
+          "source": "Urban Acres",
+          "summary": "Pune defence land unlocks metro, airport and river projects Urban Acres",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.047524399722223,
+          "id": "ed3d61b8d6fc"
+        }
+      ]
+    },
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "SS Innovations Plans $108M Surgical Robotics Plant in India - Voice of Healthcare",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZVp5TU5ieUVxb21UX3ZtYnk5bDFhd0Y2SVYtNlA2UnZtazJXTnNOZ2QyaUhMN1M2UFJoc3JfZ3ExcTZkUzM0R0ZUZUdtUDlJS1AxSWhZQTlNLUNSVXplaURGdUVROE5RdmM3ZThNUEh3c2N2UFRJQTBmM0ZWcEs0NWhoa1hWRmthUHdySjhuekVlSzNJNVlRM2pB?oc=5",
+          "published": "Mon, 14 Dec 2026 13:50:46 GMT",
+          "source": "Voice of Healthcare",
+          "summary": "SS Innovations Plans $108M Surgical Robotics Plant in India Voice of Healthcare",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 32.08196884416667,
+          "id": "5995ffa0175d"
+        }
+      ]
+    },
+    {
+      "name": "Data centres & digital infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Water & waste infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "CROMPTON",
+      "company": "Crompton Greaves Consumer Electricals Ltd.",
+      "industry": "Consumer Durables",
+      "sector": "Renewable energy & storage",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 29,
+      "sector_score": 21,
+      "catalyst_score": 11,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "crompton",
+      "catalyst": {
+        "title": "Crompton wins 5,000-system rooftop solar order in Andhra Pradesh - Solarbytes",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTEEtX2ZBVG1xejJqamtaRXotOFg1T2VFWGtkejhMZnA0VC1DQ2oyUUQ3R0hUMlRtTEl1NE8yWFMzTDlDUEVMQ1pTNjNjc3lldXBGVzhOaFRKMHFjcHY3RDQ1NHhFYVlkeDRkei1IZzFuMU9TVlY5VV85RXJBcVlSSVNOU0w3OE5oM25jbXljMXNCU2hieWNBbVdqY0p4Mmd5N0pLUU8zMlVVMnZHbjdGOXlPLW02QmNqNnZN?oc=5",
+        "published": "Tue, 15 Dec 2026 07:05:30 GMT",
+        "source": "Solarbytes",
+        "summary": "Crompton wins 5,000-system rooftop solar order in Andhra Pradesh Solarbytes",
+        "sector": "Renewable energy & storage",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 14.83641328861111,
+        "id": "2374179df572"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "URBANCO",
+      "company": "Urban Company Ltd.",
+      "industry": "Consumer Services",
+      "sector": "Renewable energy & storage",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 29,
+      "sector_score": 21,
+      "catalyst_score": 11,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "urban",
+      "catalyst": {
+        "title": "Telangana battery storage project gets Rs 10.74bn award - Urban Acres",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43UDZUOWdzRkw4N19IaFA5SUUtc09oZjZaa1ZITXlJTWlaeHZOM09qb19qMjVuOU9WMTk5alpvMHVDX29WM2xVbzF2UTNMMHpkdFlTYkFQeUdaUXZFS1dWSW84Wms3WWhKeUpXd2RCQVFVYk9SUmtsbw?oc=5",
+        "published": "Tue, 15 Dec 2026 07:10:57 GMT",
+        "source": "Urban Acres",
+        "summary": "Telangana battery storage project gets Rs 10.74bn award Urban Acres",
+        "sector": "Renewable energy & storage",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 14.745579955277778,
+        "id": "530aefd8a88f"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    }
+  ],
+  "near_misses": [
+    {
+      "symbol": "OLAELEC",
+      "company": "Ola Electric Mobility Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "NSE Most Active Stocks: SJVN, Vodafone Idea, Ola Electric - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1FmYnNLVWxjVEJBY2xBcGdUYnJjaVFnTFRTWUd1MXkxcE1PZmFpZXhOVnRHLUlzaGFaMXBicjZQdVhDbjRYei10Z2RhejZ1dm9YNk5sUGRFYzFrODhhLTdpSEd4eWp3ejk1OWN3aFdUSUZoWTl6Ym5PNExtOExUTFFfVk55ZkNmRkU2VlRvZmJ2aVI3OEpESEdzYmVsWE04UUpxT3I5WXhNUEYxRkxvMWF0UkotQmVuOWpJS053dzFod1hwVkRzS3RTekxEWjVoenhOemJ6V1F1dw?oc=5",
+          "published": "Tue, 15 Dec 2026 07:23:27 GMT",
+          "source": "HDFC Sky",
+          "summary": "NSE Most Active Stocks: SJVN, Vodafone Idea, Ola Electric HDFC Sky",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.537246621944444,
+          "id": "f299825ee5e1"
+        }
+      ]
+    },
+    {
+      "symbol": "CLEAN",
+      "company": "Clean Science and Technology Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "PM Modi Proposes G20 Partnerships on Clean Cooking, Grid Equipment and AI - DD India",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQkROcG43NFVHRFZ6a0RBMWxaa1FuWF9sdW1zaWhGYXpvNmpSRDI4VmRCTC1HVVZhQjFYdG1pTWVvUlFnWnJZb2ZxWUlvdkVBUVJWTjhfc1VEaFFsNnV6ZUxENExGZHd1U211cV9EM1JMamdfaEpDZTlCSXpxQy1hRENWN1NOZWFHUVM3dUdUd2NCd0g5MEIzV1NDSGE5ZHA2Q2xweFlR?oc=5",
+          "published": "Tue, 15 Dec 2026 19:47:00 GMT",
+          "source": "DD India",
+          "summary": "PM Modi Proposes G20 Partnerships on Clean Cooking, Grid Equipment and AI DD India",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 2.1447466219444444,
+          "id": "bf941f113c98"
+        },
+        {
+          "title": "‘India’s energy security important for entire humanity’: PM Modi proposes G20 clean cooking partnership - The Hawk",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdllXQkVYSHprM0ZJMEFYU2JiUWhDdjVXX1UwV1drQ3dzcW8zQTcyWWdkQXNxQmtrWDhHQ3dXZDR3LXE0cTh5WFRvV0VFaGNnRmJOMXU2VGRKd0Y2UHI2QzJ2UUxWMTE3cGNBQVVkb2ZpSDluUGhSa3JKbkhMUEhzWHZlNEk3YnBzUkRaa3ZwSVktc3pHWUdEd2p1WS04T3dFU2wzZ0o2NkRCcWM2bHZFc3d6Wnp3SWNOd0s3dEtMN3hGUS1aZXFBYlpNT1g4Zw?oc=5",
+          "published": "Tue, 15 Dec 2026 18:11:32 GMT",
+          "source": "The Hawk",
+          "summary": "‘India’s energy security important for entire humanity’: PM Modi proposes G20 clean cooking partnership The Hawk",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.7358577330555556,
+          "id": "a5cf100f9697"
+        },
+        {
+          "title": "PM Modi's Big G20 Energy Push: 100 GW Nuclear Target By 2047, Clean Cooking Alliance And Transformer Supply Chain Plan - The Daily Jagran",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXNKRzBOUVZhQnVLTUZxVk1pUlYyN29SSFlMaFFBQTBzb18xRnlWNWxkbmE2UVpvemVIRzVtY2w0QkQzOU9RaGdrVWQ0dUJ4dDdGU0xpWmVjbVptekpLNHJtSGJjOGI0YzBsa3M3TEhwQ0p2LUNVWTBfT0tPOFNlWTVqM1kzSHRjNEk3c3RrWkFMUGxZTnNKekhoQk5GbklZRWNrbk5LVzNMY3FNeEZ3b1A5Z1Byb29leXNWS0FTMEpUbzROejl0b1hPUnVRczk1bi1XcdIB2wFBVV95cUxNLVdlcnhLekdrM0JnaWNLRDMzZkR6WHNibWt2NWFvbm9JVjdmN2ZScDYyQzRaempKbG1HU2tFT1BhV28xYXBHNVlmTEFsMVVBeDQ2VVZVdmhiUWhlSl8yM2tJa0dnTHJQQloydkU3YXhfQ0MyQnZ2TUwzYzg4Y2dYOFMxWDhYMURRd2pQUmsydHgxc1ZtM195T3F1cHRtb0F0UnQ2OXJub1JEUi1RS2RpZWFzQ2x5MG9FWkRORVJQVEhDRHlmbC0tNjhzdnAwU1paWDVuUHplY1c5XzA?oc=5",
+          "published": "Tue, 15 Dec 2026 18:35:00 GMT",
+          "source": "The Daily Jagran",
+          "summary": "PM Modi's Big G20 Energy Push: 100 GW Nuclear Target By 2047, Clean Cooking Alliance And Transformer Supply Chain Plan The Daily Jagran",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.3447466219444446,
+          "id": "a10d35a08ce8"
+        }
+      ]
+    },
+    {
+      "symbol": "ACMESOLAR",
+      "company": "ACME Solar Holdings Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "ACME Solar Commissions More Rajasthan Battery Storage - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEpZcGhvei1yVFlPSDhPaldDZ1FTRlgzeERYS2lSc2ZFZlVwZ2tkNjRFSHZ6akgzZmNDdlJnR3ZBMlBoVHZQWFNSQ2F1SVU2Y2ZSNnZyT25SZWNJMmlFYnlZczktT0FWWXNsdk4ySnFsT2oySjhVdy1CN0RRMS1LZW14ZVlqYjVzeUFMTWNjaE80R2Nodnl1S21Wc3A2QnF0TFgyX3ZKaHVvU0wxNlZvYjdmX3hWRWhhTTlzWWF6Ni0?oc=5",
+          "published": "Tue, 15 Dec 2026 12:19:00 GMT",
+          "source": "Kalkine India",
+          "summary": "ACME Solar Commissions More Rajasthan Battery Storage Kalkine India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.61141328861111,
+          "id": "4963a8711eeb"
+        },
+        {
+          "title": "ACME Solar Commissions 102.36 MWh BESS at NHPC FDRE Project - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGl2UVZScUg1Y1ZxVG1UaWM5M05qdS05T3cxTEZhZHpZdzQ0T3hrWUNBRzQtcmZvY09oQjFiNEFraDh2OTBmUldRcWpKVFp2UHl1a2s1YjBnbEJESEdURjdLa1ZGM1JvTTVCYXZtOTQwUGVEZVFnMmhZeWtOY3dTS1hOZVR6cHBUNHQwYjBhTXA0QklQNU9ZRWJSMXRaTmYzWW51UnJONE43bEdDdlYxQlBJV0x3QXp6ekZRYklobVFNdml0cUZEWEJIOV9oZw?oc=5",
+          "published": "Tue, 15 Dec 2026 12:24:00 GMT",
+          "source": "Kalkine India",
+          "summary": "ACME Solar Commissions 102.36 MWh BESS at NHPC FDRE Project Kalkine India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.528079955277777,
+          "id": "99396523b4c3"
+        },
+        {
+          "title": "ACME Solar commissions 25.59 MW battery storage capacity at NHPC project in Rajasthan - BioEnergy Times",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdThjVl9YbWcybngwWXN5SmxNckQzcFh5SEdPQTFlbWljQ2dyYW5GT19DczdLZDJoZTBPOWVMZFNhbzVLVVQxbHFPOUIxNHQwRzVOTDlaWHJyaGtzRDZQekI0aXZHUUpKcWVUX2JGanh2U1NrYWlSRktwQVJRT0JteXJMT0cwX0RvRFQxOFd2WW1QaEVpeEsxLUF3Ukh3UUhFZlg3Y2dVajZwR01XeXJXcnduUQ?oc=5",
+          "published": "Tue, 15 Dec 2026 07:26:26 GMT",
+          "source": "BioEnergy Times",
+          "summary": "ACME Solar commissions 25.59 MW battery storage capacity at NHPC project in Rajasthan BioEnergy Times",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.487524399722222,
+          "id": "b9fe91382e2a"
+        }
+      ]
+    }
+  ]
+}
