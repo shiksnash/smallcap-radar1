@@ -1,0 +1,1235 @@
+{
+  "meta": {
+    "version": "2.1",
+    "generated_at_utc": "2026-12-15T10:41:13.831124+00:00",
+    "generated_at_ist": "2026-12-15T16:11:13.831124+05:30",
+    "universe_count": 250,
+    "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "news_items_seen": 325,
+    "candidate_count": 5,
+    "flagged_count": 0,
+    "direct_count": 4,
+    "adjacent_count": 1,
+    "value_chain_mappings_loaded": 14,
+    "company_match_evidence_count": 26,
+    "source_health": [
+      {
+        "source": "NSE Corporate Announcements",
+        "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+        "status": "OK",
+        "items": 250,
+        "message": ""
+      },
+      {
+        "source": "BSE Corporate Announcements",
+        "url": "https://www.bseindia.com/data/xml/announcements.xml",
+        "status": "FAILED",
+        "items": 0,
+        "message": "Feed returned no usable items: BSE Corporate Announcements"
+      },
+      {
+        "source": "Google News · Defence & aerospace",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 124,
+        "message": ""
+      },
+      {
+        "source": "Google News · Electronics & semiconductors",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 111,
+        "message": ""
+      },
+      {
+        "source": "Google News · Power-grid equipment & capital goods",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 52,
+        "message": "Feed returned no usable items: Google News · Power-grid equipment & capital goods"
+      },
+      {
+        "source": "Google News · Renewable energy & storage",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 159,
+        "message": ""
+      },
+      {
+        "source": "Google News · Railways & transport infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 50,
+        "message": ""
+      },
+      {
+        "source": "Google News · Industrial manufacturing",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 71,
+        "message": "Feed failed for Google News · Industrial manufacturing: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+%28%22India+industrial+capex%22+OR+%22manufacturing+investment%22+OR+%22factory+expansion%22+OR+%22industrial+order%22%29+%28smallcap+OR+NSE+OR+BSE+OR+company%29+when%3A4d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "source": "Google News · Healthcare & pharmaceuticals",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 106,
+        "message": ""
+      },
+      {
+        "source": "Google News · Data centres & digital infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 12,
+        "message": ""
+      },
+      {
+        "source": "Google News · Water & waste infrastructure",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 49,
+        "message": "Feed failed for Google News · Water & waste infrastructure: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+%28%22India+water+treatment+order%22+OR+%22sewage+project%22+OR+%22desalination+India%22+OR+%22waste+management+tender%22%29+%28smallcap+OR+NSE+OR+BSE+OR+company%29+when%3A4d&hl=en-IN&gl=IN&ceid=IN:en"
+      }
+    ],
+    "collection_stats": {
+      "raw_items": 984,
+      "deduplicated_items": 363,
+      "india_relevant_items": 325,
+      "irrelevant_items_filtered": 38,
+      "stale_items_filtered": 615,
+      "exchange_items": 250,
+      "google_items": 734
+    },
+    "warnings": [
+      "Feed returned no usable items: BSE Corporate Announcements",
+      "Google News discovery had 3 failed/empty sector queries; see source health."
+    ],
+    "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
+  },
+  "score_guide": {
+    "sector_score": "0-25 opportunity score: volume 0-7 + source quality 0-5 + breadth 0-5 + recency 0-4 + momentum 0-4 - negative penalty 0-10. Higher means stronger, fresher, broader and more credible positive catalyst evidence; it is not a probability of return.",
+    "candidate_score": "0-85 before technical analysis: sector 25 + company catalyst 25 + financial quality 35 + risk penalties."
+  },
+  "sectors": [
+    {
+      "name": "Renewable energy & storage",
+      "score": 22,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 7,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 4,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 36,
+      "positive_count": 19,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Pace Digitek Limited wins Rs 1,073.74 crore Coal India BESS order - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYjQ5ZkphNURmaEVNdzJfT2F3YlNtR0YzOEc5VktVM1h2b2JDdFdnRFRFWExySmRrT0F3RjdmOThlczBOQi1zdmxqbFBQdmRCOFgxSDk3YjZoUXMyd2hnSmNvTWNITjNSTlAtdTk2aFZQTnlLVVlBb29MMFUxTEs2M2xZZnl0WXB0WUtidlladTdjbEZM?oc=5",
+          "published": "Tue, 15 Dec 2026 08:37:11 GMT",
+          "source": "Multibagg AI",
+          "summary": "Pace Digitek Limited wins Rs 1,073.74 crore Coal India BESS order Multibagg AI",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 2.06745309,
+          "id": "40a1109277a6"
+        },
+        {
+          "title": "NLC India Renewables to Develop 1,000 MW Solar Project - Construction World",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT3c4d2xjUW1iNk5CYnBodWVRUzR3Z2huQ3lLLU1GRFBFUUZ4VGloLWEtM3hqelhoeWE5Skw4SWMwcDBCX3lxbldJM1FvV3BIM003N2tDTUlCOTg5d0JNeTdRX0FjeXRpb0FWNVRuUEV6Z0tBdVZoMTB5blNqLUY5MjI0VEE0LWVtUEd6QnZJTUNmLXJWLWJic2RVNUhGQWVlSDBDb2xHZW9ZYjJzZzl1U3RJREh0c3JkcHRJMklxUXpQWlJsME41SFJfUE4yT1Z5RUIzcjlNQ2h4UQ?oc=5",
+          "published": "Tue, 15 Dec 2026 08:23:06 GMT",
+          "source": "Construction World",
+          "summary": "NLC India Renewables to Develop 1,000 MW Solar Project Construction World",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 2.3021753122222224,
+          "id": "c62a21934b79"
+        },
+        {
+          "title": "Telangana battery storage project gets Rs 10.74bn award - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43UDZUOWdzRkw4N19IaFA5SUUtc09oZjZaa1ZITXlJTWlaeHZOM09qb19qMjVuOU9WMTk5alpvMHVDX29WM2xVbzF2UTNMMHpkdFlTYkFQeUdaUXZFS1dWSW84Wms3WWhKeUpXd2RCQVFVYk9SUmtsbw?oc=5",
+          "published": "Tue, 15 Dec 2026 07:10:57 GMT",
+          "source": "Urban Acres",
+          "summary": "Telangana battery storage project gets Rs 10.74bn award Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 3.5046753122222225,
+          "id": "530aefd8a88f"
+        },
+        {
+          "title": "Crompton wins 5,000-system rooftop solar order in Andhra Pradesh - Solarbytes",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTEEtX2ZBVG1xejJqamtaRXotOFg1T2VFWGtkejhMZnA0VC1DQ2oyUUQ3R0hUMlRtTEl1NE8yWFMzTDlDUEVMQ1pTNjNjc3lldXBGVzhOaFRKMHFjcHY3RDQ1NHhFYVlkeDRkei1IZzFuMU9TVlY5VV85RXJBcVlSSVNOU0w3OE5oM25jbXljMXNCU2hieWNBbVdqY0p4Mmd5N0pLUU8zMlVVMnZHbjdGOXlPLW02QmNqNnZN?oc=5",
+          "published": "Tue, 15 Dec 2026 07:05:30 GMT",
+          "source": "Solarbytes",
+          "summary": "Crompton wins 5,000-system rooftop solar order in Andhra Pradesh Solarbytes",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 3.595508645555556,
+          "id": "2374179df572"
+        },
+        {
+          "title": "Coal India Secures 975 MW Solar and 2,540 MWh BESS Project Worth INR 8,000 Crore In Rajasthan - SolarQuarter",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX19yN0dhOEZHSngyQk9YdUp4TWVrQjZXa2VyR1JPZDdYc0VCeXVyQjg1c3ptY2UzaUpabm5UZWhyRXFTQUp4MmRLWWtTUEVTVDV4aG9rZzJLQ3I1dldrR3ZtalpEaHVfb1l3WDJfQ2dlWWQySHY5R1ppMi1YZEFJcFNLbUY3VHNWWnRiVjlnUHdCU3BfdC04ODBIdVdDNXhqU2V5Mm1sdDFWZUFDTHVUMmR3UVduVXNHaWxBbzNhb2VMZnQ0aW1j?oc=5",
+          "published": "Tue, 15 Dec 2026 05:21:26 GMT",
+          "source": "SolarQuarter",
+          "summary": "Coal India Secures 975 MW Solar and 2,540 MWh BESS Project Worth INR 8,000 Crore In Rajasthan SolarQuarter",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 5.32995309,
+          "id": "7f21c6851896"
+        },
+        {
+          "title": "Pace Digitek secures Rs 10.74 billion order for battery storage project from Coal India in Telangana - tele.net",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT2U5bTcwcUlRVG9YaGZHbHpCU2hZazlZaUhwNVVjQXlDaWRWbnFHSElEb193Zi1kZE04T0o4Y3NaWkJ2MkRhX3RYcVl1bEt1Q2dHdUdkZGZtSEhseGRRVHowa0RLQWFmUGhocGx4NjQ1YU96dGRuZkw4STk5NlBSblFYLW1rYmtnODRfY2g2Z1BDR0NRY1hWdXhiSm53dmZYamdrRjAzVXlZbEFlUzVSMW1GcFVjdGRjTjk5bmJhTHhjX1p3NjFKZmgwUjFNRFN6MkZucWpfT21hQQ?oc=5",
+          "published": "Tue, 15 Dec 2026 05:05:17 GMT",
+          "source": "tele.net",
+          "summary": "Pace Digitek secures Rs 10.74 billion order for battery storage project from Coal India in Telangana tele.net",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 5.599119756666667,
+          "id": "6845c8861ba2"
+        },
+        {
+          "title": "NLC India subsidiary wins 1,000 MW solar project with 660 MW battery storage in Rajasthan - PropNewsTime",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMlRTOUd3c3dSMGM1djhnQUxpOFlneUl2eTdFNDFDSHMzRFVDQ2c5bjA1QUt5clJMb3VQT293WFhTc1JIUlFfOUNHbmpSdXd0RXdsWkI3VjdVZEtoNGZkMmRiNlNCZF9YSzRVeURyVXF5Mk13T3dQRWRlbGY1MXQ1eE9IZ0VQMVEteUhubU1JVnZHckJCS1JfZWNiMHRWcUxweVVBUHJtaW5qZE9jbVlyMFlmMWlYai1teWhoUFBtZ1hKemk0ZnVVSVJCd1pTYUZpZEpkVGVjU2I?oc=5",
+          "published": "Tue, 15 Dec 2026 01:34:09 GMT",
+          "source": "PropNewsTime",
+          "summary": "NLC India subsidiary wins 1,000 MW solar project with 660 MW battery storage in Rajasthan PropNewsTime",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 9.118008645555555,
+          "id": "8c408a07562e"
+        },
+        {
+          "title": "Pace Digitek Receives ₹1,074 Crore LoA from Coal India for Battery Storage Project in Telangana - T&D India",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWUEyZFdRWHBYYm9ycDJEMWg5dkt4elNhb2szbFZsWk5xNHVTbkF3ektNaUc2d3pYSjFwa1lzYWc1MTdpbnB3SjRXUF9kMXJCRXNCeklVUmJCejlNOERsTDNNTkhFVTEwazZycURiLWdzN0xSVkI4ZTM3TENFUFUyTTVxOGlpbE1wdlhFVjBvMWx3U1BvdXlBZjZwZ2JzcEVidHVuSlFIV1pZZDZJa1hHczVSSUlRZWhudUNqVWhqZ2lpQUEtMy1J0gHMAUFVX3lxTE1MQ0tIemY2bW5MRExQRHBQeGdfS3NqcEdub0VENzRjaVdMNnZsdDZLX0l0d092Qk1ld3RzQ2RZcDJMYUxMTFhqWXh0Q1lKMERuWEdLNE5YRW1wRERfQzFDam1VOHZKVDhNS0VaV3U5dFJqeDlGa1Njd3E2dmwzRjhmR0ROZnZFYW44WWdYemlwcGY0RUpGN2JWeGUtWGlRY3hWQ0lfYmx4X1JaVUZ1c1N5V2hvakQwbkxRZ0JxRVlQZmZNamF6dy1KSzhTQQ?oc=5",
+          "published": "Mon, 14 Dec 2026 21:30:14 GMT",
+          "source": "T&D India",
+          "summary": "Pace Digitek Receives ₹1,074 Crore LoA from Coal India for Battery Storage Project in Telangana T&D India",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 13.183286423333332,
+          "id": "8fcec9cea224"
+        }
+      ]
+    },
+    {
+      "name": "Defence & aerospace",
+      "score": 18,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 5,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 2,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 20,
+      "positive_count": 5,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Truck driver's sons built Rs 20,000-crore drone business: How Mishra brothers took Raphe mPhibr from... - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQM21MUThvM0c4S1dxSzE4OENpTUNVbjBqWGNaUnp1OHJoU3JsR29ZeldHRkpmY1JsYjRTczV4ZHpac25YQkZHWVNQcFNoWFNFaXdJNDRTRmNYcElPdnlSX2MyV1hTZ1hGUi1CRVdVWUpEdFlybzNsTmxaOEFLVndaVjlXRV9MUTZyV3JrTVNvaE5JZTZnS3ZyNTBEWFc3UnlmVHNBaEMzNW5UMEJLTWU5ZU9XNS0yS29qek5GYS1jYTU2bkhyNzdnOFJlaG5WVUFLc1NPVXZ4NHNSbkwtQklpeUpjMUpobHFqRDhQcjdTZm94NGlnRGNPWC1fbnQydnNycXdmSDUtWWF4TUJTcjc4Smc2V0xhSFNxUkY00gGgAkFVX3lxTE9WZTBKUE93WDEtYjFjYjhpUEpaU2tYZVJ0MHFDV0YwTDdQeDJMOTE3aGlNVTB0SVgtU3FuejZhRzUtYk9GR0NGVkNTVjRpT1hGeDNrOEpDUTgyc2x2ZXlJZkhZX0dEc1dJcmtxN1ljbTYzWExwYjItdklxc25WUXo3VUc2dUdlT3lEY0NPZFMzRXZOa2EzXzkya1dPTkRldi11UUhIT0FId1Q4TWFFbDNCSVp5X3FPTEdxTm9KUUNpM0YxZTFBMjlNTXcwQ0F0NVpvbXQtaWtkVkQ1LTZ6dkdqTGdTSG1mcmYxdGs0NVFwcjJINkJvZWtmMF9ScGhKOS1ub084ZFB0dmhHLW94UE9hSllVZl9RX0xneXBhdkJWOA?oc=5",
+          "published": "Tue, 15 Dec 2026 10:05:39 GMT",
+          "source": "Moneycontrol.com",
+          "summary": "Truck driver's sons built Rs 20,000-crore drone business: How Mishra brothers took Raphe mPhibr from... Moneycontrol.com",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 3,
+          "age_hours": 0.5930086455555555,
+          "id": "2c6c02812df4"
+        },
+        {
+          "title": "India: NSCN-K-YA Sustaining Insurgency – Analysis - Eurasia Review",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXlUV1RzVEZUSWNfOGdJWVF3VUktaGpRR3RtTi1LbXpjQlczM1VvekZaU05Ia3ByLVc5WHpucU1faFlSQVJleDJ1S2JEbEpFaWNHTzg4OWl3ejcxWW1fVW93ZUFRZV9IR0ZQa0stSjRIczVXLWFlNll5dXRRU01RZUpWemNuT0NyYnpBdnhNbw?oc=5",
+          "published": "Tue, 15 Dec 2026 04:25:47 GMT",
+          "source": "Eurasia Review",
+          "summary": "India: NSCN-K-YA Sustaining Insurgency – Analysis Eurasia Review",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 6.25745309,
+          "id": "1b2983681fd9"
+        },
+        {
+          "title": "Russian-Indian joint venture provides update on development progress of new BrahMos-NG missile variant. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1g0QXlEcFZrTC1weG9nMVI1VUNhcm5LRFI1UmJJc1VtQUN2QmQ2RjhYc0xDZlEtV2N2SmFuRkVfb29STnFNTS0xdDlKMDdiZDFFc0s0T1JxY1VXcEpqRi1PNXprM3pFa1Z5dUV4MFhWVmN2dFBDMGpLRTBrMVdmNGhCMmdTTGNCZlpSRll0NWlhSWVfSktCRVF3UUplY1g4YzZjMFBB?oc=5",
+          "published": "Tue, 15 Dec 2026 02:11:38 GMT",
+          "source": "Vietnam.vn",
+          "summary": "Russian-Indian joint venture provides update on development progress of new BrahMos-NG missile variant. Vietnam.vn",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.493286423333334,
+          "id": "632cc1e35c32"
+        },
+        {
+          "title": "India’s first fully indigenous AK-203 rifle handed over for Army trials - Army Technology",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sSUNsdklIdkFsMUFBM1pyQVJtckZ3MFU5Qk15YWh2cEhnSXNjeF9pa0hVdmE4QUd2cWF2c2dNbGJmb1Qybk5HOEZ0cEMwcXBfS0RNaTF1VHNYeVRVak9wanpIQ3k1cWlubkowbzBkYw?oc=5",
+          "published": "Mon, 14 Dec 2026 19:30:45 GMT",
+          "source": "Army Technology",
+          "summary": "India’s first fully indigenous AK-203 rifle handed over for Army trials Army Technology",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 15.174675312222222,
+          "id": "a6b4728a5ac3"
+        },
+        {
+          "title": "India and UAE agree to accelerate co-development & co-production of next generation defence equipment at 14th JDCC meeting in Abu Dhabi - Press Information Bureau",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BXzZyWVZJQjRDSnVFeWZHejZOMlR5OVNxU1BDNnBHNFQ0REk4Q3hIeVFmdEVlN1lYTmRla3BpbEFlU1BtZXVCcTVwQ21SNlcwb01OOVJvb0NldWViM1BBdG9QSE1xazZDalUwUUI1OGJCREZG?oc=5",
+          "published": "Mon, 14 Dec 2026 17:32:00 GMT",
+          "source": "Press Information Bureau",
+          "summary": "India and UAE agree to accelerate co-development & co-production of next generation defence equipment at 14th JDCC meeting in Abu Dhabi Press Information Bureau",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.153841978888888,
+          "id": "1f5fa46bb789"
+        },
+        {
+          "title": "India's Defence Strength Powering National Security through Self-Reliance - Press Information Bureau",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5OFpYdHN0SVZsVlplLW1EdVZzMkE3NHVfUXFnVDJXb01tZzZCYVZaOUVkZ0hVZzRwZ2dSbHNfYW53UkhEVUhhMjk2eDdLMksxQTZ2ZnJUU0NzSGhXWjNuLXc1WlRFVHBaYUNSc0dpOFR6U1Qzbzl3?oc=5",
+          "published": "Mon, 14 Dec 2026 13:28:10 GMT",
+          "source": "Press Information Bureau",
+          "summary": "India's Defence Strength Powering National Security through Self-Reliance Press Information Bureau",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 21.217730867777778,
+          "id": "857266c9ea6b"
+        },
+        {
+          "title": "India and Kenya co-chair 5th Joint Defence Cooperation Committee Meeting in New Delhi - News On AIR",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnJyTW1mM3BacTF4OUg4NXNaX0xaSkgzOHFfT2hCeUdUUi1YNThXd3U2b3Z4QllBd3FYY1ZmZXJKckVvMTQxcWx6WWt2WWxqRnlOMlNhWEpBUjBPdm9RQVNxckNzNy1NR3A2Wm96Z1duMUF6VnZjUWRVV2lhZnpIc1M1OGJfVkZxeTVKMXBPTDZLdENMY3dtOUlabWJVdm5QbjJPQW4wMkxSWHVZVUFlZA?oc=5",
+          "published": "Mon, 14 Dec 2026 11:25:23 GMT",
+          "source": "News On AIR",
+          "summary": "India and Kenya co-chair 5th Joint Defence Cooperation Committee Meeting in New Delhi News On AIR",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 23.264119756666666,
+          "id": "944dc3163e56"
+        },
+        {
+          "title": "From buyer to builder: India’s 56-fold defence export leap and the global climb ahead - شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13Q3RWczZMMjBHWTRVaXpwenpSdmx3RnI1OVFOV2dELUR1LWJ0Q1YwVTA2NDhoZE85SmxHWE9IUE90SUk3bWgtZEFHQ3hTVTFGYnQw?oc=5",
+          "published": "Mon, 14 Dec 2026 10:43:43 GMT",
+          "source": "شبكة تواصل الإخبارية",
+          "summary": "From buyer to builder: India’s 56-fold defence export leap and the global climb ahead شبكة تواصل الإخبارية",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 23.958564201111113,
+          "id": "02541f9e8814"
+        }
+      ]
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 17,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 5,
+        "source_quality": 2,
+        "breadth": 3,
+        "recency": 3,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 16,
+      "positive_count": 4,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Rajnath Singh Urges 7 DPSUs to Boost Indigenous R&D, Advanced Manufacturing and Global Competitiveness - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRXVDlidmZieWhJVFBTWEk1ZG9SY0hCNFR5dG5xYmtucGF3MnhGREJDXzJJdlNVb3BMTGJ5VHZjME5vQkU2QXhuRkdXNTRqa2s0RlRkOXhVNFdHQ1J3U3liWHEyYmJERU5FNHVVT0d1cDNHV1ZFUU1PRVE5WWVlTU40Tld5SmV0X0xOZXRlOVJrcWs3SWpSLU8ybXBVZXdJT2RjWm9jbExuMi04Yksyd1RoM1N3Qzg?oc=5",
+          "published": "Tue, 15 Dec 2026 10:16:51 GMT",
+          "source": "Indian Masterminds",
+          "summary": "Rajnath Singh Urges 7 DPSUs to Boost Indigenous R&D, Advanced Manufacturing and Global Competitiveness Indian Masterminds",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 0.4063419788888889,
+          "id": "6592f9befd6d"
+        },
+        {
+          "title": "Apaches, Chinooks and C-130Js: The growing Indian footprint in American defence manufacturing - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSTczMVUwcWk4M2JjeEZubXR5c25kajNTYkJ5NEJ1b2J0eERhbXl2S19QQzNCclgxZmdtSVZ4SGN2MHFmRWxWZEw3NWVjeXZOZEhNWTZ4U3dpT1dPUXBPZEtyOHc4TUFhUnB6Uko3bFNVRjdnYlliMlVCa2g3QjJNbFRsckR1b0MtVmx0c3VRaF9WaTJ2akVpSFR5cEttM29rQnE2TnN5RHR0WEhTd1k4OUVuSzM4RTRuZk45djVyRWVkVjZ2SVhTVGVqXy13eFN0N2xqVVRvTlJ2bEdVRTBqX0ZHVnlwNElFdnUyMDlqalhwNGRQTmdWME9B0gH_AUFVX3lxTFBfYmxGbDRWamdVZkFLcXExWFVRa0laYlhURzQ3R2RSeHYxV3ZwdkFtM2RCXzBJTURWQ0djN2E3eDRscVFfUG5ZWTg3NG9GbWdXRDhVMjhaLW8wV0REZFNiRkFfNndOc0EwRG4tSkV6dmJDc1JCNUE2bFBpbUxfMUZ6WUtYNWFaYm02VXJkVlNYVFg2Q0ctUjNoQlFMdXB2LUxkUGJNcXZuLTlhb2VuRTFyY1poYVpGYmVnMDk5N24zaG1LZlF2T2oya3ByLWlLdWZYMThTN3lFWUJvOV91Z0VFazhyQktUNWVRRnF3cnFjQmpkTlNsSVFnU0RnMzVSSQ?oc=5",
+          "published": "Tue, 15 Dec 2026 07:54:00 GMT",
+          "source": "The Times of India",
+          "summary": "Apaches, Chinooks and C-130Js: The growing Indian footprint in American defence manufacturing The Times of India",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 2.7871753122222223,
+          "id": "21b452538c99"
+        },
+        {
+          "title": "India-EU FTA can deepen India-Germany manufacturing ties: Dr. Jasper Wieck, German envoy to India - ET Manufacturing",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVTFDb2JVb21janIyVWgwaTliR2lFeHYzUW9GeHNCTHdMbUljQnFLWktZNFVicTU1OWE2aFBNdE52Znd5X05wdjBTVlI4bkdFRnNhRGtqenlLczg0cWpYT2xxcm9XUHBTYTBaWkhmQUxuM0FRMUJGdkhUYVZobW1NWm9xVHlNeWxrd2dyZ0JWR3kwb1NsTzZIODRZQXIxLXItc2IzYTloWmV6dHFJSEhOMHFjT094MzlNRWYxMEVjQ3IyMkJZU1NvMEtFX2ppd05BSU9kc3JfbmdGSnlON1RZdkd4cE5DMGtBNHdRVVJJTnVFdF9xMDhjYWs2cllWZ9IBgwJBVV95cUxNMTVzdDYwTEkyNFF5c2o1ZEdLalVHQU5KcU45NHdoRnIyWXpzdUpzT01kWXVNajhVOXZXbzVBY1Q4eVNvUEF6ZC15ZHhTY01VYnJtcklsR2lqYm84QXB1ZnlsUDA3ckJ2c0ZiYWprX01OZmlEOFU1MTFxSVF1ekQzSjd3WjF1dEZDR0Q4TXN0MzN2UFI5XzlmQ01JS0V3S0Z5bFdZM2x5ZVQwOVV6dmQ1UkN3dXlaalVLY0ZhclV0cjcwdFk5TlRQY3pWQXJISEJKSWhVMEpCSVpCVnJUNW9tbmxRZTZodW1YQ25TUzlESGFrZHB1cWVSUlFubXBPVlZzSUJZ?oc=5",
+          "published": "Tue, 15 Dec 2026 07:37:11 GMT",
+          "source": "ET Manufacturing",
+          "summary": "India-EU FTA can deepen India-Germany manufacturing ties: Dr. Jasper Wieck, German envoy to India ET Manufacturing",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.06745309,
+          "id": "2d5089f557cf"
+        },
+        {
+          "title": "EDT India inaugurates Rs 30-crore manufacturing facility at Sri City - The Hans India",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeWxFRUNSYjJoWWtmLVdmd1RBSEVDcmlnUXE2aFVmTWp3TGh3WnZCMmd3VzFXQUJsRktjY3ZlVk5JTk0xYzdldXVKWjU5dHVrZGg4d3hudlIwSWpCRmxwcFlfbmtUR0FUT1NJQ21kQkdnd1duUXc4QmxrWm1lSEJDMXdQc3JMa3o2MnV5bXFyUFZCVFhWTnIzU2lTUDhDNUZGNmZlVDdsWTYwdm9XMllKYWhvT3l0QTlTUVNhN1M4X05aSGw0cUozT29yTdIBywFBVV95cUxQeWxFRUNSYjJoWWtmLVdmd1RBSEVDcmlnUXE2aFVmTWp3TGh3WnZCMmd3VzFXQUJsRktjY3ZlVk5JTk0xYzdldXVKWjU5dHVrZGg4d3hudlIwSWpCRmxwcFlfbmtUR0FUT1NJQ21kQkdnd1duUXc4QmxrWm1lSEJDMXdQc3JMa3o2MnV5bXFyUFZCVFhWTnIzU2lTUDhDNUZGNmZlVDdsWTYwdm9XMllKYWhvT3l0QTlTUVNhN1M4X05aSGw0cUozT29yTQ?oc=5",
+          "published": "Mon, 14 Dec 2026 23:52:29 GMT",
+          "source": "The Hans India",
+          "summary": "EDT India inaugurates Rs 30-crore manufacturing facility at Sri City The Hans India",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.812453089999998,
+          "id": "37962516257b"
+        },
+        {
+          "title": "Top 10 Best Home Appliances Manufacturing Companies In India In 2027 - Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3pEdFBDX0tDdzFNUjBGWkQ5bjA0UmZENGtCV2YtVThmSGFtZlo2a1d5Q0t4ZUJ2Y0UtV3IzbFFIMnZZc1JWNWhRUXBxNGJaYXV0NWtfVkQ2QUdpYU5VU1VTS3ZNdW9sUHFoTkt1UGgwYVFldmJsQ21yQkVNbG4xcE9KWUpQTDVDSExPWXVDeGJyZWtOb1RXQ21PdFNncng1anBvcmNDTQ?oc=5",
+          "published": "Mon, 14 Dec 2026 13:20:37 GMT",
+          "source": "Inventiva",
+          "summary": "Top 10 Best Home Appliances Manufacturing Companies In India In 2027 Inventiva",
+          "sector": "Industrial manufacturing",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 21.34356420111111,
+          "id": "c65d8cca3b1d"
+        },
+        {
+          "title": "₹62,500 Crore Mobile Phone Manufacturing Scheme to Boost India’s Electronics Sector - DD News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVU5KTUUyRkE2VkdGZDlCblZpdkt2NUgtU2M0SWwxQlp6b3ZNdWFZSnJUV21RYjd4d1JZYU1vREc3NmFWUlpiMXN3OFFRNko5cnRuMFlINks3OTVMVEpWLU1OMTczR3RLamd1czJ4TWs3UEp0QTBIQ3ZtV05jSzBMV2RhdmJXSi1aMHpOOGN1MXJzVjZPMmplWm5aLUVObTRNX2xGR2VWbE5BYlhaemd4NXRSYjdjdw?oc=5",
+          "published": "Mon, 14 Dec 2026 13:09:41 GMT",
+          "source": "DD News",
+          "summary": "₹62,500 Crore Mobile Phone Manufacturing Scheme to Boost India’s Electronics Sector DD News",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 21.525786423333333,
+          "id": "e90faf948386"
+        },
+        {
+          "title": "East India Drums and Barrels Manufacturing Ltd awarded contract worth Rs. 5.03 crore | EquityBulls - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqU3U0X2l2N1lVMzdSOW9ISHJYcENHMFBvV0M4MGlnVVNpWmNQd2FoazIySkJFdWFzbGE4?oc=5",
+          "published": "Mon, 14 Dec 2026 08:33:18 GMT",
+          "source": "Howl.Link",
+          "summary": "East India Drums and Barrels Manufacturing Ltd awarded contract worth Rs. 5.03 crore | EquityBulls Howl.Link",
+          "sector": "Industrial manufacturing",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 26.132175312222223,
+          "id": "96a93cf9d238"
+        },
+        {
+          "title": "Apple backs India’s manufacturing ambitions at 21st G20 summit - Manufacturing Today India",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUEpEQzBQamxqYmRNRnFMR3RqOEZNNmFmbE9rTndGQVBVYS1tMHhCaTVjbnFXM05PeE5IOWlvNENWZDdsS1ZySTNhb0JYSjBFS05PeDVvcTFhdUpCRHJiSTZKak1EQlVtc0VHSE1fNEFrbk5IS1hybGs0dXpvQzhScXUtNnlHTUExM1VPOEFaZUZVYW11b1BLT2lOOUt1OFJBaVFR?oc=5",
+          "published": "Mon, 14 Dec 2026 06:41:57 GMT",
+          "source": "Manufacturing Today India",
+          "summary": "Apple backs India’s manufacturing ambitions at 21st G20 summit Manufacturing Today India",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 27.988008645555556,
+          "id": "d9fa1959b668"
+        }
+      ]
+    },
+    {
+      "name": "Electronics & semiconductors",
+      "score": 10,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 3,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 2,
+        "negative_penalty": 0
+      },
+      "evidence_count": 16,
+      "positive_count": 2,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "SS Innovations to invest Rs 1,000 crore in Uttar Pradesh medical robotics facility - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRVBicnhtd2ktd3JhZnlHVWxjTk5Yc2ZEUllaWEdVUFpfcFVKbmUyS1FIczJacmpBNjRUcGZvelRRZFB4MTY0QVZZRHVWZTdaNzJWSTAwQ2l1NVVvSlIyYnVCWFZXUUwyZVBjYmRtYjYwXzZ3SnIzTmxHanFQclNvUUNoNlhZTjFUY0FYNFlpZlJLdFo4anh2dE5tc2JuUU9kdU5GNXRLTklqNndyc1M5alNnWUdUbHQwbERMVEZqRFk0YXZEY21GVmxDU1FjSTRzOU11YWR5MTRRaWgtVzZSS21EVjVjaWk0RW9IbEh5Wl9VVXh3cDJsd3h3RVRtZHBaOGE1UNIBigJBVV95cUxNT09MenA0SE13c3JvTGk1MGFvYlVvbWF0X0NOSFQ2c1p0TVpDR0J2eTFGUU9PZ3NWRFN0WXRRaVhqUkVvUW5XcGViV2F1cWhGakRBMEYtSXMtNEtuemNXR2IyMmtBdElDcWNISXlpV3RhYUUtWER3LWs5X01CRXN5cmVzWGVxbjg1MVBHaVZFWGRtRnhVUG9RNkgwOEFjQ1RkZG5xUHUxMndOS2ZmX2JzeFBpemRsampqRXlyU0NCZjJyQ0MwRDBLSXMxdTQtdVVURDJFMGJ2eTB4MEZ4eHNZcEtZTUdzZzdrMkdYbFZUZFpzWXdtLXFSX3pKcEZfU09rc0ktR0ZUYnVXdw?oc=5",
+          "published": "Tue, 15 Dec 2026 06:10:08 GMT",
+          "source": "The Economic Times",
+          "summary": "SS Innovations to invest Rs 1,000 crore in Uttar Pradesh medical robotics facility The Economic Times",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.5182864233333335,
+          "id": "f2d2d87d1e72"
+        },
+        {
+          "title": "India-US pact to drive investments in chips, data centres and electronics manufacturing - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTzVyWTF5WHNxSUpHT09YR3Z4TXlINXRWRlhjeVVOcnA5UnNEcnhrX1ppeWQ0TGo0cTZoamFsMWhxWWhMNFFGQlFZM1pUOFdXbkNiYkhYMnRaaXJhYUllbzZqZWs5NFhXUmhkOVdvN3YxTXU3ZlFKZkVKYlh4Y3pnUURtVkl4NE40S2stci1qVXR2MWlaZjl0SWNMZDF3YnlTeWZpZU5hdmg5S19FWE5MQTBKRmM0NjkwWXYtbkJWZ2VlZ0xPQkY3QWxjOTl4cnVjNG4tYzVYWTVhMkhlT2RLSDBJS190VGph0gHuAUFVX3lxTE9TM3hWNU1MU0s0R05vUUNYdFZraEljQXZwTGVUUk1NZk4wTzNXczZMU2VPcTNsOEZ1alpkb0FESjNKTG9rN3NuTnZyMUJkQllfSUtyNWltN1EyWkJCZW9mWG9MYXpQNG1Tc0ZDcjllblB4cGxxVUo5YjZPOGhfcng2V2VpajZtZUJla1Z2V1dyQnBWWkhiNS1qUjRZZWM1X1pzUk4zd1hMT3JjUW5JeTRXU3pDeHJsdzNmMENPT29Va0U3dVVxWmJpVzhZZksxSHc3V2lfWS1WT2hYQVFfQ2RwaGxNa2gyRlMzSkZjQVE?oc=5",
+          "published": "Tue, 15 Dec 2026 04:31:20 GMT",
+          "source": "Moneycontrol.com",
+          "summary": "India-US pact to drive investments in chips, data centres and electronics manufacturing Moneycontrol.com",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 3,
+          "age_hours": 6.16495309,
+          "id": "a5533505d22e"
+        },
+        {
+          "title": "Motorola bets on premium phones and MPMS for India share gains - Communications Today",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS2otUWJMQW1aYUZyOUc2X3lTckdQTnE1SjNObWVkRjdtdC0wZ2kyWUgzSWxYSHYyczBhZl8xV3Z3T2tIOW1zNUpjN01UMXZoZzFxbHVBTmRickFWT0dGMjAzQ0ZqZmxHeXJFLXg3UHRqcDVwLUo3N0hONk9JV2V2SkQzMDdmNm1qSWtha1A1MVU2SnpKWGF6WkRmbFI4Y2ZENmZv?oc=5",
+          "published": "Tue, 15 Dec 2026 03:51:34 GMT",
+          "source": "Communications Today",
+          "summary": "Motorola bets on premium phones and MPMS for India share gains Communications Today",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 6.8277308677777775,
+          "id": "695c8d2e7578"
+        },
+        {
+          "title": "Sensex, Nifty Set to Open Higher on US-India Trade Deal - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ1lwanVVV2hON1NoWThtbWdXSWFCOE41WnJRZnVRS3lPNGJvVEpRZTlIWEZXdmVnRzZsSzhwSmtpSG9OaWtVbnlscm51Uk9RRm81d0JHeVlPRjhIUFp1bXExV3I5cHZKUXQ0X3VBNEEwRVFsMGJadUxjZm1OWE5oZkpEZzFpaVVKSzloTnM2QmhGb3FCR0Q2ZG1n?oc=5",
+          "published": "Tue, 15 Dec 2026 03:46:30 GMT",
+          "source": "HDFC Sky",
+          "summary": "Sensex, Nifty Set to Open Higher on US-India Trade Deal HDFC Sky",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 6.912175312222223,
+          "id": "a8b2a8a4c5ed"
+        },
+        {
+          "title": "Top 10 Best Hardware Technology Companies In India In 2027 - Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSUcxdUREeWhrY1pkTlVBQV9haG9rOFotSHVqUndGLUFJdVNLcUxrRGZpWDMzcTlfSGRSSlY4eWxwUXRyeTlzSmxZREpfeUE1OFN6WnZGRk5XZjhQdEJ4amZ6aFlNTzFCVFVHN19IYU9LOXZvdC1yYlFOSzA4TUdVcE5vYnVEMDM3YmRzdDUxVGphV3J0ZXVUN1Rn?oc=5",
+          "published": "Mon, 14 Dec 2026 11:55:51 GMT",
+          "source": "Inventiva",
+          "summary": "Top 10 Best Hardware Technology Companies In India In 2027 Inventiva",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 22.75634197888889,
+          "id": "700b3ada813a"
+        },
+        {
+          "title": "Apple’s iPhone makers are fighting over talent in India - Rest of World",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWnVzN2VSMUt6d1hFS2VwRVduQklxM0lHUktZaG16RHEwT2lRdm5ydHJTS1lIdDdOSkUwSEdjUnp3Q05FakFkNl81ZlZwWHo1Vy1Xa1Q4Z1JWazdJcGIxNjQ2WTdNRm84TVpLSWdqM0E4bHEyNlNQVnMtaXpkekRJR2NxWndvanczTjYzTExKOUZ5d09LTW1CaC1ZdGl2dw?oc=5",
+          "published": "Mon, 14 Dec 2026 11:01:46 GMT",
+          "source": "Rest of World",
+          "summary": "Apple’s iPhone makers are fighting over talent in India Rest of World",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 23.65773086777778,
+          "id": "1c510dc80fd3"
+        },
+        {
+          "title": "Make in India push: Laptop, desktop procurement prices could rise 3-6%, servers up to 8% - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYnRHSjJ5M29nS1JGNWhwQkozbXZkSzZId3RZQnNkVXd1LTRWSzVaLU1UNW5Fb3RYOS1lTkRyM0FYN1llR1U5bTNNdkdnMGI2RGdCNFNwaWFJUVdoTnExc0tmSHVHR1JSYVZCTG1kZ012dVNyMjVLSlpET0VxRE1LdUlGbGN3Nk1HblA1bzRfLXh5ZG54Mm5BZndCVjU0NGRIeUp0Ul9FQWdEd2Z6RXUyV2ZPMjZqbUg1WDlBLUxfWjhraEJhdXdrLWpqQjNpWU1Vc1RxczFFeHJxOVd3OEHSAeMBQVVfeXFMUHFObHJxQlI1MVU1NXJ6TG1vdF96ejVBRDhWNl90T0VERlIwV0Z1aWtfVWk4WUt2dTV5THVpbFVjV01DY3FsYmZ1Znd2amJRY0VMNFhXV3ZQWGJqaUlENUV0RmZiMnBuNjZXUk5BTGt2Q2tYSlB3MDVldzFJRkJrN2RXWS1oSzZlMkpEZWZta0RRTk1uSjJsZW9zLXFocldXcUE5MFBCLW5LdTdkeWFEVWotS2szMVJnX0trWTRpNjEzQ0s1V3dtV3ZuclVVRV93QUZtRHc4NGliWlBSc3RhMUNqRWM?oc=5",
+          "published": "Mon, 14 Dec 2026 07:22:23 GMT",
+          "source": "Moneycontrol.com",
+          "summary": "Make in India push: Laptop, desktop procurement prices could rise 3-6%, servers up to 8% Moneycontrol.com",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 3,
+          "age_hours": 27.314119756666667,
+          "id": "3625582ae3ee"
+        },
+        {
+          "title": "Dixon Technologies December Investor Meetings Explained - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2RuU0xVeXZacXBBa1RVY0hRWG5ZN2ZZMHpfSEJreXhMd0xRT2tnVFB4MFhfb0NKOTZLMnhwdjAyZlVWV05ka3AzcFBnc2FRMEZKdnA4R0JERXp5RFBEbFprNjU0LWhjcU9ZWXctZHlwNV9SZFY1d18zSm00WXYyVEZNWWlrOThGVUk3dkRValU4NXJlTWZ4MW44Q25uZTNqOXQyWEo3Z0dDczRJT0dHNUhoTW9sSWoxS2Q4eUhPQV9EdlhMMUVIdw?oc=5",
+          "published": "Mon, 14 Dec 2026 06:09:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Dixon Technologies December Investor Meetings Explained Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 28.537175312222224,
+          "id": "55a89f0947fa"
+        }
+      ]
+    },
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "E To E Transportation Infrastructure Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/ETOETRANS_15122026151133_L1_SE_Intimation_Lowest_Bidder_L1_ECR_SPJ.pdf",
+          "published": "15-Dec-2026 15:15:31",
+          "source": "NSE Corporate Announcements",
+          "summary": "E To E Transportation Infrastructure Limited has informed the Exchange regarding 'E To E Transportation Infrastructure Limited has been declared the lowest bidder (L1) by East Central Railway'. |SUBJECT: Updates",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "0f39346a0318"
+        },
+        {
+          "title": "Indian Railway Catering And Tourism Corporation Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/IRCTC_15122026131922_STXDisclosureReg30newspaper15122026.pdf",
+          "published": "15-Dec-2026 13:19:31",
+          "source": "NSE Corporate Announcements",
+          "summary": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about Newspaper Publication for Transfer of Unpaid Dividend/Equity Shares of the Company to the Investor Education and Protection Fund (IEPF). |SUBJECT: Copy of Newspaper Publication",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "db969b9f6cda"
+        },
+        {
+          "title": "Indian Railway Catering And Tourism Corporation Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/IRCTC_15122026131037_SESESGResearchPrivateLimited15122026.pdf",
+          "published": "15-Dec-2026 13:10:45",
+          "source": "NSE Corporate Announcements",
+          "summary": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about disclosure of ESG rating by SES ESG Research Private Limited. |SUBJECT: General Updates",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "9dfc43e3c7bb"
+        }
+      ]
+    },
+    {
+      "name": "Power-grid equipment & capital goods",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Dhoot Transmission Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/DTL_15122026154017_SE_intimation_Prior_Intimation_of_Analysts_meet.pdf",
+          "published": "15-Dec-2026 15:40:34",
+          "source": "NSE Corporate Announcements",
+          "summary": "Dhoot Transmission Limited has informed the Exchange about Schedule of Non-deal Roadshow on December 16 and 17, 2026 in Singapore. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "a14d2f7ea183"
+        }
+      ]
+    },
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 2,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "SS Innovations Plans $108M Surgical Robotics Plant in India - Voice of Healthcare",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZVp5TU5ieUVxb21UX3ZtYnk5bDFhd0Y2SVYtNlA2UnZtazJXTnNOZ2QyaUhMN1M2UFJoc3JfZ3ExcTZkUzM0R0ZUZUdtUDlJS1AxSWhZQTlNLUNSVXplaURGdUVROE5RdmM3ZThNUEh3c2N2UFRJQTBmM0ZWcEs0NWhoa1hWRmthUHdySjhuekVlSzNJNVlRM2pB?oc=5",
+          "published": "Mon, 14 Dec 2026 13:50:46 GMT",
+          "source": "Voice of Healthcare",
+          "summary": "SS Innovations Plans $108M Surgical Robotics Plant in India Voice of Healthcare",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 20.841064201111113,
+          "id": "5995ffa0175d"
+        },
+        {
+          "title": "AXIS MUTUAL FUND - Axis NIFTY Healthcare ETF",
+          "url": "",
+          "published": "15-Dec-2026 14:17:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "Axis Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Axis Mutual Fund - Axis Healthcare ETF as on December 14, 2026 is Rs. 189.8581. |SUBJECT: Declaration of NAV",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "dc08b8d5b8d3"
+        }
+      ]
+    },
+    {
+      "name": "Data centres & digital infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Bharti Telecom Limited",
+          "url": "https://nsearchives.nseindia.in/content/debt/WDM/BTL1985_15122026160216_BTL_NCD_Payment_Intimation.pdf",
+          "published": "15-Dec-2026 16:03:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "756840162905"
+        }
+      ]
+    },
+    {
+      "name": "Water & waste infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "CROMPTON",
+      "company": "Crompton Greaves Consumer Electricals Ltd.",
+      "industry": "Consumer Durables",
+      "sector": "Renewable energy & storage",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 31,
+      "sector_score": 22,
+      "catalyst_score": 12,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "crompton",
+      "catalyst": {
+        "title": "Crompton wins 5,000-system rooftop solar order in Andhra Pradesh - Solarbytes",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTEEtX2ZBVG1xejJqamtaRXotOFg1T2VFWGtkejhMZnA0VC1DQ2oyUUQ3R0hUMlRtTEl1NE8yWFMzTDlDUEVMQ1pTNjNjc3lldXBGVzhOaFRKMHFjcHY3RDQ1NHhFYVlkeDRkei1IZzFuMU9TVlY5VV85RXJBcVlSSVNOU0w3OE5oM25jbXljMXNCU2hieWNBbVdqY0p4Mmd5N0pLUU8zMlVVMnZHbjdGOXlPLW02QmNqNnZN?oc=5",
+        "published": "Tue, 15 Dec 2026 07:05:30 GMT",
+        "source": "Solarbytes",
+        "summary": "Crompton wins 5,000-system rooftop solar order in Andhra Pradesh Solarbytes",
+        "sector": "Renewable energy & storage",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 3.595508645555556,
+        "id": "2374179df572"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "URBANCO",
+      "company": "Urban Company Ltd.",
+      "industry": "Consumer Services",
+      "sector": "Renewable energy & storage",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 31,
+      "sector_score": 22,
+      "catalyst_score": 12,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "urban",
+      "catalyst": {
+        "title": "Telangana battery storage project gets Rs 10.74bn award - Urban Acres",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43UDZUOWdzRkw4N19IaFA5SUUtc09oZjZaa1ZITXlJTWlaeHZOM09qb19qMjVuOU9WMTk5alpvMHVDX29WM2xVbzF2UTNMMHpkdFlTYkFQeUdaUXZFS1dWSW84Wms3WWhKeUpXd2RCQVFVYk9SUmtsbw?oc=5",
+        "published": "Tue, 15 Dec 2026 07:10:57 GMT",
+        "source": "Urban Acres",
+        "summary": "Telangana battery storage project gets Rs 10.74bn award Urban Acres",
+        "sector": "Renewable energy & storage",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 3.5046753122222225,
+        "id": "530aefd8a88f"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "DYNAMATECH",
+      "company": "Dynamatic Technologies Ltd.",
+      "industry": "airframe structures and assemblies",
+      "sector": "Defence & aerospace",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 24,
+      "sector_score": 18,
+      "catalyst_score": 9,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "HAL",
+      "catalyst": {
+        "title": "India awards HAL contract for coast guard aircraft sensors - IntelliNews",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZHlucnlFd2U5SFU5LXNja1VnQU5vQjhXckhpT2YyZ0xTX0dxUjZ0UVdjWHVJMHV6OF9uVjRiV0hsX0gzZ09yQko0ZW9jcGtsSXBGdEZzNERyaGEzSFlkbXJPdDk4QW1jY1ViTVU1TzNNQW0wWXhVRzVXZHVMbVo0V1p6cC1wZ2h3b3hoRV8ySGU?oc=5",
+        "published": "Mon, 14 Dec 2026 05:42:46 GMT",
+        "source": "IntelliNews",
+        "summary": "India awards HAL contract for coast guard aircraft sensors IntelliNews",
+        "sector": "Defence & aerospace",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 28.974397534444446,
+        "id": "bd28a1e2e075"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "HAL",
+        "role": "airframe structures and assemblies",
+        "relationship": "Manufactures complex aerostructures for Indian and global aerospace programs; a HAL/aircraft-production catalyst can increase content demand.",
+        "evidence_title": "Dynamatic Technologies aerospace capabilities and annual reports",
+        "evidence_url": "https://dynamatics.com/annual-reports.aspx",
+        "revenue_exposure": "undisclosed by trigger program",
+        "mapping_confidence": 4
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": false
+    },
+    {
+      "symbol": "KPIL",
+      "company": "Kalpataru Projects International Ltd.",
+      "industry": "Construction",
+      "sector": "Other / unclassified",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 6,
+      "sector_score": 0,
+      "catalyst_score": 9,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "kalpataru projects international",
+      "catalyst": {
+        "title": "Kalpataru Projects International Limited",
+        "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_500_WebXMLFile_20261215_123904773.xml",
+        "published": "15-Dec-2026 12:39:05",
+        "source": "NSE Corporate Announcements",
+        "summary": "KALPATARU PROJECTS INTERNATIONAL LIMITED has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+        "sector": "",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 999.0,
+        "id": "78d65021f235"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "ZEEL",
+      "company": "Zee Entertainment Enterprises Ltd.",
+      "industry": "Media Entertainment & Publication",
+      "sector": "Other / unclassified",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "HIGH",
+      "total_score": 5,
+      "sector_score": 0,
+      "catalyst_score": 8,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "zee entertainment enterprises",
+      "catalyst": {
+        "title": "Zee Entertainment Enterprises Limited",
+        "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1105_WebXMLFile_20261215_154832208.xml",
+        "published": "15-Dec-2026 15:48:33",
+        "source": "NSE Corporate Announcements",
+        "summary": "Zee Entertainment Enterprises Limited has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
+        "sector": "",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 999.0,
+        "id": "3c1d78a3a73d"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "Zee Entertainment Enterprises Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/ZEEL_15122026154009_SEDisclosure_Whitefox151226.pdf",
+          "published": "15-Dec-2026 15:40:39",
+          "source": "NSE Corporate Announcements",
+          "summary": "Zee Entertainment Enterprises Limited has informed the Exchange regarding Acquisition of 51% stake in Whitefox Z Experiences Limited. |SUBJECT: Outcome of Board Meeting",
+          "sector": "",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "1a265fc3e06a"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    }
+  ],
+  "near_misses": [
+    {
+      "symbol": "FIVESTAR",
+      "company": "Five-Star Business Finance Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Five-Star Business Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_20187_WebXMLFile_20261215_155350070.xml",
+          "published": "15-Dec-2026 15:53:51",
+          "source": "NSE Corporate Announcements",
+          "summary": "FIVE-STAR BUSINESS FINANCE LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "377d05fbe308"
+        },
+        {
+          "title": "Five-Star Business Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_20187_WebXMLFile_20261215_155252625.xml",
+          "published": "15-Dec-2026 15:52:54",
+          "source": "NSE Corporate Announcements",
+          "summary": "FIVE-STAR BUSINESS FINANCE LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "803a65980ec4"
+        },
+        {
+          "title": "Five-Star Business Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_20187_WebXMLFile_20261215_155140511.xml",
+          "published": "15-Dec-2026 15:51:42",
+          "source": "NSE Corporate Announcements",
+          "summary": "FIVE-STAR BUSINESS FINANCE LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "bf2a677f56ce"
+        },
+        {
+          "title": "Five-Star Business Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/FIVESTAR_15122026154634_IntimationonScheduleofInvestorcallDecember162026.pdf",
+          "published": "15-Dec-2026 15:49:53",
+          "source": "NSE Corporate Announcements",
+          "summary": "Intimation of Schedule of Investor/Analyst meetings under the SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015 |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "8a862caabf67"
+        },
+        {
+          "title": "Five-Star Business Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/FIVESTAR_15122026154827_IntimationonScheduleofInvestorcallDecember242026.pdf",
+          "published": "15-Dec-2026 15:49:53",
+          "source": "NSE Corporate Announcements",
+          "summary": "Intimation of Schedule of Investor/Analyst meetings under the SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015 |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "db10f6bedec6"
+        },
+        {
+          "title": "Five-Star Business Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/FIVESTAR_15122026154732_IntimationonScheduleofInvestorcallDecember172026.pdf",
+          "published": "15-Dec-2026 15:49:53",
+          "source": "NSE Corporate Announcements",
+          "summary": "Intimation of Schedule of Investor/Analyst meetings under the SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015 |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "b577208d08c6"
+        }
+      ]
+    },
+    {
+      "symbol": "FSL",
+      "company": "Firstsource Solutions Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Firstsource Solutions Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/FSL_15122026155204_PressRelease_Firstsource_x_MoEngagesigned.pdf",
+          "published": "15-Dec-2026 15:52:14",
+          "source": "NSE Corporate Announcements",
+          "summary": "Firstsource Solutions Limited has informed the Exchange regarding a press release dated December 15, 2026, titled \"Firstsource and MoEngage Partner to Bring AI-Powered Customer Engagement into Enterprise Operations\". |SUBJECT: Press Release",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "dcd9c0550505"
+        }
+      ]
+    },
+    {
+      "symbol": "PNBHOUSING",
+      "company": "PNB Housing Finance Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "PNB Housing Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_14347_WebXMLFile_20261215_153917354.xml",
+          "published": "15-Dec-2026 15:39:18",
+          "source": "NSE Corporate Announcements",
+          "summary": "PNB Housing Finance Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "dc30f156beb9"
+        },
+        {
+          "title": "PNB Housing Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/PNBHOUSING_15122026153544_SE_intimation_Allotment_of_NCD_LXXXI_sd.pdf",
+          "published": "15-Dec-2026 15:38:22",
+          "source": "NSE Corporate Announcements",
+          "summary": "PNB Housing Finance Limited has informed the Exchange regarding allotment of 100000 NCDs |SUBJECT: Allotment of Securities",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "63610409c5e4"
+        }
+      ]
+    },
+    {
+      "symbol": "ABREL",
+      "company": "Aditya Birla Real Estate Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Grasim Industries Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/GRASIM_15122026153455_SEfinalsigned.pdf",
+          "published": "15-Dec-2026 15:35:06",
+          "source": "NSE Corporate Announcements",
+          "summary": "Proposed Investments into Aditya Birla Renewables Limited and amendments in theShareholders Agreement executed amongst Grasim Industries Limited ( the Company ),Aditya Birla Renewables Limited ( ABRen ), GIP EM Star Pte Limited ( GIP EM ), and EsselMining and Industries Limited ( EMIL ) |SUBJECT: General Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "48796f6d4928"
+        },
+        {
+          "title": "Aditya Birla Capital Limited",
+          "url": "https://nsearchives.nseindia.in/content/debt/WDM/palavjain_15122026153029_CP_Redemption_Payment_Letter_December_15_2026.pdf",
+          "published": "15-Dec-2026 15:30:45",
+          "source": "NSE Corporate Announcements",
+          "summary": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "980263887a9a"
+        },
+        {
+          "title": "Aditya Birla Money Limited",
+          "url": "https://nsearchives.nseindia.in/content/debt/WDM/BIRLAMONEY_15122026130407_NSE_Intimation_Confirmation_of_Payment_INE865C14RM6_15122026_Sgd.pdf",
+          "published": "15-Dec-2026 13:04:24",
+          "source": "NSE Corporate Announcements",
+          "summary": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "f321ced92683"
+        }
+      ]
+    },
+    {
+      "symbol": "JKTYRE",
+      "company": "JK Tyre & Industries Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "JK Tyre & Industries Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/JKTYRE_15122026151438_newspaper.pdf",
+          "published": "15-Dec-2026 15:29:21",
+          "source": "NSE Corporate Announcements",
+          "summary": "JK Tyre & Industries Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "2feeb69e8427"
+        }
+      ]
+    },
+    {
+      "symbol": "CREDITACC",
+      "company": "CreditAccess Grameen Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "CREDITACCESS GRAMEEN LIMITED",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_16550_WebXMLFile_20261215_150652803.xml",
+          "published": "15-Dec-2026 15:06:54",
+          "source": "NSE Corporate Announcements",
+          "summary": "CreditAccess Grameen Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "a701fb0b13e3"
+        },
+        {
+          "title": "CREDITACCESS GRAMEEN LIMITED",
+          "url": "https://nsearchives.nseindia.in/corporate/CREDITACC_15122026145528_15122026_InvesterCall_Intimation.pdf",
+          "published": "15-Dec-2026 14:55:55",
+          "source": "NSE Corporate Announcements",
+          "summary": "CREDITACCESS GRAMEEN LIMITED has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "f7e4f17c35e5"
+        }
+      ]
+    },
+    {
+      "symbol": "AEGISVOPAK",
+      "company": "Aegis Vopak Terminals Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Aegis Vopak Terminals Limited",
+          "url": "https://nsearchives.nseindia.in/content/debt/WDM/AVTL_15122026124320_AVTL_SEIntimation_Fullredemp_Notice_Signed.pdf",
+          "published": "15-Dec-2026 12:43:37",
+          "source": "NSE Corporate Announcements",
+          "summary": "Record Date Updates |SUBJECT: Record Date Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "6a3b4da66790"
+        }
+      ]
+    },
+    {
+      "symbol": "BELRISE",
+      "company": "Belrise Industries Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Belrise Industries Q2FY27 results: Net profit up 25% YoY to ₹1,665 million - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTWFQYzZJY3lWazI5bVNGSWs4V3p5eHF3Y0dXZmhXZndNeGVBT0F0NmM1OWJDNnRxbmd3VmhSSXJhZHJKZ2Z2dy1nWlg5TDVtSUZMb1h0elQzMFVPTTl5UTQ4N1QyMHRRMXZDV1FGT3VKQkVYellHT3RaNW9EZ1J4bnpRUFZSdVpPdG9VVFF0Z0FkelpVRjRXQ2YwRC1wMGlXdndXNWxYWldfRHVyc09BTlZjSVI0TFJrdjdZR2hqcVE?oc=5",
+          "published": "Sun, 13 Dec 2026 11:05:28 GMT",
+          "source": "scanx.trade",
+          "summary": "Belrise Industries Q2FY27 results: Net profit up 25% YoY to ₹1,665 million scanx.trade",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 47.596064201111105,
+          "id": "0b2e3bb74f2f"
+        }
+      ]
+    },
+    {
+      "symbol": "KAYNES",
+      "company": "Kaynes Technology India Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Kaynes Technology in F&O Ban List on 11 December 2026 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNlpzc0xvOUs0V3pMb290VzJEUlE4OHlsVlVJNFlwN1FiUlpFYW5ydld3M1VSQXdjWWhtY0tiZkp6aWpSOHBkUXpuRWRWZkRDQnYwSmdWb3hwQ3hoS2dfbHBjTHhBRlQ3QmFKaDF5RmpCdl9ZcDBPX1lMZE43RXA1YXNEOHZFMUkwRW5UdlFXbVhTNzBSY3ladGUtYmhHWFB6a3c?oc=5",
+          "published": "Sun, 13 Dec 2026 12:03:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Kaynes Technology in F&O Ban List on 11 December 2026 Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 46.63717531222222,
+          "id": "25ab6e7ac188"
+        }
+      ]
+    }
+  ]
+}

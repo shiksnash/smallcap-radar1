@@ -7,7 +7,7 @@
     ]
   },
   "CROMPTON": {
-    "fetched_at": "2026-12-11T18:28:09.095455+00:00",
+    "fetched_at": "2026-12-15T10:41:38.974201+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -132,7 +132,7 @@
     ]
   },
   "URBANCO": {
-    "fetched_at": "2026-12-09T15:11:33.645577+00:00",
+    "fetched_at": "2026-12-15T10:41:41.246219+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -277,6 +277,20 @@
   },
   "JMFINANCIL": {
     "fetched_at": "2026-12-14T17:46:31.872936+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "ZEEL": {
+    "fetched_at": "2026-12-15T10:41:34.919197+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "KPIL": {
+    "fetched_at": "2026-12-15T10:41:36.931025+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
