@@ -1,0 +1,856 @@
+{
+  "meta": {
+    "version": "2.1",
+    "generated_at_utc": "2026-12-16T21:35:53.339654+00:00",
+    "generated_at_ist": "2026-12-17T03:05:53.339654+05:30",
+    "universe_count": 250,
+    "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "news_items_seen": 70,
+    "candidate_count": 0,
+    "flagged_count": 0,
+    "direct_count": 0,
+    "adjacent_count": 0,
+    "value_chain_mappings_loaded": 14,
+    "company_match_evidence_count": 9,
+    "source_health": [
+      {
+        "source": "NSE Corporate Announcements",
+        "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+        "status": "OK",
+        "items": 5,
+        "message": ""
+      },
+      {
+        "source": "BSE Corporate Announcements",
+        "url": "https://www.bseindia.com/data/xml/announcements.xml",
+        "status": "OK",
+        "items": 1,
+        "message": ""
+      },
+      {
+        "source": "Google News · Defence & aerospace",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 117,
+        "message": ""
+      },
+      {
+        "source": "Google News · Electronics & semiconductors",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 119,
+        "message": ""
+      },
+      {
+        "source": "Google News · Power-grid equipment & capital goods",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 66,
+        "message": ""
+      },
+      {
+        "source": "Google News · Renewable energy & storage",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 100,
+        "message": "Feed failed for Google News · Renewable energy & storage: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+%28%22renewable+energy+India%22+OR+%22solar+order%22+OR+%22battery+storage%22+OR+%22green+hydrogen%22%29+%28smallcap+OR+NSE+OR+BSE+OR+company%29+when%3A4d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "source": "Google News · Railways & transport infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 50,
+        "message": ""
+      },
+      {
+        "source": "Google News · Industrial manufacturing",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 121,
+        "message": ""
+      },
+      {
+        "source": "Google News · Healthcare & pharmaceuticals",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 106,
+        "message": ""
+      },
+      {
+        "source": "Google News · Data centres & digital infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 11,
+        "message": ""
+      },
+      {
+        "source": "Google News · Water & waste infrastructure",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 49,
+        "message": "Feed failed for Google News · Water & waste infrastructure: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+%28%22India+water+treatment+order%22+OR+%22sewage+project%22+OR+%22desalination+India%22+OR+%22waste+management+tender%22%29+%28smallcap+OR+NSE+OR+BSE+OR+company%29+when%3A4d&hl=en-IN&gl=IN&ceid=IN:en"
+      }
+    ],
+    "collection_stats": {
+      "raw_items": 745,
+      "deduplicated_items": 163,
+      "india_relevant_items": 70,
+      "irrelevant_items_filtered": 93,
+      "stale_items_filtered": 582,
+      "exchange_items": 6,
+      "google_items": 739
+    },
+    "warnings": [
+      "Google News discovery had 2 failed/empty sector queries; see source health."
+    ],
+    "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
+  },
+  "score_guide": {
+    "sector_score": "0-25 opportunity score: volume 0-7 + source quality 0-5 + breadth 0-5 + recency 0-4 + momentum 0-4 - negative penalty 0-10. Higher means stronger, fresher, broader and more credible positive catalyst evidence; it is not a probability of return.",
+    "candidate_score": "0-85 before technical analysis: sector 25 + company catalyst 25 + financial quality 35 + risk penalties."
+  },
+  "sectors": [
+    {
+      "name": "Defence & aerospace",
+      "score": 18,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 5,
+        "source_quality": 2,
+        "breadth": 4,
+        "recency": 3,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 17,
+      "positive_count": 4,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "India's Defence Strength Powering National Security through Self-Reliance - Press Information Bureau",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
+          "published": "Wed, 16 Dec 2026 12:56:44 GMT",
+          "source": "Press Information Bureau",
+          "summary": "India's Defence Strength Powering National Security through Self-Reliance Press Information Bureau",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.652594348333333,
+          "id": "db1cb0b550ca"
+        },
+        {
+          "title": "GRSE Organises Mini Marathon, Cleanliness Drives and Tree Plantation Under Swachhata Pakhwada 2026 - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQem8xVkRtdXR4QlpFdGRvQlFxaWd5Y0FuT25paEJvZXF3NUhLSnVBVmV5WmtFb3hQN001U2NfUnNwU3dNM2huTXJRMjJJRFR3dHBlWm1zVDE2QS1tNVk3SG9CWno3X0tFOVFwOVhvQ1c3bUVxYlFYUmNnSGNUcTczVGJMM0R0THFVeTBVamFuWjVSeUVKQ0EyVGV2V25ELU5ST2lqS1dvMjN1WHE1Zl9YbFBpdw?oc=5",
+          "published": "Wed, 16 Dec 2026 11:40:43 GMT",
+          "source": "Indian Masterminds",
+          "summary": "GRSE Organises Mini Marathon, Cleanliness Drives and Tree Plantation Under Swachhata Pakhwada 2026 Indian Masterminds",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.919538792777779,
+          "id": "691bc837bb3c"
+        },
+        {
+          "title": "Itcons E-Solutions wins Rs 14.01 lakh order from Indian Army - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYXBXSGJ1X3JmbWFtdWk3RnFqVUlZYUlmMjUwaGwwYnB2UElMekRZRklyTFNKUnlDMVlCaE1yY3VDVDBTRU5IY09NdWdqMjY1SGt1X25pNWhLX2pOLVctR0FpZ1l1dnRmRHg0eVhIbEJ0NU0wNTVicG5iQk9nVmhWYUg0SmloMVd1aVNLdXZiN09yN2paUWdzY3VNbVVSeXN3aEJkZFoxNE5oQUJhNk9yMlgzUVVzaFhKQzRLR0JseVdHcE0?oc=5",
+          "published": "Tue, 15 Dec 2026 22:29:28 GMT",
+          "source": "scanx.trade",
+          "summary": "Itcons E-Solutions wins Rs 14.01 lakh order from Indian Army scanx.trade",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 23.107038792777775,
+          "id": "d978a0d9fa1a"
+        },
+        {
+          "title": "UK Ministry of Defence tests industry against 30 warfighting priorities — UK Defence Journal - UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQWxvQ0s0V2lyR1o2Qkc1M0tHNVJHcU9jUG9tWmlSdjVMbm1FQmxBaVRCQVdOQjB3NUd1SldHLUhyR1JVNDk0dWhpMDFTSUhWR3pJQ2lrcmFSX0Y5R2I5QjU5ZmlfVTRnQnVNZ093Xzc3QjIzTDZUMmZQc2F6c3JJaVFPOWVUNGVVMjZ2aGgxbnRiZVRSNkJsOFFhMkpXWkdZUGJfU0lHbHNkWVNoU09TSEpaWU00XzFYVGFKX1NuNA?oc=5",
+          "published": "Tue, 15 Dec 2026 16:33:17 GMT",
+          "source": "UA.NEWS",
+          "summary": "UK Ministry of Defence tests industry against 30 warfighting priorities — UK Defence Journal UA.NEWS",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 29.043427681666664,
+          "id": "1fab6ee21af9"
+        },
+        {
+          "title": "BEML NSE:BEML Appoints Two Senior Leaders in Key Roles - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUlld0R5ZnpOV1R6MXMzZTlzTjZQMUxnMFBIaWR1VFM1a2pXbnJwUFdVVWxRUjQ0RnRzS3ZKd1o1V2pBbEdSaGJUekZPeUtHZnlDN3BmZ3F4bmN6Mk8xQjZEMHNXTGE3el93UWVRc21ySThkWFB3RHhrdF9OMUtxcjZDSG9CMXN4OTZxcG5LaDRyMDFULXhoaHEtUjY5MEZpU2pqcmQ3b0wtV2ljY1lnSE51bDhiNTNy?oc=5",
+          "published": "Tue, 15 Dec 2026 15:30:00 GMT",
+          "source": "Kalkine India",
+          "summary": "BEML NSE:BEML Appoints Two Senior Leaders in Key Roles Kalkine India",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 30.09814990388889,
+          "id": "d9d2071705a5"
+        },
+        {
+          "title": "Truck driver's sons built Rs 20,000-crore drone business: How Mishra brothers took Raphe mPhibr from... - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQM21MUThvM0c4S1dxSzE4OENpTUNVbjBqWGNaUnp1OHJoU3JsR29ZeldHRkpmY1JsYjRTczV4ZHpac25YQkZHWVNQcFNoWFNFaXdJNDRTRmNYcElPdnlSX2MyV1hTZ1hGUi1CRVdVWUpEdFlybzNsTmxaOEFLVndaVjlXRV9MUTZyV3JrTVNvaE5JZTZnS3ZyNTBEWFc3UnlmVHNBaEMzNW5UMEJLTWU5ZU9XNS0yS29qek5GYS1jYTU2bkhyNzdnOFJlaG5WVUFLc1NPVXZ4NHNSbkwtQklpeUpjMUpobHFqRDhQcjdTZm94NGlnRGNPWC1fbnQydnNycXdmSDUtWWF4TUJTcjc4Smc2V0xhSFNxUkY00gGgAkFVX3lxTE9WZTBKUE93WDEtYjFjYjhpUEpaU2tYZVJ0MHFDV0YwTDdQeDJMOTE3aGlNVTB0SVgtU3FuejZhRzUtYk9GR0NGVkNTVjRpT1hGeDNrOEpDUTgyc2x2ZXlJZkhZX0dEc1dJcmtxN1ljbTYzWExwYjItdklxc25WUXo3VUc2dUdlT3lEY0NPZFMzRXZOa2EzXzkya1dPTkRldi11UUhIT0FId1Q4TWFFbDNCSVp5X3FPTEdxTm9KUUNpM0YxZTFBMjlNTXcwQ0F0NVpvbXQtaWtkVkQ1LTZ6dkdqTGdTSG1mcmYxdGs0NVFwcjJINkJvZWtmMF9ScGhKOS1ub084ZFB0dmhHLW94UE9hSllVZl9RX0xneXBhdkJWOA?oc=5",
+          "published": "Tue, 15 Dec 2026 10:05:39 GMT",
+          "source": "Moneycontrol.com",
+          "summary": "Truck driver's sons built Rs 20,000-crore drone business: How Mishra brothers took Raphe mPhibr from... Moneycontrol.com",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 3,
+          "age_hours": 35.50398323722222,
+          "id": "2c6c02812df4"
+        },
+        {
+          "title": "J-35 Stealth Jet Seen as India’s Biggest Challenge - Times of Islamabad",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNU43bkRaU0pzLV83T2ZDVHU5Zlc5T2xXbFdSYzJYSDdJR0l3WDBRdXV5cUV4dlViN2Nmd3htT1B6UmdFNDBmRDN1b0hPWjNZLWFiam5PVGFpQVNPSDAydWpqZWVpS0NGM3JCZWo5TWtwdm5JaUE2ZzU3Z3psbTdKVzhzendhR0JuV2cxNnVmWkRTaEQ1?oc=5",
+          "published": "Tue, 15 Dec 2026 09:34:24 GMT",
+          "source": "Times of Islamabad",
+          "summary": "J-35 Stealth Jet Seen as India’s Biggest Challenge Times of Islamabad",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 36.02481657055556,
+          "id": "e3354a6818e1"
+        },
+        {
+          "title": "India: NSCN-K-YA Sustaining Insurgency – Analysis - Eurasia Review",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXlUV1RzVEZUSWNfOGdJWVF3VUktaGpRR3RtTi1LbXpjQlczM1VvekZaU05Ia3ByLVc5WHpucU1faFlSQVJleDJ1S2JEbEpFaWNHTzg4OWl3ejcxWW1fVW93ZUFRZV9IR0ZQa0stSjRIczVXLWFlNll5dXRRU01RZUpWemNuT0NyYnpBdnhNbw?oc=5",
+          "published": "Tue, 15 Dec 2026 04:25:47 GMT",
+          "source": "Eurasia Review",
+          "summary": "India: NSCN-K-YA Sustaining Insurgency – Analysis Eurasia Review",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 41.16842768166667,
+          "id": "1b2983681fd9"
+        }
+      ]
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 15,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 4,
+        "source_quality": 2,
+        "breadth": 3,
+        "recency": 3,
+        "momentum": 3,
+        "negative_penalty": 0
+      },
+      "evidence_count": 18,
+      "positive_count": 3,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTdzeDBROUhiUVVwdnJIS2tLMXNnV3pCZ01CeXpkQ2RqNEdqb1lObk9TQnZ4b080bkNGQ0trbUdPRGlNQUlZZmdFQ1VzRjNvd1BXVlBuRkJNWnBxbHZFVnBqNnozNk9PbWkwVlZVTDExbElucDZpamJXWGVQVTF0Qks3VU40dmRFczZzeG1ZemNRMVNiQ0d5OTR6MnA0OExMOW9mZXRWbGh3MC1fdTc4ajJTRFM2OGx4bDVNSWZDQQ?oc=5",
+          "published": "Wed, 16 Dec 2026 16:20:45 GMT",
+          "source": "INDIA New England News",
+          "summary": "Silicon Valley Looks to India as Major Hub for Technology Manufacturing and AI Infrastructure INDIA New England News",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.252316570555555,
+          "id": "2700d551fa0b"
+        },
+        {
+          "title": "India Emerges As Silicon Valley’s New Tech Powerhouse, AI & Chip Investments Reshape Global Manufacturing - Free Press Journal",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPei1nWlVvSVpLRHVRTXU3VWJrazFJSl9tTXkzeW84X1pQSG9ITGtWbmRyZV9seDVQakhrY0c4M01HSnNVYmExNWk1TVYxa2ktSFVXWVV3cWhjOXp4NU1UWGU5S2EyQ0dTa3RaNDJZbkFaNUpPdm1SZjVyNkYtcGFaeHpBQUNPQlVuMW9GQ1ZOc2stOUdINXlyNDRYOERlR2VsbjU4X0xVQXBsR1ZzekRvdmZUMmpJc0EzdVpyMXVwaklJVzIwLVlSZDAwa01iOFpQRkQxb3pSS05pUdIB3wFBVV95cUxPT3BMb3BiT3FLVFhjWWtBNW5ZbmpNTU1JVXNqLXpSUkFOc192SjliZGhzeFpWcVNIS2l4WnlSTzdpcmtDRUVlM0VQNzJybEhXWW41UDYza1NGdWxxM0tOSzI0aHlnbzZVYldvV0pSR2pDcUxBbHg3N3hNRTRmS3JaLS1GYzMzMThvMjg0a214VldhUE9Zejc5ZFdGVzdkbHFnM2tBa0lUVTNSZnhUUFVoV2pTa0JOczVRaUdxOTc3bWpOYjE4MnpWMjN4Qk5YU1hNNmh5ODJMdGpnbGpFdnhn?oc=5",
+          "published": "Wed, 16 Dec 2026 11:15:23 GMT",
+          "source": "Free Press Journal",
+          "summary": "India Emerges As Silicon Valley’s New Tech Powerhouse, AI & Chip Investments Reshape Global Manufacturing Free Press Journal",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.341761015000001,
+          "id": "dae5bd595c36"
+        },
+        {
+          "title": "Tata Elxsi Collaborates with Philips and Tata AutoComp to Develop AI-Enabled Diagnostic Imaging Equipment in India - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYjE1WTJ0dmVremVGYVBVRFkyb3lhbGFMVGVaamQ5MVRvMXQzV1lTakxiaXk1d2ZaNENJaEdFU3YycE9QcnV0akNPUW1TSlhkWUdMekdENG9lZjdJZDJvY3NFWkxIcG1zM2g2SWotR19zc0N4SlpCYmtZaWo5czR5TVplbEozY3ZEM3laQWJ2X0J2THk5SnppVE5fdHVyT2FkR3plTUZ6ZGNRUzU1UFJPdFQtQnBENTVWamZndEE5ckpOZ2gtNF8xT081ajJDQXU0a0I2VzV2ZHJTcThOc3NsZDFuYXlPRVY3T284TlZiZWNYT0E?oc=5",
+          "published": "Wed, 16 Dec 2026 07:31:00 GMT",
+          "source": "Kalkine Media",
+          "summary": "Tata Elxsi Collaborates with Philips and Tata AutoComp to Develop AI-Enabled Diagnostic Imaging Equipment in India Kalkine Media",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.081483237222223,
+          "id": "bce6a2dadc0b"
+        },
+        {
+          "title": "ABB to invest $200 million in European factory expansion - Manufacturing Today India",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZDQ0YlN0X2tSRkRjdHZHay1MZnRhWFFxYmJBU2tELXRpcmFOR3AtUExDQ2oybFRPLVBsN3pxbm4ybzlGamRjYnBoNEVCS1p4RTZpSUk1ckVPVVZXUkw2RnNHVWhMWF9rVTh3VFV1QUFVVGdlSTFGN3otT2VSYU5CNkx4bUFMaG9weHdmSUlRN3ZyZ2huYWlVNW1ROA?oc=5",
+          "published": "Wed, 16 Dec 2026 06:14:21 GMT",
+          "source": "Manufacturing Today India",
+          "summary": "ABB to invest $200 million in European factory expansion Manufacturing Today India",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 15.358983237222223,
+          "id": "4f9d397e5f75"
+        },
+        {
+          "title": "Tamil Nadu Secures Rs 12,300 Crore Investment Commitments in London During CM Vijay’s Visit - LiveChennai",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93TnJkM211SmNzRFUybWFkZ0RyQ1JRb3V3Vlo2WHQ0Yzc3MzZfMDA3blFwRXQtWmFjQVFKd3Z4TDBvTDBMc19XaW1KV25Dbkx2d2ViclBBM3NFd0lULTlyWFlUWnJaVDZxckhUZ2RzLWczWGs?oc=5",
+          "published": "Wed, 16 Dec 2026 06:05:05 GMT",
+          "source": "LiveChennai",
+          "summary": "Tamil Nadu Secures Rs 12,300 Crore Investment Commitments in London During CM Vijay’s Visit LiveChennai",
+          "sector": "Industrial manufacturing",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 15.513427681666668,
+          "id": "d74e8a86dd77"
+        },
+        {
+          "title": "Top 10 Best Industrial Gas Companies In India In 2027 - Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeC1sQmgwY0RRVnVrMHVvMnBsbG92aXhYd0g0b05idXFidWNzUEFxZmZWM0hfTjl2VXBuX2JOdG96UE9MbERIXzkxOGMyYUJWSFZXMHg1ZEV4TFBjZXhXcmJMZlR0VEd1OFZ0SXNPSU9KSDJxSjhzeDhPVm1BUS1MaHl1Z005TE9HUGFQcmx1czRfUFU?oc=5",
+          "published": "Wed, 16 Dec 2026 04:51:12 GMT",
+          "source": "Inventiva",
+          "summary": "Top 10 Best Industrial Gas Companies In India In 2027 Inventiva",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 16.744816570555557,
+          "id": "d0bd1b3a27b8"
+        },
+        {
+          "title": "India entering new wave of South Korean manufacturing investment: Dr. Kyunghoon Kim, KIEP - ET Manufacturing",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeUw4TU9rci1RUXU1ckwyT2VLMkNXTi1kUFhKTkFEaHJGcUZoT2ZHUHp4bWEtdWRybHVCdmZueFQtOTBneUZNVnhpaEdMZmluck5NWkNZZTFxdW5yaHZtT2R2RzVGMWxTdURJR3dTRHduMTZlUVEzVlk3YTh0bGt6eVYydHZCVlZaNzhzUEFaaXlLUWREOUE1dHZqUWhJZWRyYm12d0tFNUVaNk96TnZjRUlrYmZaRkNBRHdGamdpaWdJN0g5a0k5R3dVTzNPQzZKWkF6OTFWaHZmc0NEQ1hDWFNFUlZmVzJIU3BSbkx0U04yMG_SAfgBQVVfeXFMTVA4c29SOTNnaVJsbm9xc2NzZWNJYVN2dHZ4Q1BiOVlnMGI1SDdFSml2cmR4c1pycWZ0TE00ejdSS2VIVmdCWUNjcEx6dlNlYXN4V0RKMHExTXF6S0FMclNXWG8ydlZFMDJZdXB4anZZMkpDRTRCU3VIenNBNFZ0ZWU3NFdhbzRObEtYRUkyMHJUd1BQNkRWOE9SeUg5Z1Z4X29kVDUtQzRJT2ZidTR4VzlPRHZNU0NVcGxhWndZUXpnMUljcld5X20wTlFOQjdwZk13RVA5bU9waUNpNlRwU19rT1VCMFRweXloMWcyX2pqRjZhblZWZ3o?oc=5",
+          "published": "Wed, 16 Dec 2026 02:02:38 GMT",
+          "source": "ET Manufacturing",
+          "summary": "India entering new wave of South Korean manufacturing investment: Dr. Kyunghoon Kim, KIEP ET Manufacturing",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 19.554261014999998,
+          "id": "73015288ac87"
+        },
+        {
+          "title": "Rajnath Singh Urges 7 DPSUs to Boost Indigenous R&D, Advanced Manufacturing and Global Competitiveness - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRXVDlidmZieWhJVFBTWEk1ZG9SY0hCNFR5dG5xYmtucGF3MnhGREJDXzJJdlNVb3BMTGJ5VHZjME5vQkU2QXhuRkdXNTRqa2s0RlRkOXhVNFdHQ1J3U3liWHEyYmJERU5FNHVVT0d1cDNHV1ZFUU1PRVE5WWVlTU40Tld5SmV0X0xOZXRlOVJrcWs3SWpSLU8ybXBVZXdJT2RjWm9jbExuMi04Yksyd1RoM1N3Qzg?oc=5",
+          "published": "Tue, 15 Dec 2026 22:17:24 GMT",
+          "source": "Indian Masterminds",
+          "summary": "Rajnath Singh Urges 7 DPSUs to Boost Indigenous R&D, Advanced Manufacturing and Global Competitiveness Indian Masterminds",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 23.30814990388889,
+          "id": "6592f9befd6d"
+        }
+      ]
+    },
+    {
+      "name": "Power-grid equipment & capital goods",
+      "score": 11,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 3,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 4,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 7,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Atlanta Electricals GETCO Order Rs 305 Crore Power Transformers - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS0ZCbkRNbTVYRWk0T2pITEdKRE0tVjIzVHFwVWhwMVhmWU5Mc1B3a3d4STRtWmtNWGtXS19FVFFDZnBwMWRHN2t6c2FpTUFBZXluaTR2c1RVS3JSWFZ6ZDhHZzBKVDM0Q1A2dkVESk0tMDVWd191SDBMLWpXbG9jUWdmOGhJVGgwbHAxYVlNR2kyT0dnMHoyS09obEI4R3dWY2VOUkVlTzhfRkw1RHdFWG9jWlZQRmRwamRSXzRQWjd6bmJocDc4T1M2T2JVOXd3c053?oc=5",
+          "published": "Wed, 16 Dec 2026 16:41:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Atlanta Electricals GETCO Order Rs 305 Crore Power Transformers Kalkine India",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 4.914816570555556,
+          "id": "d090550c71bd"
+        },
+        {
+          "title": "G20 Summit: PM Modi Calls For Global Push On Clean Energy, Grid Equipment And AI - BW Businessworld",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjVNd2ZnZnhpZDRwQ09fcVBQa254UlhSZ0pTaTZmdGtKRzFvR2wyc0VKRWI5NUNrRU9kbk11MXJEOTNBT0ZwMFZLcW1iQjV5T011Nnctbm54VzB5ZExzS0tzNmhRTi1HSVk4SkhuejJhZUJQTUZMV0cybGV0VkNIMW5ZV1dhRFZvMFRuTThMZnFoYWhMWjlLQng2bFlqcmNuR0RiankwTVdoMXZ4NVVTYmZnWFVVNy1keklsdlJjbw?oc=5",
+          "published": "Wed, 16 Dec 2026 13:21:03 GMT",
+          "source": "BW Businessworld",
+          "summary": "G20 Summit: PM Modi Calls For Global Push On Clean Energy, Grid Equipment And AI BW Businessworld",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.247316570555556,
+          "id": "8be2c0bc97db"
+        },
+        {
+          "title": "Modi proposes clean cooking and grid equipment initiatives at G20 - Goa Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEx1STFVX3dpeHllM3pfaFFxc2ZDYVNCV3hUMVFvbjA1QS1hZ2JiblZjdXYzWlRqbWJ5RW1RZHMwdkx5eDJUa180TmM4eG1aNXJSQkdRdTBVZUJNUnl6aUltVVhLRGlFRmRRTkQwSjQ3VDFGdFhhY3JFQVFlUnBRZmp1RUhKMXJkV0VrVk1yeElZZzZCdEE?oc=5",
+          "published": "Wed, 16 Dec 2026 04:03:26 GMT",
+          "source": "Goa Chronicle",
+          "summary": "Modi proposes clean cooking and grid equipment initiatives at G20 Goa Chronicle",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.540927681666666,
+          "id": "7a942c1e31e0"
+        },
+        {
+          "title": "PM Modi proposes G20 clean cooking partnership, flags 4-year transformer delays - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTWd4Y2tUblJnV1FNMnpmSGtrSUpXRk9FY3lTeUFCYllSTFhrd1RudUZfQmJBYjJJNThldENHb0pSeFlXT3ZKX1BEcjZrTGNkZUdfYXhzaF9oX1BXVEI0dEpVUTZHYVctZmxHSHJacHZYM2lPeDdMSEVwQ2Q5b3NjOG5nQzluanFhS2FhNUlSQjZaSWRsUkRVdEI1Zk5hNjNORlpPZDRGbE5abS03b3VRcHUybXQ1SjBpYUd6OHhJV0piLUtRYkZVZUlEZVZ5TkVFT3RCTnltcEpBYWtxdjhtaVdkUDBjUGPSAecBQVVfeXFMTU1neGNrVG5SZ1dRTTJ6Zkhra0lKV0ZPRWN5U3lBQmJZUkxYa3dUbnVGX0JiQWIySTU4ZXRDR29KUnhZV092Sl9QRHI2a0xjZGVHX2F4c2hfaF9QV1RCNHRKVVE2R2FXLWZsR0hyWnB2WDNpT3g3TEhFcENkOW9zYzhuZ0M5bmpxYUthYTVJUkI2WklkbFJEVXRCNWZOYTYzTkZaT2Q0RmxOWm0tN291UXB1Mm10NUowaWFHejh4SVdKYi1LUWJGVWVJRGVWeU5FRU90Qk55bXBKQWFrcXY4bWlXZFAwY1Bj?oc=5",
+          "published": "Wed, 16 Dec 2026 02:56:00 GMT",
+          "source": "The Economic Times",
+          "summary": "PM Modi proposes G20 clean cooking partnership, flags 4-year transformer delays The Economic Times",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 18.664816570555555,
+          "id": "8b04353e0bda"
+        },
+        {
+          "title": "Ensuring energy security for a country as vast as India is important for all humanity: PM Modi at G20 leaders’ summit - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTUZ0SlB5d29sck9IZUpidjhtb3R1QWpsa1lPdUN2dGdLb1J0azVUNm44c2EyR1RCWk44dGs1OGtHajFLN2dhcXRQaDR4OUR4dXlHN1FJMXVSUWJHVk9ubmJjU1IxWVpLWUxJcWtWZXFaMk4zSFhZOXBPNE1pVV92LVA2Qk9JcEEtUkI0VDBRbFAybUVrVk11VHUyNjN5SFBucld2WEVkYXgwUdIBsAFBVV95cUxPZVh0NWp2N29nS2dNU1htaFRsR3JVYUNnTVNrU05QaG0wZFdES1paUmpSVDIyZllHSGloc3RpRFBNMnBXMDJ4SEppTHhzUXFNZlFQbk9vWWFMTlF2ZjFBazljYTRTdEE1T09ySnk4Z3ZWU3dlOWJOSnNGMS1rLXNaR2w3d0tNZzNDb2ZzSUhVVmJ4Z3Z3VHBvT1ZPSzNsZWx5TUJpQW0tN0lsRWpjblRaQw?oc=5",
+          "published": "Wed, 16 Dec 2026 00:43:35 GMT",
+          "source": "The Indian Express",
+          "summary": "Ensuring energy security for a country as vast as India is important for all humanity: PM Modi at G20 leaders’ summit The Indian Express",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 20.871761015,
+          "id": "8053519bc407"
+        },
+        {
+          "title": "PM Modi Proposes G20 Partnerships on Clean Cooking, Grid Equipment and AI - DD News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRndwNVI4NG5pREtXZEtfVTZCeFg0eVlLUUlyZ0ZJdWNFMFl1cHBKLU1odm9aQmNWNE5mejFKWnV4SUdPYXAwNGJrZHUtRGdrWG1ScjdPN25zV21OUlpRaEtqc082QzQ3RlFXdzdtMV90Y0xxb0JsTHgwam9EUGM5cWZuVUxab3c3NmRscENpQWFJdjlsZ29ZUmg2TUlPUXc?oc=5",
+          "published": "Tue, 15 Dec 2026 20:07:42 GMT",
+          "source": "DD News",
+          "summary": "PM Modi Proposes G20 Partnerships on Clean Cooking, Grid Equipment and AI DD News",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 25.469816570555555,
+          "id": "d3b07b7fa9af"
+        },
+        {
+          "title": "PM Modi's Big G20 Energy Push: 100 GW Nuclear Target By 2047, Clean Cooking Alliance And Transformer Supply Chain Plan - The Daily Jagran",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXNKRzBOUVZhQnVLTUZxVk1pUlYyN29SSFlMaFFBQTBzb18xRnlWNWxkbmE2UVpvemVIRzVtY2w0QkQzOU9RaGdrVWQ0dUJ4dDdGU0xpWmVjbVptekpLNHJtSGJjOGI0YzBsa3M3TEhwQ0p2LUNVWTBfT0tPOFNlWTVqM1kzSHRjNEk3c3RrWkFMUGxZTnNKekhoQk5GbklZRWNrbk5LVzNMY3FNeEZ3b1A5Z1Byb29leXNWS0FTMEpUbzROejl0b1hPUnVRczk1bi1XcdIB2wFBVV95cUxNLVdlcnhLekdrM0JnaWNLRDMzZkR6WHNibWt2NWFvbm9JVjdmN2ZScDYyQzRaempKbG1HU2tFT1BhV28xYXBHNVlmTEFsMVVBeDQ2VVZVdmhiUWhlSl8yM2tJa0dnTHJQQloydkU3YXhfQ0MyQnZ2TUwzYzg4Y2dYOFMxWDhYMURRd2pQUmsydHgxc1ZtM195T3F1cHRtb0F0UnQ2OXJub1JEUi1RS2RpZWFzQ2x5MG9FWkRORVJQVEhDRHlmbC0tNjhzdnAwU1paWDVuUHplY1c5XzA?oc=5",
+          "published": "Tue, 15 Dec 2026 18:35:00 GMT",
+          "source": "The Daily Jagran",
+          "summary": "PM Modi's Big G20 Energy Push: 100 GW Nuclear Target By 2047, Clean Cooking Alliance And Transformer Supply Chain Plan The Daily Jagran",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 27.014816570555553,
+          "id": "a10d35a08ce8"
+        }
+      ]
+    },
+    {
+      "name": "Renewable energy & storage",
+      "score": 11,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 3,
+        "source_quality": 2,
+        "breadth": 2,
+        "recency": 2,
+        "momentum": 2,
+        "negative_penalty": 0
+      },
+      "evidence_count": 5,
+      "positive_count": 2,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Beyond EVs: 4 Indian stocks that could benefit from the battery storage boom in 2027 - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNXlNTG9oUG5laW5oYTJLbzZ6OGV0bnp3OWtRc2U0NG5CVlQ3WHVkcmtQdmxRc3lBVDEwVnVYOUtickdjaXpKd0VWQXJpb01iUDZlYV9xN3pKYmhvY0JiZmpoaWNPWHRrdEpuQmxMVDJfMExQNEJPSGpwN1UxZjliMGh0MjJmRm1qSkFlWW1wR1VwY2NpMUN1R3BKMFowQ1dyU1dGbGR6c3FnTXVlU1pJTjFZRk5jVHgybUYya3VFcmpmQi1SRl9rekQzQUdBWmNKN0ptT1dQQWVkUFc0X0dOZ1l4TWJTenp0X05ITXF30gHzAUFVX3lxTFBxdnZ2MjdkdXVhSllQbTNmOTF5WTI5bzNCX3kzZHE5bmtxckV4eGc0LTcxMnpxRnZfY2tIRFBWU1FMZmFZMVVaNWZNRWo3YmQ3TGppb2JKcEp0NDhwN1BoOXVUNkZ4UkZpcW9SSUpiYW1zaC0zWXZmUzJUamE0MFN6RmJtVzduOGtsZ012c3FzTVlIN1NaUHVycVZOSHBTMnhhdzI4bUxZdnU4WVNWMk5VX2VEdlJacWZCaVh2elNoRDUyNlAxS0ZTTmhLX3lhUEZ6c3laX3QtVVlwSUVkSjYxT0lZcG5DbzUyUGFJNUdHQXZsYw?oc=5",
+          "published": "Wed, 16 Dec 2026 06:28:56 GMT",
+          "source": "The Economic Times",
+          "summary": "Beyond EVs: 4 Indian stocks that could benefit from the battery storage boom in 2027 The Economic Times",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 15.115927681666667,
+          "id": "fa2133ea9aae"
+        },
+        {
+          "title": "Pace Digitek Limited wins Rs 1,073.74 crore Coal India BESS order - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYjQ5ZkphNURmaEVNdzJfT2F3YlNtR0YzOEc5VktVM1h2b2JDdFdnRFRFWExySmRrT0F3RjdmOThlczBOQi1zdmxqbFBQdmRCOFgxSDk3YjZoUXMyd2hnSmNvTWNITjNSTlAtdTk2aFZQTnlLVVlBb29MMFUxTEs2M2xZZnl0WXB0WUtidlladTdjbEZM?oc=5",
+          "published": "Tue, 15 Dec 2026 08:37:11 GMT",
+          "source": "Multibagg AI",
+          "summary": "Pace Digitek Limited wins Rs 1,073.74 crore Coal India BESS order Multibagg AI",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 36.978427681666666,
+          "id": "40a1109277a6"
+        },
+        {
+          "title": "Coal India Announces Winner of 750 MWh Battery Storage Auction - Mercomindia.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdVlTWU82MTEzU1NzMktaR05HbXdjTGExcGJyZEJYM0p2YzZ0ZWNrVHR5SzVrSnBhUEkyM0VmQ3RiM2drVVNwcmFhOEtENHVIeWM3WDNaY0Ztc0ZTUVpZaG1KYWZwM3ZiNmpmOV8teHVZVy1oemxSeTY0SGZrVmpsMVh1TDgydVpzcjZKZGpsR0NrSWdn?oc=5",
+          "published": "Mon, 14 Dec 2026 10:36:50 GMT",
+          "source": "Mercomindia.com",
+          "summary": "Coal India Announces Winner of 750 MWh Battery Storage Auction Mercomindia.com",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 58.984261015,
+          "id": "1900a431748e"
+        },
+        {
+          "title": "Lhyfe gets €21 million investment from Messer for 4 green hydrogen plants - Indian Chemical News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekRtSml0dW0zNGsxeVpNWHY1VmM1MTd4QVRLRnR4YTBsSmVBZHZOTVp0SkxwTmpYSVlZR0xOR2Y5elJuS3VFNV9ETTA0RXBsVHc1dHJWLUxDTjJUblkxVUFlZl9jMVBFaXJWRG9zN0dIQ0RlM0F5YkozWVFpZllDVG1xRHdYdUdESkd3ckszYU80bTlZVUcwVHNpNEZQcFFkWEtjR0FfMHFGX3hSOU5WcjI2ZGsyS09OVllONkxvY9IBxgFBVV95cUxOWlJZMTk2aGNSdVBEcXNfU0Z5WjFzNE5JYkdqZ3BSVTNMTlRyNUNsS25tZFBRSDBQLWtHZmZjdU9SeXA4WjhLM05DbjYwX21ONjJua190Z2k2aUtRR2JObEJQc2dITk5TNVI0aEk2VkFPTERoVlQzWXVwcUVxbzZ0VGdoMFhUX18wTTR6SThFNzFOeEcwZXY0SDJ0ZVdaQjFEWWl0Y1huMTdoR29ud2l4emZYQXlYb2NqbU8xcU8yQkFCTndfdHc?oc=5",
+          "published": "Mon, 14 Dec 2026 09:49:04 GMT",
+          "source": "Indian Chemical News",
+          "summary": "Lhyfe gets €21 million investment from Messer for 4 green hydrogen plants Indian Chemical News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 59.78037212611111,
+          "id": "2d3da9b8239e"
+        },
+        {
+          "title": "thyssenkrupp nucera bags 150-MW green hydrogen contract from Repsol & Enagas Renovable - Indian Chemical News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcm9IN1ZlVzk2SVlfbWhDVG56SW1CUk9GNXRxazlFR2hXMUFvb2dBb1BxODlMUlFBM0dLMW1Ma3Y1WGkzbG85UV9DTGgybmNhaUwyNE8yeU5sZlMwMTd5XzhnVjFudjViV3RYa2U3NHlyUHpMN0xZd0xaa1huSkM0VTQtV3Y0UXozaWJmcVVCN1huaGNycU1JOWRjS0VlOTRlU0NOeThlQnZOZEh4MHJCZjN6SFZaVEQ4UGRzc0M0eTd0X1pud1dhcEs1cndZdTTSAdYBQVVfeXFMT2llTmxjT2JTR3ZIQms4bVp3YzFVaERxY0x6MHU2Y2hxQWhBT0kxS1dMczRRcWhYWUdZTWEyazctOWVsTUxvUG9KYnUwaHd3azAydEprRDlKOGJrTnRDdVAtNGMxenEyNEpFNkprQ3dsSjRxb0tjV1czbzdCbmVobDJvbmV3b2xPWFMwOGFkM21FNmRxRHk1a2dVeEVxREZienFjMW11QjMyWWdJbExPVXlNYTlhYmpHcmp4a1pLeHhBZUE5RFNKVVdQeDdNc3JPNEFxSTdWUQ?oc=5",
+          "published": "Mon, 14 Dec 2026 09:10:35 GMT",
+          "source": "Indian Chemical News",
+          "summary": "thyssenkrupp nucera bags 150-MW green hydrogen contract from Repsol & Enagas Renovable Indian Chemical News",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 60.421761015,
+          "id": "697cf13b8f1b"
+        }
+      ]
+    },
+    {
+      "name": "Electronics & semiconductors",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 16,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "TMC TRANSFORMERS (INDIA) LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMHNGWGRSRDBwRlJya2JvWkhFZUNDdjBOWUNoWnIzYWx5LUhVOE1WN2RaX3VJT3dkNm9uc0o3R2pJMjRWRjQyaERKNjd4OWR1VUJUY3FZLThycUdFd3hLcWV1UFpoTTVTaU9UNjBDTkVwU2t2RV9VYlU2QW1fSkVRVzAyY2pOWmZBV0l2UHRxZHhoVlVMWU5mQkV2TkVlQlFNT1E?oc=5",
+          "published": "Wed, 16 Dec 2026 14:56:46 GMT",
+          "source": "Equitymaster",
+          "summary": "TMC TRANSFORMERS (INDIA) LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes Equitymaster",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 6.652038792777778,
+          "id": "383603c305e0"
+        },
+        {
+          "title": "Dynolt Raises $5 Million to Expand Power Electronics Manufacturing and R&D - Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORU9LZHRnODFTNlF2aVk2d3VwbEVxOVNIUmRGLWZtTzJhQWUtSklnTndidUE0S25HUTBMbzJoUTNpU0VfMUprWi1QWHBGWXUwcGVrMndObEhBSTNBOTItTUFZQTZFV05XbjhTUEFITmpvSkhyU085S1NSdFRPTU1CV1dGU3cxdVZRZDVRejdSRndrM0twVUM3OWZjOXh4dUJTb1M1VnJ6M2EtMUlvRkVPRHJ5T2VhZkt4SUpF?oc=5",
+          "published": "Wed, 16 Dec 2026 13:28:06 GMT",
+          "source": "Indian Startup Times",
+          "summary": "Dynolt Raises $5 Million to Expand Power Electronics Manufacturing and R&D Indian Startup Times",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.129816570555555,
+          "id": "c590c8ee0edf"
+        },
+        {
+          "title": "Chargze Raises Pre-Seed Funding Round to Accelerate EV Charging Expansion Across India - Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN3JVaE51TjhraXh0OVlycTN3QUpYSkw5OU93OGU4YzBkQkFsblNzanFZRmRUaUhQUGVMSFV0SmZrRmpGNDVWS0RheV9jUloyeUxYTFphejhDSWVhM2ZjN05SN2dpNGo0TWlkYWV4S0M0b1E3cFFyNGlyWkRBa29RQVVmQ2JlbTVmTmZrV0tPcUZ5YXdRNXlTeGdkcDlCZmQ5ajFQaHRkMGJPRmpycF9oSGs2NTRPVzZzTUhOR2EtSU9fdWhlOGNmWVlJUTdmdw?oc=5",
+          "published": "Wed, 16 Dec 2026 13:19:12 GMT",
+          "source": "Indian Startup Times",
+          "summary": "Chargze Raises Pre-Seed Funding Round to Accelerate EV Charging Expansion Across India Indian Startup Times",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.278149903888888,
+          "id": "e063020b1bc1"
+        },
+        {
+          "title": "Motherson to acquire Philippines’ IMI, Japan’s Akebono Brake for up to Rs 4,900 crore - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUmVSR3A2c0h5U3ZkNnpjcWhCQzE3b2c1eS1oc2RQVHp3Z1Vhc0hBVnNfemdUbWxhRTZQdmRnY1NHY1ZhZTdFdmNTNEFYUEhwRXJOclo2V1JzbkJWSFRCV1BaU0pRUHAzOGo1eEdVQjZ2X0RWLWVnUU9vdXBkX2VMQWxHZVNXSVJ6OFBQQ0trbG45bzM1dHlMQnhtX2Z2bzVCRVVRQzZWazd0NWtIcXduZHhaeEZYNzA5dDBabTRwY2ZmUUZyTXFVNmpNS284bV9pSlppcmdsVk1BMWF4cnNhcU0tNFZrX01WU1c1cU5uazTSAfYBQVVfeXFMUGNJOE9hVlh2WTZYN254QkpJai1JeFBwdFpsU2FJWDZRLVloemRoeDU3Z01HNGdqRnEzQm9WdDRiQS1jeU81YjhtcktZZl9EbXBleTNENlk0WTE1ZDR3aFJiMlZwRWJscDZIUC1laGJtUjdIUV9uVFc3VGZKZEJzT3loMTNvc0s2TE5DaUFNazAtMXJ1WndBTnp2ekxiZUtXNHlMZHRfNzNySWZrZTNRUmVKc3VSSWtzSXU2MXFqcTYwVGV4QzBpZ0ltbU1PLVFVR3JDejd3T1dqQzlBZTJSTlgzSUctVmhoY0JjaldYWlRJcFRSRXZn?oc=5",
+          "published": "Wed, 16 Dec 2026 13:08:48 GMT",
+          "source": "The Economic Times",
+          "summary": "Motherson to acquire Philippines’ IMI, Japan’s Akebono Brake for up to Rs 4,900 crore The Economic Times",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.451483237222222,
+          "id": "c0b9ed246cd8"
+        },
+        {
+          "title": "AI boom drives memory chip costs higher across India’s electronics market - Communications Today",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEdiRHE3TjRpTnpJU3lhYUx6ZlVVWlN3dldwc1lXZ3UxY08zMm92dTlMeUo2S2NNRWY1UkFnemJReFBWMDlDN3ZQQ1ZQY2JBQUxMUXlCaTgyNEpqYURKNE5yamxDVXM4emVTR2VZendheC1OZXl0LU13V1U4dWlWSzdjUDU0bHRLTDVfRVNRYW1EWFdYN0psZDlJM3R2WWY5Mk5oQ1NGMFVTNGpMbzdfZQ?oc=5",
+          "published": "Wed, 16 Dec 2026 12:29:45 GMT",
+          "source": "Communications Today",
+          "summary": "AI boom drives memory chip costs higher across India’s electronics market Communications Today",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.102316570555557,
+          "id": "6da26327f558"
+        },
+        {
+          "title": "Motherson to acquire Philippines’ IMI, Japan’s Akebono Brake in $533 mn deals - Fortune India",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXI0cVZtclZiTDVqeG5CYkF0b2Z6VUVWMjNyenJTdTJCY1hGU1Vod1VUZFhfdEpJbUJ2MG83LUt2VEp4WVc4N1p6QUtTZTdqSm9GRng2cDdfdWdaSmEzZ3B1bkpDQ2kyamEzbjlWanExbGw1MmszMlZISDBROVVFMnBFQ250cmhPN1hWMXo5SVMyTVFIV0NvWjFJb1U1elZ6X3dfRWd0VXVWY1FCcVJTWTdQSW9fRFg5MTVZRmFHQ1LSAc4BQVVfeXFMTXRzUmtWT2cwVVFfMHFnckcyQUo2UGJxWVpUVnRiaHkyX2U5bFE4S3BCV0N1dWlFaU96cXJHUjJSdndNd3o3c0ZLR0pXT1Y5T2JHRnZRbUdOQ3cyNWdCTkR4RF9XeXhISVZiY21oWkxLUUd2OVBWaElZa3VSSjJXQVE4ODRIVjZaNWlBQi1kUUZJaWZmUUZlM190YUVtOEdUMjVseU1kVEJ0amZXc0ZubE1LQ3BBZ0RBWkMwcnpsaTBSd0VWOHJwYU1LRWVGQ2c?oc=5",
+          "published": "Wed, 16 Dec 2026 11:09:36 GMT",
+          "source": "Fortune India",
+          "summary": "Motherson to acquire Philippines’ IMI, Japan’s Akebono Brake in $533 mn deals Fortune India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.43814990388889,
+          "id": "dd4f27fde645"
+        },
+        {
+          "title": "Dixon Technologies DIXON Axis Max Life Investor Meet Dec 2026 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUEJfQTdtSjlMMF9Ba1F6aEtIR1ZKdHh4NXZPRmJTVGxnQ1hEVklkQ3VvOWtzUnB5ZGwwY3VMSzFkWjlwdTMydktfZXp2Q0xkbk1oUGo2b3IxUWlhb2tfOHdEWVNxbXZIMWpCcDhQaHNlU25xZklfb0lwUzA1YmVXcHh0SVpmNFgxZzFaVUcxeUI3YVoxUDhHMnR2OUxESUJJUXVCdTVlM3JpMW81M2VMOThOT0I0M2NWU2I4T09STjlTVjQyZGtQSWdDX3FHbzU2?oc=5",
+          "published": "Wed, 16 Dec 2026 08:42:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Dixon Technologies DIXON Axis Max Life Investor Meet Dec 2026 Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 12.89814990388889,
+          "id": "9a3e0ad6641b"
+        },
+        {
+          "title": "India-US trade deal: Motilal Oswal picks over 30 stocks from 10 sectors as key beneficiaries - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTnRZNDhjNFJnTHV1b1M4MWZQVFJUWW13d2JCWHdXc1U5RmVaWXdnT3U3NFVpQmFNSUowUTd3My1RQmsyUk00b3BBYkpqODlHVllWYmF3UjVYbHdCemY1dDNNWk1Gc2swMmx0NmFhNHdNWDJqVU1LbVZndk9kaXlWWi1kbUNjSl8tMEhmWUstb0lHNFU0aEZfOUFSRVN2N2FuWUtfVm1oalEzd3lGbkh1QXZqNkJjU1hORjd6YkM0c1d0V0QwYXRVZkttWDd2UVNhMjR4QWVxU3BWbmE2cTRyNUItMDFrTU5LZjFFS1puWFd3X2ZaWk9yLVdlb0pPZ9IB_gFBVV95cUxOTnRZNDhjNFJnTHV1b1M4MWZQVFJUWW13d2JCWHdXc1U5RmVaWXdnT3U3NFVpQmFNSUowUTd3My1RQmsyUk00b3BBYkpqODlHVllWYmF3UjVYbHdCemY1dDNNWk1Gc2swMmx0NmFhNHdNWDJqVU1LbVZndk9kaXlWWi1kbUNjSl8tMEhmWUstb0lHNFU0aEZfOUFSRVN2N2FuWUtfVm1oalEzd3lGbkh1QXZqNkJjU1hORjd6YkM0c1d0V0QwYXRVZkttWDd2UVNhMjR4QWVxU3BWbmE2cTRyNUItMDFrTU5LZjFFS1puWFd3X2ZaWk9yLVdlb0pPZw?oc=5",
+          "published": "Wed, 16 Dec 2026 08:38:00 GMT",
+          "source": "The Economic Times",
+          "summary": "India-US trade deal: Motilal Oswal picks over 30 stocks from 10 sectors as key beneficiaries The Economic Times",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 12.964816570555556,
+          "id": "0df95333615f"
+        }
+      ]
+    },
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Pune defence land unlocks metro, airport and river projects - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zZVNuQURIRXNnM0k0M204ZlZUVV81SVliZUJDSnNiYml4RDdtZW5MRmY0UGdQbU81bGozbjdIX283a0oycDRjWmhYaFpNZ3JTWFZzU2xYaUVWMVladEo0T3pudmswWURPWDl1V1BfVmNaNC1JWWFvT3VR?oc=5",
+          "published": "Tue, 15 Dec 2026 11:52:50 GMT",
+          "source": "Urban Acres",
+          "summary": "Pune defence land unlocks metro, airport and river projects Urban Acres",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 33.717594348333336,
+          "id": "ed3d61b8d6fc"
+        }
+      ]
+    },
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Data centres & digital infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Water & waste infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    }
+  ],
+  "candidates": [],
+  "near_misses": [
+    {
+      "symbol": "CESC",
+      "company": "CESC Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "CESC Ltd (500084)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/241e3b73-e43e-49bf-a10d-88f7f9f4fed4.pdf",
+          "published": "17-Dec-2026 00:30:35",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation is attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "96f6500cd345"
+        }
+      ]
+    },
+    {
+      "symbol": "URBANCO",
+      "company": "Urban Company Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Pune defence land unlocks metro, airport and river projects - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zZVNuQURIRXNnM0k0M204ZlZUVV81SVliZUJDSnNiYml4RDdtZW5MRmY0UGdQbU81bGozbjdIX283a0oycDRjWmhYaFpNZ3JTWFZzU2xYaUVWMVladEo0T3pudmswWURPWDl1V1BfVmNaNC1JWWFvT3VR?oc=5",
+          "published": "Tue, 15 Dec 2026 11:52:50 GMT",
+          "source": "Urban Acres",
+          "summary": "Pune defence land unlocks metro, airport and river projects Urban Acres",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 33.717594348333336,
+          "id": "ed3d61b8d6fc"
+        },
+        {
+          "title": "ABB factory expansion targets Europe’s data-centre demand - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hNUxKaDF6SlFONVNSUm1pczI3M0s3T3Bjci1HMTduUFp0ZXRrTUs1WEFFYkJZb092N193XzJfSHJiVkpGa0t4UWdwbFc0OEJmaGdXYU9oMDJTNVNSU0Z1UWRDYWlud3F3YjlKenZfcjNWOElyMGNqaW5R?oc=5",
+          "published": "Tue, 15 Dec 2026 07:50:34 GMT",
+          "source": "Urban Acres",
+          "summary": "ABB factory expansion targets Europe’s data-centre demand Urban Acres",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 37.75537212611111,
+          "id": "4e52d9cefc8b"
+        }
+      ]
+    },
+    {
+      "symbol": "CLEAN",
+      "company": "Clean Science and Technology Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "G20 Summit: PM Modi Calls For Global Push On Clean Energy, Grid Equipment And AI - BW Businessworld",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjVNd2ZnZnhpZDRwQ09fcVBQa254UlhSZ0pTaTZmdGtKRzFvR2wyc0VKRWI5NUNrRU9kbk11MXJEOTNBT0ZwMFZLcW1iQjV5T011Nnctbm54VzB5ZExzS0tzNmhRTi1HSVk4SkhuejJhZUJQTUZMV0cybGV0VkNIMW5ZV1dhRFZvMFRuTThMZnFoYWhMWjlLQng2bFlqcmNuR0RiankwTVdoMXZ4NVVTYmZnWFVVNy1keklsdlJjbw?oc=5",
+          "published": "Wed, 16 Dec 2026 13:21:03 GMT",
+          "source": "BW Businessworld",
+          "summary": "G20 Summit: PM Modi Calls For Global Push On Clean Energy, Grid Equipment And AI BW Businessworld",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.247316570555556,
+          "id": "8be2c0bc97db"
+        },
+        {
+          "title": "Modi proposes clean cooking and grid equipment initiatives at G20 - Goa Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEx1STFVX3dpeHllM3pfaFFxc2ZDYVNCV3hUMVFvbjA1QS1hZ2JiblZjdXYzWlRqbWJ5RW1RZHMwdkx5eDJUa180TmM4eG1aNXJSQkdRdTBVZUJNUnl6aUltVVhLRGlFRmRRTkQwSjQ3VDFGdFhhY3JFQVFlUnBRZmp1RUhKMXJkV0VrVk1yeElZZzZCdEE?oc=5",
+          "published": "Wed, 16 Dec 2026 04:03:26 GMT",
+          "source": "Goa Chronicle",
+          "summary": "Modi proposes clean cooking and grid equipment initiatives at G20 Goa Chronicle",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.540927681666666,
+          "id": "7a942c1e31e0"
+        },
+        {
+          "title": "PM Modi Proposes G20 Partnerships on Clean Cooking, Grid Equipment and AI - DD News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRndwNVI4NG5pREtXZEtfVTZCeFg0eVlLUUlyZ0ZJdWNFMFl1cHBKLU1odm9aQmNWNE5mejFKWnV4SUdPYXAwNGJrZHUtRGdrWG1ScjdPN25zV21OUlpRaEtqc082QzQ3RlFXdzdtMV90Y0xxb0JsTHgwam9EUGM5cWZuVUxab3c3NmRscENpQWFJdjlsZ29ZUmg2TUlPUXc?oc=5",
+          "published": "Tue, 15 Dec 2026 20:07:42 GMT",
+          "source": "DD News",
+          "summary": "PM Modi Proposes G20 Partnerships on Clean Cooking, Grid Equipment and AI DD News",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 25.469816570555555,
+          "id": "d3b07b7fa9af"
+        },
+        {
+          "title": "PM Modi proposes G20 clean cooking partnership, flags 4-year transformer delays - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTWd4Y2tUblJnV1FNMnpmSGtrSUpXRk9FY3lTeUFCYllSTFhrd1RudUZfQmJBYjJJNThldENHb0pSeFlXT3ZKX1BEcjZrTGNkZUdfYXhzaF9oX1BXVEI0dEpVUTZHYVctZmxHSHJacHZYM2lPeDdMSEVwQ2Q5b3NjOG5nQzluanFhS2FhNUlSQjZaSWRsUkRVdEI1Zk5hNjNORlpPZDRGbE5abS03b3VRcHUybXQ1SjBpYUd6OHhJV0piLUtRYkZVZUlEZVZ5TkVFT3RCTnltcEpBYWtxdjhtaVdkUDBjUGPSAecBQVVfeXFMTU1neGNrVG5SZ1dRTTJ6Zkhra0lKV0ZPRWN5U3lBQmJZUkxYa3dUbnVGX0JiQWIySTU4ZXRDR29KUnhZV092Sl9QRHI2a0xjZGVHX2F4c2hfaF9QV1RCNHRKVVE2R2FXLWZsR0hyWnB2WDNpT3g3TEhFcENkOW9zYzhuZ0M5bmpxYUthYTVJUkI2WklkbFJEVXRCNWZOYTYzTkZaT2Q0RmxOWm0tN291UXB1Mm10NUowaWFHejh4SVdKYi1LUWJGVWVJRGVWeU5FRU90Qk55bXBKQWFrcXY4bWlXZFAwY1Bj?oc=5",
+          "published": "Wed, 16 Dec 2026 02:56:00 GMT",
+          "source": "The Economic Times",
+          "summary": "PM Modi proposes G20 clean cooking partnership, flags 4-year transformer delays The Economic Times",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 18.664816570555555,
+          "id": "8b04353e0bda"
+        },
+        {
+          "title": "PM Modi's Big G20 Energy Push: 100 GW Nuclear Target By 2047, Clean Cooking Alliance And Transformer Supply Chain Plan - The Daily Jagran",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXNKRzBOUVZhQnVLTUZxVk1pUlYyN29SSFlMaFFBQTBzb18xRnlWNWxkbmE2UVpvemVIRzVtY2w0QkQzOU9RaGdrVWQ0dUJ4dDdGU0xpWmVjbVptekpLNHJtSGJjOGI0YzBsa3M3TEhwQ0p2LUNVWTBfT0tPOFNlWTVqM1kzSHRjNEk3c3RrWkFMUGxZTnNKekhoQk5GbklZRWNrbk5LVzNMY3FNeEZ3b1A5Z1Byb29leXNWS0FTMEpUbzROejl0b1hPUnVRczk1bi1XcdIB2wFBVV95cUxNLVdlcnhLekdrM0JnaWNLRDMzZkR6WHNibWt2NWFvbm9JVjdmN2ZScDYyQzRaempKbG1HU2tFT1BhV28xYXBHNVlmTEFsMVVBeDQ2VVZVdmhiUWhlSl8yM2tJa0dnTHJQQloydkU3YXhfQ0MyQnZ2TUwzYzg4Y2dYOFMxWDhYMURRd2pQUmsydHgxc1ZtM195T3F1cHRtb0F0UnQ2OXJub1JEUi1RS2RpZWFzQ2x5MG9FWkRORVJQVEhDRHlmbC0tNjhzdnAwU1paWDVuUHplY1c5XzA?oc=5",
+          "published": "Tue, 15 Dec 2026 18:35:00 GMT",
+          "source": "The Daily Jagran",
+          "summary": "PM Modi's Big G20 Energy Push: 100 GW Nuclear Target By 2047, Clean Cooking Alliance And Transformer Supply Chain Plan The Daily Jagran",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 27.014816570555553,
+          "id": "a10d35a08ce8"
+        }
+      ]
+    },
+    {
+      "symbol": "TATAELXSI",
+      "company": "Tata Elxsi Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Tata Elxsi Collaborates with Philips and Tata AutoComp to Develop AI-Enabled Diagnostic Imaging Equipment in India - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYjE1WTJ0dmVremVGYVBVRFkyb3lhbGFMVGVaamQ5MVRvMXQzV1lTakxiaXk1d2ZaNENJaEdFU3YycE9QcnV0akNPUW1TSlhkWUdMekdENG9lZjdJZDJvY3NFWkxIcG1zM2g2SWotR19zc0N4SlpCYmtZaWo5czR5TVplbEozY3ZEM3laQWJ2X0J2THk5SnppVE5fdHVyT2FkR3plTUZ6ZGNRUzU1UFJPdFQtQnBENTVWamZndEE5ckpOZ2gtNF8xT081ajJDQXU0a0I2VzV2ZHJTcThOc3NsZDFuYXlPRVY3T284TlZiZWNYT0E?oc=5",
+          "published": "Wed, 16 Dec 2026 07:31:00 GMT",
+          "source": "Kalkine Media",
+          "summary": "Tata Elxsi Collaborates with Philips and Tata AutoComp to Develop AI-Enabled Diagnostic Imaging Equipment in India Kalkine Media",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.081483237222223,
+          "id": "bce6a2dadc0b"
+        }
+      ]
+    }
+  ]
+}
