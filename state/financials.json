@@ -7,7 +7,7 @@
     ]
   },
   "CROMPTON": {
-    "fetched_at": "2026-12-15T10:41:38.974201+00:00",
+    "fetched_at": "2026-12-16T06:25:18.968544+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -132,7 +132,7 @@
     ]
   },
   "URBANCO": {
-    "fetched_at": "2026-12-15T10:41:41.246219+00:00",
+    "fetched_at": "2026-12-16T06:25:21.048633+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -269,7 +269,7 @@
     ]
   },
   "ACMESOLAR": {
-    "fetched_at": "2026-12-14T17:46:29.756729+00:00",
+    "fetched_at": "2026-12-16T06:25:16.769194+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -291,6 +291,27 @@
   },
   "KPIL": {
     "fetched_at": "2026-12-15T10:41:36.931025+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "MSUMI": {
+    "fetched_at": "2026-12-16T06:25:12.584704+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "CUPID": {
+    "fetched_at": "2026-12-16T06:25:14.864014+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "ANANTRAJ": {
+    "fetched_at": "2026-12-16T06:25:23.182498+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
