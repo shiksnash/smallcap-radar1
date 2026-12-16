@@ -21,7 +21,7 @@
     ]
   },
   "INDIACEM": {
-    "fetched_at": "2026-12-01T13:40:41.826035+00:00",
+    "fetched_at": "2026-12-16T13:38:10.890930+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -312,6 +312,27 @@
   },
   "ANANTRAJ": {
     "fetched_at": "2026-12-16T06:25:23.182498+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "CRAFTSMAN": {
+    "fetched_at": "2026-12-16T13:38:13.456929+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "HFCL": {
+    "fetched_at": "2026-12-16T13:38:15.668870+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "WABAG": {
+    "fetched_at": "2026-12-16T13:38:18.085151+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."

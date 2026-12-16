@@ -1,6 +1,6 @@
 # India Small-cap Catalyst Radar
 
-Generated: **2026-12-16T11:54:46.262978+05:30**
+Generated: **2026-12-16T19:07:48.576694+05:30**
 
 > Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision.
 
@@ -10,26 +10,27 @@ Generated: **2026-12-16T11:54:46.262978+05:30**
 
 | Sector | Score / 25 | Direction | + / - evidence |
 |---|---:|---|---:|
-| Renewable energy & storage | 22 | BULLISH | 15 / 0 |
-| Electronics & semiconductors | 20 | BULLISH | 11 / 0 |
-| Defence & aerospace | 19 | BULLISH | 4 / 0 |
-| Industrial manufacturing | 18 | BULLISH | 4 / 0 |
-| Data centres & digital infrastructure | 12 | BULLISH | 1 / 0 |
+| Renewable energy & storage | 22 | BULLISH | 16 / 0 |
+| Defence & aerospace | 19 | BULLISH | 5 / 0 |
+| Industrial manufacturing | 19 | BULLISH | 6 / 0 |
+| Water & waste infrastructure | 8 | BULLISH | 1 / 0 |
+| Electronics & semiconductors | 0 | NEUTRAL | 0 / 0 |
 | Power-grid equipment & capital goods | 0 | NEUTRAL | 0 / 0 |
 | Railways & transport infrastructure | 0 | NEUTRAL | 0 / 0 |
 | Healthcare & pharmaceuticals | 0 | NEUTRAL | 0 / 0 |
-| Water & waste infrastructure | 0 | NEUTRAL | 0 / 0 |
+| Data centres & digital infrastructure | 0 | NEUTRAL | 0 / 0 |
 
 ## Candidate stocks
 
 | Status | Company | Sector | Total / 85 | Catalyst / 25 | Financial / 35 | Risk |
 |---|---|---|---:|---:|---:|---:|
-| WATCHLIST · DIRECT | ACME Solar Holdings Ltd. (ACMESOLAR) | Renewable energy & storage | 31 | 12 | 0 | -3 |
-| WATCHLIST · DIRECT | Crompton Greaves Consumer Electricals Ltd. (CROMPTON) | Renewable energy & storage | 30 | 11 | 0 | -3 |
-| WATCHLIST · DIRECT | Urban Company Ltd. (URBANCO) | Renewable energy & storage | 30 | 11 | 0 | -3 |
-| WATCHLIST · DIRECT | Motherson Sumi Wiring India Ltd. (MSUMI) | Electronics & semiconductors | 28 | 11 | 0 | -3 |
-| WATCHLIST · ADJACENT | Anant Raj Ltd. (ANANTRAJ) | Data centres & digital infrastructure | 21 | 12 | 0 | -3 |
-| WATCHLIST · DIRECT | Cupid Ltd. (CUPID) | Other / unclassified | 6 | 9 | 0 | -3 |
+| WATCHLIST · DIRECT | ACME Solar Holdings Ltd. (ACMESOLAR) | Renewable energy & storage | 30 | 11 | 0 | -3 |
+| WATCHLIST · DIRECT | Crompton Greaves Consumer Electricals Ltd. (CROMPTON) | Renewable energy & storage | 29 | 10 | 0 | -3 |
+| WATCHLIST · DIRECT | Urban Company Ltd. (URBANCO) | Renewable energy & storage | 29 | 10 | 0 | -3 |
+| WATCHLIST · DIRECT | Craftsman Automation Ltd. (CRAFTSMAN) | Industrial manufacturing | 24 | 8 | 0 | -3 |
+| WATCHLIST · DIRECT | India Cements Ltd. (INDIACEM) | Other / unclassified | 14 | 17 | 0 | -3 |
+| WATCHLIST · ADJACENT | VA Tech Wabag Ltd. (WABAG) | Water & waste infrastructure | 12 | 7 | 0 | -3 |
+| WATCHLIST · DIRECT | HFCL Ltd. (HFCL) | Other / unclassified | 7 | 10 | 0 | -3 |
 
 ### WATCHLIST: ACME Solar Holdings Ltd. (ACMESOLAR)
 - Catalyst: [ACME Solar Commissions Additional Battery Storage Capacity | Dynacons Secures Major Digital Workplace Contract | Top Buzzing Stocks Today - Equitymaster](https://news.google.com/rss/articles/CBMiogJBVV95cUxOREc5QmJZR2hIRjBYSWRGY2dYWVBxQTAwS1RmdUFma1dleG01YkRFa0lZX3ZFOVZubngwTGR6SDZaMkJzRjVad0hkcFdaNkhMekxlX3lyampRSXA1ZHJPeEdmX3NVSUxPektkTnpBWkZRVXRmSDhRcGM2ZWk1ZW9hWTZlcWJGbFBSMWRla2xBV3JwMWtxZG1vamFXZTNXUUFZT0gyRkVhVnNWOGIwb0R0YTMwOVZCTERMdlNDY0xyU0xBdUMxeE1pX3NrNVN2X0ZzMkVsc2FmNjA5aXp0cUU0dkY3c2F5TnhROGFpQ25rLWs3eWJkR1VWY00xbFVEemVZX1RBMkdRRW9jSGN2RFNwWGpkY0dvTzZacTZLQzFmd2xoUQ?oc=5)
@@ -52,26 +53,33 @@ Generated: **2026-12-16T11:54:46.262978+05:30**
 - Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
 - Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
 
-### WATCHLIST: Motherson Sumi Wiring India Ltd. (MSUMI)
-- Catalyst: [Motherson Sumi Systems Ltd, (973595)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6a065a8b-318b-43ab-9731-a606dda7b0ed.pdf)
-- Confidence: HIGH; matched as: `motherson sumi`
+### WATCHLIST: Craftsman Automation Ltd. (CRAFTSMAN)
+- Catalyst: [Craftsman Automation Limited](https://nsearchives.nseindia.in/corporate/team_jfutak_16122026173840_Dis22.pdf)
+- Confidence: HIGH; matched as: `craftsman automation`
 - Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
 - Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
 - Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
 
-### WATCHLIST: Anant Raj Ltd. (ANANTRAJ)
-- Catalyst: [Nitin Fire Protection Industries Ltd (532854)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/ff38fd71-a4bc-409d-9993-a4c32ec1894d.pdf)
-- Confidence: MEDIUM; matched as: `data centre`
+### WATCHLIST: India Cements Ltd. (INDIACEM)
+- Catalyst: [Andhra Cements Ltd (532141)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/9941b074-98e1-4647-8ba6-ec9448b51404.pdf)
+- Confidence: HIGH; matched as: `cements`
 - Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
 - Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
-- Risks: Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.; Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
-- Adjacent linkage: New hyperscale and AI-capacity commitments can tighten local capacity and support data-centre utilisation.
-- Link evidence: [Anant Raj investor presentations and annual reports](https://anantrajlimited.com/investors/)
-- Revenue exposure: data-centre contribution should be taken from the latest presentation; trigger-specific exposure undisclosed
+- Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
 
-### WATCHLIST: Cupid Ltd. (CUPID)
-- Catalyst: [Baazar Style Retail Ltd (544243)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/9813905F_76DE_471D_A2E6_F591F4B297DF_111527.pdf)
-- Confidence: HIGH; matched as: `cupid ltd`
+### WATCHLIST: VA Tech Wabag Ltd. (WABAG)
+- Catalyst: [Skytech Infinite Platform Limited](https://nsearchives.nseindia.in/corporate/SKYTECH_16122026174334_Skytech_Announcement_dated_16-12-2026.pdf)
+- Confidence: MEDIUM; matched as: `water treatment`
+- Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
+- Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
+- Risks: Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.; This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.; Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
+- Adjacent linkage: Municipal and industrial water capex creates EPC and O&M tender opportunities.
+- Link evidence: [VA Tech Wabag annual reports](https://www.wabag.com/investors/annual-reports/)
+- Revenue exposure: order-specific; government/customer concentration should be verified in the latest report
+
+### WATCHLIST: HFCL Ltd. (HFCL)
+- Catalyst: [HFCL Ltd (500183)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/aff33617-3365-4de8-b80e-ddf085c8709f.pdf)
+- Confidence: HIGH; matched as: `hfcl ltd`
 - Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
 - Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
 - Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
@@ -86,12 +94,12 @@ Generated: **2026-12-16T11:54:46.262978+05:30**
 |---|---|---:|
 | NSE Corporate Announcements | OK | 250 |
 | BSE Corporate Announcements | OK | 250 |
-| Google News · Defence & aerospace | OK | 121 |
-| Google News · Electronics & semiconductors | OK | 117 |
-| Google News · Power-grid equipment & capital goods | OK | 61 |
-| Google News · Renewable energy & storage | OK | 160 |
+| Google News · Defence & aerospace | OK | 120 |
+| Google News · Electronics & semiconductors | OK | 119 |
+| Google News · Power-grid equipment & capital goods | OK | 62 |
+| Google News · Renewable energy & storage | OK | 153 |
 | Google News · Railways & transport infrastructure | OK | 50 |
-| Google News · Industrial manufacturing | OK | 109 |
-| Google News · Healthcare & pharmaceuticals | OK | 107 |
+| Google News · Industrial manufacturing | OK | 111 |
+| Google News · Healthcare & pharmaceuticals | OK | 106 |
 | Google News · Data centres & digital infrastructure | OK | 11 |
 | Google News · Water & waste infrastructure | PARTIAL | 49 |
