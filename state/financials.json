@@ -1,6 +1,6 @@
 {
   "WELCORP": {
-    "fetched_at": "2026-12-01T13:40:35.603217+00:00",
+    "fetched_at": "2026-12-17T08:41:17.364200+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -28,7 +28,7 @@
     ]
   },
   "DYNAMATECH": {
-    "fetched_at": "2026-12-14T17:46:33.866379+00:00",
+    "fetched_at": "2026-12-17T08:41:31.642586+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -132,7 +132,7 @@
     ]
   },
   "URBANCO": {
-    "fetched_at": "2026-12-16T06:25:21.048633+00:00",
+    "fetched_at": "2026-12-17T08:41:29.393984+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -269,14 +269,14 @@
     ]
   },
   "ACMESOLAR": {
-    "fetched_at": "2026-12-16T06:25:16.769194+00:00",
+    "fetched_at": "2026-12-17T08:41:26.655360+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
   },
   "JMFINANCIL": {
-    "fetched_at": "2026-12-14T17:46:31.872936+00:00",
+    "fetched_at": "2026-12-17T08:41:22.180814+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -333,6 +333,20 @@
   },
   "WABAG": {
     "fetched_at": "2026-12-16T13:38:18.085151+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "TEJASNET": {
+    "fetched_at": "2026-12-17T08:41:19.898674+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "CMPDI": {
+    "fetched_at": "2026-12-17T08:41:24.462020+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
