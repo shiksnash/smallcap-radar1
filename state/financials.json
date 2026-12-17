@@ -351,5 +351,33 @@
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
+  },
+  "CGCL": {
+    "fetched_at": "2026-12-17T18:16:24.598869+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "GABRIEL": {
+    "fetched_at": "2026-12-17T18:16:26.744465+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "KEC": {
+    "fetched_at": "2026-12-17T18:16:28.993055+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "IRCON": {
+    "fetched_at": "2026-12-17T18:16:30.948324+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   }
 }
