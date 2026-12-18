@@ -35,7 +35,7 @@
     ]
   },
   "ASTRAMICRO": {
-    "fetched_at": "2026-12-13T16:20:18.418510+00:00",
+    "fetched_at": "2026-12-18T08:34:17.116562+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -269,7 +269,7 @@
     ]
   },
   "ACMESOLAR": {
-    "fetched_at": "2026-12-17T08:41:26.655360+00:00",
+    "fetched_at": "2026-12-18T08:34:15.065327+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -375,6 +375,13 @@
   },
   "IRCON": {
     "fetched_at": "2026-12-17T18:16:30.948324+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "USHAMART": {
+    "fetched_at": "2026-12-18T08:34:13.204413+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
