@@ -7,11 +7,20 @@
     ]
   },
   "CROMPTON": {
-    "fetched_at": "2026-12-16T06:25:18.968544+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-18T18:01:14.937226+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.05645046904048234,
+      "profit_cagr_3y": null,
+      "roe": -0.08164042746856354,
+      "debt_equity": 0.06714425378417557,
+      "interest_cover": 2.5769057284618855,
+      "ocf_pat": -2.987529421480778,
+      "market_cap_inr": 139935580160.0,
+      "trailing_pe": null,
+      "price_to_book": 4.621765,
+      "data_periods": 4
+    },
+    "warnings": []
   },
   "CLEANMAX": {
     "fetched_at": "2026-12-01T13:40:39.575045+00:00",
@@ -386,5 +395,85 @@
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
+  },
+  "RITES": {
+    "fetched_at": "2026-12-18T18:01:14.191571+00:00",
+    "data": {
+      "revenue_cagr_3y": -0.02547803540422866,
+      "profit_cagr_3y": -0.08866200938048618,
+      "roe": 0.1530150228998523,
+      "debt_equity": 0.0024578180244961287,
+      "interest_cover": 438.24460431654677,
+      "ocf_pat": 0.7982060594242816,
+      "market_cap_inr": 85561892864.0,
+      "trailing_pe": 21.118624,
+      "price_to_book": 3.2234292,
+      "data_periods": 4
+    },
+    "warnings": []
+  },
+  "TITAGARH": {
+    "fetched_at": "2026-12-18T18:01:15.677116+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.0468333974930506,
+      "profit_cagr_3y": -0.018846281088985894,
+      "roe": 0.05007818353585041,
+      "debt_equity": 0.2537381503078477,
+      "interest_cover": 4.79197008462901,
+      "ocf_pat": 2.6218084241340054,
+      "market_cap_inr": 94668922880.0,
+      "trailing_pe": 44.294266,
+      "price_to_book": 3.6797307,
+      "data_periods": 4
+    },
+    "warnings": []
+  },
+  "BRIGADE": {
+    "fetched_at": "2026-12-18T18:01:16.478269+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.18554243806793713,
+      "profit_cagr_3y": 0.3028110909350725,
+      "roe": 0.09448228942761377,
+      "debt_equity": 1.0078267269970764,
+      "interest_cover": 3.2952767902488573,
+      "ocf_pat": -0.2126972795977591,
+      "market_cap_inr": 188962160640.0,
+      "trailing_pe": 26.04991,
+      "price_to_book": 2.639131,
+      "data_periods": 4
+    },
+    "warnings": []
+  },
+  "BELRISE": {
+    "fetched_at": "2026-12-18T18:01:17.264043+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.13546495285605364,
+      "profit_cagr_3y": 0.1657092635771107,
+      "roe": 0.09506946044263954,
+      "debt_equity": 0.2909989200739952,
+      "interest_cover": 4.081431837747272,
+      "ocf_pat": 1.762269049631687,
+      "market_cap_inr": 234273210368.0,
+      "trailing_pe": 39.644844,
+      "price_to_book": 3.2870595,
+      "data_periods": 4
+    },
+    "warnings": []
+  },
+  "BORORENEW": {
+    "fetched_at": "2026-12-18T18:01:18.033434+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.20248404005887233,
+      "profit_cagr_3y": 0.22843548035840455,
+      "roe": 0.0854374148731422,
+      "debt_equity": 0.10731692852434954,
+      "interest_cover": 11.736082629674307,
+      "ocf_pat": 3.277696993454533,
+      "market_cap_inr": 56128507904.0,
+      "trailing_pe": 12.652621,
+      "price_to_book": 2.8238943,
+      "data_periods": 4
+    },
+    "warnings": []
   }
 }
