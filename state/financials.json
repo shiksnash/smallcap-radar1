@@ -334,7 +334,7 @@
     ]
   },
   "HFCL": {
-    "fetched_at": "2026-12-16T13:38:15.668870+00:00",
+    "fetched_at": "2026-12-19T08:14:52.871859+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -475,5 +475,26 @@
       "data_periods": 4
     },
     "warnings": []
+  },
+  "PVRINOX": {
+    "fetched_at": "2026-12-19T08:14:49.202732+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "ELGIEQUIP": {
+    "fetched_at": "2026-12-19T08:14:51.051252+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "ELECON": {
+    "fetched_at": "2026-12-19T08:14:56.351325+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   }
 }
