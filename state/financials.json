@@ -30,7 +30,7 @@
     ]
   },
   "INDIACEM": {
-    "fetched_at": "2026-12-16T13:38:10.890930+00:00",
+    "fetched_at": "2026-12-19T17:30:06.927598+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -44,14 +44,14 @@
     ]
   },
   "ASTRAMICRO": {
-    "fetched_at": "2026-12-18T08:34:17.116562+00:00",
+    "fetched_at": "2026-12-19T17:30:14.404169+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
   },
   "PWL": {
-    "fetched_at": "2026-12-02T11:44:31.175952+00:00",
+    "fetched_at": "2026-12-19T17:30:05.053915+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -141,7 +141,7 @@
     ]
   },
   "URBANCO": {
-    "fetched_at": "2026-12-17T08:41:29.393984+00:00",
+    "fetched_at": "2026-12-19T17:30:11.760837+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -227,7 +227,7 @@
     ]
   },
   "RAILTEL": {
-    "fetched_at": "2026-12-11T06:29:21.323820+00:00",
+    "fetched_at": "2026-12-19T17:30:03.055908+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -320,7 +320,7 @@
     ]
   },
   "ANANTRAJ": {
-    "fetched_at": "2026-12-16T06:25:23.182498+00:00",
+    "fetched_at": "2026-12-19T17:30:20.792439+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -413,20 +413,11 @@
     "warnings": []
   },
   "TITAGARH": {
-    "fetched_at": "2026-12-18T18:01:15.677116+00:00",
-    "data": {
-      "revenue_cagr_3y": 0.0468333974930506,
-      "profit_cagr_3y": -0.018846281088985894,
-      "roe": 0.05007818353585041,
-      "debt_equity": 0.2537381503078477,
-      "interest_cover": 4.79197008462901,
-      "ocf_pat": 2.6218084241340054,
-      "market_cap_inr": 94668922880.0,
-      "trailing_pe": 44.294266,
-      "price_to_book": 3.6797307,
-      "data_periods": 4
-    },
-    "warnings": []
+    "fetched_at": "2026-12-19T17:30:09.266129+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "BRIGADE": {
     "fetched_at": "2026-12-18T18:01:16.478269+00:00",
@@ -461,20 +452,11 @@
     "warnings": []
   },
   "BORORENEW": {
-    "fetched_at": "2026-12-18T18:01:18.033434+00:00",
-    "data": {
-      "revenue_cagr_3y": 0.20248404005887233,
-      "profit_cagr_3y": 0.22843548035840455,
-      "roe": 0.0854374148731422,
-      "debt_equity": 0.10731692852434954,
-      "interest_cover": 11.736082629674307,
-      "ocf_pat": 3.277696993454533,
-      "market_cap_inr": 56128507904.0,
-      "trailing_pe": 12.652621,
-      "price_to_book": 2.8238943,
-      "data_periods": 4
-    },
-    "warnings": []
+    "fetched_at": "2026-12-19T17:30:17.089277+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "PVRINOX": {
     "fetched_at": "2026-12-19T08:14:49.202732+00:00",
@@ -492,6 +474,13 @@
   },
   "ELECON": {
     "fetched_at": "2026-12-19T08:14:56.351325+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "ENGINERSIN": {
+    "fetched_at": "2026-12-19T17:30:00.907773+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
