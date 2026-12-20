@@ -473,7 +473,7 @@
     ]
   },
   "ELECON": {
-    "fetched_at": "2026-12-19T08:14:56.351325+00:00",
+    "fetched_at": "2026-12-20T08:30:50.415395+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
