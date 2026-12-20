@@ -141,7 +141,7 @@
     ]
   },
   "URBANCO": {
-    "fetched_at": "2026-12-19T17:30:11.760837+00:00",
+    "fetched_at": "2026-12-20T17:39:27.881729+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -227,7 +227,7 @@
     ]
   },
   "RAILTEL": {
-    "fetched_at": "2026-12-19T17:30:03.055908+00:00",
+    "fetched_at": "2026-12-20T17:39:21.577336+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -241,20 +241,11 @@
     ]
   },
   "AFFLE": {
-    "fetched_at": "2026-12-12T17:06:25.996122+00:00",
-    "data": {
-      "revenue_cagr_3y": 0.23629443820006224,
-      "profit_cagr_3y": 0.2297327638844202,
-      "roe": 0.1245412028268888,
-      "debt_equity": 0.004054801842061238,
-      "interest_cover": 175.91139636819037,
-      "ocf_pat": 1.104425405242596,
-      "market_cap_inr": 223840354304.0,
-      "trailing_pe": 44.808743,
-      "price_to_book": 5.1799693,
-      "data_periods": 4
-    },
-    "warnings": []
+    "fetched_at": "2026-12-20T17:39:18.434084+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "ANGELONE": {
     "fetched_at": "2026-12-13T16:20:12.044355+00:00",
@@ -320,7 +311,7 @@
     ]
   },
   "ANANTRAJ": {
-    "fetched_at": "2026-12-19T17:30:20.792439+00:00",
+    "fetched_at": "2026-12-20T17:39:33.740352+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -413,7 +404,7 @@
     "warnings": []
   },
   "TITAGARH": {
-    "fetched_at": "2026-12-19T17:30:09.266129+00:00",
+    "fetched_at": "2026-12-20T17:39:24.598424+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -452,7 +443,7 @@
     "warnings": []
   },
   "BORORENEW": {
-    "fetched_at": "2026-12-19T17:30:17.089277+00:00",
+    "fetched_at": "2026-12-20T17:39:30.955047+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
