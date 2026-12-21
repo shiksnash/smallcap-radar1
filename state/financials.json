@@ -141,7 +141,7 @@
     ]
   },
   "URBANCO": {
-    "fetched_at": "2026-12-20T17:39:27.881729+00:00",
+    "fetched_at": "2026-12-21T21:34:24.566773+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -227,7 +227,7 @@
     ]
   },
   "RAILTEL": {
-    "fetched_at": "2026-12-20T17:39:21.577336+00:00",
+    "fetched_at": "2026-12-21T21:34:22.064817+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -311,7 +311,7 @@
     ]
   },
   "ANANTRAJ": {
-    "fetched_at": "2026-12-20T17:39:33.740352+00:00",
+    "fetched_at": "2026-12-21T21:34:27.890680+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -404,7 +404,7 @@
     "warnings": []
   },
   "TITAGARH": {
-    "fetched_at": "2026-12-20T17:39:24.598424+00:00",
+    "fetched_at": "2026-12-21T21:34:16.973390+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -471,7 +471,7 @@
     ]
   },
   "ENGINERSIN": {
-    "fetched_at": "2026-12-19T17:30:00.907773+00:00",
+    "fetched_at": "2026-12-21T21:34:19.605792+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."

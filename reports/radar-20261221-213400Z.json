@@ -1,0 +1,1198 @@
+{
+  "meta": {
+    "version": "2.1",
+    "generated_at_utc": "2026-12-21T21:34:00.910706+00:00",
+    "generated_at_ist": "2026-12-22T03:04:00.910706+05:30",
+    "universe_count": 250,
+    "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "news_items_seen": 326,
+    "candidate_count": 8,
+    "flagged_count": 0,
+    "direct_count": 4,
+    "adjacent_count": 4,
+    "value_chain_mappings_loaded": 14,
+    "company_match_evidence_count": 11,
+    "source_health": [
+      {
+        "source": "NSE Corporate Announcements",
+        "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+        "status": "OK",
+        "items": 5,
+        "message": ""
+      },
+      {
+        "source": "BSE Corporate Announcements",
+        "url": "https://www.bseindia.com/data/xml/announcements.xml",
+        "status": "OK",
+        "items": 247,
+        "message": ""
+      },
+      {
+        "source": "Google News · Defence & aerospace",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 111,
+        "message": ""
+      },
+      {
+        "source": "Google News · Electronics & semiconductors",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 97,
+        "message": ""
+      },
+      {
+        "source": "Google News · Power-grid equipment & capital goods",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 60,
+        "message": ""
+      },
+      {
+        "source": "Google News · Renewable energy & storage",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 156,
+        "message": ""
+      },
+      {
+        "source": "Google News · Railways & transport infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 50,
+        "message": ""
+      },
+      {
+        "source": "Google News · Industrial manufacturing",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 100,
+        "message": ""
+      },
+      {
+        "source": "Google News · Healthcare & pharmaceuticals",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 111,
+        "message": ""
+      },
+      {
+        "source": "Google News · Data centres & digital infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 19,
+        "message": ""
+      },
+      {
+        "source": "Google News · Water & waste infrastructure",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 47,
+        "message": "Feed returned no usable items: Google News · Water & waste infrastructure"
+      }
+    ],
+    "collection_stats": {
+      "raw_items": 1003,
+      "deduplicated_items": 367,
+      "india_relevant_items": 326,
+      "irrelevant_items_filtered": 41,
+      "stale_items_filtered": 636,
+      "exchange_items": 252,
+      "google_items": 751
+    },
+    "warnings": [
+      "Google News discovery had 1 failed/empty sector queries; see source health."
+    ],
+    "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
+  },
+  "score_guide": {
+    "sector_score": "0-25 opportunity score: volume 0-7 + source quality 0-5 + breadth 0-5 + recency 0-4 + momentum 0-4 - negative penalty 0-10. Higher means stronger, fresher, broader and more credible positive catalyst evidence; it is not a probability of return.",
+    "candidate_score": "0-85 before technical analysis: sector 25 + company catalyst 25 + financial quality 35 + risk penalties."
+  },
+  "sectors": [
+    {
+      "name": "Defence & aerospace",
+      "score": 22,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 7,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 4,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 22,
+      "positive_count": 9,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "India, Egypt exchange Hydrography agreement; agree to expand defence co-production, military exercises - Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTzh6eEE3dmpncGRoOGp3NGh0a1FwV3RRd0NZQ2RIeWt6Y0dqUmhyOXlkMmUxSUZOX3g5dTRmV1ZuVkRUUzFpZWVsZHJNOVVtc1pTRnZCdHBfU0xlSEhqSHB1TXVleV9jaDljV25LY3RPLWViazBZanZhTW1iazVfUnBCZzZ3R3FLbExPRS1GU3dGZWNfU3NsWG0tQnZSQ0hBMjY2SFE4N1EzVG5PZFVqcC1FbFhfT2p6aDJmeFZXWVQxaHR5T1NtU05pckNudk1KV01YbXdGQUJOaVRqU202WExkYWhfTFNkWEVXVFZwRmpTakRwdVp2eG4wZmQ1dmkySF92aVJYU2JJaVF3eUwydg?oc=5",
+          "published": "Mon, 21 Dec 2026 17:15:37 GMT",
+          "source": "Dailyhunt",
+          "summary": "India, Egypt exchange Hydrography agreement; agree to expand defence co-production, military exercises Dailyhunt",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.306641862777778,
+          "id": "817e97e25c98"
+        },
+        {
+          "title": "Ministry of Defence: BEML Bags ₹284.17 Cr Defence Contract for 8×8 Heavy Mobility Vehicles - NorthBlockSouthBlock",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRE1uTGpjNzJNRm53Y0xnaHZFbkpOdmoweW1kMTdfUjNhZUF5Z0w5SkRKVS1MQmVfN1B1VzZybk00aHphRXdYLTk4UklvMWJzVnlMeUJZUXZUSTlOTng2VTBWbzkwOWJmZjl0NGN4Y0Y0OHJ0T2VTZmItUHpManY4WDhkVUE2eC1QWmltRDVwaUd6RlVtTkJZSG1HaFZmWFdIZHRVeXpzajRXWFRsczRHNms5WGxNVVBtQ2FfdWxLNnlTbWpxRlZWbDVtWlVSdDNx?oc=5",
+          "published": "Mon, 21 Dec 2026 17:13:05 GMT",
+          "source": "NorthBlockSouthBlock",
+          "summary": "Ministry of Defence: BEML Bags ₹284.17 Cr Defence Contract for 8×8 Heavy Mobility Vehicles NorthBlockSouthBlock",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 4.348864085,
+          "id": "14ae455e8fcd"
+        },
+        {
+          "title": "BEML bags Rs 284 crore defence order for 8x8 vehicles that operate at 16,404 feet, withstand -20°C to 55°C - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMzJ6aW9BODVuQUZZNlpFak1ZbFFOV1RrQmZ1Rk5LZ0RQMG85bUc2S2lDa0dKYjdFeE1FQTducEVhLXM4ODBueDFwaVFtNmdlT2Q1aU14N1JqMGR5WTZKcUFhaTBudTVjd0tIa1VmNFNaa1psSmQyMm42OXY4eExmWVRIUHZXN1BpTFFxNEl4QTNqcmRPVlZrMTFJYTl0R3I0bDZsT2ZCYng3dVRtazU2TzhsWk53Mi1TWUFMZldvWThQWTRqYW1Xc05oWm1yWXhKTXpfRzJmSVJYbEZZQ1hBeDJJZTBMTnhFLThmM2ZMX1VzbThrdThnbXNDbUHSAYICQVVfeXFMTUJBM1NpUV82OVZCV29BQXdLa3FFQUd4enAxWmJtTUt2ejdYQnRpck1teXllNklpd3VTS2hPNTAzTE5CRHd3ci1rNjlOVVdZeXMyMU1FWHUwTVhNYnRvSGtCVFZsXzhkcmJuSkZ5dmxDWmp6VDFOWE1TbFQ0Z3htNEpCYmNGZkY3WmEwckU0bWQ2UTdxdFlKaUNtRFUxTHZPTzFtdjFXNER5eEJ0ZUhvakg2b3RRcVRaUVZJeFhMc0tiQnMtSnE3NzdlTDdSTDVsT21OQTRZU3plcGszX0JVRWtfcGtXRU9pcTduWEtsa2VYME1iMXJhWUVSWC16VkVaM1JR?oc=5",
+          "published": "Mon, 21 Dec 2026 15:51:41 GMT",
+          "source": "The Economic Times",
+          "summary": "BEML bags Rs 284 crore defence order for 8x8 vehicles that operate at 16,404 feet, withstand -20°C to 55°C The Economic Times",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 5.705530751666666,
+          "id": "d60545f254c3"
+        },
+        {
+          "title": "BEML Secures ₹284.17 Crore Defence Order from Ministry of Defence for HMV 8x8 Vehicles - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSkhLSzlmR0xQb2I5eGhhSEZoSWw5QVhDRWlGalVNaDlhdTg0TjJkQlZjV3JUMm5BZVBwcVFCbjhiMkE4RzVKekhudEFrOWxvdTRGWXU5M0s2QkpYSDRRN2hyalZCOU1SUWhKa2NXVTFBa1M3U3cyaVJCQ01XdkJTa182RWRReVRHQ1pIQ1ZPOWEtTmRTWXRxZDdBQ1E4MkhpTEV0NTZnb3o?oc=5",
+          "published": "Mon, 21 Dec 2026 13:38:51 GMT",
+          "source": "Indian Masterminds",
+          "summary": "BEML Secures ₹284.17 Crore Defence Order from Ministry of Defence for HMV 8x8 Vehicles Indian Masterminds",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 7.919419640555555,
+          "id": "21677e5b1973"
+        },
+        {
+          "title": "Aartech Solonics Secures INR 8.14 Crore Indian Army Order for Its Proprietary AAPM Technology-Based Portable Equipment - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZlE0WmdxRjBBa1lmYnZYSFRkeGlmZlIzS2tpOWJ3WVUtX29QOEQyeDhJVWxfQ1hLZzREdXdzdWtOemw0eEZXSEQ0WU1UZlBLRThTR1NwR09wTGtTUjlLQ01LMEtCMVIybHBOcFdycHcwNjJuWlZDOXI3Uko5Y0pQdGdWbmZwTHpfejA0cnZ3Vy1PcUxFQVNPSm5RMDNTUDBEaVA1bVhOTlNvYm5pZWxncDBtZHFMaWpmNUYyVFZqSkJGWEFZU2FTVlNJS0tzX1RxNDF0TmdYUzl1bTY0YTRGVG5iLUMxLXJ6R3RGRE1yWjRxckE2VUpqUWdSUXZhQQ?oc=5",
+          "published": "Mon, 21 Dec 2026 12:49:44 GMT",
+          "source": "ANI News",
+          "summary": "Aartech Solonics Secures INR 8.14 Crore Indian Army Order for Its Proprietary AAPM Technology-Based Portable Equipment ANI News",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 8.738030751666667,
+          "id": "6178fa678fda"
+        },
+        {
+          "title": "BEML Bags ₹284 Crore Defence Order for HMV 8x8 from Ministry of Defence - PSU Connect",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWnVZRGFZbzYyUlVpRzVtQm96aXcyV3NMV1ZEMHhnc3FxWDhXTXQyekFZMGN5V3hWYzc3WkxXWXBPYWVpSkZtdGxFbFJmWlczMVIxZ09mUFh5VzBtOEM0bkRJTEllU01iX3BadXR6UDI0aU5UWm5oWTVhWFRoNGxvTzFqaTBzaE5Nb2dSZXg5dUIydDRjRTVnbWZXVjBPUVlqd0x2X1JzanFORGVCMzVBWQ?oc=5",
+          "published": "Mon, 21 Dec 2026 12:48:00 GMT",
+          "source": "PSU Connect",
+          "summary": "BEML Bags ₹284 Crore Defence Order for HMV 8x8 from Ministry of Defence PSU Connect",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 8.766919640555555,
+          "id": "6eb86032fcf0"
+        },
+        {
+          "title": "BEML NSE:BEML Wins Rs 284.17 Cr Defence Order for HMV 8X8 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFkyOUNfcUxQMThFYWxFX3drdHlubzJsTGhCekJuVlZON3JCZ2pHeDFlNHpjYkZpV3hwaDZNbzRiVFVkSmJwN3o0ZTlqcDVaWEhMMzlIMDh3QTZtVDdZOXRvc19udTQ3aG9NeHQ1cE16X1lCYkZZUWR0Tm1mX0NfOWR0MGo2OFhKM0phY2UyYnBaY05DbnBva0pIdENLbUZsRnZ6TUxmYm1ON2lLNWJ3c1hR?oc=5",
+          "published": "Mon, 21 Dec 2026 12:29:00 GMT",
+          "source": "Kalkine India",
+          "summary": "BEML NSE:BEML Wins Rs 284.17 Cr Defence Order for HMV 8X8 Kalkine India",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 9.083586307222221,
+          "id": "58603f5bbb6e"
+        },
+        {
+          "title": "MS Dhoni-backed Garuda Aerospace Bags Indian Coast Guard Contract to Train 40 Personnel in Drone Operations - sUAS News",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORkFiclkxWU8xcXpDejlVanpoZFRYZFVmUUJBellya2xGYVZRNTAwM1lPeTJmTWh6R3ZDM25aNHI1aWpPeF9iVHdyUlJhdzJCcWtaTURuLUhLczg3S0Vta1haMXZTNHBXVFdnV09qNG9yeXY0UXhnSU9ZWXNRYVZLUjBpdVk0UnlONTVPbHpMTmF1WGpaR1RHcFJzRmZtcnpSSjhQb2VVYWRiRkVmUkIyRFg3MnNNYVpuaEtDTGNRMWRGWmdqMHZ1S01zZ212cTRETzREeWstSGw?oc=5",
+          "published": "Mon, 21 Dec 2026 09:32:39 GMT",
+          "source": "sUAS News",
+          "summary": "MS Dhoni-backed Garuda Aerospace Bags Indian Coast Guard Contract to Train 40 Personnel in Drone Operations sUAS News",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 12.02275297388889,
+          "id": "8598e55a854d"
+        }
+      ]
+    },
+    {
+      "name": "Renewable energy & storage",
+      "score": 21,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 6,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 4,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 20,
+      "positive_count": 6,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "German govt grants €30 million for green hydrogen project in AP - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONldUeGY4YVVTZDZicWlObzNTUmhWWlhtdU50R2d5dHlNTzVLN0hTMWVHOGZ1Z1NXd2RLdmdhc2ZZSkd1NXA3cmUzU2RlczRNUk1SN2N0d2hrdjQyRmdnSU9PRWtUWEdwQXpuRUVJNTNRUUp6ZDR0dVJJZnJGNUlnQVBFZGxVNkRJVW05eWFGd2hnNjdIYmprd0ZXTzlyRUxIdGZhOHd3UnFLVDQyekZ6eWt0TzRkM0pyV2VOLWMtdW5aSGVDSFRtWkt2MmtmZGo1cDZUakpWUdIB3AFBVV95cUxNSVVIYmFSUnpkQjhQNTBKQ29wMHdZUlB1WVUxY2FaS3Zvb2RhLVlEVm1CUGlCeGQ0VzZTWFFDdWotUE1fVkpMOUpRT0taX3dFaXphUHJrcXV1dlZSaEs2MW1NcWVSR0NKT0NkNjBJT0ZJcFluQUl2UEd3RnVFZnhIWkh1ZWpscW9MMlRlZDdIcnF6ZTBETzRsWkZFNTdBYk1LM0drc2toWDVKSG1RU1hOVG5SOVJBMnFOekVtOXNHWjM4YVRwM2RkVXpWTWpITUdldWhzQ0doeE8zYWl3?oc=5",
+          "published": "Mon, 21 Dec 2026 18:05:00 GMT",
+          "source": "The Times of India",
+          "summary": "German govt grants €30 million for green hydrogen project in AP The Times of India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.483586307222222,
+          "id": "ce9bfba2082b"
+        },
+        {
+          "title": "DVC renewable energy subsidiary backs solar and storage - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ONXpnYS1DZHJ5YV9wNHlxTy1OME5jV0NCb01qRjdrOWxKb0txQnQ5M2hhTVJUaG1qZHdfbmZQY3RPMDdYd1RYTmt6QXk2Z2s0aDBITUhMcHFIWlFYbHFGRDFHX3J4RDd1aGVVbVJqN3BXSkJKTzgwWUtn?oc=5",
+          "published": "Mon, 21 Dec 2026 17:40:42 GMT",
+          "source": "Urban Acres",
+          "summary": "DVC renewable energy subsidiary backs solar and storage Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.8885863072222224,
+          "id": "a672fae04914"
+        },
+        {
+          "title": "600 MW solar project leads SWREL’s Rs 2,520 crore orders - urbanacres.in",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93WjlreE0xVUhIOWtEYWhJUG4zQzBHaGl1aUJOc0ZxaWRGQWwxeGxIQnRKbGJDbU5FUk8xenhHWUVYTGZWWFVkem1nSEZONHBrYVp0Vk5GWV9XcVpRZ1RYTUdLMjhCUFkyT2dXV19MYVpuYVRia19vajFB?oc=5",
+          "published": "Mon, 21 Dec 2026 16:07:59 GMT",
+          "source": "urbanacres.in",
+          "summary": "600 MW solar project leads SWREL’s Rs 2,520 crore orders urbanacres.in",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 5.433864085,
+          "id": "bbfc6091467e"
+        },
+        {
+          "title": "Sterling and Wilson Renewable Energy bags Rs 2,520-crore solar and BESS orders - BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNM2d2dnQtYzZ6QlFzRFNuaUdXaEgxNk9CcTdBY2dQNU1FbGxpMzdETk5DTldteTc3UWdnUWJxbFplaW1wdjNXU2FLRi1oOFBCcll5MkwwcHFhOVEwWFVieUhIOTliQzdOQnFmOHVXeTFEUjdiRkhYYWlFVlpDeE04VjJDMmJwaVh1YXExZHFWWFBDelRyRTdNdUxra1l5WHJQUWUyNVdKdFo2WGVNVkV6SVVPNUR0YlJjSUgtdVlxVVp5TERMeWU5S29ERnZoS0tGaldrLV9DbmlhS3ZabWh3UzVLVHNWaFVDQkM40gHyAUFVX3lxTE1TeHh5blJxNmxKU2Z5Wkg3NjgxNXRKbDVWbVM0N3V1VmdLRDdtTnd0aXo3OEtWcDYxWUVvZlFHLW15SnhkYnZRUC1nZlZueTF4WFdjSGJyaTRrMDBfMnJ6S2RLaV9hUkFKWGo3TTRUMHlqaHhkYzgtSkJFVDBpa1lFMnNMOFl6bHBkQUF4ZFFaVUhVV0taaTgzdjYyRmttenZObV9EeVI5emNPc3MzbkttN0sxcURsaDkxczhXYmFmQnlqNVVyd2c1cFBhMUdfSzJTaHZVYjB2NWhrMTJGeUczeWNSUnJESlNBQTZ1V3E4cDFB?oc=5",
+          "published": "Mon, 21 Dec 2026 15:57:14 GMT",
+          "source": "BusinessLine",
+          "summary": "Sterling and Wilson Renewable Energy bags Rs 2,520-crore solar and BESS orders BusinessLine",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 5.613030751666666,
+          "id": "957be3fe571d"
+        },
+        {
+          "title": "Premier Energies, Emmvee Photovoltaic and 3 Other Nifty 500 Stocks Trading in the Oversold Zone to Keep on Your Radar - Trade Brains",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN2g1VldxWGItQTFRNmQ3RGNZX3haYVIwcGlHX1JRallZSjU0WC1rUmRqRnEySU1qNzl2V3R6NnM4SFJJQjUzVFZGd01kdHlFakFjS3RUeUJ1OGEtU1hYRE9la1hTMmJtMVVIVmVnVGJmamhzVWY3dVBScnNUWEVVaHNuUG5ham9YSTdfTmIxdGE1bEQ1Y055aE9OX2lrbU5UYnZrbjBEU0tXeXdIaHBoMFdyVkJVZVBjNlQ5RkxYeEp0TWs5S243M3ltRWF3R2c1UkVFNjlBMWJJQ01PM1BpdDlfQWpqTXNqOXlkUWN4akgtZmtCc1E?oc=5",
+          "published": "Mon, 21 Dec 2026 10:03:52 GMT",
+          "source": "Trade Brains",
+          "summary": "Premier Energies, Emmvee Photovoltaic and 3 Other Nifty 500 Stocks Trading in the Oversold Zone to Keep on Your Radar Trade Brains",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.502475196111112,
+          "id": "b2ece24de319"
+        },
+        {
+          "title": "Sterling and Wilson Renewable Energy secures Rs 2,410-crore solar, storage project in UP - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQejZ5ejhoWmlDeXFBVi1lWkl1VklybGQwZGlfamZGNWZDbmowTW1tNnlSTldRMS00NkExZllVUzMtenprNU8tYndfVVhtclZGcDV0MFFsa3hMcWNKbmdKSXhxSGVTaVlyVWFBYm10a2ZRWWkzcDhVdmJKWHFhSXh5VGowdXlQTVJCWkZXRVhrZ1VFTi16ck95RlZ1WElGN3lCSzY0MTBqLUxKc3dPM1F3NWhOV3B5LWNSZl9WdmRTcXNaNVJ5c281MXM3eUo3S3I3VDRwM1VCSzhYY3FNaHl6NGI3a2ZmLUZxWWM3bm4yU0c0UdIB9wFBVV95cUxOV2dRY2JLTElJaXBqRWItVXdpNlp4NlRfbmtEbks5ekRfVkRMS29EQXRyTlYzT2x6N1NuSTVyRWpmamhWcHZBN2xtVVlxRVlWcXdHWkxLOFN6dzctVnJRVHBpTm42RERuV3dzMkpmMldCcUVMMUMxZXVuS1RvaG5na0NFWUpIdDZ3eU9fVi1QTjJyRUk4bHpaVGl6WEZjMGhJdUVDUnVxMXd2OEMxRE9hNVpWRk83d0tvUExXS2xzZWkyOWxHSEtaRWxIRklRMFdVN0dtNS1wcjEwZjlaX3lyQmRUZmtlZ3RvV1hZVHVYLWUtZHNFM3Zv?oc=5",
+          "published": "Mon, 21 Dec 2026 07:34:55 GMT",
+          "source": "The Economic Times",
+          "summary": "Sterling and Wilson Renewable Energy secures Rs 2,410-crore solar, storage project in UP The Economic Times",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 13.984975196111112,
+          "id": "2aaa048fd726"
+        },
+        {
+          "title": "NSEFI, NREDCAP Sign MoU to Set Up Amaravati Green Hydrogen Skill Academy - Energetica India Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUR3ZDN0SWIyUTljRmpLT3hOSkRyQkU0YmI0TDcxMS1KZ0JtLS12N2lpSktKdzBkQS1RTUF3R0VMMWRyVlpfS19LRjItdzhGMnpvZFM3Wm0tZlVzVWp5TWliWDVaOTFLeUxTTkR1Q19GU3N1OVRHM09XeU1NQmphQ3hnbWNSUmNlX044UDloQWJiZ1NNY01VT2ZwUHdRNmM1a2F5MlBZTjk?oc=5",
+          "published": "Mon, 21 Dec 2026 07:14:48 GMT",
+          "source": "Energetica India Magazine",
+          "summary": "NSEFI, NREDCAP Sign MoU to Set Up Amaravati Green Hydrogen Skill Academy Energetica India Magazine",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.32025297388889,
+          "id": "7556d2bad8c6"
+        },
+        {
+          "title": "Ashish Kacholia and Vijay Kedia’s Stock With 60% Growth Guidance and ₹1,575 Crore Order Book to Add to Your Watchlist - Trade Brains",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTkRZRmozY0hUQXlRaGl3YWdOVndXcmVPVWRiTE94RTRNS0oyRV9kbGtFTXcxZ2hMSE9ReHplLW5aa2c3Y1lPR3AtUnRxZFVNTGZPQUl1WmFraVVLNWllcE1ZWUxQVllkTW56VlV3dXN1LWJMamJmSF9ZZGY2eFVvQ3l3RUx4NE9uMkI0VkxtajhLSEU5N284Q0VvNkNiSkdhMG9HTlJZb3JSWHU1Snh4dXJfUi1EUzhpODEwa3hnaGt5SmR0UTREcl9qOU1LOWJ6Y053TVBFUTBMeElqSHdVRm9BdGV0d2lFMkhaRzYtV0llZw?oc=5",
+          "published": "Mon, 21 Dec 2026 06:45:37 GMT",
+          "source": "Trade Brains",
+          "summary": "Ashish Kacholia and Vijay Kedia’s Stock With 60% Growth Guidance and ₹1,575 Crore Order Book to Add to Your Watchlist Trade Brains",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 14.806641862777779,
+          "id": "5d8aec0b0e44"
+        }
+      ]
+    },
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 16,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 5,
+        "source_quality": 2,
+        "breadth": 3,
+        "recency": 3,
+        "momentum": 3,
+        "negative_penalty": 0
+      },
+      "evidence_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "ABB stock wins Indian Railways traction technology order - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcndHM0NxN0ZHcFJ3bVJmdXpyS2U3X2p5YWphZWRCakx5eXdzTnptUzB0TVhfSVI0TGp4LTZpSnNfNF9pTUd4YnV3RE9xbjFOdGJmeGdzd01QY2k1RzNPbjZXMV9DWWhycXo1T3h3WDZzdXJqQVhyWEloY0tWUWk3aC1iQ1B1eGZnczVqWFZSSkhtRm5taGZkSWtQcXhuVVBIYUJwRzV4NkJybGRfNlFzeGNZX05YUkJrSDBV?oc=5",
+          "published": "Mon, 21 Dec 2026 09:20:38 GMT",
+          "source": "AD HOC NEWS",
+          "summary": "ABB stock wins Indian Railways traction technology order AD HOC NEWS",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 12.223030751666668,
+          "id": "a1e7b3d60e38"
+        },
+        {
+          "title": "ABB wins ₹271 crore Indian Railways order for electric locomotive traction systems - ET Infra",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR2hCTGFsbWR0U2FxSnBoelYwR2JrSFhLTkc1YXBvNS11RnR2SktfWWt0RWJuVjVFUjBKRWtqMGFmYmtWU3hSZHV5cUJzTlYxREYybUdDSjI2Y3lEaXJKYUlabDZYQTQyVllxTjdWeXVKd1J2QTNPMUFFTWJESTB6NEtKcXdKd2tBT2tJTkctVm5Cc3lXMXQ5RFdvcWlpNHpYWEdVVVRIZUstaWZJVUZFQTJMaHlNQzFLdmZEbm92ek82ZjNLTmhDNTBweU10cGtqLTRtVGpwckFQVHdsT3NCQml30gHnAUFVX3lxTE41UFNIbC1kTFhJYm12Mzk1eUNoYUxqdWZZOWpyUnRHTmhxTGVIZkhKNXdMNXJvWXp5ZTdZSUpRdzZMRjZqaW1uT1dfYVpfRGdiUkxsT0RKZFZsNEE3MVozZ0V2aEl3VFBURUxHS01xTXpZZ25XUFlFTVlrTmtQUHNwcmk5Wl9RMU01RjhnckRJQy01eWRFVzFtbHhsQXRBQy11bk1RT0ttc0JrUTVHaVhFRm5CRkhNM2tYNDNZdDEyUGRnbGVKVVhjbEc3aml3cHp2ZDFxTU9Pa0c5Yk5TZzVDV3Bhd3NoSQ?oc=5",
+          "published": "Mon, 21 Dec 2026 07:56:42 GMT",
+          "source": "ET Infra",
+          "summary": "ABB wins ₹271 crore Indian Railways order for electric locomotive traction systems ET Infra",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 13.621919640555555,
+          "id": "2aadf84e35e6"
+        },
+        {
+          "title": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRzlMRlY4czg0cWhaM25nY3Y3RGRSVWZxYTV3dEtDQW1GNy1JNGllLWowUmVTRXBfWWcxU2JWdWNrREZtUkYydjZrUU5mNmVyanpxSHFiLUZ5c1V1MUR1cUdKRmpfRDIybkR3Q1lvWVJiZFBlYm5QWnQwUHVSUkoya3ZjUVVudUFTb1AzUWhRTk9ZOHhaNXE3eEZhdW8yYVNzbXhwQzh6OWNDdTIyZmo4Wmo3alcxVl9iSnhGTA?oc=5",
+          "published": "Mon, 21 Dec 2026 05:35:00 GMT",
+          "source": "Kalkine India",
+          "summary": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order Kalkine India",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 15.983586307222224,
+          "id": "2c324f815ac5"
+        }
+      ]
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 11,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 3,
+        "source_quality": 2,
+        "breadth": 2,
+        "recency": 2,
+        "momentum": 2,
+        "negative_penalty": 0
+      },
+      "evidence_count": 13,
+      "positive_count": 2,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "GEON supports 10 GWh BESS installation at Khavda - Manufacturing Today India",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVi0yLTBoVklXNlhvcHFacmp2RGZPTzlfYm9LRzdqLWpRSzc4UkhFakNQblFfaWdGTTlrSURrTHRwWXNjdGwwbk5zenhrTDNtalJobTdnZFNiaVVPVnNJT0xkS0FHdDc1RmZwNHYxbmVIT290d0dWbGV3b1R3YWI0aWttNEtrLS0tb1FPRUV2Nmt0Zw?oc=5",
+          "published": "Mon, 21 Dec 2026 10:55:06 GMT",
+          "source": "Manufacturing Today India",
+          "summary": "GEON supports 10 GWh BESS installation at Khavda Manufacturing Today India",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 10.648586307222223,
+          "id": "3752e2339108"
+        },
+        {
+          "title": "Prozeal signs MoU with Govt. of Gujarat to establish green ammonia manufacturing facility - Indian Chemical News",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVZ3Z1VKY1BXdnZDRW9mT09BcFU2V3lTUnhraDFKVVB0VFl6OVZadG1CZzFoMHhaYjVEbXY5QmZTanlaOGx4Zl9WR3lWSzEwVVBjMHRWUnV6bjVtUFVZT2lUc1BqMmJzZ2wyOGRlWEhOYTAzcldxUTBpV0kwS1V4VVc4SjJMOWFmaVhzSUFEZ0JFbE94NHIzWGxhdUxkOHdsQzMybHdwYXBHQXZiSElOU2Vfa0xXNUdnWW1YTTNCa1hGLW05NWJuZzNoU0dXSXIwMjF30gHaAUFVX3lxTFBuQnBEWTh6NDlweXlWamt1THgtWGR0QjBhTUFoR1ozUHk4UkFpRXVXbEtWMDJ4aXI5R3ZmdmZCTlRmMERYd2Nnc1JhNXZSS3BRVWc3ZUVsZTdpaGNXVjlIX2dYbzMwczRfT2JwSmNWaktFbnNBTlptZlNTMHM3Uzd3MUpxUkw2RDNHNmhJRF9ZeS13Z0xaRFc5b2tUY19acTNIdTVmVF9EWUtQUmc3UWtjQWVxT0FYUWV3Sk1BN1JNV0FVaEo0eG1rOTNDMzBCcmNBNXFTNmtnVUpn?oc=5",
+          "published": "Mon, 21 Dec 2026 03:46:28 GMT",
+          "source": "Indian Chemical News",
+          "summary": "Prozeal signs MoU with Govt. of Gujarat to establish green ammonia manufacturing facility Indian Chemical News",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.792475196111113,
+          "id": "d6b24259baa6"
+        },
+        {
+          "title": "NSE chief urges young investors to diversify investments, avoid frequent trading - India's News.Net",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYXpWd0M1eXFQLW5rSVNoS2xkcDJiLWRKekRRNzhSUHNWSFdLWFhtbWFlU1RGLXhsZzd5cDdPYzhtR1E2WlBKLUZWMjY3MlhrcF9pc0szSlVTc0xsSE9WMlVTd1ZrVGN3SUdfaEoycXlBWExHcHR6bXZtTVZ2ZzJjMTBGSnJ6cHE0cHFNTU1ORXlCeVJJOEdmY1ZnOUthRWtMa29HcGR1MlkxTlM3VHFPeTJQdFFpbHRYby1acmZ3?oc=5",
+          "published": "Sun, 20 Dec 2026 16:35:00 GMT",
+          "source": "India's News.Net",
+          "summary": "NSE chief urges young investors to diversify investments, avoid frequent trading India's News.Net",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 28.98358630722222,
+          "id": "977723961c15"
+        },
+        {
+          "title": "Vedanta's big Bihar push: Anil Agarwal unveils major plans for Rs 1 lakh crore investment, IPL team, and more - ET Now",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSlpmdk1nQXI0Q0NzbWt5akhRczNuUWRUSl9jcnFLbGRqSGRyaUJLZWhIZ3Q2SmdBcWpoVE5PRmY5aUpwWnotdHBCci14Y1c3a3N4ODBxMmFjZDROcko4NmRSdkVfTEx0QXlpMWZHTV9KY3RoOFFIMzM2Qk5RWFZFNC1lVHJTQXlWQWtzMkVzWkkzTW5xd0lRMXdmSVhCNEdRUnRTOUEyOE9YNTVKbjZhYV82WUl3cmvSAbwBQVVfeXFMTWZTQ195M3BCNnpaV19xTnRzRFFOTGFTaDRvZmtDSHhDb1JXUzRCekEtTG5WQmwzeFlCS0t2SHRDN3c1cHNMZHozWWE2X0xEcWJCM2l4X1dkaGRLZDR2MUttUmo5Nml0VUpDRzlXeE9IQlBVMkpGX1lYUThOSk5udml1U2c0Z0dwMUtxQl9BYU1NN1pObmdDYUk3U3NnM3NtMkRsbHlINzc5Wk40SkpEdFdHcnZtUGFvd19yX24?oc=5",
+          "published": "Sun, 20 Dec 2026 15:05:04 GMT",
+          "source": "ET Now",
+          "summary": "Vedanta's big Bihar push: Anil Agarwal unveils major plans for Rs 1 lakh crore investment, IPL team, and more ET Now",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 30.48247519611111,
+          "id": "c4d833b60d39"
+        },
+        {
+          "title": "Vedanta's Anil Agarwal plans Rs 1 lakh crore Bihar investment, eyes IPL team for the state and critical mi - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVDdncHFRVEt5bFlPTEZ5WjlnNi05RE9YSFNLZ2ZFNnppZF85Z0FrUTB0TGtSOGlhV2VFVWVJQXRlZUdVaDgyV1ZBRFdBQnBIaGl0WVVqODJkRjlNUWwwWW1kWGZwZHp1S3lZZ2RhTzZseWw5S1NseE55NzQ4VV84dC1OazlvV0dzOVB6SWRubnhfRjd0clUwbTdQMUJFaGxUV2NDQlR1VW9BUXVVVWFnTl95VmRNYnZLSUZFMEFUSEJGMWNzTWJFZEFRc0lvZ1V3RHpra1JpemlMQ3ZSSEZpZThvM1QtbWh5ekktc0Z3MFY3aHN3V1pFbXM5SWxQSTdrWmlxZjFZWjRJUXFnV3BtWGdHQ1c4MnlXNFNhRW44VmVGTnVsSkdkRXZ1S2dmUng3SmfSAbcCQVVfeXFMUFQwd1U3MlU5azg4QVN0VWloUWt6cU5hRFowV1ByUWxrVDhQeGdRVnc3VFE5M1ZaakdTelBHT0dmZV82Z0F3QjR5X01OWUdLWFBhQ3VXaUl5MEM2UHJBeTdBUGRZUXk5dU1ydWMzd3VMdkZMZkRlWXY2SlVCcXU2QnV4NjZPcWR5YVpPdDhjWDBGX3c2cXlTeTFtRTZEQTFOZURKWnYwbWl3V2Jwa1BiY1lmSXh5V3JVbnc4NXJLWlR0N1R3VXVHRktqQl8xX0lnSUthbU1fNjFPbEQxZS1ITXRpTmZVYk92eHpkWlVLMWxJY2s2SThHaFdlX2JyMTdQZjBMcVQxVzVQaEVRYVdYeUNEX2dFSmF0UG5HYUMzU0J4YXBZZEl4WUlwWG1mclcyRF9fN2hUSUE?oc=5",
+          "published": "Sun, 20 Dec 2026 12:05:44 GMT",
+          "source": "The Economic Times",
+          "summary": "Vedanta's Anil Agarwal plans Rs 1 lakh crore Bihar investment, eyes IPL team for the state and critical mi The Economic Times",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 33.471364085,
+          "id": "37e537fe3016"
+        },
+        {
+          "title": "Sintex plans three factories as it expands water-management business - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM1FveFB6b2tUd1FhNVVfaFpxbE00TGZtMFNzZUxyMFgzS0pVTll4SVVHRnFWd2h6bGw3S3M3RGxUMmx4UUZQZWNVUFN5bmIyRWd4ZXkxR3IyV2NXYWQ2cVNuTGpmM2I1SUxlcjlTU3RhbzM0djBsT1NR?oc=5",
+          "published": "Sun, 20 Dec 2026 06:21:49 GMT",
+          "source": "Urban Acres",
+          "summary": "Sintex plans three factories as it expands water-management business Urban Acres",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 39.20330852944444,
+          "id": "fb9ff1e55806"
+        },
+        {
+          "title": "Titagarh Rail Systems signs DRDO technology transfer pact for metal canister manufacturing - ET Infra",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxON2taN1BvUVVnYnBBMG93d2dLUGlZLVctbHZIeVlHa2ZWVlppNFVRcEdrM0hZTjgxaUhaV2Q5Tk9BeXM5TllFQVhGVF9kSGdXTldVLVVUeVgtMnZoUXZydkxQdDIyVk9IU2U5MWdnRF9mX1FkaXE5VDRFeHd2Z0NnUDRiMzlnOVo3b3FyYTNWQjFhbHNOUVZuY3VNa0FQTWhsODVSelZkX29DOTBHRTVfaUpkRGgtM3NxUjN1TzZWVFRnRndxa2FyRG1CbHF6TENGd2FpR0NjWERwUjVWZXRpTmhfYWRaYnUyTEdHTWh30gHzAUFVX3lxTE1xZ2stWldjcS1IaFJxNGJhMXEwSWtOdk84Qjh6OVduNFNDbWlpdnZZXzVXaVFiRkZvTHVoR183WUdDZmZnaGUxMzJmUDZBbngyY1ZJd3lTT3pEWFoxUDJJaTVlQ0l6XzNoYkczSmVadzZTSXRpZklHSTh4Vk1DWGs2bDBNOWtyTFc4RU5sc2pXaklGeklfb3Qta1FGdUdrTFVGQlZ2YklOWEc4al9WeGJLMWZkR2F2amdPNVhyaFVFWXNSbkk4VTBEOGhHbzdlTEJOLTZROWZiajBCdE9hczl6UXlHMjNWZjNzc1VaNW51VWF5NA?oc=5",
+          "published": "Sun, 20 Dec 2026 05:59:24 GMT",
+          "source": "ET Infra",
+          "summary": "Titagarh Rail Systems signs DRDO technology transfer pact for metal canister manufacturing ET Infra",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 39.57691964055555,
+          "id": "130c38d55472"
+        },
+        {
+          "title": "China-US trade is falling, global supply chains are shifting: Is this India's big manufacturing moment? - Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPU0hXa0Y4bklzZ3hXZ09UZjdZSGR4OGRURWVpa2JKYlZUOFdURUYtcUg1SFpCUFZORlZldmtueUwzTEFiMlRjWW9hYXRFeDB3enpDQy1Lel9FSEg3Qmo0a0Zta2NaejhGbzdreUQ4VTFXZ2pBd0pOME9Jam5RZWVHMGprOWJ3djQ2Ukh5ZVAwVnFjZF8wUnEyTExxWWxia05KY1B1dW1lekxDZl9OMW9xbkZVbDk0Zml1Zmp3LTl5N3ViRXg3YllxcGxfVmNRZHRPTzh1SVJDSW9WTW1KUFhSOUJxNTNPbXVPd1VjNkx0VdIB9AFBVV95cUxPVWJ0U21MR0ljWWhLMm1IanFuRnViaDloeEo3dzdtbWpnZXJFakppQXZQRm1aa3FWSmtjWE9QZ3RUMHk3U0lwZE5lQkFjQUhTcWgtaTZpS182Zi1zUS1PSUMzaFpmY1RMbEZTc2JKNmZ4ZnpYMTRiYTZ4WVJReTJHTWpzWFY2aUFxRTk1cnFkaE4tRFRIbGZUUzlDUE8wLW41azE3YTV2UWZWSF8tRWtLRzFVQlprY1l6NUxpaWxkVjZpRkExQXUwYmRPYzFfNVZpTDg0V183SFpES0FTTjJJZnZUdmpRRElfMmV0RzRTQko0OUkz?oc=5",
+          "published": "Sun, 20 Dec 2026 02:44:38 GMT",
+          "source": "Business Today",
+          "summary": "China-US trade is falling, global supply chains are shifting: Is this India's big manufacturing moment? Business Today",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 42.823030751666664,
+          "id": "1d5e9d45498f"
+        }
+      ]
+    },
+    {
+      "name": "Data centres & digital infrastructure",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Microsoft and Amazon Reaffirm $68.5 Billion Investment Plans in India, Focus on AI and Cloud Infrastructure - LiveChennai",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93WGNrRFNHYmtvUGEtM1ZMY05uVDk0QnZDakFDMlNXQUdpMUE4OXpOQXR1aTNHc1lyN3llOWNYcDVWUEFmcG1HNWcxMVdOckdfYTNTZjllNWw3U2JGUlVLeklRVzBISEJRcDZzVzU2MkhOdw?oc=5",
+          "published": "Mon, 21 Dec 2026 13:53:37 GMT",
+          "source": "LiveChennai",
+          "summary": "Microsoft and Amazon Reaffirm $68.5 Billion Investment Plans in India, Focus on AI and Cloud Infrastructure LiveChennai",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 7.673308529444444,
+          "id": "a98544d5d4d9"
+        },
+        {
+          "title": "India’s Data Centre Investment Policies Put Financial Pressure On Power Discoms: Report - Free Press Journal",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV3o2OEU3WVA4TktydjNCRlZfX1R5TVdPU0lOUE94a0MwSWhmWFV2cVFTTUtEWkZ1NkxmWVJCQW5nZFVvUDZxbDVkT0hWZU1SQmtyMUdnRlRDZmxxSDFwVkhRbzBJNTEzOC1rMC01WkVRUVhGaFRDTEVQRDJnY003NHQ1QWJsNV9telIzN25tbzFtSjB2bDI0NkdGZUdQazU2NFlibFpLQlVTcVpjeEt4TG1FZmxRYkdzRFBVb3ctbllXOUdL0gHKAUFVX3lxTE5OWU82Yjk2Tm5lc2lCbmtCd0FrWmdKYzA3NEFqdC1DaWNoazhJMENKbV96eXlPSGs0RHhWRnhkWkdvZzBYcGd5OGdfMUc3ZzFqWnJBWGlCUWNmNG9jYW5kRFA2Q1lfV3pUWDlTaldsU3gxRk5mWloxb1lRTFFPUGNRcUdwX0x3MDBiZjRYa3NrYzRpckp1a3VMVTRvV2JoSUYwZEI5Qk82QUpYQTFxVldtejhuYXFnSW5NX2QxdDRwNnM1b2R6M0Uyanc?oc=5",
+          "published": "Mon, 21 Dec 2026 11:36:00 GMT",
+          "source": "Free Press Journal",
+          "summary": "India’s Data Centre Investment Policies Put Financial Pressure On Power Discoms: Report Free Press Journal",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.966919640555556,
+          "id": "18912a5ecc6b"
+        },
+        {
+          "title": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts - PSU Connect",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMThjWmU0QU5rOXZXT1VjcUROa1hxMThiQjN4dkFSdWNhSFF0a1MzOU1Dc3FsM2V1RzVVN2dUMDRZZ0c4cTlQV0l6Ymx3N3o3TG9jYmd2WElyOFV5a2V0a3F1dzRfTlVSeWV1aTQ0czlOQUhZc0xPQnlpWjUtcnpEczA1TzVLY01TRGVmZXJKSzZzWjhxbXZOenJ3c0RxREZkeW1zNDdMWjFRUHZCVGRvWk9FaTJMZw?oc=5",
+          "published": "Sat, 19 Dec 2026 12:15:00 GMT",
+          "source": "PSU Connect",
+          "summary": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts PSU Connect",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 57.316919640555554,
+          "id": "dfbd0083294d"
+        }
+      ]
+    },
+    {
+      "name": "Water & waste infrastructure",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "High Court of Karnataka Hears Challenge to Solid Waste Management Tender; Petitioners Allege Clubbing of Wards Renders Small Contractors Ineligible. Case Raises Issues of Arbitrariness, Transparency, and Compliance with Ministry of Urban Developme - Lawtext",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBTW0tMlVIWmxMWVpZSC1Tci1SU0Z3X2xYcnpNU3BULWt1V05uQU1HVlNLVG03Y2ctLS1xMDQ0WHRJRW9OTWxzdERUTlUwWDFyVmhOV2c5TXc0NTM5OVJXVHZ5Z0J5dw?oc=5",
+          "published": "Sat, 19 Dec 2026 05:53:35 GMT",
+          "source": "Lawtext",
+          "summary": "High Court of Karnataka Hears Challenge to Solid Waste Management Tender; Petitioners Allege Clubbing of Wards Renders Small Contractors Ineligible. Case Raises Issues of Arbitrariness, Transparency, and Compliance with Ministry of Urban Developme Lawtext",
+          "sector": "Water & waste infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 63.673864085,
+          "id": "5878d89065ce"
+        }
+      ]
+    },
+    {
+      "name": "Electronics & semiconductors",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 12,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Vaishnaw Unveils Rs 1.27 Lakh Cr Semicon 2.0 Design Pillar To Scale India's Chip Industry - BW Disrupt",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ25sdjYwQlBGNEtINl9BZ0FDTE1UaXNJTDBEaGkxQmVDa19FSDJUVlpRTnZXNEZJbjNVaTJGWWZpNzNYRnZIM0kwM3RvVUtDNXJ2R3ctZS1ubE5xOUJHZGE3T2N3Mk5ydS1Md1AxSXlOc0xmNzlqaUwzRTRrODE4N2pLenZxcVNwcW1pbnloS3RYVVB1ZDRKcXA5aG5YZ29jVGIxV3NtY3VObVNJRmcyTGlrQ2theW95QVk4aUtBanZBOFNGSURlVV9B?oc=5",
+          "published": "Mon, 21 Dec 2026 04:01:27 GMT",
+          "source": "BW Disrupt",
+          "summary": "Vaishnaw Unveils Rs 1.27 Lakh Cr Semicon 2.0 Design Pillar To Scale India's Chip Industry BW Disrupt",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.542752973888888,
+          "id": "e040daf7073a"
+        },
+        {
+          "title": "Philippines' electronics maker Ayala-owned IMI sold to India's Motherson for up to ₱9.23 billion - Gulf News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUkpvT1NINmFjdU5LZ0lrQTQzeDF0d0RTNTJ6Sm1sYWRLc0NWTjdVd2w1UE9EdlN5YmIzSVFvUFBaWjhkZjJ3Q1BxODBVdjhxUG5UMTJwVWIyNFhzWDhaSXVQQXpxcGViUFNmSjRfQXgzRnhGeG41d0R0Q1AycWdNckxHM2VuQ2ZrZjMtYzhEbXlYZC1KUVNOMTN5QW1IenVuUzBESURNQmdKNDJ6VGJxMURaZmRsTExOZE9mYk5ZTDZXVjllQnREX29GVHNVRUHSAd8BQVVfeXFMUHJ4bzFoRTIyak9tWTcwUHhsYzFlbE91ZjkyR2s0NnlKY0dNVU94MTB6cUNMYjkzY21xUHhFRWhTdkt4OHNPa2hfeUllaGNmdHg0bU5NTEdZWXJrSE5tbkkwc3BGSDRvWVhCQzJ5UmZ2SXA4a3NwSnhJWlpjdGN1ZmNOZnlMbXVXdXd0S1R0SU1KclpvdVpIOWI2VFZ6WGVyX0h2cHFTaFdZOWNyOUZFX1ZKd05aZTRVelRPUHI0QzlLVmNNRXVneVpnMjlmYk9KcmVQc2RFZ204aldiY3RDOA?oc=5",
+          "published": "Mon, 21 Dec 2026 03:20:40 GMT",
+          "source": "Gulf News",
+          "summary": "Philippines' electronics maker Ayala-owned IMI sold to India's Motherson for up to ₱9.23 billion Gulf News",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 18.22247519611111,
+          "id": "c535c47f8542"
+        },
+        {
+          "title": "Editorial: India’s Semiconductor dream gets bigger - Telangana Today",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNlBaLVpmN0h6cmFlXzd5YnBJTVZfTDloaGV6VVAtcC1mTmFZOUJmS3RyYjBsUVpob1dSS05HV2lJUXdHc1JCQzF2a0NXY3Nvb2lFRGY3OXQzeWZ2SENlWEVrZ2x3aTRNdkJKZDVGNkVyT2VJSFBZMV9zeFpiY2Y1Rg?oc=5",
+          "published": "Sun, 20 Dec 2026 18:10:10 GMT",
+          "source": "Telangana Today",
+          "summary": "Editorial: India’s Semiconductor dream gets bigger Telangana Today",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 27.39747519611111,
+          "id": "dcd9baa0c62c"
+        },
+        {
+          "title": "10 Chips, 1 Mission: How India Plans to Take On the Global Semiconductor Giants - Indianweb2.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0xkaktqZHg2d0ZuZ0Q0VkQyUGJJMEpTZHZNWlhtMDhMVkRnSG13RWJuS1BZMDFaNGs4TU1CUU1yMFlpQU9pRWIzNU9FaGdzR2lsQ2I0OGlCNmFKdVV4N29VSk9VZi12Zzh4REpLTVRXdy1tMUNjRm1tTDhtMGZlMzBRSQ?oc=5",
+          "published": "Sun, 20 Dec 2026 13:46:00 GMT",
+          "source": "Indianweb2.com",
+          "summary": "10 Chips, 1 Mission: How India Plans to Take On the Global Semiconductor Giants Indianweb2.com",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 31.800252973888888,
+          "id": "577cb0dd19a2"
+        },
+        {
+          "title": "Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
+          "published": "Sun, 20 Dec 2026 06:51:47 GMT",
+          "source": "Samco",
+          "summary": "Top 6 Semiconductor Stocks In India To Invest In December 2026 Samco",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 38.703864085,
+          "id": "5b77e4770fdc"
+        },
+        {
+          "title": "India Sets Sights on the World’s Top Five Chipmakers by 2037 - The 420.in",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rTlczUm5oTV93OFBTLXBuWnp2MGtvUmNVc29IbEdpQTNZcm5WUjFkSEpuZGwtaW1MeVRmS2NpTjlvRml1bTh0WUJyeGNuS3lQVTNOalVTd2QzUQ?oc=5",
+          "published": "Sun, 20 Dec 2026 04:52:09 GMT",
+          "source": "The 420.in",
+          "summary": "India Sets Sights on the World’s Top Five Chipmakers by 2037 The 420.in",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 40.69775297388889,
+          "id": "4c05c99ac927"
+        },
+        {
+          "title": "300 plots up for auction, Sohna set to get an electronics hub - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZFJLRHZPNkxUT3BUbWhVU212MnBwRUJPWGVjRWZqQkFGNG9seW82Ni1pQnhtQVAtMTM1Yk1fSWFNWHpWVGREN0pYQjVTejJra1BuaGs2YWh1WXJDU1k1Q0Rubkp4cVk3QURwV0RaMmdqQVplenY5emN0MlFsaVhCQTk5V3ZiVUtQXzdXYzNvTG1ObnFqRGJsNmFwN0FFcWpHcHRIbm91SGVtellkVjNBcWZQaWxmSkJCaWs5OGV6V0dMQ2I4bVBkR2NjVUpUWWNt0gHWAUFVX3lxTE5uVHVBSFBSZnAwenppV0F4b0pGM1ZRX21PTnZONFJKS3dEMU9iM1ptcVRyckx4QVlRLW5KSUZreFJCN3htOHg2QmU3SWVHNlVkUnU5WFVfX2Z4MEY1eWFKVWF3RUZIaFp6Tl9UMm1mS2JtdDJuZWpTTGQ2YWxlOVFnbWo3ZjdUSElacmttRnZ3X2ZfU0JfM3M4aGV1LWpiS0JsOU1OS2lZTUliNkdJNHh2WTdHQWFlcF9NbzJRYUJiNHB2WmlPU3QtNjB0QkZmYlp0OWVHWEE?oc=5",
+          "published": "Sat, 19 Dec 2026 23:57:00 GMT",
+          "source": "The Times of India",
+          "summary": "300 plots up for auction, Sohna set to get an electronics hub The Times of India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 45.61691964055555,
+          "id": "7257b2ebef19"
+        },
+        {
+          "title": "India’s Motherson to acquire Ayala-owned IMI in deal worth up to P18.6-B - Newsbytes.PH",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNkx0bklUeWVLWU1TNTFuS3RtcWV1REV0V1pGV3lBM1pwNmJwM0c5ckdtNWp5V2dzdmdpaEZodV9QRFNBSmVjX08tS09QMmdRQlp3VHpmOHFKOERkeElYb25aYUY3NmpHSkloX0I2bGJCWS1lLWpnRXU5MEZ6Q1l0X3hDM3JkRHA1MzBvemstZWpXRGtuX3VzTTU2XzJ5dS1xbEtSY1pBQQ?oc=5",
+          "published": "Sat, 19 Dec 2026 13:11:31 GMT",
+          "source": "Newsbytes.PH",
+          "summary": "India’s Motherson to acquire Ayala-owned IMI in deal worth up to P18.6-B Newsbytes.PH",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 56.37497519611111,
+          "id": "dfac05a0443d"
+        }
+      ]
+    },
+    {
+      "name": "Power-grid equipment & capital goods",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "TITAGARH",
+      "company": "Titagarh Rail Systems Ltd.",
+      "industry": "Capital Goods",
+      "sector": "Defence & aerospace",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 30,
+      "sector_score": 22,
+      "catalyst_score": 11,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "titagarh",
+      "catalyst": {
+        "title": "Titagarh Secures DRDO Technology Transfer Licence for Type P Metal Canister - Machine Maker",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVjVTX0o4ZmczLTRjcUNYRzJMWUxTRWI0Mllwb055YkF4b0M0NzZEbGVhMUJwYmFZSV9uUk8tRC1vVzUyZy1jRG9BTUZ1Y09VcEtMZlZHUzc2VlBoTFBhNUpTRWdVNTFUV2gxUGtTSHFrWWlkUzFGYVVnQmFWWExLZGtVQWRrdl8xM3k2Wk1ySHpzRjU3RmhZSUllNjJQb3dXbVBiTm5zWkZacXZEd1E?oc=5",
+        "published": "Mon, 21 Dec 2026 04:30:33 GMT",
+        "source": "Machine Maker",
+        "summary": "Titagarh Secures DRDO Technology Transfer Licence for Type P Metal Canister Machine Maker",
+        "sector": "Defence & aerospace",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 17.05775297388889,
+        "id": "075d0aec2a65"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "company": "Engineers India Ltd.",
+      "industry": "Construction",
+      "sector": "Defence & aerospace",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 28,
+      "sector_score": 22,
+      "catalyst_score": 9,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "engineers",
+      "catalyst": {
+        "title": "Konstelec Engineers wins Rs 6.78 crore work order from Reliance Industries for Silvassa project - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUx6X1pyZ1pFXzNrLVk0WW5QdHlwUktmTU15cWFfU3FWMnpfVnROQzR4WU5wODVULVpkODUxQ2VUUFZjR3BBOWtrb1VfR3BNMUVRRGpsbmdKZ2JhUmNZeE14WmZpOXZNa3o1NlpPSkM0M1VlVjBGanZQM1lrQzUxVy1zSUZVSzEwanM1d2k2LWlCNHZuenM0T3h1M21VRm5JNk5zQlZNRThkcUVieTB6Yjd4ckZfdGc5SktiX2RScmtIR1pH?oc=5",
+        "published": "Sat, 19 Dec 2026 14:14:21 GMT",
+        "source": "scanx.trade",
+        "summary": "Konstelec Engineers wins Rs 6.78 crore work order from Reliance Industries for Silvassa project scanx.trade",
+        "sector": "Defence & aerospace",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 55.327752973888884,
+        "id": "58f4183a67c1"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "HBLENGINE",
+      "company": "HBL Engineering Ltd.",
+      "industry": "Capital Goods",
+      "sector": "Railways & transport infrastructure",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 28,
+      "sector_score": 16,
+      "catalyst_score": 15,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "Indian Railways",
+      "catalyst": {
+        "title": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order - Kalkine India",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRzlMRlY4czg0cWhaM25nY3Y3RGRSVWZxYTV3dEtDQW1GNy1JNGllLWowUmVTRXBfWWcxU2JWdWNrREZtUkYydjZrUU5mNmVyanpxSHFiLUZ5c1V1MUR1cUdKRmpfRDIybkR3Q1lvWVJiZFBlYm5QWnQwUHVSUkoya3ZjUVVudUFTb1AzUWhRTk9ZOHhaNXE3eEZhdW8yYVNzbXhwQzh6OWNDdTIyZmo4Wmo3alcxVl9iSnhGTA?oc=5",
+        "published": "Mon, 21 Dec 2026 05:35:00 GMT",
+        "source": "Kalkine India",
+        "summary": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order Kalkine India",
+        "sector": "Railways & transport infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 15.983586307222224,
+        "id": "2c324f815ac5"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "ABB wins ₹271 crore Indian Railways order for electric locomotive traction systems - ET Infra",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR2hCTGFsbWR0U2FxSnBoelYwR2JrSFhLTkc1YXBvNS11RnR2SktfWWt0RWJuVjVFUjBKRWtqMGFmYmtWU3hSZHV5cUJzTlYxREYybUdDSjI2Y3lEaXJKYUlabDZYQTQyVllxTjdWeXVKd1J2QTNPMUFFTWJESTB6NEtKcXdKd2tBT2tJTkctVm5Cc3lXMXQ5RFdvcWlpNHpYWEdVVVRIZUstaWZJVUZFQTJMaHlNQzFLdmZEbm92ek82ZjNLTmhDNTBweU10cGtqLTRtVGpwckFQVHdsT3NCQml30gHnAUFVX3lxTE41UFNIbC1kTFhJYm12Mzk1eUNoYUxqdWZZOWpyUnRHTmhxTGVIZkhKNXdMNXJvWXp5ZTdZSUpRdzZMRjZqaW1uT1dfYVpfRGdiUkxsT0RKZFZsNEE3MVozZ0V2aEl3VFBURUxHS01xTXpZZ25XUFlFTVlrTmtQUHNwcmk5Wl9RMU01RjhnckRJQy01eWRFVzFtbHhsQXRBQy11bk1RT0ttc0JrUTVHaVhFRm5CRkhNM2tYNDNZdDEyUGRnbGVKVVhjbEc3aml3cHp2ZDFxTU9Pa0c5Yk5TZzVDV3Bhd3NoSQ?oc=5",
+          "published": "Mon, 21 Dec 2026 07:56:42 GMT",
+          "source": "ET Infra",
+          "summary": "ABB wins ₹271 crore Indian Railways order for electric locomotive traction systems ET Infra",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 13.621919640555555,
+          "id": "2aadf84e35e6"
+        },
+        {
+          "title": "ABB stock wins Indian Railways traction technology order - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcndHM0NxN0ZHcFJ3bVJmdXpyS2U3X2p5YWphZWRCakx5eXdzTnptUzB0TVhfSVI0TGp4LTZpSnNfNF9pTUd4YnV3RE9xbjFOdGJmeGdzd01QY2k1RzNPbjZXMV9DWWhycXo1T3h3WDZzdXJqQVhyWEloY0tWUWk3aC1iQ1B1eGZnczVqWFZSSkhtRm5taGZkSWtQcXhuVVBIYUJwRzV4NkJybGRfNlFzeGNZX05YUkJrSDBV?oc=5",
+          "published": "Mon, 21 Dec 2026 09:20:38 GMT",
+          "source": "AD HOC NEWS",
+          "summary": "ABB stock wins Indian Railways traction technology order AD HOC NEWS",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 12.223030751666668,
+          "id": "a1e7b3d60e38"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "Indian Railways",
+        "role": "train-collision avoidance (Kavach/TCAS) equipment",
+        "relationship": "Supplies onboard Kavach/TCAS equipment; railway safety rollout is a direct demand driver even when the headline is at network level.",
+        "evidence_title": "HBL exchange filing for ₹1,522.40 crore Kavach order",
+        "evidence_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/07a0a3b1-2b70-4003-8322-9ecf4dfde4c3.pdf",
+        "revenue_exposure": "₹1,522.40 crore order in the cited filing; wider rollout exposure undisclosed",
+        "mapping_confidence": 5
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "KERNEX",
+      "company": "Kernex Microsystems (India) Ltd.",
+      "industry": "railway safety and anti-collision systems",
+      "sector": "Railways & transport infrastructure",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 26,
+      "sector_score": 16,
+      "catalyst_score": 13,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "Indian Railways",
+      "catalyst": {
+        "title": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order - Kalkine India",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRzlMRlY4czg0cWhaM25nY3Y3RGRSVWZxYTV3dEtDQW1GNy1JNGllLWowUmVTRXBfWWcxU2JWdWNrREZtUkYydjZrUU5mNmVyanpxSHFiLUZ5c1V1MUR1cUdKRmpfRDIybkR3Q1lvWVJiZFBlYm5QWnQwUHVSUkoya3ZjUVVudUFTb1AzUWhRTk9ZOHhaNXE3eEZhdW8yYVNzbXhwQzh6OWNDdTIyZmo4Wmo3alcxVl9iSnhGTA?oc=5",
+        "published": "Mon, 21 Dec 2026 05:35:00 GMT",
+        "source": "Kalkine India",
+        "summary": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order Kalkine India",
+        "sector": "Railways & transport infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 15.983586307222224,
+        "id": "2c324f815ac5"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "ABB wins ₹271 crore Indian Railways order for electric locomotive traction systems - ET Infra",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR2hCTGFsbWR0U2FxSnBoelYwR2JrSFhLTkc1YXBvNS11RnR2SktfWWt0RWJuVjVFUjBKRWtqMGFmYmtWU3hSZHV5cUJzTlYxREYybUdDSjI2Y3lEaXJKYUlabDZYQTQyVllxTjdWeXVKd1J2QTNPMUFFTWJESTB6NEtKcXdKd2tBT2tJTkctVm5Cc3lXMXQ5RFdvcWlpNHpYWEdVVVRIZUstaWZJVUZFQTJMaHlNQzFLdmZEbm92ek82ZjNLTmhDNTBweU10cGtqLTRtVGpwckFQVHdsT3NCQml30gHnAUFVX3lxTE41UFNIbC1kTFhJYm12Mzk1eUNoYUxqdWZZOWpyUnRHTmhxTGVIZkhKNXdMNXJvWXp5ZTdZSUpRdzZMRjZqaW1uT1dfYVpfRGdiUkxsT0RKZFZsNEE3MVozZ0V2aEl3VFBURUxHS01xTXpZZ25XUFlFTVlrTmtQUHNwcmk5Wl9RMU01RjhnckRJQy01eWRFVzFtbHhsQXRBQy11bk1RT0ttc0JrUTVHaVhFRm5CRkhNM2tYNDNZdDEyUGRnbGVKVVhjbEc3aml3cHp2ZDFxTU9Pa0c5Yk5TZzVDV3Bhd3NoSQ?oc=5",
+          "published": "Mon, 21 Dec 2026 07:56:42 GMT",
+          "source": "ET Infra",
+          "summary": "ABB wins ₹271 crore Indian Railways order for electric locomotive traction systems ET Infra",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 13.621919640555555,
+          "id": "2aadf84e35e6"
+        },
+        {
+          "title": "ABB stock wins Indian Railways traction technology order - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcndHM0NxN0ZHcFJ3bVJmdXpyS2U3X2p5YWphZWRCakx5eXdzTnptUzB0TVhfSVI0TGp4LTZpSnNfNF9pTUd4YnV3RE9xbjFOdGJmeGdzd01QY2k1RzNPbjZXMV9DWWhycXo1T3h3WDZzdXJqQVhyWEloY0tWUWk3aC1iQ1B1eGZnczVqWFZSSkhtRm5taGZkSWtQcXhuVVBIYUJwRzV4NkJybGRfNlFzeGNZX05YUkJrSDBV?oc=5",
+          "published": "Mon, 21 Dec 2026 09:20:38 GMT",
+          "source": "AD HOC NEWS",
+          "summary": "ABB stock wins Indian Railways traction technology order AD HOC NEWS",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 12.223030751666668,
+          "id": "a1e7b3d60e38"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "Indian Railways",
+        "role": "railway safety and anti-collision systems",
+        "relationship": "Railway safety spending can create tender opportunities for approved signalling and anti-collision vendors.",
+        "evidence_title": "Kernex investor disclosures",
+        "evidence_url": "https://www.kernex.in/investors/",
+        "revenue_exposure": "contract-specific; recurring Indian Railways share should be verified from the latest annual report",
+        "mapping_confidence": 3
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": false
+    },
+    {
+      "symbol": "RAILTEL",
+      "company": "Railtel Corporation Of India Ltd.",
+      "industry": "Telecommunication",
+      "sector": "Data centres & digital infrastructure",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 14,
+      "sector_score": 8,
+      "catalyst_score": 9,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "railtel",
+      "catalyst": {
+        "title": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts - PSU Connect",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMThjWmU0QU5rOXZXT1VjcUROa1hxMThiQjN4dkFSdWNhSFF0a1MzOU1Dc3FsM2V1RzVVN2dUMDRZZ0c4cTlQV0l6Ymx3N3o3TG9jYmd2WElyOFV5a2V0a3F1dzRfTlVSeWV1aTQ0czlOQUhZc0xPQnlpWjUtcnpEczA1TzVLY01TRGVmZXJKSzZzWjhxbXZOenJ3c0RxREZkeW1zNDdMWjFRUHZCVGRvWk9FaTJMZw?oc=5",
+        "published": "Sat, 19 Dec 2026 12:15:00 GMT",
+        "source": "PSU Connect",
+        "summary": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts PSU Connect",
+        "sector": "Data centres & digital infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 57.316919640555554,
+        "id": "dfbd0083294d"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "URBANCO",
+      "company": "Urban Company Ltd.",
+      "industry": "Consumer Services",
+      "sector": "Water & waste infrastructure",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 14,
+      "sector_score": 8,
+      "catalyst_score": 9,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "urban",
+      "catalyst": {
+        "title": "High Court of Karnataka Hears Challenge to Solid Waste Management Tender; Petitioners Allege Clubbing of Wards Renders Small Contractors Ineligible. Case Raises Issues of Arbitrariness, Transparency, and Compliance with Ministry of Urban Developme - Lawtext",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBTW0tMlVIWmxMWVpZSC1Tci1SU0Z3X2xYcnpNU3BULWt1V05uQU1HVlNLVG03Y2ctLS1xMDQ0WHRJRW9OTWxzdERUTlUwWDFyVmhOV2c5TXc0NTM5OVJXVHZ5Z0J5dw?oc=5",
+        "published": "Sat, 19 Dec 2026 05:53:35 GMT",
+        "source": "Lawtext",
+        "summary": "High Court of Karnataka Hears Challenge to Solid Waste Management Tender; Petitioners Allege Clubbing of Wards Renders Small Contractors Ineligible. Case Raises Issues of Arbitrariness, Transparency, and Compliance with Ministry of Urban Developme Lawtext",
+        "sector": "Water & waste infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 63.673864085,
+        "id": "5878d89065ce"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "ELECON",
+      "company": "Elecon Engineering Co. Ltd.",
+      "industry": "Capital Goods",
+      "sector": "Industrial manufacturing",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 14,
+      "sector_score": 11,
+      "catalyst_score": 6,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "factory expansion",
+      "catalyst": {
+        "title": "Blue Star wins Rs 128 crore order from Wistron for factory expansion - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT2ZtWGNybTk3eXVqQXJ2WHZjcy1PdlBnUGQyT2tDUkl3Y0hTdFB4WncwMkttdkdqSzhzbUhBMmN4OUgyWXZPTHRXYW52cDRjdFFrTG54VGtjd0FQc0tRbGo0RUNuTkVOYWNRVlNNbkhuZm9fYkx0WGVkT0JoU0FiVGtENzlvYUdMTGc5Vndoc0FaZnpNVk5uMlZNVnpPamgwZXZSU1ZNUURvemhxdU1RaUpyTjE5Nms?oc=5",
+        "published": "Sat, 19 Dec 2026 07:22:20 GMT",
+        "source": "scanx.trade",
+        "summary": "Blue Star wins Rs 128 crore order from Wistron for factory expansion scanx.trade",
+        "sector": "Industrial manufacturing",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 62.194697418333334,
+        "id": "b0bc4674cd73"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "factory expansion",
+        "role": "industrial gears and material handling equipment",
+        "relationship": "Broad industrial capex can pull through demand for gearboxes and material-handling systems.",
+        "evidence_title": "Elecon annual reports",
+        "evidence_url": "https://www.elecon.com/investors/annual-reports",
+        "revenue_exposure": "segment exposure disclosed; project-specific exposure undisclosed",
+        "mapping_confidence": 2
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "ANANTRAJ",
+      "company": "Anant Raj Ltd.",
+      "industry": "Realty",
+      "sector": "Data centres & digital infrastructure",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 12,
+      "sector_score": 8,
+      "catalyst_score": 7,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "data centre",
+      "catalyst": {
+        "title": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts - PSU Connect",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMThjWmU0QU5rOXZXT1VjcUROa1hxMThiQjN4dkFSdWNhSFF0a1MzOU1Dc3FsM2V1RzVVN2dUMDRZZ0c4cTlQV0l6Ymx3N3o3TG9jYmd2WElyOFV5a2V0a3F1dzRfTlVSeWV1aTQ0czlOQUhZc0xPQnlpWjUtcnpEczA1TzVLY01TRGVmZXJKSzZzWjhxbXZOenJ3c0RxREZkeW1zNDdMWjFRUHZCVGRvWk9FaTJMZw?oc=5",
+        "published": "Sat, 19 Dec 2026 12:15:00 GMT",
+        "source": "PSU Connect",
+        "summary": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts PSU Connect",
+        "sector": "Data centres & digital infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 57.316919640555554,
+        "id": "dfbd0083294d"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "data centre",
+        "role": "data-centre capacity owner/operator",
+        "relationship": "New hyperscale and AI-capacity commitments can tighten local capacity and support data-centre utilisation.",
+        "evidence_title": "Anant Raj investor presentations and annual reports",
+        "evidence_url": "https://anantrajlimited.com/investors/",
+        "revenue_exposure": "data-centre contribution should be taken from the latest presentation; trigger-specific exposure undisclosed",
+        "mapping_confidence": 3
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    }
+  ],
+  "near_misses": [
+    {
+      "symbol": "AZAD",
+      "company": "Azad Engineering Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Azad Engineering delivers first indigenous turbo jet engine to DRDO - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXJRX2FXUW9aM2lXVlpWQXpjUDVDU2NaUHppYU1uQV84M2JhU2xJRDN5M1AzSWdpMVYtbjQ3R2UxLXZYbHZKNm1pRzhnWlNUOXhHUHIwdHcxT1dmMTNseTVha2swQUtQeFowaHFHanZpanpHXzFIS1NVVkMxU2JmRG5vZkd4X1pSVWNjNlY1S21KZGtURXZtV1FEeFZnWUxEeWJPVWhBRmVzZ3BmSFlYNUQtSUg4Y283b1ZvVzZYTjlvUQ?oc=5",
+          "published": "Sat, 19 Dec 2026 05:06:02 GMT",
+          "source": "scanx.trade",
+          "summary": "Azad Engineering delivers first indigenous turbo jet engine to DRDO scanx.trade",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 64.466364085,
+          "id": "953b13eff607"
+        }
+      ]
+    },
+    {
+      "symbol": "CLEAN",
+      "company": "Clean Science and Technology Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "A defining year for India’s clean freight transition - ET Infra",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaVRpRFM0a2M4dmdKdmdmQnRvZmI1MkFGdHNiTC02YnhBNEVwMmFxeEo5YW1vRUt3UkY5UjRTY3c3RlUxMDRHcDBqSm9UR1VWa09TVm1xQVBpaEE5RWNweUJSSjN4dmpuMkwzY0Q1cXo2VlZLN3NKNmIwd1RpSWl1Y3ZIelZrdVhCdENtaDVsdE51RWI3RE9FTnVvSEFHM1lsblZSajdtV3J6MGkzcEEzX05ITmtmY3PSAbwBQVVfeXFMTmdTR1E2Z1IwVmFsTmZLSTZUakItbkwyZnBoODRtbXNmdmFFaTBNV2dtUW5XMUZGTk5IYm9CM0loaVpoenlRMEJybWY2Skg5UkN0YzhieVBRR3lQVUJDc1ZJSFQ1bVFPSG05NkNIZnNZWVdMei1mYkhReHlGbGY3V2dJTmM1YjNzbV9jWk1SZkoybUJkbUtLU1RIZWp1TmdsV0xIZFlVVG5wSDVjYVF2SlpZR3JoeHNJd09KQUU?oc=5",
+          "published": "Sun, 20 Dec 2026 02:15:31 GMT",
+          "source": "ET Infra",
+          "summary": "A defining year for India’s clean freight transition ET Infra",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 43.308308529444446,
+          "id": "4009013c57ef"
+        },
+        {
+          "title": "Green Hydrogen and its Role in Clean Manufacturing - Business News This Week",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd3NoWks5OUhpZ1ByVjVGTkJoS3lwNE1sX21uc1lVZjFvYXZVQXhyS1pLYklTbFhDVW5mUVNhQVF0clJGYzRlcXBHcE5sb0NEUWM0cUNHUzZlWU1IOW5TWDJIWlVPX1dGT2x4WnF0b2xXNVU3QU5vX2Y2cDlwMGt4ajN3V0pKazhNTmN3SE0yaXBDWWwzbDlnOHRITHFFaV8temtZbi1aS1JKQVJ0OGpnRXJHN2xTOFhUYVpTMThMMktyM2wwQzZUOUo5Yzc2WlA4RnVj?oc=5",
+          "published": "Sat, 19 Dec 2026 05:55:52 GMT",
+          "source": "Business News This Week",
+          "summary": "Green Hydrogen and its Role in Clean Manufacturing Business News This Week",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 63.635808529444446,
+          "id": "6db007e9cef0"
+        }
+      ]
+    },
+    {
+      "symbol": "EMMVEE",
+      "company": "Emmvee Photovoltaic Power Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Premier Energies, Emmvee Photovoltaic and 3 Other Nifty 500 Stocks Trading in the Oversold Zone to Keep on Your Radar - Trade Brains",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN2g1VldxWGItQTFRNmQ3RGNZX3haYVIwcGlHX1JRallZSjU0WC1rUmRqRnEySU1qNzl2V3R6NnM4SFJJQjUzVFZGd01kdHlFakFjS3RUeUJ1OGEtU1hYRE9la1hTMmJtMVVIVmVnVGJmamhzVWY3dVBScnNUWEVVaHNuUG5ham9YSTdfTmIxdGE1bEQ1Y055aE9OX2lrbU5UYnZrbjBEU0tXeXdIaHBoMFdyVkJVZVBjNlQ5RkxYeEp0TWs5S243M3ltRWF3R2c1UkVFNjlBMWJJQ01PM1BpdDlfQWpqTXNqOXlkUWN4akgtZmtCc1E?oc=5",
+          "published": "Mon, 21 Dec 2026 10:03:52 GMT",
+          "source": "Trade Brains",
+          "summary": "Premier Energies, Emmvee Photovoltaic and 3 Other Nifty 500 Stocks Trading in the Oversold Zone to Keep on Your Radar Trade Brains",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.502475196111112,
+          "id": "b2ece24de319"
+        }
+      ]
+    }
+  ]
+}
