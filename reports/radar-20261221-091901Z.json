@@ -1,0 +1,2953 @@
+{
+  "meta": {
+    "version": "2.1",
+    "generated_at_utc": "2026-12-21T09:19:01.901897+00:00",
+    "generated_at_ist": "2026-12-21T14:49:01.901897+05:30",
+    "universe_count": 250,
+    "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "news_items_seen": 567,
+    "candidate_count": 9,
+    "flagged_count": 0,
+    "direct_count": 5,
+    "adjacent_count": 4,
+    "value_chain_mappings_loaded": 14,
+    "company_match_evidence_count": 145,
+    "source_health": [
+      {
+        "source": "NSE Corporate Announcements",
+        "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+        "status": "OK",
+        "items": 250,
+        "message": ""
+      },
+      {
+        "source": "BSE Corporate Announcements",
+        "url": "https://www.bseindia.com/data/xml/announcements.xml",
+        "status": "OK",
+        "items": 250,
+        "message": ""
+      },
+      {
+        "source": "Google News · Defence & aerospace",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 114,
+        "message": ""
+      },
+      {
+        "source": "Google News · Electronics & semiconductors",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 99,
+        "message": ""
+      },
+      {
+        "source": "Google News · Power-grid equipment & capital goods",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 60,
+        "message": ""
+      },
+      {
+        "source": "Google News · Renewable energy & storage",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 162,
+        "message": ""
+      },
+      {
+        "source": "Google News · Railways & transport infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 48,
+        "message": ""
+      },
+      {
+        "source": "Google News · Industrial manufacturing",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 107,
+        "message": ""
+      },
+      {
+        "source": "Google News · Healthcare & pharmaceuticals",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 108,
+        "message": ""
+      },
+      {
+        "source": "Google News · Data centres & digital infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 10,
+        "message": ""
+      },
+      {
+        "source": "Google News · Water & waste infrastructure",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 47,
+        "message": "Feed returned no usable items: Google News · Water & waste infrastructure"
+      }
+    ],
+    "collection_stats": {
+      "raw_items": 1255,
+      "deduplicated_items": 617,
+      "india_relevant_items": 567,
+      "irrelevant_items_filtered": 50,
+      "stale_items_filtered": 626,
+      "exchange_items": 500,
+      "google_items": 755
+    },
+    "warnings": [
+      "Google News discovery had 1 failed/empty sector queries; see source health."
+    ],
+    "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
+  },
+  "score_guide": {
+    "sector_score": "0-25 opportunity score: volume 0-7 + source quality 0-5 + breadth 0-5 + recency 0-4 + momentum 0-4 - negative penalty 0-10. Higher means stronger, fresher, broader and more credible positive catalyst evidence; it is not a probability of return.",
+    "candidate_score": "0-85 before technical analysis: sector 25 + company catalyst 25 + financial quality 35 + risk penalties."
+  },
+  "sectors": [
+    {
+      "name": "Renewable energy & storage",
+      "score": 21,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 6,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 4,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 25,
+      "positive_count": 5,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Sterling and Wilson Renewable Energy secures Rs 2,410-crore solar, storage project in UP - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQejZ5ejhoWmlDeXFBVi1lWkl1VklybGQwZGlfamZGNWZDbmowTW1tNnlSTldRMS00NkExZllVUzMtenprNU8tYndfVVhtclZGcDV0MFFsa3hMcWNKbmdKSXhxSGVTaVlyVWFBYm10a2ZRWWkzcDhVdmJKWHFhSXh5VGowdXlQTVJCWkZXRVhrZ1VFTi16ck95RlZ1WElGN3lCSzY0MTBqLUxKc3dPM1F3NWhOV3B5LWNSZl9WdmRTcXNaNVJ5c281MXM3eUo3S3I3VDRwM1VCSzhYY3FNaHl6NGI3a2ZmLUZxWWM3bm4yU0c0UdIB9wFBVV95cUxOV2dRY2JLTElJaXBqRWItVXdpNlp4NlRfbmtEbks5ekRfVkRMS29EQXRyTlYzT2x6N1NuSTVyRWpmamhWcHZBN2xtVVlxRVlWcXdHWkxLOFN6dzctVnJRVHBpTm42RERuV3dzMkpmMldCcUVMMUMxZXVuS1RvaG5na0NFWUpIdDZ3eU9fVi1QTjJyRUk4bHpaVGl6WEZjMGhJdUVDUnVxMXd2OEMxRE9hNVpWRk83d0tvUExXS2xzZWkyOWxHSEtaRWxIRklRMFdVN0dtNS1wcjEwZjlaX3lyQmRUZmtlZ3RvV1hZVHVYLWUtZHNFM3Zv?oc=5",
+          "published": "Mon, 21 Dec 2026 07:34:55 GMT",
+          "source": "The Economic Times",
+          "summary": "Sterling and Wilson Renewable Energy secures Rs 2,410-crore solar, storage project in UP The Economic Times",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 1.7352505269444443,
+          "id": "2aaa048fd726"
+        },
+        {
+          "title": "NSEFI, NREDCAP Sign MoU to Set Up Amaravati Green Hydrogen Skill Academy - Energetica India Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUR3ZDN0SWIyUTljRmpLT3hOSkRyQkU0YmI0TDcxMS1KZ0JtLS12N2lpSktKdzBkQS1RTUF3R0VMMWRyVlpfS19LRjItdzhGMnpvZFM3Wm0tZlVzVWp5TWliWDVaOTFLeUxTTkR1Q19GU3N1OVRHM09XeU1NQmphQ3hnbWNSUmNlX044UDloQWJiZ1NNY01VT2ZwUHdRNmM1a2F5MlBZTjk?oc=5",
+          "published": "Mon, 21 Dec 2026 07:14:48 GMT",
+          "source": "Energetica India Magazine",
+          "summary": "NSEFI, NREDCAP Sign MoU to Set Up Amaravati Green Hydrogen Skill Academy Energetica India Magazine",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 2.070528304722222,
+          "id": "7556d2bad8c6"
+        },
+        {
+          "title": "Ashish Kacholia and Vijay Kedia’s Stock With 60% Growth Guidance and ₹1,575 Crore Order Book to Add to Your Watchlist - Trade Brains",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTkRZRmozY0hUQXlRaGl3YWdOVndXcmVPVWRiTE94RTRNS0oyRV9kbGtFTXcxZ2hMSE9ReHplLW5aa2c3Y1lPR3AtUnRxZFVNTGZPQUl1WmFraVVLNWllcE1ZWUxQVllkTW56VlV3dXN1LWJMamJmSF9ZZGY2eFVvQ3l3RUx4NE9uMkI0VkxtajhLSEU5N284Q0VvNkNiSkdhMG9HTlJZb3JSWHU1Snh4dXJfUi1EUzhpODEwa3hnaGt5SmR0UTREcl9qOU1LOWJ6Y053TVBFUTBMeElqSHdVRm9BdGV0d2lFMkhaRzYtV0llZw?oc=5",
+          "published": "Mon, 21 Dec 2026 06:45:37 GMT",
+          "source": "Trade Brains",
+          "summary": "Ashish Kacholia and Vijay Kedia’s Stock With 60% Growth Guidance and ₹1,575 Crore Order Book to Add to Your Watchlist Trade Brains",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 2.556917193611111,
+          "id": "5d8aec0b0e44"
+        },
+        {
+          "title": "Sterling and Wilson Secures ₹2,520 Crore Orders for Solar and Battery Storage Projects - Chemical Industry Digest",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHpZRDhic2FreWtPNlI5MnZlNnV3b1Fvalk5Umh1Y1p3SUh3T1hBTGJsekMzM25XdlRqQ3BMWi1YaWthZ011T21YNlB6bUlNUkZRNEZwWFFWRElmQ0hvUTN2elc4cGRFMzhldTI0ZEhPWDlzckNQRmg5bmdGN2JPTDRRaDF2bWNpU3RaYUNhNGhGZDNpOWt5cTZJUU9zWXhHREh1SmFWdGktU1hQd0NTX2Nn?oc=5",
+          "published": "Mon, 21 Dec 2026 06:28:59 GMT",
+          "source": "Chemical Industry Digest",
+          "summary": "Sterling and Wilson Secures ₹2,520 Crore Orders for Solar and Battery Storage Projects Chemical Industry Digest",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 2.834139415833333,
+          "id": "78a8883adafb"
+        },
+        {
+          "title": "Sterling and Wilson bags two domestic orders worth over ₹2,520 crore - ET EnergyWorld",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeXRYZzBDc3hFXzlmVGx0aHV5V1NwTHZkNmh5bTViWm1kMTRqSjNtNXhzMEtPY0V3dFhhTlBwa21CLVpyUnBtUHFLNUpQSHU5Sk1VS2FYbzVLeGI1aXVmOUJKYlh5U2Y5eTdkN3lJejRKRkg4dkpfUHMtbkFRX3c0TDY5b1FpcVlBRkdWLVB2a210Qk16ZEhwTmVkZzBYalpUTkNLOEdmY2h6dFBoYTJRZk51bmJOSWVaLTJCdXRuUVBBTzNLcHN3cnROZ1doVmwwYk5RbEln0gHWAUFVX3lxTFB5dFhnMENzeEVfOWZUbHRodXlXU3BMdmQ2aHltNWJabWQxNGpKM201eHMwS09jRXd0WGFOUHBrbUItWnJScG1QcUs1SlBIdTlKTVVLYVhvNUt4YjVpdWY5QkpiWHlTZjl5N2Q3eUl6NEpGSDh2Sl9Qcy1uQVFfdzRMNjlvUWlxWUFGR1YtUHZrbXRCTXpkSHBOZWRnMFhqWlROQ0s4R2ZjaHp0UGhhMlFmTnVuYk5JZVotMkJ1dG5RUEFPM0twc3dydE5nV2hWbDBiTlFsSWc?oc=5",
+          "published": "Mon, 21 Dec 2026 05:32:08 GMT",
+          "source": "ET EnergyWorld",
+          "summary": "Sterling and Wilson bags two domestic orders worth over ₹2,520 crore ET EnergyWorld",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 3.7816394158333333,
+          "id": "b88a743713b0"
+        },
+        {
+          "title": "TERI, TGREDCO Call for Pilot Projects to Accelerate Non-lithium Battery Storage in India - Energetica India Magazine",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeXZtODg3eTFHY1lJWmVic0VsNlA0T2paeVRxR0tGai1mMnhGNlktcjJYaDJ4VnZMY3NnUDN1cUd2M0p0UWlnN0NiWHVnWlV0bnZHTDBUdTdFTk1qZnVMNmc0Z0lBaVZaX3M1T0ppOXZPcUU4VkdrSVd2UHUxTUliUm9MU2V6YmRiMTh2d2dXbEIyX2ZERFVoY0pwRW9BWnAxY2hXQUI3akctc3JuN0Z3UE5xZXFYV0lTRXk3SXFB?oc=5",
+          "published": "Mon, 21 Dec 2026 04:24:43 GMT",
+          "source": "Energetica India Magazine",
+          "summary": "TERI, TGREDCO Call for Pilot Projects to Accelerate Non-lithium Battery Storage in India Energetica India Magazine",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.905250526944444,
+          "id": "f82f29736f6e"
+        },
+        {
+          "title": "₹1 daytime solar vs ₹10 night power: Why battery storage is India’s next critical-mineral choke point - Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY19GUFBMWDN6ZWdEcVRCa0RiWm5yNGEwWkF4MTdlbWNNcndVcmY2TVktaFFDLVdsYjJjZUx0T3pHUUZyazZuT0JXNWZ4Q284Z2l4SVJZQlctRjdCbUpibHotM1pZU1R3SThQTDVvQm9qT3VuTkcxQWpzc3BXTldpbDZLN3Mzb2xsNnpYaWJYU05vNVJwaEdWU05tVEdzMUwzYzFVdkZncmxJcFYtTVZhWi1Fd1Q2Mktjc0tSUlNfbFhQcXA1a2dIY04zYmF6ejE5LUFJVEdUWEZOb2ZjUk5PLTdxT1RvVXhNdzFBMGRHcXRiQdIB9wFBVV95cUxQU1o2eVRHMnRfVzhRVWFTYXZiV0RiYlZmM0VHZVZDRVVFek9ka25ZenpfTW9mNHlKdG0wYm5KdHdMNDgyQmE3Nl9Oems1R1pZRUE4UFB5dEJJQ2ZFejZrWl94ajcxU0NhM3dQcFoxUWxoWE5nMFFaZFVRTlNmcTFvVm9sOWxLcm0tQUxTbnN5aWktOGllVGNWOU1OeEJzc19GMXB4ajB5eDI4ZFZjSi1YaEdmTk9DcUs1cUJXLVlZZVQxNGpkdV8wblBKcV80TGVPUk9ZeDFlQmxIMzRHM29NX0h2NmI0R2p0M3lCdm1qdzBQb3g4Yi1N?oc=5",
+          "published": "Sun, 20 Dec 2026 06:30:34 GMT",
+          "source": "Business Today",
+          "summary": "₹1 daytime solar vs ₹10 night power: Why battery storage is India’s next critical-mineral choke point Business Today",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 26.807750526944446,
+          "id": "68208803fc51"
+        },
+        {
+          "title": "Battery Smart Files DRHP with SEBI for ₹1,650 Crore IPO - Indianweb2.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmNqQ0JOOFFSRmtTYTZMa1psZnM1S2VuaWhxREZXc3V6SFFZZnhuRTVtUzN0QU96ZFNXUFNWUVVwS1hDU1NPWDQwR0tYWVFyUnhXWTZfZUt3NmFlTWg2WDFaYk1vbm5uLW80TWtoYlBRakJoTmZONWdPYjlQWU1DNnViWmo?oc=5",
+          "published": "Sun, 20 Dec 2026 04:50:00 GMT",
+          "source": "Indianweb2.com",
+          "summary": "Battery Smart Files DRHP with SEBI for ₹1,650 Crore IPO Indianweb2.com",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 28.483861638055558,
+          "id": "604eedbc659e"
+        }
+      ]
+    },
+    {
+      "name": "Defence & aerospace",
+      "score": 17,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 5,
+        "source_quality": 2,
+        "breadth": 3,
+        "recency": 4,
+        "momentum": 3,
+        "negative_penalty": 0
+      },
+      "evidence_count": 24,
+      "positive_count": 3,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Garuda Aerospace Secures Indian Coast Guard Drone Training Contract - SMEStreet",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRVJndjJCNTN6N0JhWGt6Tms4YzVSTmh2QThxQmVQVG5hRWpFNjFLdEVWOE9qdVpDS1NJSlVwTTgzcHhXTU9WMlJtOTQ1cWd4U1JIUGk0eXR5NVE3SjZLNnQ1SnFhXzVXRGlVQlpYSGdrTU5BbXY1bTBLVXNicDhwcTI1ZUdmZXI4T0pabmVpenllUVMxSzVFX0RQOG9xUdIBngFBVV95cUxNRVJndjJCNTN6N0JhWGt6Tms4YzVSTmh2QThxQmVQVG5hRWpFNjFLdEVWOE9qdVpDS1NJSlVwTTgzcHhXTU9WMlJtOTQ1cWd4U1JIUGk0eXR5NVE3SjZLNnQ1SnFhXzVXRGlVQlpYSGdrTU5BbXY1bTBLVXNicDhwcTI1ZUdmZXI4T0pabmVpenllUVMxSzVFX0RQOG9xUQ?oc=5",
+          "published": "Mon, 21 Dec 2026 06:38:37 GMT",
+          "source": "SMEStreet",
+          "summary": "Garuda Aerospace Secures Indian Coast Guard Drone Training Contract SMEStreet",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 2.6735838602777777,
+          "id": "20e0c6eb88ca"
+        },
+        {
+          "title": "Titagarh Secures DRDO Technology Transfer Licence for Type P Metal Canister - Machine Maker",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVjVTX0o4ZmczLTRjcUNYRzJMWUxTRWI0Mllwb055YkF4b0M0NzZEbGVhMUJwYmFZSV9uUk8tRC1vVzUyZy1jRG9BTUZ1Y09VcEtMZlZHUzc2VlBoTFBhNUpTRWdVNTFUV2gxUGtTSHFrWWlkUzFGYVVnQmFWWExLZGtVQWRrdl8xM3k2Wk1ySHpzRjU3RmhZSUllNjJQb3dXbVBiTm5zWkZacXZEd1E?oc=5",
+          "published": "Mon, 21 Dec 2026 04:30:33 GMT",
+          "source": "Machine Maker",
+          "summary": "Titagarh Secures DRDO Technology Transfer Licence for Type P Metal Canister Machine Maker",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 4.808028304722222,
+          "id": "075d0aec2a65"
+        },
+        {
+          "title": "Egypt's Defence Minister to visit India, hold talks with Rajnath Singh - The Hans India",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVkFmdExEbUhuYTcwVXd1ekM4djljZ3BZejV6d2dXZmF4MzNVU0JUb09Tc2JlU3JGYW0yZEY5ZU5YVE9Ja3h4T0NOcGhNY2RUa0hydEJwY1FiX1JycVlyLWUzWElKVDhGaWp1NzMyTW90bUtqcDBseGt0S2pEZGFYN1Jfc3pHR0Z5VFFvbnZwYmZodzNPbFJ2dEgxdk4tQTdibzdzNFUtdlVNWm1UNEVIbW9GUnAwZGxqR3RZTmt0SXZPNHY3Vy02dm0wTEszU3Nrd2hyTlpmdTMxbXRxUGFYTUhDXzBKNi1j?oc=5",
+          "published": "Mon, 21 Dec 2026 01:29:46 GMT",
+          "source": "The Hans India",
+          "summary": "Egypt's Defence Minister to visit India, hold talks with Rajnath Singh The Hans India",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 7.821083860277778,
+          "id": "fe4e8b55b3d7"
+        },
+        {
+          "title": "Silicon, AI and Smart Farms: The New Engine of India–Israel Ties - India Narrative",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjgtN2FtbTA3ODVneE14ekFJYVBjazBqLWszczJUN1JIa1VrUExvTGI2c0oyMlRFSHZ5enpwYXZ5U0NmaVlXYU9ZR3lIZ3hJMGZuVkt2UDZIa2k5ZWNabm5qY3FnQkFid2VtMkVmQUFVLUM0TW5ITUJnY1ZhaGVUZEZOZXB1Z0pZT1lCazRPTjRwMzN0S2pCUThqbFhYbGtDN1hHcQ?oc=5",
+          "published": "Mon, 21 Dec 2026 00:29:00 GMT",
+          "source": "India Narrative",
+          "summary": "Silicon, AI and Smart Farms: The New Engine of India–Israel Ties India Narrative",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.833861638055556,
+          "id": "42933ad6ac2b"
+        },
+        {
+          "title": "Aero India 2027: Karnataka govt plans ticket-linked parking, coordinated shuttle services - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZHE4cUV4a2E1TXdjLUJpa2d2N3BoTXJNRThncmlpeEZicGNvVEhwdzRvS2xHT3hKZHJvcVVKaDRKSW9rRW9iY25PN01mOUNxWUMyY29IN1lOVk1ldE9vbjhpMS1CQ29DWTJjVDZxNzBxdG5zajBrZGNVdWdQV2hWMElmdHJLRGRHSTJobGV0alpOTG9hVE16NzZhb0xIbUlRVmYyYjRnNndIcDEtQllaWjlOWGQ0X1BEZmxXYWsxWC1ZMC1kbERWVXRndHBOSzlYeWIxbVdfTDJhWC1MY181RlJxbl9ZTl95cFBaelZKZ3RMaVhyQ0pn0gH8AUFVX3lxTE52UDNIdnlVRHZ1YVNsS2lsUW9JM0g3cHQyZzJweVlwRnhMVU9XZVJQcGFtc0gzNTFjbGl4OE5oN2JWTjJ0dVA2NXVsVk5zMW5jNGw2UzZKUFg2eU4zdE52ak15RHpTWFdTNm5naDR4R2dUaGE2SS1MRnZRWUJtcWlGSlpnVHVrMEpYY0p4MkZ4dFJpbjZDYVVoZTVteTRlM0ZLWnFqc0U5UWx6NDhFWUhSWTd3azdEdVJibzB1bF9pMnkxNm1TYkpqWjlfWnAxTnh1aXF4SmFVVlFodVJ1Tldjd2VfWXAxN3NKdVE4NUc5YlFfSUZDWjQ5akhScQ?oc=5",
+          "published": "Sun, 20 Dec 2026 20:43:00 GMT",
+          "source": "The Times of India",
+          "summary": "Aero India 2027: Karnataka govt plans ticket-linked parking, coordinated shuttle services The Times of India",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 12.600528304722223,
+          "id": "5182146a383c"
+        },
+        {
+          "title": "India inducts homegrown HTT-40 trainer into air force - Envanter Medya",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80QVlYMnpyS1QxQ2Q1RnhwSndNeUk4N09NM2hvb09WaHl5aHk0c3NaZF9uZVZpYUh1VmlpME1uOVM5QUpoLVdQaGFLUHhlS3ZHbmlQa3NSS0hKQzRnVl90TGdXSEVqMkpRTko5WG9Jd3Jua1JNd2ZfQQ?oc=5",
+          "published": "Sun, 20 Dec 2026 17:05:00 GMT",
+          "source": "Envanter Medya",
+          "summary": "India inducts homegrown HTT-40 trainer into air force Envanter Medya",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 16.233861638055558,
+          "id": "a090c3926e91"
+        },
+        {
+          "title": "India's Defence Strength Powering National Security through Self-Reliance - Press Information Bureau",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
+          "published": "Sun, 20 Dec 2026 14:55:57 GMT",
+          "source": "Press Information Bureau",
+          "summary": "India's Defence Strength Powering National Security through Self-Reliance Press Information Bureau",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 18.38469497138889,
+          "id": "db1cb0b550ca"
+        },
+        {
+          "title": "Karnataka steps up preparations for Aero India-2027 at Yelahanka Air Force Station from Feb 8 to 12 - Vartha Bharati",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbU5lalBscE1BTGJieXlEcTNfMS11eHl0cU5vTjZLNWt5M195VmhyTmNpaXMtWjdReDhoT294VWpkUVByX1R2d1kyTGhoZkpDUnNQX0RwSTlQMExkSnpuTDE3OWx4T0hEd2QwRGEwNUctM253cHI2c1B3TzlFWjNQZmQtWHhsMmJWUDFQRlZ5Y2RlMzRCTUZDVGJ6ZzRNcjNDOHNCNFRfUFduNGgyVzBXNjNJaVBLbFN5cDRsQ0RQYnNyMUNJYjZ1WXJlWV9OUjlHNi1jVEVIYlM3bFppWU5YbDQ1dlXSAeoBQVVfeXFMTTc1NGVKYkM1Nk1XZlB1OUVWY0ZHN2pnU1FnSVJCN1gxUjB1N2lZRmduSHBHb1l4NkFwTTcyMnUxOUh4ZVJrWHQ3TzdnQnFDYm5iU3dHUmc5aGlsZlY4WXdKeE1yazV6X1VqOEthYnBuZTJxQmFBVWdBcE85ZnJMTDZ6X3JLMkJpQ1pFU0lSanpjaXdnYl84RklvT3ZmOU1qd18xa0JNZ0lTdVJ5Y2kzNGttTkpNRmJUaW82WkZRNi1aT2JsTG9BeC0ydmFqTi02TTFJNndJUHZEZWdCNTRyOWJkZ19oWnVNbEZn?oc=5",
+          "published": "Sun, 20 Dec 2026 14:20:09 GMT",
+          "source": "Vartha Bharati",
+          "summary": "Karnataka steps up preparations for Aero India-2027 at Yelahanka Air Force Station from Feb 8 to 12 Vartha Bharati",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 18.981361638055557,
+          "id": "23b9e60a2faa"
+        }
+      ]
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 16,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 4,
+        "source_quality": 2,
+        "breadth": 4,
+        "recency": 2,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 20,
+      "positive_count": 4,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Prozeal signs MoU with Govt. of Gujarat to establish green ammonia manufacturing facility - Indian Chemical News",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVZ3Z1VKY1BXdnZDRW9mT09BcFU2V3lTUnhraDFKVVB0VFl6OVZadG1CZzFoMHhaYjVEbXY5QmZTanlaOGx4Zl9WR3lWSzEwVVBjMHRWUnV6bjVtUFVZT2lUc1BqMmJzZ2wyOGRlWEhOYTAzcldxUTBpV0kwS1V4VVc4SjJMOWFmaVhzSUFEZ0JFbE94NHIzWGxhdUxkOHdsQzMybHdwYXBHQXZiSElOU2Vfa0xXNUdnWW1YTTNCa1hGLW05NWJuZzNoU0dXSXIwMjF30gHaAUFVX3lxTFBuQnBEWTh6NDlweXlWamt1THgtWGR0QjBhTUFoR1ozUHk4UkFpRXVXbEtWMDJ4aXI5R3ZmdmZCTlRmMERYd2Nnc1JhNXZSS3BRVWc3ZUVsZTdpaGNXVjlIX2dYbzMwczRfT2JwSmNWaktFbnNBTlptZlNTMHM3Uzd3MUpxUkw2RDNHNmhJRF9ZeS13Z0xaRFc5b2tUY19acTNIdTVmVF9EWUtQUmc3UWtjQWVxT0FYUWV3Sk1BN1JNV0FVaEo0eG1rOTNDMzBCcmNBNXFTNmtnVUpn?oc=5",
+          "published": "Mon, 21 Dec 2026 03:46:28 GMT",
+          "source": "Indian Chemical News",
+          "summary": "Prozeal signs MoU with Govt. of Gujarat to establish green ammonia manufacturing facility Indian Chemical News",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.542750526944444,
+          "id": "d6b24259baa6"
+        },
+        {
+          "title": "NSE chief urges young investors to diversify investments, avoid frequent trading - India's News.Net",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYXpWd0M1eXFQLW5rSVNoS2xkcDJiLWRKekRRNzhSUHNWSFdLWFhtbWFlU1RGLXhsZzd5cDdPYzhtR1E2WlBKLUZWMjY3MlhrcF9pc0szSlVTc0xsSE9WMlVTd1ZrVGN3SUdfaEoycXlBWExHcHR6bXZtTVZ2ZzJjMTBGSnJ6cHE0cHFNTU1ORXlCeVJJOEdmY1ZnOUthRWtMa29HcGR1MlkxTlM3VHFPeTJQdFFpbHRYby1acmZ3?oc=5",
+          "published": "Sun, 20 Dec 2026 16:35:00 GMT",
+          "source": "India's News.Net",
+          "summary": "NSE chief urges young investors to diversify investments, avoid frequent trading India's News.Net",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 16.733861638055558,
+          "id": "977723961c15"
+        },
+        {
+          "title": "Vedanta's big Bihar push: Anil Agarwal unveils major plans for Rs 1 lakh crore investment, IPL team, and more - ET Now",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSlpmdk1nQXI0Q0NzbWt5akhRczNuUWRUSl9jcnFLbGRqSGRyaUJLZWhIZ3Q2SmdBcWpoVE5PRmY5aUpwWnotdHBCci14Y1c3a3N4ODBxMmFjZDROcko4NmRSdkVfTEx0QXlpMWZHTV9KY3RoOFFIMzM2Qk5RWFZFNC1lVHJTQXlWQWtzMkVzWkkzTW5xd0lRMXdmSVhCNEdRUnRTOUEyOE9YNTVKbjZhYV82WUl3cmvSAbwBQVVfeXFMTWZTQ195M3BCNnpaV19xTnRzRFFOTGFTaDRvZmtDSHhDb1JXUzRCekEtTG5WQmwzeFlCS0t2SHRDN3c1cHNMZHozWWE2X0xEcWJCM2l4X1dkaGRLZDR2MUttUmo5Nml0VUpDRzlXeE9IQlBVMkpGX1lYUThOSk5udml1U2c0Z0dwMUtxQl9BYU1NN1pObmdDYUk3U3NnM3NtMkRsbHlINzc5Wk40SkpEdFdHcnZtUGFvd19yX24?oc=5",
+          "published": "Sun, 20 Dec 2026 15:05:04 GMT",
+          "source": "ET Now",
+          "summary": "Vedanta's big Bihar push: Anil Agarwal unveils major plans for Rs 1 lakh crore investment, IPL team, and more ET Now",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 18.232750526944447,
+          "id": "c4d833b60d39"
+        },
+        {
+          "title": "Vedanta's Anil Agarwal plans Rs 1 lakh crore Bihar investment, eyes IPL team for the state and critical mi - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVDdncHFRVEt5bFlPTEZ5WjlnNi05RE9YSFNLZ2ZFNnppZF85Z0FrUTB0TGtSOGlhV2VFVWVJQXRlZUdVaDgyV1ZBRFdBQnBIaGl0WVVqODJkRjlNUWwwWW1kWGZwZHp1S3lZZ2RhTzZseWw5S1NseE55NzQ4VV84dC1OazlvV0dzOVB6SWRubnhfRjd0clUwbTdQMUJFaGxUV2NDQlR1VW9BUXVVVWFnTl95VmRNYnZLSUZFMEFUSEJGMWNzTWJFZEFRc0lvZ1V3RHpra1JpemlMQ3ZSSEZpZThvM1QtbWh5ekktc0Z3MFY3aHN3V1pFbXM5SWxQSTdrWmlxZjFZWjRJUXFnV3BtWGdHQ1c4MnlXNFNhRW44VmVGTnVsSkdkRXZ1S2dmUng3SmfSAbcCQVVfeXFMUFQwd1U3MlU5azg4QVN0VWloUWt6cU5hRFowV1ByUWxrVDhQeGdRVnc3VFE5M1ZaakdTelBHT0dmZV82Z0F3QjR5X01OWUdLWFBhQ3VXaUl5MEM2UHJBeTdBUGRZUXk5dU1ydWMzd3VMdkZMZkRlWXY2SlVCcXU2QnV4NjZPcWR5YVpPdDhjWDBGX3c2cXlTeTFtRTZEQTFOZURKWnYwbWl3V2Jwa1BiY1lmSXh5V3JVbnc4NXJLWlR0N1R3VXVHRktqQl8xX0lnSUthbU1fNjFPbEQxZS1ITXRpTmZVYk92eHpkWlVLMWxJY2s2SThHaFdlX2JyMTdQZjBMcVQxVzVQaEVRYVdYeUNEX2dFSmF0UG5HYUMzU0J4YXBZZEl4WUlwWG1mclcyRF9fN2hUSUE?oc=5",
+          "published": "Sun, 20 Dec 2026 12:05:44 GMT",
+          "source": "The Economic Times",
+          "summary": "Vedanta's Anil Agarwal plans Rs 1 lakh crore Bihar investment, eyes IPL team for the state and critical mi The Economic Times",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 21.221639415833334,
+          "id": "37e537fe3016"
+        },
+        {
+          "title": "Sintex plans three factories as it expands water-management business - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM1FveFB6b2tUd1FhNVVfaFpxbE00TGZtMFNzZUxyMFgzS0pVTll4SVVHRnFWd2h6bGw3S3M3RGxUMmx4UUZQZWNVUFN5bmIyRWd4ZXkxR3IyV2NXYWQ2cVNuTGpmM2I1SUxlcjlTU3RhbzM0djBsT1NR?oc=5",
+          "published": "Sun, 20 Dec 2026 06:21:49 GMT",
+          "source": "Urban Acres",
+          "summary": "Sintex plans three factories as it expands water-management business Urban Acres",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 26.953583860277778,
+          "id": "fb9ff1e55806"
+        },
+        {
+          "title": "Titagarh Rail Systems signs DRDO technology transfer pact for metal canister manufacturing - ET Infra",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxON2taN1BvUVVnYnBBMG93d2dLUGlZLVctbHZIeVlHa2ZWVlppNFVRcEdrM0hZTjgxaUhaV2Q5Tk9BeXM5TllFQVhGVF9kSGdXTldVLVVUeVgtMnZoUXZydkxQdDIyVk9IU2U5MWdnRF9mX1FkaXE5VDRFeHd2Z0NnUDRiMzlnOVo3b3FyYTNWQjFhbHNOUVZuY3VNa0FQTWhsODVSelZkX29DOTBHRTVfaUpkRGgtM3NxUjN1TzZWVFRnRndxa2FyRG1CbHF6TENGd2FpR0NjWERwUjVWZXRpTmhfYWRaYnUyTEdHTWh30gHzAUFVX3lxTE1xZ2stWldjcS1IaFJxNGJhMXEwSWtOdk84Qjh6OVduNFNDbWlpdnZZXzVXaVFiRkZvTHVoR183WUdDZmZnaGUxMzJmUDZBbngyY1ZJd3lTT3pEWFoxUDJJaTVlQ0l6XzNoYkczSmVadzZTSXRpZklHSTh4Vk1DWGs2bDBNOWtyTFc4RU5sc2pXaklGeklfb3Qta1FGdUdrTFVGQlZ2YklOWEc4al9WeGJLMWZkR2F2amdPNVhyaFVFWXNSbkk4VTBEOGhHbzdlTEJOLTZROWZiajBCdE9hczl6UXlHMjNWZjNzc1VaNW51VWF5NA?oc=5",
+          "published": "Sun, 20 Dec 2026 05:59:24 GMT",
+          "source": "ET Infra",
+          "summary": "Titagarh Rail Systems signs DRDO technology transfer pact for metal canister manufacturing ET Infra",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 27.32719497138889,
+          "id": "130c38d55472"
+        },
+        {
+          "title": "China-US trade is falling, global supply chains are shifting: Is this India's big manufacturing moment? - Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPU0hXa0Y4bklzZ3hXZ09UZjdZSGR4OGRURWVpa2JKYlZUOFdURUYtcUg1SFpCUFZORlZldmtueUwzTEFiMlRjWW9hYXRFeDB3enpDQy1Lel9FSEg3Qmo0a0Zta2NaejhGbzdreUQ4VTFXZ2pBd0pOME9Jam5RZWVHMGprOWJ3djQ2Ukh5ZVAwVnFjZF8wUnEyTExxWWxia05KY1B1dW1lekxDZl9OMW9xbkZVbDk0Zml1Zmp3LTl5N3ViRXg3YllxcGxfVmNRZHRPTzh1SVJDSW9WTW1KUFhSOUJxNTNPbXVPd1VjNkx0VdIB9AFBVV95cUxPVWJ0U21MR0ljWWhLMm1IanFuRnViaDloeEo3dzdtbWpnZXJFakppQXZQRm1aa3FWSmtjWE9QZ3RUMHk3U0lwZE5lQkFjQUhTcWgtaTZpS182Zi1zUS1PSUMzaFpmY1RMbEZTc2JKNmZ4ZnpYMTRiYTZ4WVJReTJHTWpzWFY2aUFxRTk1cnFkaE4tRFRIbGZUUzlDUE8wLW41azE3YTV2UWZWSF8tRWtLRzFVQlprY1l6NUxpaWxkVjZpRkExQXUwYmRPYzFfNVZpTDg0V183SFpES0FTTjJJZnZUdmpRRElfMmV0RzRTQko0OUkz?oc=5",
+          "published": "Sun, 20 Dec 2026 02:44:38 GMT",
+          "source": "Business Today",
+          "summary": "China-US trade is falling, global supply chains are shifting: Is this India's big manufacturing moment? Business Today",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 30.5733060825,
+          "id": "1d5e9d45498f"
+        },
+        {
+          "title": "Blue Star wins Rs 128 crore order from Wistron for factory expansion - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT2ZtWGNybTk3eXVqQXJ2WHZjcy1PdlBnUGQyT2tDUkl3Y0hTdFB4WncwMkttdkdqSzhzbUhBMmN4OUgyWXZPTHRXYW52cDRjdFFrTG54VGtjd0FQc0tRbGo0RUNuTkVOYWNRVlNNbkhuZm9fYkx0WGVkT0JoU0FiVGtENzlvYUdMTGc5Vndoc0FaZnpNVk5uMlZNVnpPamgwZXZSU1ZNUURvemhxdU1RaUpyTjE5Nms?oc=5",
+          "published": "Sat, 19 Dec 2026 07:22:20 GMT",
+          "source": "scanx.trade",
+          "summary": "Blue Star wins Rs 128 crore order from Wistron for factory expansion scanx.trade",
+          "sector": "Industrial manufacturing",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 49.944972749166666,
+          "id": "b0bc4674cd73"
+        }
+      ]
+    },
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 15,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 4,
+        "source_quality": 2,
+        "breadth": 2,
+        "recency": 4,
+        "momentum": 3,
+        "negative_penalty": 0
+      },
+      "evidence_count": 4,
+      "positive_count": 3,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRzlMRlY4czg0cWhaM25nY3Y3RGRSVWZxYTV3dEtDQW1GNy1JNGllLWowUmVTRXBfWWcxU2JWdWNrREZtUkYydjZrUU5mNmVyanpxSHFiLUZ5c1V1MUR1cUdKRmpfRDIybkR3Q1lvWVJiZFBlYm5QWnQwUHVSUkoya3ZjUVVudUFTb1AzUWhRTk9ZOHhaNXE3eEZhdW8yYVNzbXhwQzh6OWNDdTIyZmo4Wmo3alcxVl9iSnhGTA?oc=5",
+          "published": "Mon, 21 Dec 2026 05:35:00 GMT",
+          "source": "Kalkine India",
+          "summary": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order Kalkine India",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 3.7338616380555556,
+          "id": "2c324f815ac5"
+        },
+        {
+          "title": "BCPL Railway Infrastructure Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/BCPL_21122026140954_20122026.pdf",
+          "published": "21-Dec-2026 14:10:27",
+          "source": "NSE Corporate Announcements",
+          "summary": "BCPL Railway Infrastructure Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "fb85440b090a"
+        },
+        {
+          "title": "BCPL Railway Infrastructure Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_27365_WebXMLFile_20261221_140329044.xml",
+          "published": "21-Dec-2026 14:03:29",
+          "source": "NSE Corporate Announcements",
+          "summary": "BCPL RAILWAY INFRASTRUCTURE LIMITED has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "c0f38dd973cd"
+        },
+        {
+          "title": "BCPL Railway Infrastructure Ltd (542057)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/db7c5843-87b3-4675-bd26-97b7db69aaa1.pdf",
+          "published": "21-Dec-2026 14:04:36",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find the attahed file",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "5ddb5fa3c563"
+        }
+      ]
+    },
+    {
+      "name": "Electronics & semiconductors",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 12,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Vaishnaw Unveils Rs 1.27 Lakh Cr Semicon 2.0 Design Pillar To Scale India's Chip Industry - BW Disrupt",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ25sdjYwQlBGNEtINl9BZ0FDTE1UaXNJTDBEaGkxQmVDa19FSDJUVlpRTnZXNEZJbjNVaTJGWWZpNzNYRnZIM0kwM3RvVUtDNXJ2R3ctZS1ubE5xOUJHZGE3T2N3Mk5ydS1Md1AxSXlOc0xmNzlqaUwzRTRrODE4N2pLenZxcVNwcW1pbnloS3RYVVB1ZDRKcXA5aG5YZ29jVGIxV3NtY3VObVNJRmcyTGlrQ2theW95QVk4aUtBanZBOFNGSURlVV9B?oc=5",
+          "published": "Mon, 21 Dec 2026 04:01:27 GMT",
+          "source": "BW Disrupt",
+          "summary": "Vaishnaw Unveils Rs 1.27 Lakh Cr Semicon 2.0 Design Pillar To Scale India's Chip Industry BW Disrupt",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.293028304722222,
+          "id": "e040daf7073a"
+        },
+        {
+          "title": "Philippines' electronics maker Ayala-owned IMI sold to India's Motherson for up to ₱9.23 billion - Gulf News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUkpvT1NINmFjdU5LZ0lrQTQzeDF0d0RTNTJ6Sm1sYWRLc0NWTjdVd2w1UE9EdlN5YmIzSVFvUFBaWjhkZjJ3Q1BxODBVdjhxUG5UMTJwVWIyNFhzWDhaSXVQQXpxcGViUFNmSjRfQXgzRnhGeG41d0R0Q1AycWdNckxHM2VuQ2ZrZjMtYzhEbXlYZC1KUVNOMTN5QW1IenVuUzBESURNQmdKNDJ6VGJxMURaZmRsTExOZE9mYk5ZTDZXVjllQnREX29GVHNVRUHSAd8BQVVfeXFMUHJ4bzFoRTIyak9tWTcwUHhsYzFlbE91ZjkyR2s0NnlKY0dNVU94MTB6cUNMYjkzY21xUHhFRWhTdkt4OHNPa2hfeUllaGNmdHg0bU5NTEdZWXJrSE5tbkkwc3BGSDRvWVhCQzJ5UmZ2SXA4a3NwSnhJWlpjdGN1ZmNOZnlMbXVXdXd0S1R0SU1KclpvdVpIOWI2VFZ6WGVyX0h2cHFTaFdZOWNyOUZFX1ZKd05aZTRVelRPUHI0QzlLVmNNRXVneVpnMjlmYk9KcmVQc2RFZ204aldiY3RDOA?oc=5",
+          "published": "Mon, 21 Dec 2026 03:20:40 GMT",
+          "source": "Gulf News",
+          "summary": "Philippines' electronics maker Ayala-owned IMI sold to India's Motherson for up to ₱9.23 billion Gulf News",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.972750526944444,
+          "id": "c535c47f8542"
+        },
+        {
+          "title": "Editorial: India’s Semiconductor dream gets bigger - Telangana Today",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNlBaLVpmN0h6cmFlXzd5YnBJTVZfTDloaGV6VVAtcC1mTmFZOUJmS3RyYjBsUVpob1dSS05HV2lJUXdHc1JCQzF2a0NXY3Nvb2lFRGY3OXQzeWZ2SENlWEVrZ2x3aTRNdkJKZDVGNkVyT2VJSFBZMV9zeFpiY2Y1Rg?oc=5",
+          "published": "Sun, 20 Dec 2026 18:10:10 GMT",
+          "source": "Telangana Today",
+          "summary": "Editorial: India’s Semiconductor dream gets bigger Telangana Today",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 15.147750526944446,
+          "id": "dcd9baa0c62c"
+        },
+        {
+          "title": "Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
+          "published": "Sun, 20 Dec 2026 06:51:47 GMT",
+          "source": "Samco",
+          "summary": "Top 6 Semiconductor Stocks In India To Invest In December 2026 Samco",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 26.454139415833335,
+          "id": "5b77e4770fdc"
+        },
+        {
+          "title": "India Sets Sights on the World’s Top Five Chipmakers by 2037 - The 420.in",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rTlczUm5oTV93OFBTLXBuWnp2MGtvUmNVc29IbEdpQTNZcm5WUjFkSEpuZGwtaW1MeVRmS2NpTjlvRml1bTh0WUJyeGNuS3lQVTNOalVTd2QzUQ?oc=5",
+          "published": "Sun, 20 Dec 2026 04:52:09 GMT",
+          "source": "The 420.in",
+          "summary": "India Sets Sights on the World’s Top Five Chipmakers by 2037 The 420.in",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 28.44802830472222,
+          "id": "4c05c99ac927"
+        },
+        {
+          "title": "300 plots up for auction, Sohna set to get an electronics hub - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZFJLRHZPNkxUT3BUbWhVU212MnBwRUJPWGVjRWZqQkFGNG9seW82Ni1pQnhtQVAtMTM1Yk1fSWFNWHpWVGREN0pYQjVTejJra1BuaGs2YWh1WXJDU1k1Q0Rubkp4cVk3QURwV0RaMmdqQVplenY5emN0MlFsaVhCQTk5V3ZiVUtQXzdXYzNvTG1ObnFqRGJsNmFwN0FFcWpHcHRIbm91SGVtellkVjNBcWZQaWxmSkJCaWs5OGV6V0dMQ2I4bVBkR2NjVUpUWWNt0gHWAUFVX3lxTE5uVHVBSFBSZnAwenppV0F4b0pGM1ZRX21PTnZONFJKS3dEMU9iM1ptcVRyckx4QVlRLW5KSUZreFJCN3htOHg2QmU3SWVHNlVkUnU5WFVfX2Z4MEY1eWFKVWF3RUZIaFp6Tl9UMm1mS2JtdDJuZWpTTGQ2YWxlOVFnbWo3ZjdUSElacmttRnZ3X2ZfU0JfM3M4aGV1LWpiS0JsOU1OS2lZTUliNkdJNHh2WTdHQWFlcF9NbzJRYUJiNHB2WmlPU3QtNjB0QkZmYlp0OWVHWEE?oc=5",
+          "published": "Sat, 19 Dec 2026 23:57:00 GMT",
+          "source": "The Times of India",
+          "summary": "300 plots up for auction, Sohna set to get an electronics hub The Times of India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 33.36719497138889,
+          "id": "7257b2ebef19"
+        },
+        {
+          "title": "India’s Motherson to acquire Ayala-owned IMI in deal worth up to P18.6-B - Newsbytes.PH",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNkx0bklUeWVLWU1TNTFuS3RtcWV1REV0V1pGV3lBM1pwNmJwM0c5ckdtNWp5V2dzdmdpaEZodV9QRFNBSmVjX08tS09QMmdRQlp3VHpmOHFKOERkeElYb25aYUY3NmpHSkloX0I2bGJCWS1lLWpnRXU5MEZ6Q1l0X3hDM3JkRHA1MzBvemstZWpXRGtuX3VzTTU2XzJ5dS1xbEtSY1pBQQ?oc=5",
+          "published": "Sat, 19 Dec 2026 13:11:31 GMT",
+          "source": "Newsbytes.PH",
+          "summary": "India’s Motherson to acquire Ayala-owned IMI in deal worth up to P18.6-B Newsbytes.PH",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 44.12525052694445,
+          "id": "dfac05a0443d"
+        },
+        {
+          "title": "Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Semicon 2.0 - Press Information Bureau",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rMm95RkZ5bHN3R1dzRno2VDdYdHhOZVpnSmdyeFQ2b2ZQWENuYzFXX3FyUklWMkhaWGNaZE9nWXVLQjRzcUNBcHA3TFp3Z2FFaHRLdEl2SFBQRkxXVjQ3bFdFbzFTQjFHdTlMVWdLUXVDM2NDN1NPYVNn?oc=5",
+          "published": "Sat, 19 Dec 2026 03:52:00 GMT",
+          "source": "Press Information Bureau",
+          "summary": "Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Semicon 2.0 Press Information Bureau",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 53.450528304722226,
+          "id": "403bdba55e9b"
+        }
+      ]
+    },
+    {
+      "name": "Data centres & digital infrastructure",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts - PSU Connect",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMThjWmU0QU5rOXZXT1VjcUROa1hxMThiQjN4dkFSdWNhSFF0a1MzOU1Dc3FsM2V1RzVVN2dUMDRZZ0c4cTlQV0l6Ymx3N3o3TG9jYmd2WElyOFV5a2V0a3F1dzRfTlVSeWV1aTQ0czlOQUhZc0xPQnlpWjUtcnpEczA1TzVLY01TRGVmZXJKSzZzWjhxbXZOenJ3c0RxREZkeW1zNDdMWjFRUHZCVGRvWk9FaTJMZw?oc=5",
+          "published": "Sat, 19 Dec 2026 12:15:00 GMT",
+          "source": "PSU Connect",
+          "summary": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts PSU Connect",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 45.067194971388886,
+          "id": "dfbd0083294d"
+        }
+      ]
+    },
+    {
+      "name": "Water & waste infrastructure",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "High Court of Karnataka Hears Challenge to Solid Waste Management Tender; Petitioners Allege Clubbing of Wards Renders Small Contractors Ineligible. Case Raises Issues of Arbitrariness, Transparency, and Compliance with Ministry of Urban Developme - Lawtext",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBTW0tMlVIWmxMWVpZSC1Tci1SU0Z3X2xYcnpNU3BULWt1V05uQU1HVlNLVG03Y2ctLS1xMDQ0WHRJRW9OTWxzdERUTlUwWDFyVmhOV2c5TXc0NTM5OVJXVHZ5Z0J5dw?oc=5",
+          "published": "Sat, 19 Dec 2026 05:53:35 GMT",
+          "source": "Lawtext",
+          "summary": "High Court of Karnataka Hears Challenge to Solid Waste Management Tender; Petitioners Allege Clubbing of Wards Renders Small Contractors Ineligible. Case Raises Issues of Arbitrariness, Transparency, and Compliance with Ministry of Urban Developme Lawtext",
+          "sector": "Water & waste infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 51.42413941583334,
+          "id": "5878d89065ce"
+        }
+      ]
+    },
+    {
+      "name": "Power-grid equipment & capital goods",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 10,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Bliss GVS Pharma Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/BLISSGVS_21122026131801_Advertisement_Shareholders.pdf",
+          "published": "21-Dec-2026 13:18:26",
+          "source": "NSE Corporate Announcements",
+          "summary": "Bliss GVS Pharma Limited has informed the Exchange about Copy of Newspaper Publication for the EXTENSION OF SPECIAL WINDOW FOR RE-LODGEMENT OF TRANSFER REQUESTS OF PHYSICAL SHARES |SUBJECT: Copy of Newspaper Publication",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "49490c6d6497"
+        },
+        {
+          "title": "Sun Pharma Advanced Research Company Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2626_WebXMLFile_20261221_124935151.xml",
+          "published": "21-Dec-2026 12:49:35",
+          "source": "NSE Corporate Announcements",
+          "summary": "Sun Pharma Advanced Research Company Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "e2ff4c924488"
+        },
+        {
+          "title": "Sun Pharma Advanced Research Company Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/SPARC_21122026124610_IntimationClosureofTradingWindowQ3.pdf",
+          "published": "21-Dec-2026 12:46:42",
+          "source": "NSE Corporate Announcements",
+          "summary": "Sun Pharma Advanced Research Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "0e02ba009bb4"
+        },
+        {
+          "title": "AXIS MUTUAL FUND - Axis NIFTY Healthcare ETF",
+          "url": "",
+          "published": "21-Dec-2026 12:32:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "Axis Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Axis Mutual Fund - Axis Healthcare ETF as on December 18, 2026 is Rs. 196.2442. |SUBJECT: Declaration of NAV",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "dc08b8d5b8d3"
+        },
+        {
+          "title": "ICICI PRUDENTIAL MUTUAL FUND - ICICI Prudential Nifty Healthcare ETF",
+          "url": "",
+          "published": "21-Dec-2026 12:17:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Prudential Healthcare ETF as on December 18, 2026 is Rs. 198.059. |SUBJECT: Declaration of NAV",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "fae3b4774db8"
+        },
+        {
+          "title": "ICICI Prudential Mutual Fund - ICICI Prudential Nifty Pharma ETF",
+          "url": "",
+          "published": "21-Dec-2026 12:17:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Prudential Nifty Pharma ETF as on December 18, 2026 is Rs. 31.6768. |SUBJECT: Declaration of NAV",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "de4402c16244"
+        },
+        {
+          "title": "Bajaj Healthcare Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_19739_WebXMLFile_20261221_114808544.xml",
+          "published": "21-Dec-2026 11:48:09",
+          "source": "NSE Corporate Announcements",
+          "summary": "BAJAJ HEALTHCARE LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "a8cb919e30ad"
+        },
+        {
+          "title": "Bajaj Healthcare Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/BAJAJHCARE_21122026114203_Intimation_for_closure_of_TW_Q3FY27.pdf",
+          "published": "21-Dec-2026 11:45:06",
+          "source": "NSE Corporate Announcements",
+          "summary": "Bajaj Healthcare Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "99c95d7b00ee"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "TITAGARH",
+      "company": "Titagarh Rail Systems Ltd.",
+      "industry": "Capital Goods",
+      "sector": "Defence & aerospace",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "HIGH",
+      "total_score": 28,
+      "sector_score": 17,
+      "catalyst_score": 14,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "titagarh",
+      "catalyst": {
+        "title": "Titagarh Secures DRDO Technology Transfer Licence for Type P Metal Canister - Machine Maker",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVjVTX0o4ZmczLTRjcUNYRzJMWUxTRWI0Mllwb055YkF4b0M0NzZEbGVhMUJwYmFZSV9uUk8tRC1vVzUyZy1jRG9BTUZ1Y09VcEtMZlZHUzc2VlBoTFBhNUpTRWdVNTFUV2gxUGtTSHFrWWlkUzFGYVVnQmFWWExLZGtVQWRrdl8xM3k2Wk1ySHpzRjU3RmhZSUllNjJQb3dXbVBiTm5zWkZacXZEd1E?oc=5",
+        "published": "Mon, 21 Dec 2026 04:30:33 GMT",
+        "source": "Machine Maker",
+        "summary": "Titagarh Secures DRDO Technology Transfer Licence for Type P Metal Canister Machine Maker",
+        "sector": "Defence & aerospace",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 4.808028304722222,
+        "id": "075d0aec2a65"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "Titagarh receives DRDO Type P canister manufacturing licence - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVUxlVlNuQVhCR2VzejlQUDE3dlhsN3d0RzBzOWpvRnExRllPMmw2VFlsNm5qT3pyWU1TMHhCYl9KZ1Aza0MtbEl1QUdrd19HNExrNUx3SDYxUlZlUXR2UG5LM1RYcmdKa0FOd19FaE1kMnpCNUlPbTNHSWQ3VnV0TnlSUWtXMnB0UWwzVGI4SnpsTmxu?oc=5",
+          "published": "Fri, 18 Dec 2026 13:16:02 GMT",
+          "source": "Multibagg AI",
+          "summary": "Titagarh receives DRDO Type P canister manufacturing licence Multibagg AI",
+          "sector": "Industrial manufacturing",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 68.04997274916667,
+          "id": "be5b0758ee8d"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "HBLENGINE",
+      "company": "HBL Engineering Ltd.",
+      "industry": "Capital Goods",
+      "sector": "Railways & transport infrastructure",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 24,
+      "sector_score": 15,
+      "catalyst_score": 12,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "Indian Railways",
+      "catalyst": {
+        "title": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order - Kalkine India",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRzlMRlY4czg0cWhaM25nY3Y3RGRSVWZxYTV3dEtDQW1GNy1JNGllLWowUmVTRXBfWWcxU2JWdWNrREZtUkYydjZrUU5mNmVyanpxSHFiLUZ5c1V1MUR1cUdKRmpfRDIybkR3Q1lvWVJiZFBlYm5QWnQwUHVSUkoya3ZjUVVudUFTb1AzUWhRTk9ZOHhaNXE3eEZhdW8yYVNzbXhwQzh6OWNDdTIyZmo4Wmo3alcxVl9iSnhGTA?oc=5",
+        "published": "Mon, 21 Dec 2026 05:35:00 GMT",
+        "source": "Kalkine India",
+        "summary": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order Kalkine India",
+        "sector": "Railways & transport infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 3.7338616380555556,
+        "id": "2c324f815ac5"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "Indian Railways",
+        "role": "train-collision avoidance (Kavach/TCAS) equipment",
+        "relationship": "Supplies onboard Kavach/TCAS equipment; railway safety rollout is a direct demand driver even when the headline is at network level.",
+        "evidence_title": "HBL exchange filing for ₹1,522.40 crore Kavach order",
+        "evidence_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/07a0a3b1-2b70-4003-8322-9ecf4dfde4c3.pdf",
+        "revenue_exposure": "₹1,522.40 crore order in the cited filing; wider rollout exposure undisclosed",
+        "mapping_confidence": 5
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "KERNEX",
+      "company": "Kernex Microsystems (India) Ltd.",
+      "industry": "railway safety and anti-collision systems",
+      "sector": "Railways & transport infrastructure",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 22,
+      "sector_score": 15,
+      "catalyst_score": 10,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "Indian Railways",
+      "catalyst": {
+        "title": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order - Kalkine India",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRzlMRlY4czg0cWhaM25nY3Y3RGRSVWZxYTV3dEtDQW1GNy1JNGllLWowUmVTRXBfWWcxU2JWdWNrREZtUkYydjZrUU5mNmVyanpxSHFiLUZ5c1V1MUR1cUdKRmpfRDIybkR3Q1lvWVJiZFBlYm5QWnQwUHVSUkoya3ZjUVVudUFTb1AzUWhRTk9ZOHhaNXE3eEZhdW8yYVNzbXhwQzh6OWNDdTIyZmo4Wmo3alcxVl9iSnhGTA?oc=5",
+        "published": "Mon, 21 Dec 2026 05:35:00 GMT",
+        "source": "Kalkine India",
+        "summary": "ABB India (NSE:ABB) Wins Rs 271 Crore Indian Railways Order Kalkine India",
+        "sector": "Railways & transport infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 3.7338616380555556,
+        "id": "2c324f815ac5"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "Indian Railways",
+        "role": "railway safety and anti-collision systems",
+        "relationship": "Railway safety spending can create tender opportunities for approved signalling and anti-collision vendors.",
+        "evidence_title": "Kernex investor disclosures",
+        "evidence_url": "https://www.kernex.in/investors/",
+        "revenue_exposure": "contract-specific; recurring Indian Railways share should be verified from the latest annual report",
+        "mapping_confidence": 3
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": false
+    },
+    {
+      "symbol": "ELECON",
+      "company": "Elecon Engineering Co. Ltd.",
+      "industry": "Capital Goods",
+      "sector": "Industrial manufacturing",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 19,
+      "sector_score": 16,
+      "catalyst_score": 6,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "factory expansion",
+      "catalyst": {
+        "title": "Blue Star wins Rs 128 crore order from Wistron for factory expansion - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT2ZtWGNybTk3eXVqQXJ2WHZjcy1PdlBnUGQyT2tDUkl3Y0hTdFB4WncwMkttdkdqSzhzbUhBMmN4OUgyWXZPTHRXYW52cDRjdFFrTG54VGtjd0FQc0tRbGo0RUNuTkVOYWNRVlNNbkhuZm9fYkx0WGVkT0JoU0FiVGtENzlvYUdMTGc5Vndoc0FaZnpNVk5uMlZNVnpPamgwZXZSU1ZNUURvemhxdU1RaUpyTjE5Nms?oc=5",
+        "published": "Sat, 19 Dec 2026 07:22:20 GMT",
+        "source": "scanx.trade",
+        "summary": "Blue Star wins Rs 128 crore order from Wistron for factory expansion scanx.trade",
+        "sector": "Industrial manufacturing",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 49.944972749166666,
+        "id": "b0bc4674cd73"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "factory expansion",
+        "role": "industrial gears and material handling equipment",
+        "relationship": "Broad industrial capex can pull through demand for gearboxes and material-handling systems.",
+        "evidence_title": "Elecon annual reports",
+        "evidence_url": "https://www.elecon.com/investors/annual-reports",
+        "revenue_exposure": "segment exposure disclosed; project-specific exposure undisclosed",
+        "mapping_confidence": 2
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "RAILTEL",
+      "company": "Railtel Corporation Of India Ltd.",
+      "industry": "Telecommunication",
+      "sector": "Data centres & digital infrastructure",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 15,
+      "sector_score": 8,
+      "catalyst_score": 10,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "railtel",
+      "catalyst": {
+        "title": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts - PSU Connect",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMThjWmU0QU5rOXZXT1VjcUROa1hxMThiQjN4dkFSdWNhSFF0a1MzOU1Dc3FsM2V1RzVVN2dUMDRZZ0c4cTlQV0l6Ymx3N3o3TG9jYmd2WElyOFV5a2V0a3F1dzRfTlVSeWV1aTQ0czlOQUhZc0xPQnlpWjUtcnpEczA1TzVLY01TRGVmZXJKSzZzWjhxbXZOenJ3c0RxREZkeW1zNDdMWjFRUHZCVGRvWk9FaTJMZw?oc=5",
+        "published": "Sat, 19 Dec 2026 12:15:00 GMT",
+        "source": "PSU Connect",
+        "summary": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts PSU Connect",
+        "sector": "Data centres & digital infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 45.067194971388886,
+        "id": "dfbd0083294d"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "URBANCO",
+      "company": "Urban Company Ltd.",
+      "industry": "Consumer Services",
+      "sector": "Water & waste infrastructure",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 14,
+      "sector_score": 8,
+      "catalyst_score": 9,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "urban",
+      "catalyst": {
+        "title": "High Court of Karnataka Hears Challenge to Solid Waste Management Tender; Petitioners Allege Clubbing of Wards Renders Small Contractors Ineligible. Case Raises Issues of Arbitrariness, Transparency, and Compliance with Ministry of Urban Developme - Lawtext",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBTW0tMlVIWmxMWVpZSC1Tci1SU0Z3X2xYcnpNU3BULWt1V05uQU1HVlNLVG03Y2ctLS1xMDQ0WHRJRW9OTWxzdERUTlUwWDFyVmhOV2c5TXc0NTM5OVJXVHZ5Z0J5dw?oc=5",
+        "published": "Sat, 19 Dec 2026 05:53:35 GMT",
+        "source": "Lawtext",
+        "summary": "High Court of Karnataka Hears Challenge to Solid Waste Management Tender; Petitioners Allege Clubbing of Wards Renders Small Contractors Ineligible. Case Raises Issues of Arbitrariness, Transparency, and Compliance with Ministry of Urban Developme Lawtext",
+        "sector": "Water & waste infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 51.42413941583334,
+        "id": "5878d89065ce"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "ANANTRAJ",
+      "company": "Anant Raj Ltd.",
+      "industry": "Realty",
+      "sector": "Data centres & digital infrastructure",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 13,
+      "sector_score": 8,
+      "catalyst_score": 8,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "data centre",
+      "catalyst": {
+        "title": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts - PSU Connect",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMThjWmU0QU5rOXZXT1VjcUROa1hxMThiQjN4dkFSdWNhSFF0a1MzOU1Dc3FsM2V1RzVVN2dUMDRZZ0c4cTlQV0l6Ymx3N3o3TG9jYmd2WElyOFV5a2V0a3F1dzRfTlVSeWV1aTQ0czlOQUhZc0xPQnlpWjUtcnpEczA1TzVLY01TRGVmZXJKSzZzWjhxbXZOenJ3c0RxREZkeW1zNDdMWjFRUHZCVGRvWk9FaTJMZw?oc=5",
+        "published": "Sat, 19 Dec 2026 12:15:00 GMT",
+        "source": "PSU Connect",
+        "summary": "RailTel Secures ₹316.12 Crore Data Centre Order from Department of Posts PSU Connect",
+        "sector": "Data centres & digital infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 45.067194971388886,
+        "id": "dfbd0083294d"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "data centre",
+        "role": "data-centre capacity owner/operator",
+        "relationship": "New hyperscale and AI-capacity commitments can tighten local capacity and support data-centre utilisation.",
+        "evidence_title": "Anant Raj investor presentations and annual reports",
+        "evidence_url": "https://anantrajlimited.com/investors/",
+        "revenue_exposure": "data-centre contribution should be taken from the latest presentation; trigger-specific exposure undisclosed",
+        "mapping_confidence": 3
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "GRSE",
+      "company": "Garden Reach Shipbuilders & Engineers Ltd.",
+      "industry": "Capital Goods",
+      "sector": "Other / unclassified",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "HIGH",
+      "total_score": 9,
+      "sector_score": 0,
+      "catalyst_score": 12,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "garden reach shipbuilders engineers ltd",
+      "catalyst": {
+        "title": "Garden Reach Shipbuilders & Engineers Ltd (542011)",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f4b9d82d-3659-411e-bb12-5a519d2a090b.pdf",
+        "published": "21-Dec-2026 14:12:48",
+        "source": "BSE Corporate Announcements",
+        "summary": "In terms of Reg 30 and other applicable provisions of SEBI (LODR) Reg 2015, we wish to inform you that GRSE has become L1 for supply of 22 Interceptor Boats (IBs) to the Indian Coast Guards for the approx. value of Rs. 1028.80 Crore. This is for your information and record.",
+        "sector": "",
+        "polarity": "positive",
+        "source_weight": 5,
+        "age_hours": 999.0,
+        "id": "c32fe20db214"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "Garden Reach Shipbuilders & Engineers Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/GRSE_21122026141558_Corp_Ann_GRSE_become_L1_for_22_IBs.pdf",
+          "published": "21-Dec-2026 14:16:31",
+          "source": "NSE Corporate Announcements",
+          "summary": "In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the SEBI Listing Regulations ), we wish to inform you that GRSE participated in the tender for supply of 22 Interceptor Boats (IBs) issued by the Indian Coast Guard. GRSE has become the Lowest bidder (L1) for supply of 22 Interceptor Boats (IBs) to the Indian Coast Guard for the approx. value of Rs. 1028.80 Crore. This is for your information and record. |SUBJECT: General Updates",
+          "sector": "",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "db651f9d8c9e"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "HFCL",
+      "company": "HFCL Ltd.",
+      "industry": "Telecommunication",
+      "sector": "Other / unclassified",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "HIGH",
+      "total_score": 6,
+      "sector_score": 0,
+      "catalyst_score": 9,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "hfcl ltd",
+      "catalyst": {
+        "title": "HFCL Ltd (500183)",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/60E47DEF_C647_4852_AE74_5C3421700B6D_135320.pdf",
+        "published": "21-Dec-2026 13:53:34",
+        "source": "BSE Corporate Announcements",
+        "summary": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for MNV Alliances Pvt Ltd & PACs",
+        "sector": "",
+        "polarity": "positive",
+        "source_weight": 5,
+        "age_hours": 999.0,
+        "id": "f471a9336450"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    }
+  ],
+  "near_misses": [
+    {
+      "symbol": "IRCON",
+      "company": "IRCON International Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Ircon International Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_16714_WebXMLFile_20261221_142736762.xml",
+          "published": "21-Dec-2026 14:27:37",
+          "source": "NSE Corporate Announcements",
+          "summary": "IRCON INTERNATIONAL LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "a6a7f07be1cb"
+        },
+        {
+          "title": "Ircon International Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/IRCON_21122026142523_Boardmeetingintimation.pdf",
+          "published": "21-Dec-2026 14:25:35",
+          "source": "NSE Corporate Announcements",
+          "summary": "Ircon International Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "5093d92d29e0"
+        },
+        {
+          "title": "Ircon International Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_16714_WebXMLFile_20261221_142217291.xml",
+          "published": "21-Dec-2026 14:22:18",
+          "source": "NSE Corporate Announcements",
+          "summary": "IRCON INTERNATIONAL LIMITED has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to consider Dividend. |SUBJECT: Board Meeting Intimation",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "67211100f3d4"
+        },
+        {
+          "title": "IRCON International Ltd (541956)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/536006b3-33d8-4969-aaa1-5a012c0ab56d.pdf",
+          "published": "21-Dec-2026 14:24:42",
+          "source": "BSE Corporate Announcements",
+          "summary": "Closure of Trading Window",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "acd2da73f0dd"
+        },
+        {
+          "title": "IRCON International Ltd (541956)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/83ef791c-4d8d-4920-9328-4c99625195b5.pdf",
+          "published": "21-Dec-2026 14:13:31",
+          "source": "BSE Corporate Announcements",
+          "summary": "IRCON International Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 24/12/2026 ,inter alia, to consider and approve and declare Interim Dividend, if any, for the Financial Year 2026-27",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "d573392282cf"
+        }
+      ]
+    },
+    {
+      "symbol": "NUVOCO",
+      "company": "Nuvoco Vistas Corporation Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Nuvoco Vistas Corporation Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_19867_WebXMLFile_20261221_142539700.xml",
+          "published": "21-Dec-2026 14:25:40",
+          "source": "NSE Corporate Announcements",
+          "summary": "NUVOCO VISTAS CORPORATION LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "9568ee9d3a0b"
+        },
+        {
+          "title": "Nuvoco Vistas Corporation Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/NUVOCO_21122026141042_Outcome.pdf",
+          "published": "21-Dec-2026 14:11:16",
+          "source": "NSE Corporate Announcements",
+          "summary": "Nuvoco Vistas Corporation Limited has informed the Exchange regarding Cessation of Mrs. Bhavna Doshi as Non- Executive Independent Director of the company w.e.f. January 02, 2027. |SUBJECT: Cessation",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "84cbf845e796"
+        },
+        {
+          "title": "Nuvoco Vistas Corporation Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/NUVOCO_21122026140846_Outcome.pdf",
+          "published": "21-Dec-2026 14:09:07",
+          "source": "NSE Corporate Announcements",
+          "summary": "Nuvoco Vistas Corporation Limited has informed the Exchange regarding Change in Director(s) of the company. |SUBJECT: Change in Director(s)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "00d4538948e1"
+        },
+        {
+          "title": "Nuvoco Vistas Corporation Limited",
+          "url": "https://nsearchives.nseindia.in/content/debt/WDM/NUVOCO_21122026140107_Outcome.pdf",
+          "published": "21-Dec-2026 14:02:02",
+          "source": "NSE Corporate Announcements",
+          "summary": "Outcome of Board Meeting |SUBJECT: Outcome of Board Meeting",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "caadbbc44781"
+        },
+        {
+          "title": "Nuvoco Vistas Corporation Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/NUVOCO_21122026135752_Outcome.pdf",
+          "published": "21-Dec-2026 14:00:31",
+          "source": "NSE Corporate Announcements",
+          "summary": "Nuvoco Vistas Corporation Limited has informed the Exchange regarding Outcome of Board Meeting held on December 21, 2026. |SUBJECT: Outcome of Board Meeting",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "bbe879fb1227"
+        },
+        {
+          "title": "Nuvoco Vistas Corporation Ltd (543334)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7d1ce270-6723-4bd6-a575-24e36389a026.pdf",
+          "published": "21-Dec-2026 14:07:23",
+          "source": "BSE Corporate Announcements",
+          "summary": "Kindly refer the attachment",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "73a7e958d1ad"
+        },
+        {
+          "title": "Nuvoco Vistas Corporation Ltd (543334)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d2f0746-e4e0-4113-8bf6-851a69d038d2.pdf",
+          "published": "21-Dec-2026 14:05:01",
+          "source": "BSE Corporate Announcements",
+          "summary": "Kindly refer the attachment",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a8120c1cb3b3"
+        },
+        {
+          "title": "Nuvoco Vistas Corporation Ltd (543334)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82719ee0-c6f8-491d-bdbc-2704bc18d9fd.pdf",
+          "published": "21-Dec-2026 14:03:07",
+          "source": "BSE Corporate Announcements",
+          "summary": "Kindly refer the attachment",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "7a03cdf3539f"
+        }
+      ]
+    },
+    {
+      "symbol": "TDPOWERSYS",
+      "company": "TD Power Systems Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "TD Power Systems Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_5180_WebXMLFile_20261221_141807197.xml",
+          "published": "21-Dec-2026 14:18:08",
+          "source": "NSE Corporate Announcements",
+          "summary": "TD POWER SYSTEMS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "8aae271cc86e"
+        },
+        {
+          "title": "TD Power Systems Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_21122026141049_Cover-SG.pdf",
+          "published": "21-Dec-2026 14:11:47",
+          "source": "NSE Corporate Announcements",
+          "summary": "TD Power Systems Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "711fad2ea297"
+        },
+        {
+          "title": "TD Power Systems Ltd (533553)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/93545a91-0db6-4e02-9d13-5b81bd2cbc4f.pdf",
+          "published": "21-Dec-2026 14:07:50",
+          "source": "BSE Corporate Announcements",
+          "summary": "As enclosed.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "bd7a16b470ce"
+        }
+      ]
+    },
+    {
+      "symbol": "PVRINOX",
+      "company": "PVR INOX Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "PVR INOX Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/PVRINOX_21122026141328_PVRINOXPressRelease21122026.pdf",
+          "published": "21-Dec-2026 14:14:27",
+          "source": "NSE Corporate Announcements",
+          "summary": "PVR INOX Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \" DUNESDAY DELIVERS: AVENGERS: DOOMSDAY AND DUNE: PART THREE POWER PVR INOX TO ITS HIGHEST EVER WEEKEND BOX OFFICE.\" |SUBJECT: Press Release",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "c6c81a78e051"
+        },
+        {
+          "title": "PVR Inox Ltd (532689)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/45177df2-a7d0-401d-ba98-cca5535cf01b.pdf",
+          "published": "21-Dec-2026 14:08:25",
+          "source": "BSE Corporate Announcements",
+          "summary": "PVR INOX Limited has submitted to the Stock Exchange a Press Release titled \" ''DUNESDAY' DELIVERS: AVENGERS: DOOMSDAY AND DUNE: PART THREE POWER PVR INOX TO ITS HIGHEST EVER WEEKEND BOX OFFICE'.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f2270fc83c0b"
+        }
+      ]
+    },
+    {
+      "symbol": "ACE",
+      "company": "Action Construction Equipment Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Action Construction Equipment Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/ACE_21122026135740_Investor_Meet_-24122026.pdf",
+          "published": "21-Dec-2026 13:58:23",
+          "source": "NSE Corporate Announcements",
+          "summary": "Action Construction Equipment Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "54fce83f3570"
+        },
+        {
+          "title": "Action Construction Equipment Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_2433_WebXMLFile_20261221_134835383.xml",
+          "published": "21-Dec-2026 13:48:37",
+          "source": "NSE Corporate Announcements",
+          "summary": "ACTION CONSTRUCTION EQUIPMENT LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "822bc95dc3c8"
+        },
+        {
+          "title": "Action Construction Equipment Ltd (532762)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/004f1a03-cf8a-4f68-a9e8-4ca8c50b5288.pdf",
+          "published": "21-Dec-2026 13:50:18",
+          "source": "BSE Corporate Announcements",
+          "summary": "Schedule of Analyst/investor meet is attached herewith",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b764efd3c411"
+        }
+      ]
+    },
+    {
+      "symbol": "GRAPHITE",
+      "company": "Graphite India Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "HEG Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_29462_WebXMLFile_20261221_130741983.xml",
+          "published": "21-Dec-2026 13:07:42",
+          "source": "NSE Corporate Announcements",
+          "summary": "HEG LIMITED (FORMERLY KNOWN AS HEG GRAPHITE LIMITED) has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "c08f4b7c5218"
+        }
+      ]
+    },
+    {
+      "symbol": "SANSERA",
+      "company": "Sansera Engineering Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Sansera Engineering Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/SANSERA_21122026125902_IntimationwindowclosureQ3FY27.pdf",
+          "published": "21-Dec-2026 12:59:11",
+          "source": "NSE Corporate Announcements",
+          "summary": "Sansera Engineering Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "9625ff846841"
+        },
+        {
+          "title": "Sansera Engineering Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_19738_WebXMLFile_20261221_125151004.xml",
+          "published": "21-Dec-2026 12:51:51",
+          "source": "NSE Corporate Announcements",
+          "summary": "Sansera Engineering Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "5393868882b7"
+        },
+        {
+          "title": "Sansera Engineering Ltd (543358)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e789d46-7aa3-462e-8db0-b83058edc550.pdf",
+          "published": "21-Dec-2026 12:52:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation about closure of trading window",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e00481d47a21"
+        }
+      ]
+    },
+    {
+      "symbol": "IIFL",
+      "company": "IIFL Finance Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "IIFL Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_2281_WebXMLFile_20261221_125855249.xml",
+          "published": "21-Dec-2026 12:58:56",
+          "source": "NSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "8ed134354d94"
+        },
+        {
+          "title": "IIFL Finance Limited",
+          "url": "https://nsearchives.nseindia.in/content/debt/WDM/IIFL_21122026125036_AllotmentNCD_Intimation.pdf",
+          "published": "21-Dec-2026 12:51:42",
+          "source": "NSE Corporate Announcements",
+          "summary": "Allotment of Securities |SUBJECT: Allotment of Securities",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "eb3726f4c863"
+        },
+        {
+          "title": "IIFL Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/IIFL_21122026124225_AllotmentNCD_Intimation.pdf",
+          "published": "21-Dec-2026 12:47:44",
+          "source": "NSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis. |SUBJECT: Allotment of Securities",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "b3ef9c4f52db"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940949)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "fde55f907ead"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940947)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "86f718bbc027"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940945)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a59d1be7a7bd"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940943)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "d4da7987cc9d"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940941)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "3e633a9886e5"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940939)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e2320515ec7e"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940937)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e9dd7194258a"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940935)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b5ac5d355349"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940933)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f531ccd1e4c0"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940305)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "3bad0df6afa0"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940303)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ed787e1a7ed3"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940301)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a0a0de2b232a"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940299)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "316368efa120"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940297)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "5628e467f5fa"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940295)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "95eb5b256002"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940293)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "9f8c2bcfc24a"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940291)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "51d02a31a80c"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940289)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "50d3acd1bd92"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938636)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "bd506c3d359a"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938634)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "c664d3861699"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938632)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "073f198d6e83"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938630)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "9f5b6b6904aa"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938628)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "3932258817bb"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938386)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "2b5549129f9f"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938384)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "90b15de89e50"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938382)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "0a82f1f090a1"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937725)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "9f5db5468962"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937723)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "098c2c893e15"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937721)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "8dec1c368ccd"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937457)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "0eee3b4db72c"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937455)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "8a152f3d63bf"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937453)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "50dac97a724c"
+        },
+        {
+          "title": "IIFL Finance Ltd (936478)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:10",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "26d090b585f1"
+        },
+        {
+          "title": "IIFL Finance Ltd (936476)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6ed13da-6fbc-4860-aab0-1975a4eb0f1f.pdf",
+          "published": "21-Dec-2026 12:55:10",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ceac1c0e6484"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (750853)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:27",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "0375c624d6a6"
+        },
+        {
+          "title": "IIFL Finance Ltd (532636)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:27",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ed484508422a"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940949)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:27",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f9c8caf63297"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940947)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:27",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "725da22d54ca"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940945)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:27",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e4a3cbe8eb5e"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940943)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "6647ffd282ef"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940941)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f7cae7fe345a"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940939)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "2dea1c198c32"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940937)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "887c295d9f57"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940935)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "292eb449f4ca"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940933)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "28421f813cea"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940305)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "05970a120492"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940303)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "7e912766ac63"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940301)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ada8d9412430"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940299)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "bcba00d5ea68"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940297)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1a81d91cc61c"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940295)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "fa30cd09b43f"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940293)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "af9acd364989"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940291)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "4faf3814e652"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (940289)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e6c3dc69636a"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938636)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1bd147c867e3"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938634)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "8593219298d4"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938632)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "03c59b763a31"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938630)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b7b0688f7787"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938628)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ba550e92819f"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938386)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "d4fb82115e55"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938384)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "97331cd8f6d8"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (938382)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "93d4a39c945d"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937725)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ef9d0c9d29fc"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937723)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ebfdf4626394"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937721)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1d1d39b05c5a"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937457)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "89621f955579"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937455)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "27ba4beb119a"
+        },
+        {
+          "title": "IIFL FINANCE Ltd (937453)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1623bad75892"
+        },
+        {
+          "title": "IIFL Finance Ltd (936478)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "9bd007497e93"
+        },
+        {
+          "title": "IIFL Finance Ltd (936476)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01182df4-f23a-49ea-bc78-476be559e5d0.pdf",
+          "published": "21-Dec-2026 12:49:26",
+          "source": "BSE Corporate Announcements",
+          "summary": "IIFL Finance Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "c06011dea6d4"
+        }
+      ]
+    },
+    {
+      "symbol": "CHOICEIN",
+      "company": "Choice International Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Choice International Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_20116_WebXMLFile_20261221_125746276.xml",
+          "published": "21-Dec-2026 12:57:47",
+          "source": "NSE Corporate Announcements",
+          "summary": "Choice International Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "be7703c28e9b"
+        },
+        {
+          "title": "Choice International Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/CHOICE_21122026125232_upload.pdf",
+          "published": "21-Dec-2026 12:55:42",
+          "source": "NSE Corporate Announcements",
+          "summary": "Choice International Limited has informed the Exchange regarding allotment of 223283812 securities pursuant to Bonus at its meeting held on December 21, 2026 |SUBJECT: Allotment of Securities",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "01a89fab486b"
+        },
+        {
+          "title": "Choice International Ltd (531358)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4cfac6a2-f7b2-4c90-8105-2c60253932a1.pdf",
+          "published": "21-Dec-2026 12:38:09",
+          "source": "BSE Corporate Announcements",
+          "summary": "Allotment of Bonus Equity Shares in the ratio of 1:1 to the Shareholders of the Company as on Record date i.e, December 18, 2026.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "d4ff72105109"
+        }
+      ]
+    },
+    {
+      "symbol": "CREDITACC",
+      "company": "CreditAccess Grameen Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "CREDITACCESS GRAMEEN LIMITED",
+          "url": "https://nsearchives.nseindia.in/content/debt/WDM/CREDITACC_21122026124649_21122026_Interest_Payment_Intimation.pdf",
+          "published": "21-Dec-2026 12:47:57",
+          "source": "NSE Corporate Announcements",
+          "summary": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "3aa6183da105"
+        },
+        {
+          "title": "CreditAccess Grameen Ltd (978266)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66955a79-64ee-4f40-aa1d-8200d14a86d8.pdf",
+          "published": "21-Dec-2026 12:43:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation on payment of interest on Non-Convertible Debentures issued by the Company through Tranche I Public issue",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "dbfac4cbf6da"
+        },
+        {
+          "title": "CreditAccess Grameen Ltd (978117)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66955a79-64ee-4f40-aa1d-8200d14a86d8.pdf",
+          "published": "21-Dec-2026 12:43:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation on payment of interest on Non-Convertible Debentures issued by the Company through Tranche I Public issue",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "eb1f89b2b52f"
+        },
+        {
+          "title": "CreditAccess Grameen Ltd (978116)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66955a79-64ee-4f40-aa1d-8200d14a86d8.pdf",
+          "published": "21-Dec-2026 12:43:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation on payment of interest on Non-Convertible Debentures issued by the Company through Tranche I Public issue",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "cf47cd17b444"
+        },
+        {
+          "title": "CreditAccess Grameen Ltd (977897)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66955a79-64ee-4f40-aa1d-8200d14a86d8.pdf",
+          "published": "21-Dec-2026 12:43:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation on payment of interest on Non-Convertible Debentures issued by the Company through Tranche I Public issue",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "fb8835c72760"
+        },
+        {
+          "title": "CreditAccess Grameen Ltd (977864)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66955a79-64ee-4f40-aa1d-8200d14a86d8.pdf",
+          "published": "21-Dec-2026 12:43:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation on payment of interest on Non-Convertible Debentures issued by the Company through Tranche I Public issue",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "da89fdb3eb1f"
+        },
+        {
+          "title": "CreditAccess Grameen Ltd (938744)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66955a79-64ee-4f40-aa1d-8200d14a86d8.pdf",
+          "published": "21-Dec-2026 12:43:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation on payment of interest on Non-Convertible Debentures issued by the Company through Tranche I Public issue",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "6ec0d2969077"
+        },
+        {
+          "title": "CreditAccess Grameen Ltd (938742)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66955a79-64ee-4f40-aa1d-8200d14a86d8.pdf",
+          "published": "21-Dec-2026 12:43:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation on payment of interest on Non-Convertible Debentures issued by the Company through Tranche I Public issue",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "5ed7f369b1bd"
+        },
+        {
+          "title": "CreditAccess Grameen Ltd (938740)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66955a79-64ee-4f40-aa1d-8200d14a86d8.pdf",
+          "published": "21-Dec-2026 12:43:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation on payment of interest on Non-Convertible Debentures issued by the Company through Tranche I Public issue",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "82152ce52903"
+        },
+        {
+          "title": "CreditAccess Grameen Ltd (938738)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66955a79-64ee-4f40-aa1d-8200d14a86d8.pdf",
+          "published": "21-Dec-2026 12:43:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation on payment of interest on Non-Convertible Debentures issued by the Company through Tranche I Public issue",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ef679d03b7d4"
+        },
+        {
+          "title": "CreditAccess Grameen Ltd (938280)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66955a79-64ee-4f40-aa1d-8200d14a86d8.pdf",
+          "published": "21-Dec-2026 12:43:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation on payment of interest on Non-Convertible Debentures issued by the Company through Tranche I Public issue",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "31ceb9835e6f"
+        },
+        {
+          "title": "CreditAccess Grameen Ltd (938278)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66955a79-64ee-4f40-aa1d-8200d14a86d8.pdf",
+          "published": "21-Dec-2026 12:43:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation on payment of interest on Non-Convertible Debentures issued by the Company through Tranche I Public issue",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "138a9b1cb32e"
+        }
+      ]
+    },
+    {
+      "symbol": "LALPATHLAB",
+      "company": "Dr. Lal Path Labs Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Dr. Lal Path Labs Ltd.",
+          "url": "https://nsearchives.nseindia.in/corporate/LALPATHLAB_21122026123642_newspaper_21122026.pdf",
+          "published": "21-Dec-2026 12:37:25",
+          "source": "NSE Corporate Announcements",
+          "summary": "Dr. Lal Path Labs Ltd. has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "daad23c627a4"
+        },
+        {
+          "title": "Dr. Lal PathLabs Ltd (539524)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a89d8ee8-44be-4583-b994-db900c09ceb1.pdf",
+          "published": "21-Dec-2026 12:38:19",
+          "source": "BSE Corporate Announcements",
+          "summary": "Attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "37a0f06d12e1"
+        }
+      ]
+    },
+    {
+      "symbol": "TEJASNET",
+      "company": "Tejas Networks Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Tejas Networks Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/TEJAS2000_21122026123414_Tejas_Networks_PowerTel_PR_-_Dec26_SD.pdf",
+          "published": "21-Dec-2026 12:35:33",
+          "source": "NSE Corporate Announcements",
+          "summary": "Tejas Networks Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)\". |SUBJECT: Press Release",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "b3ff8a81294c"
+        }
+      ]
+    },
+    {
+      "symbol": "INTELLECT",
+      "company": "Intellect Design Arena Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Intellect Design Arena Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/INTELLECT_21122026122956_IntimationofTradingWindowClosureQuarter3Signed.pdf",
+          "published": "21-Dec-2026 12:30:42",
+          "source": "NSE Corporate Announcements",
+          "summary": "Intellect Design Arena Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "da7f716d7c65"
+        },
+        {
+          "title": "Intellect Design Arena Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_11206_WebXMLFile_20261221_122544022.xml",
+          "published": "21-Dec-2026 12:25:44",
+          "source": "NSE Corporate Announcements",
+          "summary": "INTELLECT DESIGN ARENA LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "9889d847f24e"
+        }
+      ]
+    },
+    {
+      "symbol": "FIVESTAR",
+      "company": "Five-Star Business Finance Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Five-Star Business Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_20187_WebXMLFile_20261221_122922592.xml",
+          "published": "21-Dec-2026 12:29:23",
+          "source": "NSE Corporate Announcements",
+          "summary": "Five-Star Business Finance Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "6b9d8de0bbdd"
+        },
+        {
+          "title": "Five-Star Business Finance Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/FIVESTAR_21122026120853_ExchangeIntimation.pdf",
+          "published": "21-Dec-2026 12:10:24",
+          "source": "NSE Corporate Announcements",
+          "summary": "Five-Star Business Finance Limited has informed the Exchange regarding Allotment of 6410 Shares pursuant to Employee Stock Options. |SUBJECT: ESOP/ESOS/ESPS",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "eaa25723153d"
+        }
+      ]
+    },
+    {
+      "symbol": "CASTROLIND",
+      "company": "Castrol India Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Castrol India Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_8975_WebXMLFile_20261221_122634855.xml",
+          "published": "21-Dec-2026 12:26:35",
+          "source": "NSE Corporate Announcements",
+          "summary": "Castrol India Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "03eaba8b886d"
+        },
+        {
+          "title": "Castrol India Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/CASTROLINDIA_21122026122328_TradingWindow_cls_SE_Q4FY26_Signed.pdf",
+          "published": "21-Dec-2026 12:25:19",
+          "source": "NSE Corporate Announcements",
+          "summary": "Castrol India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "e6e1c3c31087"
+        }
+      ]
+    },
+    {
+      "symbol": "AETHER",
+      "company": "Aether Industries Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Aether Industries Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/AETHER_21122026120338_54.pdf",
+          "published": "21-Dec-2026 12:04:46",
+          "source": "NSE Corporate Announcements",
+          "summary": "Further to our earlier intimation, having the reference no.: AIL/SE/54/2026-27, dated December 17, 2026, for various investor meetings, we herewith inform that a meeting mentioned in the enclosed Annexure has been cancelled. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "9d10078b3fb2"
+        }
+      ]
+    },
+    {
+      "symbol": "EMAMILTD",
+      "company": "Emami Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Emami Paper Mills Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/GAICH_21122026120107_EPML_BOARD_MEETING_OUTCOME_21122026_signed.pdf",
+          "published": "21-Dec-2026 12:03:09",
+          "source": "NSE Corporate Announcements",
+          "summary": "Emami Paper Mills Limited has informed the Exchange about early redemption of Preference Shares of the Company. |SUBJECT: General Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "eb523537d2f6"
+        },
+        {
+          "title": "Emami Paper Mills Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/GAICH_21122026114733_EPML_BOARD_MEETING_OUTCOME_21122026_signed.pdf",
+          "published": "21-Dec-2026 11:49:45",
+          "source": "NSE Corporate Announcements",
+          "summary": "Emami Paper Mills Limited has informed the Exchange regarding Outcome of Board Meeting held on December 21, 2026. |SUBJECT: Outcome of Board Meeting",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "f7d2f71ddd1d"
+        }
+      ]
+    },
+    {
+      "symbol": "ZEEL",
+      "company": "Zee Entertainment Enterprises Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Zee Entertainment Enterprises Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/ZEEL_21122026120031_SEDisclosureGeneralupdatesigned.pdf",
+          "published": "21-Dec-2026 12:00:55",
+          "source": "NSE Corporate Announcements",
+          "summary": "Zee Entertainment Enterprises Limited has informed the Exchange regarding 'General update'. |SUBJECT: Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "608cb11917e1"
+        }
+      ]
+    },
+    {
+      "symbol": "AARTIIND",
+      "company": "Aarti Industries Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Aarti Industries Ltd (732650)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/65c182e1-5243-47c6-bd6f-d52471399a75.pdf",
+          "published": "21-Dec-2026 14:35:39",
+          "source": "BSE Corporate Announcements",
+          "summary": "We confirm that the maturity proceeds of Commercial Paper (CP) bearing ISIN: INE769A14AP3 has been duly paid to the holders of the said CP on the maturity date i.e. December 21, 2026",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "46a5841f381b"
+        }
+      ]
+    },
+    {
+      "symbol": "AZAD",
+      "company": "Azad Engineering Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Azad Engineering delivers first indigenous turbo jet engine to DRDO - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXJRX2FXUW9aM2lXVlpWQXpjUDVDU2NaUHppYU1uQV84M2JhU2xJRDN5M1AzSWdpMVYtbjQ3R2UxLXZYbHZKNm1pRzhnWlNUOXhHUHIwdHcxT1dmMTNseTVha2swQUtQeFowaHFHanZpanpHXzFIS1NVVkMxU2JmRG5vZkd4X1pSVWNjNlY1S21KZGtURXZtV1FEeFZnWUxEeWJPVWhBRmVzZ3BmSFlYNUQtSUg4Y283b1ZvVzZYTjlvUQ?oc=5",
+          "published": "Sat, 19 Dec 2026 05:06:02 GMT",
+          "source": "scanx.trade",
+          "summary": "Azad Engineering delivers first indigenous turbo jet engine to DRDO scanx.trade",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 52.216639415833335,
+          "id": "953b13eff607"
+        }
+      ]
+    },
+    {
+      "symbol": "KAYNES",
+      "company": "Kaynes Technology India Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Kaynes vs Avalon Share: Q2 Profit, P/E, ROE and Returns - Univest",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaa2FkbmZIZmtzSFFKcDFublhNRGRxcU1fWTIxRWtKd2JPQ0FqamRDU0xma2RLX0M4cXhlTG9YUzVkTEF0c0VtZnAyakxVeTFHWkxYemQ1VndTaGJocUdBVWVIRVVTX1BiSWRZN2NyVW96VnM?oc=5",
+          "published": "Fri, 18 Dec 2026 11:44:00 GMT",
+          "source": "Univest",
+          "summary": "Kaynes vs Avalon Share: Q2 Profit, P/E, ROE and Returns Univest",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 69.58386163805555,
+          "id": "1a277dde41ef"
+        }
+      ]
+    },
+    {
+      "symbol": "CLEAN",
+      "company": "Clean Science and Technology Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "A defining year for India’s clean freight transition - ET Infra",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaVRpRFM0a2M4dmdKdmdmQnRvZmI1MkFGdHNiTC02YnhBNEVwMmFxeEo5YW1vRUt3UkY5UjRTY3c3RlUxMDRHcDBqSm9UR1VWa09TVm1xQVBpaEE5RWNweUJSSjN4dmpuMkwzY0Q1cXo2VlZLN3NKNmIwd1RpSWl1Y3ZIelZrdVhCdENtaDVsdE51RWI3RE9FTnVvSEFHM1lsblZSajdtV3J6MGkzcEEzX05ITmtmY3PSAbwBQVVfeXFMTmdTR1E2Z1IwVmFsTmZLSTZUakItbkwyZnBoODRtbXNmdmFFaTBNV2dtUW5XMUZGTk5IYm9CM0loaVpoenlRMEJybWY2Skg5UkN0YzhieVBRR3lQVUJDc1ZJSFQ1bVFPSG05NkNIZnNZWVdMei1mYkhReHlGbGY3V2dJTmM1YjNzbV9jWk1SZkoybUJkbUtLU1RIZWp1TmdsV0xIZFlVVG5wSDVjYVF2SlpZR3JoeHNJd09KQUU?oc=5",
+          "published": "Sun, 20 Dec 2026 02:15:31 GMT",
+          "source": "ET Infra",
+          "summary": "A defining year for India’s clean freight transition ET Infra",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 31.05858386027778,
+          "id": "4009013c57ef"
+        },
+        {
+          "title": "Green Hydrogen and its Role in Clean Manufacturing - Business News This Week",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd3NoWks5OUhpZ1ByVjVGTkJoS3lwNE1sX21uc1lVZjFvYXZVQXhyS1pLYklTbFhDVW5mUVNhQVF0clJGYzRlcXBHcE5sb0NEUWM0cUNHUzZlWU1IOW5TWDJIWlVPX1dGT2x4WnF0b2xXNVU3QU5vX2Y2cDlwMGt4ajN3V0pKazhNTmN3SE0yaXBDWWwzbDlnOHRITHFFaV8temtZbi1aS1JKQVJ0OGpnRXJHN2xTOFhUYVpTMThMMktyM2wwQzZUOUo5Yzc2WlA4RnVj?oc=5",
+          "published": "Sat, 19 Dec 2026 05:55:52 GMT",
+          "source": "Business News This Week",
+          "summary": "Green Hydrogen and its Role in Clean Manufacturing Business News This Week",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 51.38608386027778,
+          "id": "6db007e9cef0"
+        }
+      ]
+    }
+  ]
+}

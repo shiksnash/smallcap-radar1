@@ -325,7 +325,7 @@
     ]
   },
   "HFCL": {
-    "fetched_at": "2026-12-19T08:14:52.871859+00:00",
+    "fetched_at": "2026-12-21T09:19:21.652707+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -464,7 +464,7 @@
     ]
   },
   "ELECON": {
-    "fetched_at": "2026-12-20T08:30:50.415395+00:00",
+    "fetched_at": "2026-12-21T09:19:27.379134+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -472,6 +472,27 @@
   },
   "ENGINERSIN": {
     "fetched_at": "2026-12-19T17:30:00.907773+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "GRSE": {
+    "fetched_at": "2026-12-21T09:19:19.636151+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "HBLENGINE": {
+    "fetched_at": "2026-12-21T09:19:23.463020+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "KERNEX": {
+    "fetched_at": "2026-12-21T09:19:25.459283+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
