@@ -353,7 +353,7 @@
     ]
   },
   "CGCL": {
-    "fetched_at": "2026-12-17T18:16:24.598869+00:00",
+    "fetched_at": "2026-12-22T09:18:06.691173+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -485,14 +485,28 @@
     ]
   },
   "HBLENGINE": {
-    "fetched_at": "2026-12-21T09:19:23.463020+00:00",
+    "fetched_at": "2026-12-22T09:18:08.553713+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
   },
   "KERNEX": {
-    "fetched_at": "2026-12-21T09:19:25.459283+00:00",
+    "fetched_at": "2026-12-22T09:18:10.494752+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "VISL": {
+    "fetched_at": "2026-12-22T09:18:02.861020+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "IIFL": {
+    "fetched_at": "2026-12-22T09:18:04.776300+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
