@@ -166,7 +166,7 @@
     "warnings": []
   },
   "TRIL": {
-    "fetched_at": "2026-12-23T19:30:41.720251+00:00",
+    "fetched_at": "2026-12-24T19:27:25.284242+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -254,7 +254,7 @@
     ]
   },
   "RAILTEL": {
-    "fetched_at": "2026-12-23T19:30:39.886118+00:00",
+    "fetched_at": "2026-12-24T19:27:22.863296+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
