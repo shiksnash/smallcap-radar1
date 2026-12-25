@@ -254,7 +254,7 @@
     ]
   },
   "RAILTEL": {
-    "fetched_at": "2026-12-24T19:27:22.863296+00:00",
+    "fetched_at": "2026-12-25T19:15:04.476321+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -601,20 +601,11 @@
     ]
   },
   "CLEAN": {
-    "fetched_at": "2026-12-24T09:04:05.316832+00:00",
-    "data": {
-      "revenue_cagr_3y": 0.005608507397348861,
-      "profit_cagr_3y": -0.0802602554065791,
-      "roe": 0.14500518067321602,
-      "debt_equity": 0.0013505740413228932,
-      "interest_cover": 875.7740112994351,
-      "ocf_pat": 1.195340837342971,
-      "market_cap_inr": 66135293952.0,
-      "trailing_pe": 28.400274,
-      "price_to_book": 3.958157,
-      "data_periods": 4
-    },
-    "warnings": []
+    "fetched_at": "2026-12-25T19:15:02.284729+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "GMDCLTD": {
     "fetched_at": "2026-12-24T09:04:02.669231+00:00",
