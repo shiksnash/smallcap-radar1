@@ -44,7 +44,7 @@
     ]
   },
   "ASTRAMICRO": {
-    "fetched_at": "2026-12-24T09:04:06.051078+00:00",
+    "fetched_at": "2026-12-25T09:17:15.348307+00:00",
     "data": {
       "revenue_cagr_3y": 0.1263204952157817,
       "profit_cagr_3y": 0.403301173257965,
@@ -52,9 +52,9 @@
       "debt_equity": 0.21882975984868677,
       "interest_cover": 6.767762385172962,
       "ocf_pat": 2.0041058025359275,
-      "market_cap_inr": 183581982720.0,
-      "trailing_pe": 83.483246,
-      "price_to_book": 13.253443,
+      "market_cap_inr": 183494705152.0,
+      "trailing_pe": 83.44356,
+      "price_to_book": 13.247143,
       "data_periods": 4
     },
     "warnings": []
@@ -387,11 +387,20 @@
     ]
   },
   "GABRIEL": {
-    "fetched_at": "2026-12-17T18:16:26.744465+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-25T09:17:12.952878+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.1626133130029095,
+      "profit_cagr_3y": 0.23969951623418395,
+      "roe": 0.1842300793792854,
+      "debt_equity": 0.1082144592309013,
+      "interest_cover": 24.71108132891303,
+      "ocf_pat": 1.369239859773798,
+      "market_cap_inr": 270798323712.0,
+      "trailing_pe": 66.405075,
+      "price_to_book": 11.324732,
+      "data_periods": 4
+    },
+    "warnings": []
   },
   "KEC": {
     "fetched_at": "2026-12-17T18:16:28.993055+00:00",
@@ -401,11 +410,20 @@
     ]
   },
   "IRCON": {
-    "fetched_at": "2026-12-17T18:16:30.948324+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-25T09:17:14.328577+00:00",
+    "data": {
+      "revenue_cagr_3y": -0.05023632965656488,
+      "profit_cagr_3y": -0.08020869541468156,
+      "roe": 0.08969758866273815,
+      "debt_equity": 0.8633078461853633,
+      "interest_cover": 2.967250981700588,
+      "ocf_pat": -1.0371303340218652,
+      "market_cap_inr": 99845152768.0,
+      "trailing_pe": 20.454721,
+      "price_to_book": 1.4789017,
+      "data_periods": 4
+    },
+    "warnings": []
   },
   "USHAMART": {
     "fetched_at": "2026-12-18T08:34:13.204413+00:00",
@@ -498,11 +516,20 @@
     ]
   },
   "ENGINERSIN": {
-    "fetched_at": "2026-12-21T21:34:19.605792+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-25T09:17:14.767730+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.05675769384610363,
+      "profit_cagr_3y": 0.25934844000416746,
+      "roe": 0.21985002095060396,
+      "debt_equity": 0.005341172185418043,
+      "interest_cover": 423.8264240132356,
+      "ocf_pat": 0.4612872898283288,
+      "market_cap_inr": 187525431296.0,
+      "trailing_pe": 20.905388,
+      "price_to_book": 5.6117125,
+      "data_periods": 4
+    },
+    "warnings": []
   },
   "GRSE": {
     "fetched_at": "2026-12-21T09:19:19.636151+00:00",
@@ -512,7 +539,7 @@
     ]
   },
   "HBLENGINE": {
-    "fetched_at": "2026-12-24T09:04:06.851783+00:00",
+    "fetched_at": "2026-12-25T09:17:15.858815+00:00",
     "data": {
       "revenue_cagr_3y": 0.3422111439546873,
       "profit_cagr_3y": 1.0214508709179908,
@@ -520,15 +547,15 @@
       "debt_equity": 0.030199978322133104,
       "interest_cover": 109.6318407960199,
       "ocf_pat": 0.90618365668986,
-      "market_cap_inr": 201687040000.0,
-      "trailing_pe": 34.38563,
-      "price_to_book": 8.100014,
+      "market_cap_inr": 201285107712.0,
+      "trailing_pe": 34.31711,
+      "price_to_book": 8.083872,
       "data_periods": 4
     },
     "warnings": []
   },
   "KERNEX": {
-    "fetched_at": "2026-12-24T09:04:07.664354+00:00",
+    "fetched_at": "2026-12-25T09:17:16.229494+00:00",
     "data": {
       "revenue_cagr_3y": 3.7400670094320247,
       "profit_cagr_3y": null,
@@ -536,19 +563,28 @@
       "debt_equity": 0.6533713426204322,
       "interest_cover": 15.934236717194917,
       "ocf_pat": -1.1290975510633794,
-      "market_cap_inr": 23548596224.0,
-      "trailing_pe": 7.5162244,
-      "price_to_book": 4.8345475,
+      "market_cap_inr": 23291500544.0,
+      "trailing_pe": 7.4341645,
+      "price_to_book": 4.7817655,
       "data_periods": 4
     },
     "warnings": []
   },
   "VISL": {
-    "fetched_at": "2026-12-22T09:18:02.861020+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-25T09:17:13.388306+00:00",
+    "data": {
+      "revenue_cagr_3y": -0.02741124152511487,
+      "profit_cagr_3y": null,
+      "roe": 0.40812025849957856,
+      "debt_equity": -2.4390278168024726,
+      "interest_cover": 0.24160704457897633,
+      "ocf_pat": 8.330464716006885e-06,
+      "market_cap_inr": 80894099456.0,
+      "trailing_pe": null,
+      "price_to_book": 1.3785762,
+      "data_periods": 2
+    },
+    "warnings": []
   },
   "IIFL": {
     "fetched_at": "2026-12-22T09:18:04.776300+00:00",
@@ -608,6 +644,22 @@
       "market_cap_inr": 298555179008.0,
       "trailing_pe": 9.966119,
       "price_to_book": 1.9392086,
+      "data_periods": 4
+    },
+    "warnings": []
+  },
+  "ACUTAAS": {
+    "fetched_at": "2026-12-25T09:17:13.856181+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.2942092723103098,
+      "profit_cagr_3y": 0.6232671953828626,
+      "roe": 0.2154473285231086,
+      "debt_equity": 0.021526813948805033,
+      "interest_cover": 176.4791886291759,
+      "ocf_pat": 0.8201242199063424,
+      "market_cap_inr": 371694895104.0,
+      "trailing_pe": 84.9869,
+      "price_to_book": 20.009167,
       "data_periods": 4
     },
     "warnings": []

@@ -1,0 +1,2454 @@
+{
+  "meta": {
+    "version": "2.1",
+    "generated_at_utc": "2026-12-25T09:16:57.116136+00:00",
+    "generated_at_ist": "2026-12-25T14:46:57.116136+05:30",
+    "universe_count": 250,
+    "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "news_items_seen": 571,
+    "candidate_count": 10,
+    "flagged_count": 2,
+    "direct_count": 6,
+    "adjacent_count": 4,
+    "value_chain_mappings_loaded": 14,
+    "company_match_evidence_count": 88,
+    "source_health": [
+      {
+        "source": "NSE Corporate Announcements",
+        "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+        "status": "OK",
+        "items": 250,
+        "message": ""
+      },
+      {
+        "source": "BSE Corporate Announcements",
+        "url": "https://www.bseindia.com/data/xml/announcements.xml",
+        "status": "OK",
+        "items": 250,
+        "message": ""
+      },
+      {
+        "source": "Google News · Defence & aerospace",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 122,
+        "message": ""
+      },
+      {
+        "source": "Google News · Electronics & semiconductors",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 63,
+        "message": "Feed failed for Google News · Electronics & semiconductors: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+%28%22electronics+manufacturing%22+OR+%22semiconductor+India%22+OR+%22electronics+PLI%22+OR+%22component+localisation%22%29+%28smallcap+OR+NSE+OR+BSE+OR+company%29+when%3A4d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "source": "Google News · Power-grid equipment & capital goods",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 60,
+        "message": ""
+      },
+      {
+        "source": "Google News · Renewable energy & storage",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 146,
+        "message": ""
+      },
+      {
+        "source": "Google News · Railways & transport infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 54,
+        "message": ""
+      },
+      {
+        "source": "Google News · Industrial manufacturing",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 86,
+        "message": ""
+      },
+      {
+        "source": "Google News · Healthcare & pharmaceuticals",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 112,
+        "message": ""
+      },
+      {
+        "source": "Google News · Data centres & digital infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 32,
+        "message": ""
+      },
+      {
+        "source": "Google News · Water & waste infrastructure",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 50,
+        "message": "Feed returned no usable items: Google News · Water & waste infrastructure"
+      }
+    ],
+    "collection_stats": {
+      "raw_items": 1225,
+      "deduplicated_items": 613,
+      "india_relevant_items": 571,
+      "irrelevant_items_filtered": 42,
+      "stale_items_filtered": 609,
+      "exchange_items": 500,
+      "google_items": 725
+    },
+    "warnings": [
+      "Google News discovery had 2 failed/empty sector queries; see source health."
+    ],
+    "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
+  },
+  "score_guide": {
+    "sector_score": "0-25 opportunity score: volume 0-7 + source quality 0-5 + breadth 0-5 + recency 0-4 + momentum 0-4 - negative penalty 0-10. Higher means stronger, fresher, broader and more credible positive catalyst evidence; it is not a probability of return.",
+    "candidate_score": "0-85 before technical analysis: sector 25 + company catalyst 25 + financial quality 35 + risk penalties."
+  },
+  "sectors": [
+    {
+      "name": "Defence & aerospace",
+      "score": 22,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 7,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 4,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 22,
+      "positive_count": 9,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "GSAS Micro Systems Partners with Technica Engineering in India - SMEStreet",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRkd0ODlYLU1xdFJWUHpqQjQ5UWI5NjJscWhTdFVVLUZxYksxUW8wTEpaQ0JTY1dmS0JJbjE1RGdkUG9wdFNDX3JmM3ZDSjdrREJfZ1AwSWpTWjEtQUpDak9lakVTY25GTmIwVUZoYWQ4QlBTcWVUQ1NycGtoVFlOLWN5MkFreWUxOVdFUGc2SG5va1JSTHhzZEtmVzAzbTg?oc=5",
+          "published": "Fri, 25 Dec 2026 05:12:00 GMT",
+          "source": "SMEStreet",
+          "summary": "GSAS Micro Systems Partners with Technica Engineering in India SMEStreet",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.08253226,
+          "id": "47d158931577"
+        },
+        {
+          "title": "Apsis Aerocom Limited wins Rs 28.86 crore defence order - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSjNLYkFsc1h4ZnBFaWRxVy15RkJLQ2dqc2EtTHJIY01FVWNLdXhUUHNWdWpxb08wcEFBQVo5Wi1aNHdkOG9qZHVkTDVlQWZIYzlGVTQyYWFMUEhHSk5hSjhyMW96ZjlIcF94Vlc4ZzJIeE1xOTg5NnNmRkJJNTZiUGk1MUFHb1dTQmZBdFQtUDlMS2V2VmdR?oc=5",
+          "published": "Thu, 24 Dec 2026 22:33:22 GMT",
+          "source": "Multibagg AI",
+          "summary": "Apsis Aerocom Limited wins Rs 28.86 crore defence order Multibagg AI",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 10.726421148888887,
+          "id": "9d5e9eea60cf"
+        },
+        {
+          "title": "Swan Defence Bags Rs 1,500 Crore Order From Norway's Wilson ASA For Four Cargo Ships - https://defence.newsd.in/",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2VfMGZkVjdxRGQ0ZHhveUV3dV8wUFZwaG1uczBOMVFxRk1hMHBXY194cm5BTHh3QVR1QlNIQWxuY0daTDBuUExJeUhQcGNQVk03XzF5emxCSE45akJEeGNVZ1dsTUNsTDF4SHNtNnJ3cS1wYzliTWFTTjQ5TEZUdVFPZUpleDdkdURiMGdfUXhSMThXTnhxNHFNUE1jcjUwRFBVeU1XQVpzYWk0dUNQQkQ1NUNvaUk?oc=5",
+          "published": "Thu, 24 Dec 2026 15:42:21 GMT",
+          "source": "https://defence.newsd.in/",
+          "summary": "Swan Defence Bags Rs 1,500 Crore Order From Norway's Wilson ASA For Four Cargo Ships https://defence.newsd.in/",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 17.576698926666666,
+          "id": "0c3b1f221bf8"
+        },
+        {
+          "title": "India's Defence Strength Powering National Security through Self-Reliance - Press Information Bureau",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
+          "published": "Thu, 24 Dec 2026 14:08:58 GMT",
+          "source": "Press Information Bureau",
+          "summary": "India's Defence Strength Powering National Security through Self-Reliance Press Information Bureau",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 19.133087815555555,
+          "id": "db1cb0b550ca"
+        },
+        {
+          "title": "India’s Rafale Deal Worth Rs 3.25 Lakh Crore Enters Final Stage: From 114 Jets to Local Contribution, Check Key Facts - Jagran Josh",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNcmlzX1N5UFJHeEY2elI1aVZXMzRtdWxLNC1GSE00c0IyZ044Snl1R0ZaU2UyRk1rUUNjaEdkbkx4NzVOVi1SZ3MxdkJZSEhkSWtDV3hKcUE1cnBYb0d6bEZabkV5aENkd053eHVoVlJRb1dyM2FDZk9Dd2xGaEFJdFJPajFwVHhWWFRMenF1a3F5RzczTE5lUkdKWTFURTJLTkNGMUZlZWdGUkNIdjBPeFRDb2tQNFNJdmpnMXM4cFNCbmx6UHVuVDlwTi1YUGlCUDdMcmxtZGJYc2lqTm1vdnM5aGNuSWFWNGpNbXZTLTI1MGE4dWU1YlJJOVVScnpOX01LdHBNY0xQQ3VKSVHSAZQCQVVfeXFMT2tXdEJnS3Y3dGNYMEQ5X25jNlF4OVZ3alhqZEx6elcwcHZkanQyLTJzZWl3aGh3ZDBUbF9zX04yQkFFaEJXenNhZDFLUUg4dVF1ZFZEZldnUmVGY3NXTnRNenhPRlE1YS1vcG52TWk1eHo3TTBWcjlCUnBmMUdoVXdQRXdRSy1JU1FKNDBzN2FpRlZMbWNTTWZVeXcxa1p0T3ZGbHI2WWVhWEQxVG96TEN3ZnhoVDRVTkg1QVN3bzhCQy1PYzRRLVJhMFcwMGFhMGF5ckJxU204QkM2eElwOU01UHUzQmJXSzBWc0NRb1FrM1BVSDYwNlVMRi1mYW1xVmduV1ZkV292cGZ6dXFRaXR6bVVE?oc=5",
+          "published": "Thu, 24 Dec 2026 10:55:01 GMT",
+          "source": "Jagran Josh",
+          "summary": "India’s Rafale Deal Worth Rs 3.25 Lakh Crore Enters Final Stage: From 114 Jets to Local Contribution, Check Key Facts Jagran Josh",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 22.365587815555553,
+          "id": "0dc5ac1b1cdc"
+        },
+        {
+          "title": "India and Tajikistan review defence cooperation, focus on military training and capacity building - Defence Watch",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNd3RIUFNjU0JfcXZzWnJjUkFvX1BxaEp4N1A3amN6MUtzZ3M1QTlmNHZJSWNXQ09mR1FMQlUyNWFqZlZBSmdxQkJhSms5QUNUWm92UDkxcXJFTk92WWh1bHYxdFJKV2FMR1JLUHhaM2E2VzJ0NnhCRjR4LUF2OXN4OUNUay1ERlRnODA2ZnY5WFg4RlZNMXRqVk1IY20yQW5KdmpTVzc5MUpWeE8tZm42c0tLbGl4R25mbUROYVdkSlB0TC15enJ2OFZUcTFoUVJ4Z2piMVMxdDZBQ0FlUENtS01mWdIB8AFBVV95cUxOTF9PQk1EUUpJOHdtZ3V6Yi0zRzZtMENESkh4VU9ROFhfektIX2ZuNkN5WVR0NllIVDVJSUwwb1ZUdjQ5bGtQZlVYcFRrV1RXQms5b3BCT1pyWVlSem5iY1JNSzJrRWNvNVlobDRhV1dkN0JDWVFSYnJTdjdQQzdJNTRadUVSQmk3VGhiVmhJQTJDUXNobWNZaVFNT3lGZHpKVWlUNHdEV2JHNzNnak0xaGRTQWRlVVk5em9qRG14SlFwSlU2dXJZT242MlFOYnRuNm5Zd2VHVTFUVjNyTC1EU2pnMGhqdGh4Q1E3US1TMDE?oc=5",
+          "published": "Thu, 24 Dec 2026 10:42:22 GMT",
+          "source": "Defence Watch",
+          "summary": "India and Tajikistan review defence cooperation, focus on military training and capacity building Defence Watch",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 22.576421148888887,
+          "id": "789cf09cf346"
+        },
+        {
+          "title": "GRSE emerges as L1 bidder for 22 interceptor boats for Indian Coast Guard - Defence Watch",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZnJTQVQ5Xzk1Z0QydkwtbnBMRkg3UGpzZzBrN2wyMWpPYTNwRnd0ZTFCQ0NPOENQdm9wRjlSNW05T0RpMlYwYy1CSTVScGZaYi1vbFNRV1IwMEdtb1dHMzlYYUE2NmhBdENoRDd0R2FBcXl5ZnJlck44NjNqT25saEpKMV80NF9hYkZjdFg2RlgzNDNpVmFvMTNlcGV2SFBUZ2pmMFlYbmNKUUnSAbgBQVVfeXFMTVNNMTJ0QmsxaGZ4X2ZpM181MW4tdlp1MmNuVkRYYUVxMTBOclNLeTZERGRWRkJHS0t2dC05VUpTXzBKVE1wWGxMOVdpN1hFLWtTejdwaWJTVGpnLXJ0SzRLRUNQY0EwMEo1bHZob1JIalpoYVZ3UFU4UlViUjR1UzF0OF9PV2JjbllZYkFZOXdhU28wRUs4QXM5NExoVEYtUElGWDVZNUp4cWRpYXZibHluQ3VCMVlXNA?oc=5",
+          "published": "Thu, 24 Dec 2026 09:19:30 GMT",
+          "source": "Defence Watch",
+          "summary": "GRSE emerges as L1 bidder for 22 interceptor boats for Indian Coast Guard Defence Watch",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 23.95753226,
+          "id": "8e98eaaa1766"
+        },
+        {
+          "title": "Agni-Prime From a Train: How India's Rail-Launched Missile Test Put It in a Select Club - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkQ2T2NsSDMtNmxBY29nSjFscVJZUl9Ib2d1QWRxd25rYXpIZ3p1anpxQ1BJN1JJd3NuX09MbmZkOGpmX09qaDNjTGx4TDJNN0Vid3VpUkRhQ2pKdm1tek5QZWJ6eFJ3UFdOWklrLVFXSjQxRUhuYXFkY3JodnBCT2pZZU1Zc0hwajRyZjlqZjRFMG45eXAyd0k4cGxoM3diTWxTM2lVeV9MaElvazI0eXFMcmZrSU5iUzBBMw?oc=5",
+          "published": "Thu, 24 Dec 2026 07:39:22 GMT",
+          "source": "Business Upturn",
+          "summary": "Agni-Prime From a Train: How India's Rail-Launched Missile Test Put It in a Select Club Business Upturn",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 25.626421148888888,
+          "id": "1549c14ddbc5"
+        }
+      ]
+    },
+    {
+      "name": "Renewable energy & storage",
+      "score": 21,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 6,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 4,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 32,
+      "positive_count": 7,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "ENGIE Secures Preferred Bidder Status For 300 MW Renewable Energy And Battery Storage Projects In India - SolarQuarter",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZmhDSjd2WWpwM1ZBQTN3ZGhpOEpIZXphMXFTUGpGcnFYcUxGbVg2NWJTZk1qaERKa2V4azYyR1RqWmlvTV9hMXduSWNDalBnaTBFaWpzMFUyV0cxMGxkZUhaR2J3TEM5ZHQ0RzI2dFpjSGtRSGluUUpWaDVTbFNtZEwxek5xZjFPb1Ztdk01YzBWOVk0VDUtcTFkVXBuLTFIRGFsV1VFeWlIV2ZMLVFudWpFRXJ3ekE4eXgxVFZtSTJkVlVKSFVGTWw1QmRoV293WWIwNmlwNA?oc=5",
+          "published": "Fri, 25 Dec 2026 08:40:22 GMT",
+          "source": "SolarQuarter",
+          "summary": "ENGIE Secures Preferred Bidder Status For 300 MW Renewable Energy And Battery Storage Projects In India SolarQuarter",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 0.6097544822222223,
+          "id": "883d2aeac92a"
+        },
+        {
+          "title": "India needs ₹2.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target - ET EnergyWorld",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeEhveHJwa3BXUl9DSU81MFQ1STBzMkhodFFDa2JfMG5NREQwVFM1eXdkVlBQVU9OVnBUbmV2OTJENlNxM0dMZTNRQlBCT25PRnRWSzR0R1BJcmk0TkdKdzJtcXVMZUx1dHpWaEhsa0pmbDJxRUhkNHVhRTlkSk83S2IyMVRLNEZ5UVV6bGVfb0w3R1NtUFU2RFdKM2ZSRXNYcHBWamJOMDdXWTZwMUhzbUgwbWMyVGNXQ2JseFFIVWNQTi1LemNRV3BSTmxDRWhXS2F5V2pOYUFHWFVpcDRjOWNsTm9CeFRETnNHQdIB8gFBVV95cUxQNUFvaXlLM0ZtMWF2UDVTMHZ3cUZQYmxXMXhCd0tGR0FJY1BTbjJESkpEQzlIU2FsTTVMRUF1TUl0ajF4R09FcDc4cURkZGtOY1pyT1B2YUdLMFB0RF9MRjZRcmowUmk0bW11czNIMFozUS00Mk5DU2lHQU5zNEU1a0dUWEYtYUdtRmNUQkZkS2E5eDctM2U4am5sNDN4cUZWbGRKcDE3WnZsdUNZNXBRczJUbWw3d2dGR2c3MzE3MzludHNIck9ZNnN2X084cG9HUXNoTDNWOWZQU1NlT3FRVFdqeUlFVHAxVlA4d0UxeG5pUQ?oc=5",
+          "published": "Fri, 25 Dec 2026 08:31:22 GMT",
+          "source": "ET EnergyWorld",
+          "summary": "India needs ₹2.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target ET EnergyWorld",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 0.7597544822222222,
+          "id": "e0fd69062392"
+        },
+        {
+          "title": "ENGIE bags 300 MW battery-backed renewable energy projects in India - ET EnergyWorld",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQkRBalhWX1Q3RVduMzVidjFGcXpDMGRvQkNzRG5BS0oxSFNPcW1hYTd2RkI4MUR1UHlQaUIzaHRPYXo1LVFlbTZ1TlY0MVpyem1FeUdBcTVqWHV3VlJQOFdBM2hZaHhYSlpOT1R3cVNTOE5wVTgyMDVaV0NLZTByMzBpbG5LN0ZPRUYtZUF5RVNjY1dCaW5UT0Y0cENKWjg2VDRFTlN3LUFjQUZJc19mN2xfZ0ZOSHBRVnJoc2xlaUdkZnEwWWE2c2NNbkFPZ0FsR1HSAdcBQVVfeXFMTTNTalJ0ZHNTR2ZROFhoRHk5QnEyejM3bFJwVENfcDZUbTk2dXRrMFN2MWx4RHlFTmE5T09CdU94cUhESVFNTlpNd0daTjA1QVpKcl9Od2NzOVdKY3NhekZzeU5tdllDY0tnYWRJa1ZUR3Rhd2YxWndtSUJsQV9tLXQ5M3VQcGdzZmVNRGp5QUZHQmJiajlsQjlBV3VsdWFLemdQdTVONU00ZDlvY0dHWWhjOEJ4NFVwdGZaREtRTTloeEExMkFBdVI3LWw5RzdRODFFNVpUZDA?oc=5",
+          "published": "Fri, 25 Dec 2026 08:12:15 GMT",
+          "source": "ET EnergyWorld",
+          "summary": "ENGIE bags 300 MW battery-backed renewable energy projects in India ET EnergyWorld",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 1.0783655933333334,
+          "id": "dc514848c665"
+        },
+        {
+          "title": "New & Renewable Energy Ministry year-end review 2026: India crosses 300 GW non-fossil energy capacity milestone; renewable capacity reaches 309.70 GW in 2026 - DD India",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbTFldFYyaVdYSUVJLXFOcmhPaTdQNmZwaTA5RjFpdVpsbVZCOEJheXV1MDMzVG5aWjNBMEJ2TUpUTHRFRGtwbEhVdTFoQWgweXE2WFZ5bDZLZ3pIUF8zeHR0NTJQencwcklDSkhzN0ZGMVZNZy04RXpTTXd3QkZnZ1B6a01yZw?oc=5",
+          "published": "Fri, 25 Dec 2026 08:04:53 GMT",
+          "source": "DD India",
+          "summary": "New & Renewable Energy Ministry year-end review 2026: India crosses 300 GW non-fossil energy capacity milestone; renewable capacity reaches 309.70 GW in 2026 DD India",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 1.201143371111111,
+          "id": "7491c5994522"
+        },
+        {
+          "title": "India needs Rs 2.5 lakh crore annual investment in renewables from 2027 to meet 500-GW target - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSDM4M25Wd3NSWkhkX1d5ZnY4LVRQZFRzNFVGOGE5SnBwT0NHYVVIZHM0WlhZcXBndFdjZV91bEdPOVN5TlhkamtoOEV4V3hHWUpUaXFpazJlZjhHckh5Q0VqMll3cnZRSkdEZWoycG1wbW5BSW91MHc2U2w5X2t3bUFTT0NUdDNRU2YyYmJ4QnppTWp0NlVpLTNINjJtRWFqeUQ4ZHNkaklRTnNVdlFRLU55NmtyYTNvRF9pRHNIbFhQQU1haFppdzNHd0w3TXgtTlFqcW1aWUEwbkF2RFhTTThndEFndm1ZOGd4OFpDS1VkeG9oOF9RT1Zwd9IBgAJBVV95cUxOYjJUUmY1b2pXSnhFSG9IeUVqcjN3UjIxc1dLSFJxSGVUNGJzSDBMTkdQT0h5aXpEcU02Z2hBb3FBTUdWMXlRaTg1Mk5wQnRPdTVyajFkblBJa1Q4cUwxclZUbmhyeVM2N3FsTWlWNDF3ZEdNWUtxTTZWbXhvUnNQcXlZMksxRTB3ZkxhM0JOeVhXWW9vUWdkR2t1SlNNWXl2VlVOZ3NwUWhTN1ExZ0FDbmV1RHp2Q2dQUWRWa2I1Uk84bXo1MWk3WEEyU0ZPNThETFlYWlA5NE1zaE9ydHhhTzF3b045M2JWTF9tT2RicHFhX2VlWlVvNTJvTWQ3VXJX?oc=5",
+          "published": "Fri, 25 Dec 2026 06:41:22 GMT",
+          "source": "The Economic Times",
+          "summary": "India needs Rs 2.5 lakh crore annual investment in renewables from 2027 to meet 500-GW target The Economic Times",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 2.5930878155555557,
+          "id": "c9cdc1c0c8ba"
+        },
+        {
+          "title": "'India's steel sector could consume 1-2 mnt of green hydrogen, but cost remains key barrier'-BigMint interview - BigMint",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWERvZ1Y0Nk42MnJiSmZYYjlJNjNmVWl4dDhqS3BCZWI1cVd4aG14T0Fpc3NSTW8xV2VFRTgyZmR6dkYxUExNS0RCbzY1QkRkNEJ2N01wRWFhejRXTVJodkNYcGJfM2dST0UtUUhwWWkwVU15NmQyZUJMQWVSc2FJTlFUSTdrQVc1M0xDZExnd195T1hfbllrdldkdTFCcUdHc2RaVTI1SUVpQms0NGhpMk1jSVVXMms1TTB4eVU4eDN2cW5qaGRweGhCWFpZVXBac0FRVG80XzVhbVlRSGdlMUVoTXRUWlU?oc=5",
+          "published": "Fri, 25 Dec 2026 06:00:26 GMT",
+          "source": "BigMint",
+          "summary": "'India's steel sector could consume 1-2 mnt of green hydrogen, but cost remains key barrier'-BigMint interview BigMint",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.275310037777778,
+          "id": "212aa0ff901c"
+        },
+        {
+          "title": "Rs 300 crore German grant for AP green hydrogen project - The New Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQelFqdUpSYjFKcnJLbnVEdnY2WlBITE9WRU1qRXBGYnJ2NUxBZ01zb1N1SkdUY29zNUNvTmtoYnFFWDBjY2tBNzZXQmZzNDN4dTVzcjZ5cjN4aHQ2UENFeVRvazBmOExIcU9LbEluX3FISHNVRXJQOU9rNExDbmZ3N2tSc0UzTHdFajM1LUV5SDBKQ2I1RkUyNlhodEgyXzd5V0FVN2x3dUluRjQ3TUg2UEFRWTJnZW5ZdWF2WGdDMNIBzAFBVV95cUxPQlRmS1ZlWXhnSm5TeEdkcFR1RWdqa28wU2V2T3ljOUIzRW1xeTdFOV9SekptWVgzWjB3UDlsV1BZeURWT0tNemJOVHNmMkdPNmhka3NDZjBRdmpiaWZXa3V6MWQzNXpxLUctVkI5Q3pwUGN6dlRtWkJRS1hZMEI2eDRObXJXRDJneUdJTmUwNEw3QTB3bGJjYjFQb1liem05Q28yX2lXQ0pwZ05ia0otc3czUXZxWlI5RHJITTJsS3ZGTGdlOXhpWmx5clY?oc=5",
+          "published": "Fri, 25 Dec 2026 03:57:39 GMT",
+          "source": "The New Indian Express",
+          "summary": "Rs 300 crore German grant for AP green hydrogen project The New Indian Express",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.3216989266666666,
+          "id": "7b08e4e751a8"
+        },
+        {
+          "title": "Plug Power signs 15 MW electrolyzer deal for UK’s 200 MW Trafford green hydrogen project - Indian Chemical News",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbGxKVDBCUGpBSk50MEZ1TVBMaDZManN5NVBJWDN1TjV5dmRMZVMyQmhvUmF1Y002LXdiMHZBWXdHdGJWMXRSOEU0bTlOLVVRb1lBcjVmWFdOR3RpWnpJYjRCazFtS2wxektWdkY4WjAzNmJKMTN4TDJjTDhFVnY5dEZfVDJPT1AyWXhrdGpxTHAyUDNzOWdscnZNeElFcWdFNVhLZkJSeXJwQTlOM3dJZ2hEbkl2b0xsbDB2Xy1TbEtGTGUyY0tma1BseGpvN1RxNTlZ0gHaAUFVX3lxTE9VaVhhczNrU1BvTmJkSmRiS05fQm4zRlpSYlp3S0R1VDRRWDVUeFYtT0VWbjBrS0lIRHNYTGdhSDNUTE80bFpIRXNUc1YyQVFzdkEwSldoV0duTEJhQU5VOUJCVDE1WElPVWkyUHpDRGRwZVdWeXdCYVB5Snh4S2hpQV91Vmk5R2FlQ3BUXzBrZ1pCTXhDd2VDNEhPNGs3Yy0tLUVBUXpjbmJPTHlOb1NNdWg4R2NYOHlpWFBuS1JweTBzbVR4UHJlSE9BeFlGS1hKd1FSZE54Ny1n?oc=5",
+          "published": "Thu, 24 Dec 2026 13:34:53 GMT",
+          "source": "Indian Chemical News",
+          "summary": "Plug Power signs 15 MW electrolyzer deal for UK’s 200 MW Trafford green hydrogen project Indian Chemical News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 19.70114337111111,
+          "id": "ae34391a08b3"
+        }
+      ]
+    },
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 20,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 5,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 4,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 6,
+      "positive_count": 5,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "ABB India stock gets INR 271 crore railway technology order - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeWZpLUtjYm5IOHhNLTBYdmZjVnVCdTl3aGJOYTg2aWpGdjYxOXB5R0E0ZU5WaTF1dGZ4bEhnUlA1MnhyVlREMTczS3BDYVFlazVSRGdsMERVSG1OU3BTdjhyVmRFd0E3Zi1zVTdVYTM5bmdia01vdEItN3IydzZ2bEhIZEZhX1l5MEctZ2dudlprejNsclhqVmlPWVdMWGVtME9OdjFKN3lTRVlmREdiRnpwQ2k2eXZmQVE?oc=5",
+          "published": "Fri, 25 Dec 2026 00:50:26 GMT",
+          "source": "AD HOC NEWS",
+          "summary": "ABB India stock gets INR 271 crore railway technology order AD HOC NEWS",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 8.441976704444444,
+          "id": "b0bd5e68bd1b"
+        },
+        {
+          "title": "RailTel shares jump 3% after securing ₹43.4 crore KAVACH order - Business Today",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdXZCcmZvTVlnVnZlb3VPd3lhUV9iVVdSV1ctNEprWkVDTkU4RUNRVi1BMnExTHVSdmx6NlFTNEZ1U2ZvaTd2NEZwc3h4ai02NGJVMWVtTF9VaVAzU0x6dS0wZkFNNUk1TlNhc3N0Ty1JNkxkUVlZZ2lLYjVSb1ZJTUFaN2Vadk0tUE5vWXNGbWVJX2l4LTNrSE1aVmk5LXB1NHBobExYWjJrYkxCejV6Q0R3c0ZWYUJDbERmdHFqMlIwYmVyQ2x4cGpn0gHPAUFVX3lxTE01eHg3Z2dYV3Y3anVYMkJyVE1XQTE3SjBqMlBmdWlRVFFENXNEMk9NV1RzN0cxclZ5bllBYks5cTZKM3BXU3pqaGNMV01qRmdNSmp4bmRyVWJYcnM0QzBxZXd3YjhfNkEwR0Zyd3k5MHN5TXUxRlE5VS1Ta0JncWRCNjU2eGZ3ZXNfY2FQbXdjMFBsYU5jNE5lMG1DVXNELUpYNzY4Wk56RVBDcFV4cExkYjlGdlByR0M2TzJ4OXFQVHFaeEFzUGtWZlFPRkRYdw?oc=5",
+          "published": "Wed, 23 Dec 2026 10:24:46 GMT",
+          "source": "Business Today",
+          "summary": "RailTel shares jump 3% after securing ₹43.4 crore KAVACH order Business Today",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 46.86975448222222,
+          "id": "064fd6bdf3e3"
+        },
+        {
+          "title": "RailTel Secures ₹43.40 Crore Order for KAVACH Equipment Installation; Shares Rise 1.56% to ₹237.85 - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVlORk8tcVV1ZS1FaGlob3dHZ1d5cHlOSTlXamFwQlV3T2pQVi1lY2NQaVRSWkdmanh1NTA0QVoyZlJrMXV3RWxvcjZtbGhhNFR3Y1UteU5TdENUdTMzbU5wUVJmaUlkSG5ZUGViV3BLenlibEhZSUxJVWlEVWFaSmZpeFBjT0xpd285bTYzajdVbmJQUUJ0NDhRVnJieGJYbnJwczZ4TlZPQmxSM2psaW5LdEdHM0luX01xMkZLdEZvZGdDQTNGQ0lB?oc=5",
+          "published": "Wed, 23 Dec 2026 10:06:18 GMT",
+          "source": "HDFC Sky",
+          "summary": "RailTel Secures ₹43.40 Crore Order for KAVACH Equipment Installation; Shares Rise 1.56% to ₹237.85 HDFC Sky",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 47.17753226,
+          "id": "4a79fa067bf5"
+        },
+        {
+          "title": "ABB India wins ₹271 crore order to equip 153 locomotives - Railway Supply",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZU9kOFZLZEtNYjNiV1E1dHVWdnR4SGIwTGVxOElCUFlWY0g4OFBEODl3WWdQQUx6R08tSjFTOUtXWUY1T0pWMmNBazQwMVdRUGZkOU10b3FJLWd0Smlqc3ZMbHpEbkM0a2l2bjBwZWNnZEUwYXFhTXdVbmNkTUV5b1dCMmxycUdMdDE4eWtTTDdaRkRiZzZ3?oc=5",
+          "published": "Tue, 22 Dec 2026 11:05:28 GMT",
+          "source": "Railway Supply",
+          "summary": "ABB India wins ₹271 crore order to equip 153 locomotives Railway Supply",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 70.19142114888889,
+          "id": "3a6c9b41b48d"
+        },
+        {
+          "title": "Hindustan Construction Company Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/HCC_25122026102648_Exchange.pdf",
+          "published": "25-Dec-2026 10:26:59",
+          "source": "NSE Corporate Announcements",
+          "summary": "Hindustan Construction Company Limited has informed the Exchange regarding a press release dated December 25, 2026, titled \"HCC secures ₹234 crore railway contract from IRCON\". |SUBJECT: Press Release",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "f32930036eb4"
+        },
+        {
+          "title": "Annu Projects Ltd (544893)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0fad6da0-9d2c-45cd-a067-3f40e3142f21.pdf",
+          "published": "25-Dec-2026 12:00:11",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation regarding Receipt of Letter of Acceptance from Eastern Railway, Howrah Division.",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1ca5efcd1a9f"
+        }
+      ]
+    },
+    {
+      "name": "Electronics & semiconductors",
+      "score": 17,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 5,
+        "source_quality": 2,
+        "breadth": 3,
+        "recency": 3,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 6,
+      "positive_count": 4,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Bharat Electronics stock secures INR 1,035 crore in orders - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHNhcXBCUmtxM2hBOVNqc0tsTTRzd1RmTFJEWklJMjRYcmNtWEV2a0RtSTVyU3VJRUJOaWR5djZ3Znp3SVY3WS1Qa3paZ2RhUk13N01oZVVfRmpLMGVEVVRzZlJ2SC01ZXRzN0hSaWpVSnFzQnBob2h0N2paa3ZuRHY1SHhhWUlPZGcydkdZdnZfU2ZlX3QxQy16VFhEZ18yQkJ2Y3kzR0cwWkdveW1weV9PVFJ0YThXczIxYlVR?oc=5",
+          "published": "Thu, 24 Dec 2026 15:54:41 GMT",
+          "source": "AD HOC NEWS",
+          "summary": "Bharat Electronics stock secures INR 1,035 crore in orders AD HOC NEWS",
+          "sector": "Electronics & semiconductors",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 17.37114337111111,
+          "id": "fe3fd2795626"
+        },
+        {
+          "title": "Bharat Electronics Limited order book crosses Rs 74,000 crore - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbG0zR1RMemNYN1p5RFBLV3hQbTcxaFFGVjBZSFlKbnZWZUEyNVZHbkJaYjJrM3hvUmJlWmpiOEpBTm9kd0Q1eC1MWTNVUnREVHJWUVJfREJSbWIzOGpRM1hWYVNZaG9GRDdsTlZyNUpEM2h4NGV5eXR6SENhTlVyZ0JpR1oxNUtXRnpmQg?oc=5",
+          "published": "Thu, 24 Dec 2026 01:00:44 GMT",
+          "source": "Multibagg AI",
+          "summary": "Bharat Electronics Limited order book crosses Rs 74,000 crore Multibagg AI",
+          "sector": "Electronics & semiconductors",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 32.270310037777776,
+          "id": "ed3477bd49ba"
+        },
+        {
+          "title": "Bharat Electronics stock gains INR 440 crore Navy contract - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeHFJNHBULThnZVVNbXJSb0pYN25DMklhcWpMMHV0Mk0xQVByTW1wQWY4Y3Vxa1dVZVNpZm44SW9fc3paXzRfR1FxNnJIVk5zV2FxSEZFY2dnWkdUckRqZXVFNnlKaExwUlhhX3NqWGJVWFUzM1loLW5RVUoxcjFoclhIeXFEUG44VDFFeHIweFp4cGdRbXUwWlRTMmFqWmMzZ0FaVkdLS1lvX1JHaGwyM2NqelhCQkptYzhfQ25n?oc=5",
+          "published": "Wed, 23 Dec 2026 09:41:56 GMT",
+          "source": "AD HOC NEWS",
+          "summary": "Bharat Electronics stock gains INR 440 crore Navy contract AD HOC NEWS",
+          "sector": "Electronics & semiconductors",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 47.58364337111111,
+          "id": "574b584ac82b"
+        },
+        {
+          "title": "Bharat Electronics shares in focus as it bags Rs 440 crore defence deal for two Shakti Electronic Warfare - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPcmhFcHNKVUFpcE5DQmg2ajhQNmJWLWVncUdZdTUtUkdvWEpULVZfdE5DM2MzbUN4OFhoc0dsQ0VpWE5telVDU1FZLTd5SlFjSDVzQ0RNUXduVVRwVkZrc2FYc2UyMlNETWVNZlN2NFFWMlFPYko5MHYxSWxqZG5PZkp5bTN4b0RyNjdiNFJHSVN5bzJ6RXdHaUNGNG1Ec2tNUjExc3lHRi04dngxSHNGOUdnaGhlWXBiVnZFWXllajFETk9OTUJEU3BYS0k1dU9oS1BSeFhhck1fZ3F1ZEtGeUhMeGs3VGJad0hWa1Y5NUtQdmZsNjdZTTJJbzRYMlFzM1FpRDVpTmFXM2NMTVZiOS1vLXhBUdIBmwJBVV95cUxPN3M2ZmJZbkVxY0JTeHAwSXpSNXVFb0dOQzZuVkVLaTRNU2FDRjNsVjdpQ3FDRXVLQzhsSi1QbTF6b08zTGRhcjh5XzFxM2FUdG5YQzlTYWxWZnhVNWxjNzd4MlNkdnRRWGFRU1VjdkpGSDg1ZFRuNjUtaUFDTWVBU2tXTDV2b2E1OXJLbTc4VGo3eFRQTTNKeE1xUXBoOHlfM2RpNTZ5RVJ3ZDFGMVBrYzRLeEdsVTE5T051cHpaSFJGeXg3aGNCb3lrSHBHR01kSnFUcDFEbTFSaVN2ZTRrNUwwZkxnckJGeWxBS2RZcVdOSHVZaXp6ZkNKS1daTTBObG5VcTgzeHlXN0w0V3JoVnN2czFmTm1fRG1Z?oc=5",
+          "published": "Wed, 23 Dec 2026 03:33:09 GMT",
+          "source": "The Economic Times",
+          "summary": "Bharat Electronics shares in focus as it bags Rs 440 crore defence deal for two Shakti Electronic Warfare The Economic Times",
+          "sector": "Electronics & semiconductors",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 53.73003226,
+          "id": "4b2fb33311c6"
+        },
+        {
+          "title": "Bharat Electronics shares in focus after ₹440 crore deal for two Shakti Electronic Warfare systems - Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOLXhmZXQ0b3ExSFd0UktIMFdJNGloaEJ5LTN0QXNWOUxMN293VGxSVWZxTUxheUpHU093VzdTd29ZSE5RcS05WEQwVlpuM01EUmZucm1Pcll0ZWJEaGxVclo3czhzV1B4Ujg3aUpOZVRfLTJsRktoajg0N1l2UUhCV1VTSlJlbzY1ZTRCcjlCcVNDaXo1anNBbUFvSWhYTzRQT3RJM3NNSDVHdWhwREpyWVNRcjhhTUNoOVVwdTE0ZUNJNzZFdEpobnpSN3pBOU1xMHNfdUQzaHFwam1OOFU4ajJfa254R3RwV0dyVUJoQnZqb0lsbVByeXVNSUZ1eU40Wm40bWFSblVJQQ?oc=5",
+          "published": "Tue, 22 Dec 2026 20:11:23 GMT",
+          "source": "Dailyhunt",
+          "summary": "Bharat Electronics shares in focus after ₹440 crore deal for two Shakti Electronic Warfare systems Dailyhunt",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 61.092810037777774,
+          "id": "766b6f6ba325"
+        },
+        {
+          "title": "Artificial Electronics Intelligent Material Ltd (526443)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ed140977-eec9-4af2-81b2-dec154b62892.pdf",
+          "published": "25-Dec-2026 14:20:32",
+          "source": "BSE Corporate Announcements",
+          "summary": "Trading Window Closure for the Quarter Ended 31st December, 2026.",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "28ca6dc01265"
+        }
+      ]
+    },
+    {
+      "name": "Power-grid equipment & capital goods",
+      "score": 14,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 4,
+        "source_quality": 2,
+        "breadth": 3,
+        "recency": 2,
+        "momentum": 3,
+        "negative_penalty": 0
+      },
+      "evidence_count": 4,
+      "positive_count": 3,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "AI is hungry for power: Can India's power and electrical equipment stocks deliver big returns in 2027? - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSTY1QVF0ZnluWEZOSFYtaVIxZ1AwNFNlb0xYRi1fNG1tU2pXVnZmY0FOOGp1ZkFfelFGTGZfTmJ1SlRwWGxSZHNDQmU2TFd1b2FPWlUyNVhhNmhuUXFtUnAyU0ItLUN1Y1pKZTJVYVY3VTJtSl9qa0k1M19HeXBoMGF5Qi1lektBUmhHNzU5Y0VxNmJVZ3RpY3VLWEtCZ3pkWUJSRjM0OVY2MU1zbzFWSFhYNFFmc2Rvei1KeFdLdTlYVXp2Q0pSNDJwZVJhbUoxNEFwNkxlWDdoaC1COXVLUU13N2RjNW1PMDRRVmRJVEsweDVyNVU4NUVna2JDX0w0UmR30gGIAkFVX3lxTE96UzB2eEMxQVp1Nk92cjhHTDdibnJBcUdOUkZxU3hsT3A0QXZ3NnJmZVRxRXMtZHFrRVVWUXNnaVlNWkVvenpyRDlBZkV1Z2RFNUJhaXhVa21fSjhPUU1sWWlNd1ZfeGFmekZqa2daMGF6bnFwQ2drak12MXl4VnNNeVI1NWUzMkZ2MGdIS0p2Y0FEdHluWlVuWi1lTzdqWnNybXZCYlNqMjFXV3dzMkFCZTFHUUQ2c05GbDZieURxdjVSV3BlSFBnOUw0QjdaVUgxNlRQSktvT0duTjROWmxqOUg2bC1McUt1R0psdmV5ejhrejFoQkl5bFcyRVZERF9Qa3V1WnZrbQ?oc=5",
+          "published": "Wed, 23 Dec 2026 04:54:45 GMT",
+          "source": "The Economic Times",
+          "summary": "AI is hungry for power: Can India's power and electrical equipment stocks deliver big returns in 2027? The Economic Times",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 52.37003226,
+          "id": "cdd12c012a22"
+        },
+        {
+          "title": "Atlanta Electricals Secures INR 296.54 Crore Transformer Order from APTRANSCO - Energetica India Magazine",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdjQ5TnBhUXZqdVJCUWVuMFN1WDZkREZlNm9ZX3ZjeDNweURMZWxZQ1IyNnRxTFQzWWw3MGtVWUlRakl5cHh2d0lVelRFVTNqandMWkczVVdpUm5YMU9IbDUwajNvYUhvUzBPaE1MSzhwRllCRXA2V1hFWUhXM19xT0d2UWsyejVYYlRQWC1yUVM1ZTdNdWdxZTZHakQ2UWU5aGFnX3FHVmxZcllqZEl5TE9XdDdUUQ?oc=5",
+          "published": "Tue, 22 Dec 2026 10:50:09 GMT",
+          "source": "Energetica India Magazine",
+          "summary": "Atlanta Electricals Secures INR 296.54 Crore Transformer Order from APTRANSCO Energetica India Magazine",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 70.44669892666667,
+          "id": "b85c26ca8459"
+        },
+        {
+          "title": "Atlanta Electricals secures LoI from APTRANSCO for ₹296.54 crore transformer order - ET EnergyWorld",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORjRjTHFWT1JrdENhQ0xmclQwUHAySVVGcWhhVzVmcVVRS1lWVDBNR2dNT2dBck9yQ01YRGZwNUdwNW5fVElTNEd1eWphNDhzWEFlSTUtMHVTaWtPWlpGVk1Cb2JlQ0o0dWgwTlNsZDh3ZzA5M25qakRhRDRVcXFmekpudHZieU5aX054VGE1TWwwaUdhQXFBV2o0a3gwdDlRZTZQT2pZcFlCeVVTdXV0VmV6bDhlc1VMcVVUVFduYWpfUWdzRUZHaEhVUnkway1wN2l3dmMzNVRsZ0pxN1pZ0gHkAUFVX3lxTE96cm41Y21ZMWV5WmNvaWRsMTlBSHVxbkF5N3Q3ZDNmR3JQUXRtWXRsdjJtbF8weHZiUlpSTW0zTW9OSXNGSVd2Y1ZBSXBuQkFZVXBldV9aby1mVkVOZTFjYThQT29vUVdTcVpLcnAtdEhyelZvU2o2ZUU1azY5UVhBYmFjWnR6WFAzeEZqMGtDeUx5Mms3TlA1b2Y4SW55aDBsUjloX3VfbXVGRml1YzlmVEZ6V2xpQWhzYWUyc1pUN3daczZqUGxjd0JXek9QZlBIT1J4N2xKUW56UlpEQlc0WkZXbw?oc=5",
+          "published": "Tue, 22 Dec 2026 10:50:00 GMT",
+          "source": "ET EnergyWorld",
+          "summary": "Atlanta Electricals secures LoI from APTRANSCO for ₹296.54 crore transformer order ET EnergyWorld",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 70.44919892666667,
+          "id": "ee9b64a20a47"
+        },
+        {
+          "title": "HGINFRA Receives LOI for Rajasthan REZ Transmission Project - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMTNhRWFKVHlRZlhvNUdKX2tmTWFuYllsVl9obTc5MHJTRVVnR0N5UkFZZzlUOWNBeDFVU2lKUlFZOUxIdjk0dzlTQ0hnemtSa210MWhyTm9najFjVVN3c3NVUHBEYTBDRms4LXE3cFU4Qkp6Y0RBYVpzRFJFdE56ODRmaktsY0FkVUlNZUhMc2lvRmJxMjc0bEhiV3BHVHVMVlNwcGxINmVTS2pTZmx5NWdUVE5vSHRuOG4tRnBB?oc=5",
+          "published": "Tue, 22 Dec 2026 10:23:00 GMT",
+          "source": "Kalkine India",
+          "summary": "HGINFRA Receives LOI for Rajasthan REZ Transmission Project Kalkine India",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 70.89919892666667,
+          "id": "7170b2e5b6f5"
+        }
+      ]
+    },
+    {
+      "name": "Data centres & digital infrastructure",
+      "score": 10,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 3,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 3,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Bondada Engineering Receives ₹5,600.99 Crores Advance Work Order for Gujarat BharatNet Phase III - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN2wzcF83WlVaUll1MnkyWk43RE5GemhyZmlTcVZUOUpyN3JGN2tZU3d3MkwwWDFQWDVzVXM3VjBHYUpHeDMtTXg3MEkweWpmODE4TDliNmtXWUhkd0puS0NJeHRxY1pySG5DNnlzYkg3NzRPOWR1cDZwcmlibTJCZDFhN0t1dFN1TmZoZlB2MnI0MmROa2FXQ0N1cmJkNW5fTUlaNG02VWluZGVGX0EwVEtCTzdnM1BmTVQ4TGxJUlp0VW96dDBOVVY0dGozTFVlVGpyMzd3cEF3REtGQlp3?oc=5",
+          "published": "Thu, 24 Dec 2026 10:07:30 GMT",
+          "source": "TipRanks",
+          "summary": "Bondada Engineering Receives ₹5,600.99 Crores Advance Work Order for Gujarat BharatNet Phase III TipRanks",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 23.15753226,
+          "id": "e55cea1e562f"
+        }
+      ]
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 9,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "PepsiCo India launches campaign highlighting four decades of local partnerships - Indian Television Dot Com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRWZtVkhxdUEyeVI0dWJMbmFXMEMtLUU1SzRfOUlLS2lxQzU3QkM4YW5taEtJbTlKVFdGZ1VYcXRpYzJuUkhRWnlXTW5KRl9HdmVud1RLcFJnMF81dEJ2Nm5uZ0VXUFJ2dURQcmx4X0szS0dRUHRyY0dpTVZqZ0h0NEV0dy1UcnBOUkJFWUMydXZZbC1ONzhFdnVKNFIxOXRYb1AyX2kyYkU0d2NXSWg2aEtzNA?oc=5",
+          "published": "Thu, 24 Dec 2026 12:47:19 GMT",
+          "source": "Indian Television Dot Com",
+          "summary": "PepsiCo India launches campaign highlighting four decades of local partnerships Indian Television Dot Com",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 20.493921148888887,
+          "id": "56c7e81d92d4"
+        },
+        {
+          "title": "Samsung sees India as potential export base as FTAs expand - NewsBytes",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb0V2WS00UGdQeTgxclFNd3JiVHVuc19DczNzUENBekE0OVJoUE9lLURGTFhTc09mazMxdlJ2LWhXazE5Sk1rbHR5eEJUTUVHa0lwTXZkQm5nRktKazNjSFlXVHJDQVpMd0tNSzFiN0R1Wjc2Y0RuMlFoZjd5Q21HdF85RUNSTkp4c0pOelBMb1BISDJuOGNRSVlvbzlkdmw2c0Jka19ORjNnNVU?oc=5",
+          "published": "Thu, 24 Dec 2026 11:46:56 GMT",
+          "source": "NewsBytes",
+          "summary": "Samsung sees India as potential export base as FTAs expand NewsBytes",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 21.500310037777776,
+          "id": "e67d0a62e099"
+        },
+        {
+          "title": "India’s Trade Deals With EU, US And UK: Can The West Help India Challenge China’s Manufacturing Dominance? - Outlook India",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV2cxWVhtMFdRS1l2UmhiU1ZsMGo5ZzJUNDF4bDdlRUtEMGtqNVJLZlVrOEY3dkVOVF9MdzdISUtCYWxLWUpIUGk4bjlkeHpiTWlYMVVmN3lEdUMwM2tDYXljX3RUNTNlZW1JT1FpbWhJbnBwVW9BWS0xMl93VGQtaVkwUmNxU2xveVNUV2FxMGdxc0xkcTJDZ01rY2tQVmI1WF9RQ2pLSnE0TXdyb2xIazNHQWw1MThuRnhSN3NoTDFmVWVP0gHSAUFVX3lxTE9IZEh5empNUFVGdy1POXlYZktaQ19ZZ3g1cU1maUMzSXBTRHJDc1VZeVJ3UE13TzBhZUoyeVc0VXlhM0ROajFDVzZjX0pVVWoyMUVDMDdjdTZFY1U1aVkzLWdxSV9yREJBV3NvX0s3TlVRZ3JjNnN2aHcyaEdoal9SejhIbllxdFE1YzdqRWNnWVdvXzRzZGRZS2FXWm41WFZYOUE2cmJHY09Sdi1xdHBSV1pMSldOeUpZLUNTak9adXpEZS1uMllYZGVpLVAxV2FYUQ?oc=5",
+          "published": "Thu, 24 Dec 2026 07:50:55 GMT",
+          "source": "Outlook India",
+          "summary": "India’s Trade Deals With EU, US And UK: Can The West Help India Challenge China’s Manufacturing Dominance? Outlook India",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 25.43392114888889,
+          "id": "4ade16763de9"
+        },
+        {
+          "title": "LAPP Sees EU–India FTA Driving Manufacturing and Industrial Growth - SMEStreet",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWxmT2ZuRUxVLWN4MGZhZm9meU44Y0sxWEpXQWJLeURPdldHcllwOWZsZGxESklSVXFRM3FxUldWeXktMlNjUEtIRWtSd0M0UlE0VGxsWklCZnhPc3ptWFlGWXE4VXQ2aF9VOFFfTkEzQ204Ym02aEpscFpHSmRKZWFJbXU4dVFKMGlDRjFhQdIBjwFBVV95cUxPcWxmT2ZuRUxVLWN4MGZhZm9meU44Y0sxWEpXQWJLeURPdldHcllwOWZsZGxESklSVXFRM3FxUldWeXktMlNjUEtIRWtSd0M0UlE0VGxsWklCZnhPc3ptWFlGWXE4VXQ2aF9VOFFfTkEzQ204Ym02aEpscFpHSmRKZWFJbXU4dVFKMGlDRjFhQQ?oc=5",
+          "published": "Wed, 23 Dec 2026 09:19:37 GMT",
+          "source": "SMEStreet",
+          "summary": "LAPP Sees EU–India FTA Driving Manufacturing and Industrial Growth SMEStreet",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 47.95558781555555,
+          "id": "b10055c84dc8"
+        },
+        {
+          "title": "India Wants to Build More Than Factories. 2027 Will Test That Ambition - TICE News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYi1FOFBaY0VSR2Y1TGd5TkItYWFSV3NiU1BZdXhrenNBZWxwb0lDVlhVcFN1VHRWWkFYczFEbjB6TTNWY0dZbjlCaWxUb2p1TFFDN0VyeTRPYWpHbUoyRWhIdVJKSjZKYU5Jai1FVi14Q09LLTc2U3V1UnZZNXU1elU0TmoxcS1xd2FZNlJxVFcybjZiVk1FQ1Axc2Ryc3phZVlyYkYwRmlLTWN0MG13dkpZQzfSAbQBQVVfeXFMTmItRThQWmNFUkdmNUxneU5CLWFhUldzYlNQWXV4a3pzQWVscG9JQ1ZYVXBTdVR0VlpBWHMxRG4wek0zVmNHWW45QmlsVG9qdUxRQzdFcnk0T2FqR21KMkVoSHVSSko2SmFOSWotRVYteENPSy03NlN1dVJ2WTV1NXpVNE5qMXEtcXdhWTZScVRXMm42YlZNRUNQMXNkcnN6YWVZcmJGMEZpS01jdDBtd3ZKWUM3?oc=5",
+          "published": "Wed, 23 Dec 2026 02:30:37 GMT",
+          "source": "TICE News",
+          "summary": "India Wants to Build More Than Factories. 2027 Will Test That Ambition TICE News",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 54.77225448222222,
+          "id": "b23b6330a698"
+        },
+        {
+          "title": "Atlanta+electricals+₹296.54+crore+order - ET Manufacturing",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzFJWjdwU0Y2dHJ6QkpzZDYxNUVxaG9ELTFWR2tIeG84bFJWbG1hSGVfTDNJUWhIQmtXa09KUVFiWUZYXzhBWmRfaG00Vm1YdVhFbkE1YVczUWdGb2RDV09BTlNEX0lQZHpLOG5nQkVadUFva2k5NVB5VnkyTEptcGFsUTdUZXBPUVVnNktLWk1yN0xja3dTekxRR2ZlZUVKamRpdQ?oc=5",
+          "published": "Tue, 22 Dec 2026 16:50:55 GMT",
+          "source": "ET Manufacturing",
+          "summary": "Atlanta+electricals+₹296.54+crore+order ET Manufacturing",
+          "sector": "Industrial manufacturing",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 64.43392114888888,
+          "id": "6480c1a02742"
+        },
+        {
+          "title": "Affordable Robotic & Automation Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_22451_WebXMLFile_20261225_111050727.xml",
+          "published": "25-Dec-2026 11:10:51",
+          "source": "NSE Corporate Announcements",
+          "summary": "AFFORDABLE ROBOTIC & AUTOMATION LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "e7d3217eb3d3"
+        },
+        {
+          "title": "Affordable Robotic & Automation Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/AFFORDABLE_25122026110444_TWC.pdf",
+          "published": "25-Dec-2026 11:07:28",
+          "source": "NSE Corporate Announcements",
+          "summary": "Affordable Robotic & Automation Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "0f544aa43cd7"
+        }
+      ]
+    },
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 7,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Bal Pharma Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/BALPHARMA1_25122026105129_TWC_.pdf",
+          "published": "25-Dec-2026 10:52:25",
+          "source": "NSE Corporate Announcements",
+          "summary": "Bal Pharma Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "c7d6cd7d30a9"
+        },
+        {
+          "title": "Bal Pharma Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2402_WebXMLFile_20261225_104310462.xml",
+          "published": "25-Dec-2026 10:43:11",
+          "source": "NSE Corporate Announcements",
+          "summary": "BAL PHARMA LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "fe76ddbe2992"
+        },
+        {
+          "title": "Ajanta Pharma Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1894_WebXMLFile_20261225_095512086.xml",
+          "published": "25-Dec-2026 09:55:13",
+          "source": "NSE Corporate Announcements",
+          "summary": "AJANTA PHARMA LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "3febfadd6bf4"
+        },
+        {
+          "title": "Ajanta Pharma Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/AJANTPHARM_25122026095200_TWClosure31122026.pdf",
+          "published": "25-Dec-2026 09:52:26",
+          "source": "NSE Corporate Announcements",
+          "summary": "Ajanta Pharma Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "20136b6a5efb"
+        },
+        {
+          "title": "Amanta Healthcare Ltd (544502)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a0877166-d9ca-4fa8-859e-5ec919ae9e40.pdf",
+          "published": "25-Dec-2026 14:44:10",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation of closure of Trading Window for quarter and nine months ending on December 31, 2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a18513d943db"
+        },
+        {
+          "title": "Wardwizard Healthcare Ltd (512063)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f9b35b9c-713c-4a94-bceb-a5f46997995f.pdf",
+          "published": "25-Dec-2026 14:43:32",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation of Closure of Trading Window for the Quarter ended 31st December 2026",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "3cd6c4890eb5"
+        },
+        {
+          "title": "Amanta Healthcare Ltd (544502)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/411c60e8-5568-4da7-ad02-78efdaf17d7a.pdf",
+          "published": "25-Dec-2026 13:51:03",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation under Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "69d60a555b96"
+        }
+      ]
+    },
+    {
+      "name": "Water & waste infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "PMRDA opens tender for sewage plants serving six Pune villages - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ib24wdXRGaHF1a2pDUUZhMnc3bklyZHloR2xfaUpmMWN5ZDVJejNfUkprVlhUN1ZCYmMtbk1WRkxEdXB2c1RXZm0tcEljamlYb3lOUEIyRk85SkVScEx1UWdsV2hfNFFMcjZVakZuNG8tQ3lSUDVIMU9R?oc=5",
+          "published": "Thu, 24 Dec 2026 02:53:54 GMT",
+          "source": "Urban Acres",
+          "summary": "PMRDA opens tender for sewage plants serving six Pune villages Urban Acres",
+          "sector": "Water & waste infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 30.384198926666667,
+          "id": "6e90d5151498"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "ASTRAMICRO",
+      "company": "Astra Microwave Products Ltd.",
+      "industry": "RF and microwave modules, radar and electronic-warfare subsystems",
+      "sector": "Defence & aerospace",
+      "beneficiary_type": "ADJACENT",
+      "status": "FLAGGED",
+      "confidence": "MEDIUM",
+      "total_score": 67,
+      "sector_score": 22,
+      "catalyst_score": 15,
+      "financial_score": 30,
+      "risk_penalty": 0,
+      "matched_alias": "Bharat Electronics",
+      "catalyst": {
+        "title": "Bharat Electronics stock secures INR 1,035 crore in orders - AD HOC NEWS",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHNhcXBCUmtxM2hBOVNqc0tsTTRzd1RmTFJEWklJMjRYcmNtWEV2a0RtSTVyU3VJRUJOaWR5djZ3Znp3SVY3WS1Qa3paZ2RhUk13N01oZVVfRmpLMGVEVVRzZlJ2SC01ZXRzN0hSaWpVSnFzQnBob2h0N2paa3ZuRHY1SHhhWUlPZGcydkdZdnZfU2ZlX3QxQy16VFhEZ18yQkJ2Y3kzR0cwWkdveW1weV9PVFJ0YThXczIxYlVR?oc=5",
+        "published": "Thu, 24 Dec 2026 15:54:41 GMT",
+        "source": "AD HOC NEWS",
+        "summary": "Bharat Electronics stock secures INR 1,035 crore in orders AD HOC NEWS",
+        "sector": "Electronics & semiconductors",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 17.37114337111111,
+        "id": "fe3fd2795626"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "BEL bags ₹440 crore Indian Navy contract to supply two indigenous Shakti electronic warfare systems for warships - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWjdmUWwwMks4dWJ6VGYweklHak9TZHdBOUE3blRBeUpia09jZk55em9QR2RLcmhpSTdySWpwNExRdkNrVU82RFptSlZvZlVwalB2YnNYbURQVUlZa1lSS0VWUDFramlOcVpTanljenJ6RkVHQWswRmhqR3NfMVhnVFhnSEh5SDJqbkt0WUlmeW5RV1JFTHd3dUVxV0gzTUtCMHRzaHM2cDJJelBVQXFzdHByQWFKNDRSRVRyWGF4OWhMb1lEbjJEeHVUWGt2SGZRLUR0QnZRYnQ0MzV1ZXljOWpaMjZGVE5MOGhQSHdaRzdsRnRlN1BXRzFCQdIBgAJBVV95cUxQblE5WElJSzRVSUtYbU9MOEtEM2tUV0NDU0JGd0JCM1V5RUNINVpLZ3FCZFRDRHdMSDRWS2N3ZDQwUWpuZ3luTzhvcnBOUnkxUHVJY2VEMUYwVEsxd0RCaHVuS1BwN2hHTlp2anc5S1JLZDd4b25lMTZ3ZlRCOFV1S1dYXzg0dGNzYnZyb3E5T1RTSWg2eGV3czdNSEpCSk0tWHFfU01nd05nZ1BQZ2hVVjdGd3Qzb1E2V0kxb0Vwc2NfWFItRjREbFVDWGU5ejZ1eU8tdlIzZ05PY0xBa2ZBUFFVS014cHI1YUJiV085ZnJkaERabnVHNGxIWmt4Sk5h?oc=5",
+          "published": "Wed, 23 Dec 2026 17:06:32 GMT",
+          "source": "Livemint",
+          "summary": "BEL bags ₹440 crore Indian Navy contract to supply two indigenous Shakti electronic warfare systems for warships Livemint",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 40.17364337111111,
+          "id": "5c0023ebcda2"
+        },
+        {
+          "title": "BEL Bags ₹440 Crore Indian Navy order for Shakti Electronic Warfare Systems - Manufacturing Today India",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvTVhBcjl3YnRXeUJoTkc0OFA4UGgyU3NFclFzR0VrZGtvcmFxTXZOc2pKNHdFV0stdWJYM004UFRjSlUtU0xRM2JFQjR2OTQtVjV5aGNRbjVNZjkzd0pRME03RE9PbjNYend5X1h3MU1icW9oZHlqWHR3?oc=5",
+          "published": "Wed, 23 Dec 2026 11:16:18 GMT",
+          "source": "Manufacturing Today India",
+          "summary": "BEL Bags ₹440 Crore Indian Navy order for Shakti Electronic Warfare Systems Manufacturing Today India",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 46.010865593333335,
+          "id": "2c1b19a64b1b"
+        },
+        {
+          "title": "BEL bags ₹440 crore order to supply Shakti electronic warfare systems to Indian Navy - ET Manufacturing",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQc2l2bFpwY3J6dTNFZ0ZLTXJNekpPVEdWVFFuaG1lblNOQTBrNF8tdVluV2ZVZU0weXE0SHJJeFdrRDlEdmtIS01peEctbmpEdlI2NFB6bVhFay1wbHRzVVNoc1p4bkpBWXdPUm1NZzRxeVRaSXVrWUc4RGZmdzJSZ3IzdmNCNGJuSU9pczRxVmV4bUdrRnkzLUJleGZBNk5MTmZyT0Nuc1hYMFlaMXNOSmRvcGFpbXNwU1Nac2RzX0tMeG1yU2tJVnZpZ25HUHVxS25vUmE0Y2wwMXd3NmpRN01SMXZEa3RGWm9Uazh1ejAyU2hBdC04Y29wb9IBgAJBVV95cUxOZVJjeENiMHREVnB0Z3JYWTBIVndOREE2MjdBc3pZNWJsR0lZbGx0RmdzWEJXc3Y4ZUNvdkFsQ0lENDhoNlZPbWd5MHRjM2I3enhjcHhkVl9CbmhfMks2OFk0cWk4MjNIMUFudjgyRnBfamZxbzhwU0VIMlJJd3h0bERPeFpOSnZZSmR2bUJLM21Nb3ptNmU3RGpMcXVPMVlEaUgySEdFWW9ubVFQVHptYTdLeXpmVW1RYjNFZGk1WndfazJYa09CdEJoNGhWNnZmbzQ1SkJORmxqcGJ5Sk1PUl9OLW5SdGNmLVpPUHJsVVR1aGxtNmNVbG9KcmZhX2ZQ?oc=5",
+          "published": "Wed, 23 Dec 2026 19:52:30 GMT",
+          "source": "ET Manufacturing",
+          "summary": "BEL bags ₹440 crore order to supply Shakti electronic warfare systems to Indian Navy ET Manufacturing",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 37.407532259999996,
+          "id": "effaa1e819c4"
+        },
+        {
+          "title": "MoD Signs Rs 440 Crore Contract with BEL for Two Shakti Electronic Warfare Systems for Navy - DD India",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ0ROTmxJVTJmcWhIWjRIRWdqbDBsT05BUGFxVXlpNmdKTklZZ0ktelNod2E1ZlcwR05WX2xoQjZtRW4ya0daamxCNmswMHNvckdYcjZTOEZ5dWUwMC1Jcm9hMjBia1lBTzlrQk5XYTlFbkNfdWxjQ0cyejl0MGE4ZlNod0kwOXcyeDA0a1p0YjVsRjk3UlFTZUp5d1hYNkJoa2VlZkdqanJGMkNWQ0NqTzNBYndDb3ZEbVRWcHJEcw?oc=5",
+          "published": "Tue, 22 Dec 2026 14:05:00 GMT",
+          "source": "DD India",
+          "summary": "MoD Signs Rs 440 Crore Contract with BEL for Two Shakti Electronic Warfare Systems for Navy DD India",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 67.19919892666667,
+          "id": "b669aef7a716"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {
+        "revenue_cagr_3y": 0.1263204952157817,
+        "profit_cagr_3y": 0.403301173257965,
+        "roe": 0.14679372254618084,
+        "debt_equity": 0.21882975984868677,
+        "interest_cover": 6.767762385172962,
+        "ocf_pat": 2.0041058025359275,
+        "market_cap_inr": 183494705152.0,
+        "trailing_pe": 83.44356,
+        "price_to_book": 13.247143,
+        "data_periods": 4
+      },
+      "linkage": {
+        "trigger": "Bharat Electronics",
+        "role": "RF and microwave modules, radar and electronic-warfare subsystems",
+        "relationship": "Defence-electronics subsystem supplier; large radar/electronic-warfare awards can pull through RF and microwave content.",
+        "evidence_title": "Astra Microwave FY2024-25 annual report",
+        "evidence_url": "https://astramwp.com/wp-content/uploads/2025/08/Astra-Annual-Report-FY25.pdf",
+        "revenue_exposure": "disclosed at defence/space/meteorology segment level; customer-program exposure not separately disclosed",
+        "mapping_confidence": 4
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": false
+    },
+    {
+      "symbol": "HBLENGINE",
+      "company": "HBL Engineering Ltd.",
+      "industry": "Capital Goods",
+      "sector": "Railways & transport infrastructure",
+      "beneficiary_type": "ADJACENT",
+      "status": "FLAGGED",
+      "confidence": "MEDIUM",
+      "total_score": 65,
+      "sector_score": 20,
+      "catalyst_score": 12,
+      "financial_score": 33,
+      "risk_penalty": 0,
+      "matched_alias": "Kavach",
+      "catalyst": {
+        "title": "RailTel shares jump 3% after securing ₹43.4 crore KAVACH order - Business Today",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdXZCcmZvTVlnVnZlb3VPd3lhUV9iVVdSV1ctNEprWkVDTkU4RUNRVi1BMnExTHVSdmx6NlFTNEZ1U2ZvaTd2NEZwc3h4ai02NGJVMWVtTF9VaVAzU0x6dS0wZkFNNUk1TlNhc3N0Ty1JNkxkUVlZZ2lLYjVSb1ZJTUFaN2Vadk0tUE5vWXNGbWVJX2l4LTNrSE1aVmk5LXB1NHBobExYWjJrYkxCejV6Q0R3c0ZWYUJDbERmdHFqMlIwYmVyQ2x4cGpn0gHPAUFVX3lxTE01eHg3Z2dYV3Y3anVYMkJyVE1XQTE3SjBqMlBmdWlRVFFENXNEMk9NV1RzN0cxclZ5bllBYks5cTZKM3BXU3pqaGNMV01qRmdNSmp4bmRyVWJYcnM0QzBxZXd3YjhfNkEwR0Zyd3k5MHN5TXUxRlE5VS1Ta0JncWRCNjU2eGZ3ZXNfY2FQbXdjMFBsYU5jNE5lMG1DVXNELUpYNzY4Wk56RVBDcFV4cExkYjlGdlByR0M2TzJ4OXFQVHFaeEFzUGtWZlFPRkRYdw?oc=5",
+        "published": "Wed, 23 Dec 2026 10:24:46 GMT",
+        "source": "Business Today",
+        "summary": "RailTel shares jump 3% after securing ₹43.4 crore KAVACH order Business Today",
+        "sector": "Railways & transport infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 46.86975448222222,
+        "id": "064fd6bdf3e3"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "RailTel Secures ₹43.40 Crore Order for KAVACH Equipment Installation; Shares Rise 1.56% to ₹237.85 - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVlORk8tcVV1ZS1FaGlob3dHZ1d5cHlOSTlXamFwQlV3T2pQVi1lY2NQaVRSWkdmanh1NTA0QVoyZlJrMXV3RWxvcjZtbGhhNFR3Y1UteU5TdENUdTMzbU5wUVJmaUlkSG5ZUGViV3BLenlibEhZSUxJVWlEVWFaSmZpeFBjT0xpd285bTYzajdVbmJQUUJ0NDhRVnJieGJYbnJwczZ4TlZPQmxSM2psaW5LdEdHM0luX01xMkZLdEZvZGdDQTNGQ0lB?oc=5",
+          "published": "Wed, 23 Dec 2026 10:06:18 GMT",
+          "source": "HDFC Sky",
+          "summary": "RailTel Secures ₹43.40 Crore Order for KAVACH Equipment Installation; Shares Rise 1.56% to ₹237.85 HDFC Sky",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 47.17753226,
+          "id": "4a79fa067bf5"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {
+        "revenue_cagr_3y": 0.3422111439546873,
+        "profit_cagr_3y": 1.0214508709179908,
+        "roe": 0.3680224365922393,
+        "debt_equity": 0.030199978322133104,
+        "interest_cover": 109.6318407960199,
+        "ocf_pat": 0.90618365668986,
+        "market_cap_inr": 201285107712.0,
+        "trailing_pe": 34.31711,
+        "price_to_book": 8.083872,
+        "data_periods": 4
+      },
+      "linkage": {
+        "trigger": "Kavach",
+        "role": "train-collision avoidance (Kavach/TCAS) equipment",
+        "relationship": "Supplies onboard Kavach/TCAS equipment; railway safety rollout is a direct demand driver even when the headline is at network level.",
+        "evidence_title": "HBL exchange filing for ₹1,522.40 crore Kavach order",
+        "evidence_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/07a0a3b1-2b70-4003-8322-9ecf4dfde4c3.pdf",
+        "revenue_exposure": "₹1,522.40 crore order in the cited filing; wider rollout exposure undisclosed",
+        "mapping_confidence": 5
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "KERNEX",
+      "company": "Kernex Microsystems (India) Ltd.",
+      "industry": "railway safety and anti-collision systems",
+      "sector": "Railways & transport infrastructure",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 46,
+      "sector_score": 20,
+      "catalyst_score": 10,
+      "financial_score": 21,
+      "risk_penalty": -5,
+      "matched_alias": "Kavach",
+      "catalyst": {
+        "title": "RailTel shares jump 3% after securing ₹43.4 crore KAVACH order - Business Today",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdXZCcmZvTVlnVnZlb3VPd3lhUV9iVVdSV1ctNEprWkVDTkU4RUNRVi1BMnExTHVSdmx6NlFTNEZ1U2ZvaTd2NEZwc3h4ai02NGJVMWVtTF9VaVAzU0x6dS0wZkFNNUk1TlNhc3N0Ty1JNkxkUVlZZ2lLYjVSb1ZJTUFaN2Vadk0tUE5vWXNGbWVJX2l4LTNrSE1aVmk5LXB1NHBobExYWjJrYkxCejV6Q0R3c0ZWYUJDbERmdHFqMlIwYmVyQ2x4cGpn0gHPAUFVX3lxTE01eHg3Z2dYV3Y3anVYMkJyVE1XQTE3SjBqMlBmdWlRVFFENXNEMk9NV1RzN0cxclZ5bllBYks5cTZKM3BXU3pqaGNMV01qRmdNSmp4bmRyVWJYcnM0QzBxZXd3YjhfNkEwR0Zyd3k5MHN5TXUxRlE5VS1Ta0JncWRCNjU2eGZ3ZXNfY2FQbXdjMFBsYU5jNE5lMG1DVXNELUpYNzY4Wk56RVBDcFV4cExkYjlGdlByR0M2TzJ4OXFQVHFaeEFzUGtWZlFPRkRYdw?oc=5",
+        "published": "Wed, 23 Dec 2026 10:24:46 GMT",
+        "source": "Business Today",
+        "summary": "RailTel shares jump 3% after securing ₹43.4 crore KAVACH order Business Today",
+        "sector": "Railways & transport infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 46.86975448222222,
+        "id": "064fd6bdf3e3"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "RailTel Secures ₹43.40 Crore Order for KAVACH Equipment Installation; Shares Rise 1.56% to ₹237.85 - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVlORk8tcVV1ZS1FaGlob3dHZ1d5cHlOSTlXamFwQlV3T2pQVi1lY2NQaVRSWkdmanh1NTA0QVoyZlJrMXV3RWxvcjZtbGhhNFR3Y1UteU5TdENUdTMzbU5wUVJmaUlkSG5ZUGViV3BLenlibEhZSUxJVWlEVWFaSmZpeFBjT0xpd285bTYzajdVbmJQUUJ0NDhRVnJieGJYbnJwczZ4TlZPQmxSM2psaW5LdEdHM0luX01xMkZLdEZvZGdDQTNGQ0lB?oc=5",
+          "published": "Wed, 23 Dec 2026 10:06:18 GMT",
+          "source": "HDFC Sky",
+          "summary": "RailTel Secures ₹43.40 Crore Order for KAVACH Equipment Installation; Shares Rise 1.56% to ₹237.85 HDFC Sky",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 47.17753226,
+          "id": "4a79fa067bf5"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {
+        "revenue_cagr_3y": 3.7400670094320247,
+        "profit_cagr_3y": null,
+        "roe": 0.35602995065187565,
+        "debt_equity": 0.6533713426204322,
+        "interest_cover": 15.934236717194917,
+        "ocf_pat": -1.1290975510633794,
+        "market_cap_inr": 23291500544.0,
+        "trailing_pe": 7.4341645,
+        "price_to_book": 4.7817655,
+        "data_periods": 4
+      },
+      "linkage": {
+        "trigger": "Kavach",
+        "role": "railway safety and anti-collision systems",
+        "relationship": "Railway safety spending can create tender opportunities for approved signalling and anti-collision vendors.",
+        "evidence_title": "Kernex investor disclosures",
+        "evidence_url": "https://www.kernex.in/investors/",
+        "revenue_exposure": "contract-specific; recurring Indian Railways share should be verified from the latest annual report",
+        "mapping_confidence": 3
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.",
+        "Weak cash conversion: OCF/PAT -1.13x.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": false
+    },
+    {
+      "symbol": "GABRIEL",
+      "company": "Gabriel India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "sector": "Other / unclassified",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 44,
+      "sector_score": 0,
+      "catalyst_score": 9,
+      "financial_score": 35,
+      "risk_penalty": 0,
+      "matched_alias": "gabriel",
+      "catalyst": {
+        "title": "Gabriel India Limited",
+        "url": "https://nsearchives.nseindia.in/corporate/xbrl/ANN_AGREEMENT_1174_WebXMLFile_20261225_142847326.xml",
+        "published": "25-Dec-2026 14:28:48",
+        "source": "NSE Corporate Announcements",
+        "summary": "Gabriel India Limited has informed the Exchange regarding Joint venture agreements |SUBJECT: Agreements,Contracts,Arrangements,MOU-XBRL",
+        "sector": "",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 999.0,
+        "id": "0b852328baf5"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {
+        "revenue_cagr_3y": 0.1626133130029095,
+        "profit_cagr_3y": 0.23969951623418395,
+        "roe": 0.1842300793792854,
+        "debt_equity": 0.1082144592309013,
+        "interest_cover": 24.71108132891303,
+        "ocf_pat": 1.369239859773798,
+        "market_cap_inr": 270798323712.0,
+        "trailing_pe": 66.405075,
+        "price_to_book": 11.324732,
+        "data_periods": 4
+      },
+      "risks": [
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "ACUTAAS",
+      "company": "Acutaas Chemicals Ltd.",
+      "industry": "Healthcare",
+      "sector": "Healthcare & pharmaceuticals",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 42,
+      "sector_score": 0,
+      "catalyst_score": 9,
+      "financial_score": 33,
+      "risk_penalty": 0,
+      "matched_alias": "acutaas chemicals",
+      "catalyst": {
+        "title": "Acutaas Chemicals Limited",
+        "url": "https://nsearchives.nseindia.in/corporate/AMIORG_25122026140752_Intimation_SCNswSigned.pdf",
+        "published": "25-Dec-2026 14:08:12",
+        "source": "NSE Corporate Announcements",
+        "summary": "Acutaas Chemicals Limited has informed the Exchange about Action(s) initiated or orders passed - Receipt of Show Cause Notice from the CGST & CE, Surat |SUBJECT: Action(s) initiated or orders passed",
+        "sector": "",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 999.0,
+        "id": "1fd0002f4c37"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {
+        "revenue_cagr_3y": 0.2942092723103098,
+        "profit_cagr_3y": 0.6232671953828626,
+        "roe": 0.2154473285231086,
+        "debt_equity": 0.021526813948805033,
+        "interest_cover": 176.4791886291759,
+        "ocf_pat": 0.8201242199063424,
+        "market_cap_inr": 371694895104.0,
+        "trailing_pe": 84.9869,
+        "price_to_book": 20.009167,
+        "data_periods": 4
+      },
+      "risks": [
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "RAILTEL",
+      "company": "Railtel Corporation Of India Ltd.",
+      "industry": "Telecommunication",
+      "sector": "Railways & transport infrastructure",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "HIGH",
+      "total_score": 31,
+      "sector_score": 20,
+      "catalyst_score": 14,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "railtel",
+      "catalyst": {
+        "title": "RailTel shares jump 3% after securing ₹43.4 crore KAVACH order - Business Today",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdXZCcmZvTVlnVnZlb3VPd3lhUV9iVVdSV1ctNEprWkVDTkU4RUNRVi1BMnExTHVSdmx6NlFTNEZ1U2ZvaTd2NEZwc3h4ai02NGJVMWVtTF9VaVAzU0x6dS0wZkFNNUk1TlNhc3N0Ty1JNkxkUVlZZ2lLYjVSb1ZJTUFaN2Vadk0tUE5vWXNGbWVJX2l4LTNrSE1aVmk5LXB1NHBobExYWjJrYkxCejV6Q0R3c0ZWYUJDbERmdHFqMlIwYmVyQ2x4cGpn0gHPAUFVX3lxTE01eHg3Z2dYV3Y3anVYMkJyVE1XQTE3SjBqMlBmdWlRVFFENXNEMk9NV1RzN0cxclZ5bllBYks5cTZKM3BXU3pqaGNMV01qRmdNSmp4bmRyVWJYcnM0QzBxZXd3YjhfNkEwR0Zyd3k5MHN5TXUxRlE5VS1Ta0JncWRCNjU2eGZ3ZXNfY2FQbXdjMFBsYU5jNE5lMG1DVXNELUpYNzY4Wk56RVBDcFV4cExkYjlGdlByR0M2TzJ4OXFQVHFaeEFzUGtWZlFPRkRYdw?oc=5",
+        "published": "Wed, 23 Dec 2026 10:24:46 GMT",
+        "source": "Business Today",
+        "summary": "RailTel shares jump 3% after securing ₹43.4 crore KAVACH order Business Today",
+        "sector": "Railways & transport infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 46.86975448222222,
+        "id": "064fd6bdf3e3"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "Railtel Corporation Of India Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_18826_WebXMLFile_20261225_105116306.xml",
+          "published": "25-Dec-2026 10:51:17",
+          "source": "NSE Corporate Announcements",
+          "summary": "RailTel Corporation of India Limited has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+          "sector": "",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "44009633b918"
+        },
+        {
+          "title": "RailTel Secures ₹43.40 Crore Order for KAVACH Equipment Installation; Shares Rise 1.56% to ₹237.85 - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVlORk8tcVV1ZS1FaGlob3dHZ1d5cHlOSTlXamFwQlV3T2pQVi1lY2NQaVRSWkdmanh1NTA0QVoyZlJrMXV3RWxvcjZtbGhhNFR3Y1UteU5TdENUdTMzbU5wUVJmaUlkSG5ZUGViV3BLenlibEhZSUxJVWlEVWFaSmZpeFBjT0xpd285bTYzajdVbmJQUUJ0NDhRVnJieGJYbnJwczZ4TlZPQmxSM2psaW5LdEdHM0luX01xMkZLdEZvZGdDQTNGQ0lB?oc=5",
+          "published": "Wed, 23 Dec 2026 10:06:18 GMT",
+          "source": "HDFC Sky",
+          "summary": "RailTel Secures ₹43.40 Crore Order for KAVACH Equipment Installation; Shares Rise 1.56% to ₹237.85 HDFC Sky",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 47.17753226,
+          "id": "4a79fa067bf5"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "company": "Engineers India Ltd.",
+      "industry": "Construction",
+      "sector": "Other / unclassified",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "HIGH",
+      "total_score": 31,
+      "sector_score": 0,
+      "catalyst_score": 12,
+      "financial_score": 24,
+      "risk_penalty": -5,
+      "matched_alias": "engineers",
+      "catalyst": {
+        "title": "Hy-Tech Engineers Ltd (544891)",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/41b6f921-2859-4a12-be6d-5edd7682dda6.pdf",
+        "published": "25-Dec-2026 12:29:24",
+        "source": "BSE Corporate Announcements",
+        "summary": "Intimation of Closure of Trading Window in connection with the finalisation and approval of Un-Audited Financial Results for the quarter and nine months ending on December 31, 2026",
+        "sector": "",
+        "polarity": "positive",
+        "source_weight": 5,
+        "age_hours": 999.0,
+        "id": "000841c2a745"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {
+        "revenue_cagr_3y": 0.05675769384610363,
+        "profit_cagr_3y": 0.25934844000416746,
+        "roe": 0.21985002095060396,
+        "debt_equity": 0.005341172185418043,
+        "interest_cover": 423.8264240132356,
+        "ocf_pat": 0.4612872898283288,
+        "market_cap_inr": 187525431296.0,
+        "trailing_pe": 20.905388,
+        "price_to_book": 5.6117125,
+        "data_periods": 4
+      },
+      "risks": [
+        "Weak cash conversion: OCF/PAT 0.46x.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "IRCON",
+      "company": "IRCON International Ltd.",
+      "industry": "Construction",
+      "sector": "Railways & transport infrastructure",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 30,
+      "sector_score": 20,
+      "catalyst_score": 9,
+      "financial_score": 6,
+      "risk_penalty": -5,
+      "matched_alias": "ircon",
+      "catalyst": {
+        "title": "Hindustan Construction Company Limited",
+        "url": "https://nsearchives.nseindia.in/corporate/HCC_25122026102648_Exchange.pdf",
+        "published": "25-Dec-2026 10:26:59",
+        "source": "NSE Corporate Announcements",
+        "summary": "Hindustan Construction Company Limited has informed the Exchange regarding a press release dated December 25, 2026, titled \"HCC secures ₹234 crore railway contract from IRCON\". |SUBJECT: Press Release",
+        "sector": "Railways & transport infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 999.0,
+        "id": "f32930036eb4"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {
+        "revenue_cagr_3y": -0.05023632965656488,
+        "profit_cagr_3y": -0.08020869541468156,
+        "roe": 0.08969758866273815,
+        "debt_equity": 0.8633078461853633,
+        "interest_cover": 2.967250981700588,
+        "ocf_pat": -1.0371303340218652,
+        "market_cap_inr": 99845152768.0,
+        "trailing_pe": 20.454721,
+        "price_to_book": 1.4789017,
+        "data_periods": 4
+      },
+      "risks": [
+        "Weak cash conversion: OCF/PAT -1.04x.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "TRIL",
+      "company": "Transformers & Rectifiers (India) Ltd.",
+      "industry": "power transformers and reactors",
+      "sector": "Power-grid equipment & capital goods",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 18,
+      "sector_score": 14,
+      "catalyst_score": 7,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "transmission project",
+      "catalyst": {
+        "title": "HGINFRA Receives LOI for Rajasthan REZ Transmission Project - Kalkine India",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMTNhRWFKVHlRZlhvNUdKX2tmTWFuYllsVl9obTc5MHJTRVVnR0N5UkFZZzlUOWNBeDFVU2lKUlFZOUxIdjk0dzlTQ0hnemtSa210MWhyTm9najFjVVN3c3NVUHBEYTBDRms4LXE3cFU4Qkp6Y0RBYVpzRFJFdE56ODRmaktsY0FkVUlNZUhMc2lvRmJxMjc0bEhiV3BHVHVMVlNwcGxINmVTS2pTZmx5NWdUVE5vSHRuOG4tRnBB?oc=5",
+        "published": "Tue, 22 Dec 2026 10:23:00 GMT",
+        "source": "Kalkine India",
+        "summary": "HGINFRA Receives LOI for Rajasthan REZ Transmission Project Kalkine India",
+        "sector": "Power-grid equipment & capital goods",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 70.89919892666667,
+        "id": "7170b2e5b6f5"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "transmission project",
+        "role": "power transformers and reactors",
+        "relationship": "Supplies grid equipment including transformers to transmission utilities; POWERGRID awards can translate into transformer demand.",
+        "evidence_title": "Company filing for POWERGRID order",
+        "evidence_url": "https://nsearchives.nseindia.com/corporate/TRIL_26022024090433_IntimationOrderPGCIL24022024.pdf",
+        "revenue_exposure": "order-specific value appears in each exchange filing; recurring customer share undisclosed",
+        "mapping_confidence": 5
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": false
+    },
+    {
+      "symbol": "VISL",
+      "company": "Vedanta Iron and Steel Ltd.",
+      "industry": "Metals & Mining",
+      "sector": "Other / unclassified",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "HIGH",
+      "total_score": 9,
+      "sector_score": 0,
+      "catalyst_score": 11,
+      "financial_score": 11,
+      "risk_penalty": -13,
+      "matched_alias": "vedanta iron",
+      "catalyst": {
+        "title": "Vedanta Iron and Steel Limited",
+        "url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_28559_WebXMLFile_20261225_142740856.xml",
+        "published": "25-Dec-2026 14:27:42",
+        "source": "NSE Corporate Announcements",
+        "summary": "VEDANTA IRON AND STEEL LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
+        "sector": "",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 999.0,
+        "id": "dfdc06c1ed76"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "Vedanta Iron and Steel Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/VEDANTAIRONSTEEL_25122026141731_SE_Intimation_-_25122026_signed.pdf",
+          "published": "25-Dec-2026 14:21:39",
+          "source": "NSE Corporate Announcements",
+          "summary": "Please find enclosed the intimation under Regulation 30 of LODR. |SUBJECT: Action(s) taken or orders passed",
+          "sector": "",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "c48a2682413b"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {
+        "revenue_cagr_3y": -0.02741124152511487,
+        "profit_cagr_3y": null,
+        "roe": 0.40812025849957856,
+        "debt_equity": -2.4390278168024726,
+        "interest_cover": 0.24160704457897633,
+        "ocf_pat": 8.330464716006885e-06,
+        "market_cap_inr": 80894099456.0,
+        "trailing_pe": null,
+        "price_to_book": 1.3785762,
+        "data_periods": 2
+      },
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Weak interest cover (0.24x).",
+        "Weak cash conversion: OCF/PAT 0.00x.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    }
+  ],
+  "near_misses": [
+    {
+      "symbol": "KIRLOSENG",
+      "company": "Kirloskar Oil Eng Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Kirloskar Oil Engines Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_3845_WebXMLFile_20261225_144340325.xml",
+          "published": "25-Dec-2026 14:43:41",
+          "source": "NSE Corporate Announcements",
+          "summary": "Kirloskar Oil Engines Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "08bb0b62f711"
+        },
+        {
+          "title": "Kirloskar Oil Engines Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KIRLOSENG_25122026143404_TW_Closure_31Dec26.pdf",
+          "published": "25-Dec-2026 14:34:48",
+          "source": "NSE Corporate Announcements",
+          "summary": "Kirloskar Oil Engines Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "08db22a3eecd"
+        },
+        {
+          "title": "Kirloskar Oil Engines Ltd (533293)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16bd83ef-3ec9-455d-8213-f977e6127863.pdf",
+          "published": "25-Dec-2026 14:32:36",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached herewith intimation of trading window closure",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e317b5cc6da3"
+        }
+      ]
+    },
+    {
+      "symbol": "TRIDENT",
+      "company": "Trident Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Trident Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1962_WebXMLFile_20261225_143652518.xml",
+          "published": "25-Dec-2026 14:36:53",
+          "source": "NSE Corporate Announcements",
+          "summary": "TRIDENT LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "73331984b587"
+        },
+        {
+          "title": "Trident Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/TRIDENT_25122026132122_Newspaper_Intimation_25.pdf",
+          "published": "25-Dec-2026 13:25:16",
+          "source": "NSE Corporate Announcements",
+          "summary": "Trident Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "dc59cea535fe"
+        },
+        {
+          "title": "Trident Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/TRIDENT_25122026120247_Intimation_TWC.pdf",
+          "published": "25-Dec-2026 12:11:01",
+          "source": "NSE Corporate Announcements",
+          "summary": "Trident Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "f59b31c2a3cf"
+        },
+        {
+          "title": "Trident Ltd (521064)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/70f21a76-cc33-4788-b933-94f740dbe669.pdf",
+          "published": "25-Dec-2026 13:25:07",
+          "source": "BSE Corporate Announcements",
+          "summary": "Trident Limited has informed the exchange about copy of Newspaper Publication",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "babdcf957798"
+        },
+        {
+          "title": "Trident Ltd (521064)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f8ac9b43-83b6-4b59-89f6-0501aa2d64ee.pdf",
+          "published": "25-Dec-2026 12:10:45",
+          "source": "BSE Corporate Announcements",
+          "summary": "Trident Limited has informed the exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "dafedf6b7d04"
+        }
+      ]
+    },
+    {
+      "symbol": "AARTIIND",
+      "company": "Aarti Industries Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Aarti Drugs Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_1391_WebXMLFile_20261225_134421378.xml",
+          "published": "25-Dec-2026 13:44:22",
+          "source": "NSE Corporate Announcements",
+          "summary": "AARTI DRUGS LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "235a88b34f55"
+        },
+        {
+          "title": "Aarti Drugs Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/AARTIDRUGS_25122026133731_ADL.pdf",
+          "published": "25-Dec-2026 13:40:52",
+          "source": "NSE Corporate Announcements",
+          "summary": "Aarti Drugs Limited has informed the Exchange regarding Outcome of Board Meeting held on December 25, 2026. |SUBJECT: Outcome of Board Meeting",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "f7adfa791e6e"
+        },
+        {
+          "title": "Aarti Drugs Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/AARTIDRUGS_25122026133325_ADL.pdf",
+          "published": "25-Dec-2026 13:34:44",
+          "source": "NSE Corporate Announcements",
+          "summary": "Aarti Drugs Limited has informed the Exchange regarding Appointment of Mr Adhish Prakash Patil as Chief Financial Officer of the company w.e.f. December 25, 2026. |SUBJECT: Appointment",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "f69e1b601401"
+        },
+        {
+          "title": "Aarti Industries Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1183_WebXMLFile_20261225_103938433.xml",
+          "published": "25-Dec-2026 10:39:39",
+          "source": "NSE Corporate Announcements",
+          "summary": "Aarti Industries Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "f428a357a34d"
+        },
+        {
+          "title": "Aarti Industries Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/AARTIIND_25122026103743_AARTIIND_TradingWindow.pdf",
+          "published": "25-Dec-2026 10:38:32",
+          "source": "NSE Corporate Announcements",
+          "summary": "Aarti Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "84acefc31769"
+        },
+        {
+          "title": "Aarti Drugs Ltd (524348)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15d54adc-687e-4add-9195-73c375dd828d.pdf",
+          "published": "25-Dec-2026 13:42:30",
+          "source": "BSE Corporate Announcements",
+          "summary": "Appointment of Chief Financial Officer of the Company",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "489a60af0c24"
+        },
+        {
+          "title": "Aarti Drugs Ltd (524348)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/41627ea2-213b-4ee5-afb4-ecc922ed7abf.pdf",
+          "published": "25-Dec-2026 13:29:28",
+          "source": "BSE Corporate Announcements",
+          "summary": "Appointment of Chief Financial Officer",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "aa78604a3d83"
+        }
+      ]
+    },
+    {
+      "symbol": "SAMMAANCAP",
+      "company": "Sammaan Capital Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Sammaan Capital Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/IHFL_25122026132310_SCL_Retail_Intimation_57_24122026_MK3.pdf",
+          "published": "25-Dec-2026 13:24:40",
+          "source": "NSE Corporate Announcements",
+          "summary": "Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges. |SUBJECT: Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "4b1dd706013e"
+        },
+        {
+          "title": "Sammaan Capital Limited",
+          "url": "https://nsearchives.nseindia.in/content/debt/WDM/IHFL_25122026131716_SCL_Retail_Intimation_57_24122026_MK3.pdf",
+          "published": "25-Dec-2026 13:21:21",
+          "source": "NSE Corporate Announcements",
+          "summary": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "c9cae059f5b3"
+        },
+        {
+          "title": "Sammaan Capital Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/IHFL_25122026130508_SCL_Retail_Intimation_57_25122026_LU4.pdf",
+          "published": "25-Dec-2026 13:05:28",
+          "source": "NSE Corporate Announcements",
+          "summary": "Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges. |SUBJECT: Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "9dfd5657e9b0"
+        },
+        {
+          "title": "Sammaan Capital Limited",
+          "url": "https://nsearchives.nseindia.in/content/debt/WDM/IHFL_25122026130226_SCL_Retail_Intimation_57_25122026_LU4.pdf",
+          "published": "25-Dec-2026 13:03:29",
+          "source": "NSE Corporate Announcements",
+          "summary": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "50505e17890d"
+        },
+        {
+          "title": "Sammaan Capital Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/IHFL_25122026125636_SCL_Exchange_Retail_intimation_57_25122026_OT0.pdf",
+          "published": "25-Dec-2026 12:57:05",
+          "source": "NSE Corporate Announcements",
+          "summary": "Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of Interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange. |SUBJECT: Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "983486d935d3"
+        },
+        {
+          "title": "Sammaan Capital Limited",
+          "url": "https://nsearchives.nseindia.in/content/debt/WDM/IHFL_25122026125158_SCL_Exchange_Retail_intimation_57_25122026_OT0.pdf",
+          "published": "25-Dec-2026 12:55:08",
+          "source": "NSE Corporate Announcements",
+          "summary": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "816bf5047cc1"
+        },
+        {
+          "title": "Sammaan Capital Ltd (535789)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a13bd87bfffe"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940031)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "737d1c68377b"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940029)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "513c0fd74a23"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940027)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "6f33118ee0e5"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940025)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "bf9d5c3a10f6"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940023)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "6b866e062650"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940021)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "518d3d397e25"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940019)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "3f4569f9ebbf"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940017)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "2bf0e4e5e59f"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940015)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "862d6936e440"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940013)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ac1d260bf770"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940009)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1cf2b5850c9f"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940007)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "d7bfb800298e"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940005)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "4ce4145c7d14"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940003)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a357147a4144"
+        },
+        {
+          "title": "Sammaan Capital Ltd (940001)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "9a2aa751ea01"
+        },
+        {
+          "title": "Sammaan Capital Ltd (939999)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "d4b0a0be4aa0"
+        },
+        {
+          "title": "Sammaan Capital Ltd (939997)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f7b8bfcaaef1"
+        },
+        {
+          "title": "Sammaan Capital Ltd (939995)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "8eeb8a0bf640"
+        },
+        {
+          "title": "Sammaan Capital Ltd (939993)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "79cc1cb739a7"
+        },
+        {
+          "title": "Sammaan Capital Ltd (939991)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dd41b25-06f5-4c09-a8eb-c74c1a9eb12a.pdf",
+          "published": "25-Dec-2026 14:42:06",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "3739ec1467fa"
+        },
+        {
+          "title": "Sammaan Capital Ltd (535789)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ad2afbb-411c-42fa-9623-1355ab52a605.pdf",
+          "published": "25-Dec-2026 14:26:21",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "536c22f7f681"
+        },
+        {
+          "title": "Sammaan Capital Ltd (938320)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ad2afbb-411c-42fa-9623-1355ab52a605.pdf",
+          "published": "25-Dec-2026 14:26:21",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "d83539971a1b"
+        },
+        {
+          "title": "Sammaan Capital Ltd (938318)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ad2afbb-411c-42fa-9623-1355ab52a605.pdf",
+          "published": "25-Dec-2026 14:26:21",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "0b6c42e70440"
+        },
+        {
+          "title": "Sammaan Capital Ltd (938316)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ad2afbb-411c-42fa-9623-1355ab52a605.pdf",
+          "published": "25-Dec-2026 14:26:21",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest and principal amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1c4a8cc43564"
+        },
+        {
+          "title": "Sammaan Capital Ltd (535789)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c2e4e8d5-1b26-4c2c-9ef9-420e0566beb4.pdf",
+          "published": "25-Dec-2026 13:42:58",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "c6c22b612698"
+        },
+        {
+          "title": "Sammaan Capital Ltd (938180)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c2e4e8d5-1b26-4c2c-9ef9-420e0566beb4.pdf",
+          "published": "25-Dec-2026 13:42:58",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b3ad31db04f2"
+        },
+        {
+          "title": "Sammaan Capital Ltd (938178)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c2e4e8d5-1b26-4c2c-9ef9-420e0566beb4.pdf",
+          "published": "25-Dec-2026 13:42:58",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "9c63ca4fdfd8"
+        },
+        {
+          "title": "Sammaan Capital Ltd (535789)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c67104dd-8615-4faa-9cf5-ae43e37b10d4.pdf",
+          "published": "25-Dec-2026 13:31:37",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "21695966f138"
+        },
+        {
+          "title": "Sammaan Capital Ltd (937971)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c67104dd-8615-4faa-9cf5-ae43e37b10d4.pdf",
+          "published": "25-Dec-2026 13:31:37",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "783539a1fac9"
+        },
+        {
+          "title": "Sammaan Capital Ltd (937969)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c67104dd-8615-4faa-9cf5-ae43e37b10d4.pdf",
+          "published": "25-Dec-2026 13:31:37",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "49f8c63d322e"
+        },
+        {
+          "title": "Sammaan Capital Ltd (535789)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5ad7d8d3-38b6-41a5-a85a-6ba4c4a249fb.pdf",
+          "published": "25-Dec-2026 13:17:04",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a2dee14e0c1a"
+        },
+        {
+          "title": "Sammaan Capital Ltd (938694)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5ad7d8d3-38b6-41a5-a85a-6ba4c4a249fb.pdf",
+          "published": "25-Dec-2026 13:17:04",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "01c5d410ae4b"
+        },
+        {
+          "title": "Sammaan Capital Ltd (938692)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5ad7d8d3-38b6-41a5-a85a-6ba4c4a249fb.pdf",
+          "published": "25-Dec-2026 13:17:04",
+          "source": "BSE Corporate Announcements",
+          "summary": "We hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company through Public Issue and listed on the Stock Exchanges. Refer attached PDF file for more details.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b78e4971be95"
+        }
+      ]
+    },
+    {
+      "symbol": "ABREL",
+      "company": "Aditya Birla Real Estate Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Aditya Birla Fashion and Retail Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/ABFRL_25122026124458_SE-order_intimation.pdf",
+          "published": "25-Dec-2026 12:45:47",
+          "source": "NSE Corporate Announcements",
+          "summary": "Aditya Birla Fashion and Retail Limited has informed the Exchange about disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 |SUBJECT: General Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "2716cb4bfdbe"
+        },
+        {
+          "title": "Aditya Birla Fashion and Retail Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_7044_WebXMLFile_20261225_114819026.xml",
+          "published": "25-Dec-2026 11:48:19",
+          "source": "NSE Corporate Announcements",
+          "summary": "Aditya Birla Fashion and Retail Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "88b29d3eeff9"
+        },
+        {
+          "title": "Aditya Birla Fashion and Retail Ltd (535755)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/550040c2-271f-474c-920c-7b586c5aa12e.pdf",
+          "published": "25-Dec-2026 12:39:39",
+          "source": "BSE Corporate Announcements",
+          "summary": "Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "7162e919b7af"
+        },
+        {
+          "title": "Aditya Birla Fashion and Retail Ltd (976007)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/550040c2-271f-474c-920c-7b586c5aa12e.pdf",
+          "published": "25-Dec-2026 12:39:39",
+          "source": "BSE Corporate Announcements",
+          "summary": "Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "723cb79f84f3"
+        },
+        {
+          "title": "Aditya Birla Fashion and Retail Ltd (975069)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/550040c2-271f-474c-920c-7b586c5aa12e.pdf",
+          "published": "25-Dec-2026 12:39:39",
+          "source": "BSE Corporate Announcements",
+          "summary": "Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "06f95bfa747d"
+        }
+      ]
+    },
+    {
+      "symbol": "INDIACEM",
+      "company": "India Cements Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Ambuja Cements Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_25122026123142_ACL_Penalty_Order_Disclosure_25122026.pdf",
+          "published": "25-Dec-2026 12:32:23",
+          "source": "NSE Corporate Announcements",
+          "summary": "Ambuja Cements Limited has informed the Exchange about disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 |SUBJECT: General Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "af233d9473d2"
+        },
+        {
+          "title": "Ambuja Cements Ltd (500425)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9dde78a-7c2f-46e8-896c-e240630aa163.pdf",
+          "published": "25-Dec-2026 12:27:05",
+          "source": "BSE Corporate Announcements",
+          "summary": "Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ddfe94968313"
+        }
+      ]
+    },
+    {
+      "symbol": "RKFORGE",
+      "company": "Ramkrishna Forgings Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Ramkrishna Forgings Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/RKFORGE_25122026121429_StExcNewspaperPostDispatch25Dec26.pdf",
+          "published": "25-Dec-2026 12:15:08",
+          "source": "NSE Corporate Announcements",
+          "summary": "Ramkrishna Forgings Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "2e20dbc8b9f7"
+        },
+        {
+          "title": "Ramkrishna Forgings Ltd (532527)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/03ec8014-eb1c-44f8-af8b-e70c3b7263bf.pdf",
+          "published": "25-Dec-2026 12:11:40",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find enclosed herewith copies of newspaper publication published with respect to Postal Ballot Notice of the Company.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "c0a485364ffb"
+        }
+      ]
+    },
+    {
+      "symbol": "ELGIEQUIP",
+      "company": "Elgi Equipments Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Elgi Equipments Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/ELGIEQUIP_25122026115827_Intimation.pdf",
+          "published": "25-Dec-2026 11:58:45",
+          "source": "NSE Corporate Announcements",
+          "summary": "Elgi Equipments Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "57ca2fc23529"
+        },
+        {
+          "title": "Elgi Equipments Ltd (522074)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/30b00433-01df-43c7-a252-c475d634edc9.pdf",
+          "published": "25-Dec-2026 11:51:03",
+          "source": "BSE Corporate Announcements",
+          "summary": "Newspaper Publication",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "fd0908004368"
+        }
+      ]
+    },
+    {
+      "symbol": "MSUMI",
+      "company": "Motherson Sumi Wiring India Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Motherson Sumi Systems Ltd, (973595)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3ed9de2f-51fe-40a0-812e-6e07e4df7914.pdf",
+          "published": "25-Dec-2026 14:36:51",
+          "source": "BSE Corporate Announcements",
+          "summary": "Voluntary dissolution of indirect subsidiary.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1db461b7a480"
+        }
+      ]
+    },
+    {
+      "symbol": "DEEPAKFERT",
+      "company": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Deepak Fertilisers & Petrochemicals Corporation Ltd (500645)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e74a8ebf-fbb0-41de-bf57-da4cd23f56f3.pdf",
+          "published": "25-Dec-2026 14:28:39",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "9dba12ba8c29"
+        }
+      ]
+    },
+    {
+      "symbol": "NUVAMA",
+      "company": "Nuvama Wealth Management Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "3 stocks set to gain from green hydrogen boom by 2030: Nuvama bets on RIL and 2 solar play - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQnNPQ2VoVVV2cWYyVkFwWklNN2hSM1djekhQT3NhN0VXM3BTeGxlTldUOWNHdGFNN243aWNQblpNem1ZRmNPVkJhRDAwQXFPNWFqWGsyQjRtU3FkTXV1akhfUVBNT00xaER6V19uMkNBbEQ2UjVFbE4zcFdEUUJSOXd3NGZUVUVkUjZnUks1RmdHVWliN1JsZUd0dWJnbU5YNWhIWllMRURfOTNkRTZhWVU5eWpSOHBMUnJkQVljX0xiWkJNREhWOUJtMW5id2lJZ092U9IB2wFBVV95cUxNZVllYmxyOGZnZWZTRTJuRlRxQlNwcjl6cERTR0hJYTVPY3FJdF95b0cyUTFWSXNvNG9VcjRzaE10b2VocFdHa04zR0NtbTl4UEtrNkxYQ1lsVXI4cEMxd1RadlB2X1VPRWsxbmFxTVQxMm1RMG95LWxsUkVlVWFYSVlxS3lzWVJaY0tOWWV2a0hZYU5LY1pvaWJWSFdGbVh2RWtNdnNLTndpc1BmTThtYUJKTU9obW9BZ19wUl80TVdCVlVIRzVJVnBQZlZmSXlrRndPTXBhVHVwa0k?oc=5",
+          "published": "Wed, 23 Dec 2026 03:13:59 GMT",
+          "source": "The Financial Express",
+          "summary": "3 stocks set to gain from green hydrogen boom by 2030: Nuvama bets on RIL and 2 solar play The Financial Express",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 54.049476704444444,
+          "id": "186a1b29c503"
+        }
+      ]
+    },
+    {
+      "symbol": "CLEAN",
+      "company": "Clean Science and Technology Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Explainer: Green Hydrogen and India’s Clean Energy Transition - DD News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVJUQ0JiMnZoUnkwbVhRaEhKNmZFVHNHc2Y1elVCcmZaYlBmUDROTUdvUmk5bkpoS1FuekUzQXdWR3ZFbGMyOFdjSmZKN1VmSUg3QTNWUWxNN3JlRC1vdFlHeUpHN0Z0ZjZaQnBRcDBHN0llM2o1Y2p0eERNYmhNR2U4WnpfV1dwUGlES3FR?oc=5",
+          "published": "Thu, 24 Dec 2026 10:57:11 GMT",
+          "source": "DD News",
+          "summary": "Explainer: Green Hydrogen and India’s Clean Energy Transition DD News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 22.329476704444442,
+          "id": "fdba0c361260"
+        }
+      ]
+    },
+    {
+      "symbol": "ACMESOLAR",
+      "company": "ACME Solar Holdings Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "A ₹3,100 Crore Revenue Opportunity Is Taking Shape at ACME Solar; What Is Behind It? - Trade Brains",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWmhkWC1lRzBmeTM0RmJIckZwZ0hFV3JxZDlwTnNkQ3lsT21nTm5rLUN5TnlRNTV4NHVXWjczTUJPcTYtR3ZZR1hyTTBIeFAteDVva25KcnNLTHVyMUtsd25xSUZqLTc1NzBRMUI5emZaWFVKR2RKU2YxeUxaZlMyRWNucXJqLUpTQ3JkQmthRFY4N1hnU1R2aENFWHJWczdUSVZ0ZzA5Z3d1b0hvRjNHOXdTc1l4Si1VRmk3bVZUb2lUdjg4dGc?oc=5",
+          "published": "Thu, 24 Dec 2026 06:49:14 GMT",
+          "source": "Trade Brains",
+          "summary": "A ₹3,100 Crore Revenue Opportunity Is Taking Shape at ACME Solar; What Is Behind It? Trade Brains",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 26.461976704444442,
+          "id": "a675df492271"
+        }
+      ]
+    },
+    {
+      "symbol": "URBANCO",
+      "company": "Urban Company Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Solar PV Module Manufacturing Expands Across India - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkVnltbnlVcE9mMlF3OURlUmJFV3NjeUQySTZnd2huUFVEREMyZGw5LW9SOWJONGllRzdMU3ByTnE2ZXBUSUpiMVhWSzhOSmk3MHJkdVZ0cXZWRW1DVmx4R09leF84TTRHbE1jRTc2SmVCQXQ0SnRtblBB?oc=5",
+          "published": "Thu, 24 Dec 2026 10:05:49 GMT",
+          "source": "Urban Acres",
+          "summary": "Solar PV Module Manufacturing Expands Across India Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 23.185587815555554,
+          "id": "d0d635032f25"
+        },
+        {
+          "title": "NaBFID’s $1 billion solar and battery storage facility - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NcDc4THBfU3BQSFJwXzhLdDloQ1Zoa2tuTlhWd0FPamoxeVNOLWN0U2lRWG5XR1hUWVAzMW1mUXJJb0tKT095Rzk4TThMRHB3NklHQTlHZXczSUJnVkRIaVVicW5NU2dzcnFULS10M0xucE9Vd21JTEdn?oc=5",
+          "published": "Wed, 23 Dec 2026 16:42:27 GMT",
+          "source": "Urban Acres",
+          "summary": "NaBFID’s $1 billion solar and battery storage facility Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 40.57503226,
+          "id": "2ee29b13934c"
+        },
+        {
+          "title": "PMRDA opens tender for sewage plants serving six Pune villages - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ib24wdXRGaHF1a2pDUUZhMnc3bklyZHloR2xfaUpmMWN5ZDVJejNfUkprVlhUN1ZCYmMtbk1WRkxEdXB2c1RXZm0tcEljamlYb3lOUEIyRk85SkVScEx1UWdsV2hfNFFMcjZVakZuNG8tQ3lSUDVIMU9R?oc=5",
+          "published": "Thu, 24 Dec 2026 02:53:54 GMT",
+          "source": "Urban Acres",
+          "summary": "PMRDA opens tender for sewage plants serving six Pune villages Urban Acres",
+          "sector": "Water & waste infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 30.384198926666667,
+          "id": "6e90d5151498"
+        }
+      ]
+    }
+  ]
+}
