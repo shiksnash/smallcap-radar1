@@ -664,7 +664,7 @@
     ]
   },
   "DATAPATTNS": {
-    "fetched_at": "2026-12-26T17:58:43.907084+00:00",
+    "fetched_at": "2026-12-27T18:24:48.833512+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
