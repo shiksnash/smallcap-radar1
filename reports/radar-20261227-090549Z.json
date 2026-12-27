@@ -1,0 +1,761 @@
+{
+  "meta": {
+    "version": "2.1",
+    "generated_at_utc": "2026-12-27T09:05:49.211468+00:00",
+    "generated_at_ist": "2026-12-27T14:35:49.211468+05:30",
+    "universe_count": 250,
+    "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "news_items_seen": 117,
+    "candidate_count": 2,
+    "flagged_count": 0,
+    "direct_count": 1,
+    "adjacent_count": 1,
+    "value_chain_mappings_loaded": 14,
+    "company_match_evidence_count": 3,
+    "source_health": [
+      {
+        "source": "NSE Corporate Announcements",
+        "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+        "status": "OK",
+        "items": 24,
+        "message": ""
+      },
+      {
+        "source": "BSE Corporate Announcements",
+        "url": "https://www.bseindia.com/data/xml/announcements.xml",
+        "status": "OK",
+        "items": 27,
+        "message": ""
+      },
+      {
+        "source": "Google News · Defence & aerospace",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 119,
+        "message": ""
+      },
+      {
+        "source": "Google News · Electronics & semiconductors",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 88,
+        "message": ""
+      },
+      {
+        "source": "Google News · Power-grid equipment & capital goods",
+        "url": "Google News RSS",
+        "status": "FAILED",
+        "items": 0,
+        "message": "Feed failed for Google News · Power-grid equipment & capital goods: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+%28%22power+transmission+order%22+OR+%22grid+equipment%22+OR+%22transformer+order%22+OR+%22power+capex%22%29+%28%22order+received%22+OR+%22wins+order%22+OR+contract+OR+tender+OR+approval+OR+commissioning+OR+capex+OR+investment+OR+cancellation+OR+downgrade%29+when%3A4d&hl=en-IN&gl=IN&ceid=IN:en; Feed returned no usable items: Google News · Power-grid equipment & capital goods"
+      },
+      {
+        "source": "Google News · Renewable energy & storage",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 149,
+        "message": ""
+      },
+      {
+        "source": "Google News · Railways & transport infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 51,
+        "message": ""
+      },
+      {
+        "source": "Google News · Industrial manufacturing",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 57,
+        "message": "Feed failed for Google News · Industrial manufacturing: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+%28%22India+industrial+capex%22+OR+%22manufacturing+investment%22+OR+%22factory+expansion%22+OR+%22industrial+order%22%29+%28smallcap+OR+NSE+OR+BSE+OR+company%29+when%3A4d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "source": "Google News · Healthcare & pharmaceuticals",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 104,
+        "message": ""
+      },
+      {
+        "source": "Google News · Data centres & digital infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 28,
+        "message": ""
+      },
+      {
+        "source": "Google News · Water & waste infrastructure",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 48,
+        "message": "Feed returned no usable items: Google News · Water & waste infrastructure"
+      }
+    ],
+    "collection_stats": {
+      "raw_items": 695,
+      "deduplicated_items": 146,
+      "india_relevant_items": 117,
+      "irrelevant_items_filtered": 29,
+      "stale_items_filtered": 549,
+      "exchange_items": 51,
+      "google_items": 644
+    },
+    "warnings": [
+      "Google News discovery had 4 failed/empty sector queries; see source health."
+    ],
+    "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
+  },
+  "score_guide": {
+    "sector_score": "0-25 opportunity score: volume 0-7 + source quality 0-5 + breadth 0-5 + recency 0-4 + momentum 0-4 - negative penalty 0-10. Higher means stronger, fresher, broader and more credible positive catalyst evidence; it is not a probability of return.",
+    "candidate_score": "0-85 before technical analysis: sector 25 + company catalyst 25 + financial quality 35 + risk penalties."
+  },
+  "sectors": [
+    {
+      "name": "Defence & aerospace",
+      "score": 21,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 6,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 4,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 26,
+      "positive_count": 6,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Analysis - Russia Eyes Su-57 Co-Production, BrahMos Range Extensions, Su-30MKI AL-41 Upgrades, and S-400 Support to Sustain Vital India Defence Ties - Defence.in",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMTNaMEEyZWE0WExUd3dzQkU3RnIzaXctWUtKX2J0YWxyeDd0MU85alF0X3lnbl9vUHVYa0tTMFpUdi1aNnN0NjJyMU9fZjF2bDB4alNxVW1kZmp6X3ZFODlDR1V5UmJmS0FGbEhVVEg3UWxpRm1Zd2twMHFLRWNna0pNU0ZrcnV3TXNUeFBZMVZaTGc5U3NtbmRJUUQ0TzRyZnYwbURJMnNCLW1Lb21FNWJTMzFoemFvSFgtN0MwMkhFUWNkMEN0c3JDbVp3R3cyRjBaQUUwa0l6NmFRMmFmQVA0WGhMTXczX1kwOG5sNm4tZWpYYS1xTEVlc0E?oc=5",
+          "published": "Sun, 27 Dec 2026 00:52:02 GMT",
+          "source": "Defence.in",
+          "summary": "Analysis - Russia Eyes Su-57 Co-Production, BrahMos Range Extensions, Su-30MKI AL-41 Upgrades, and S-400 Support to Sustain Vital India Defence Ties Defence.in",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 8.229780963333333,
+          "id": "02adfba8b9b3"
+        },
+        {
+          "title": "BEML Emerges as L1 Bidder for India's AMCA Programme Alongside Bharat Forge and Data Patterns - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1NoRnNWclVrR1Y2WEtndEliT2VNMFJRaXhkaC0zemNVbmw0S0JENkttU0YzbEJZUkJvRjctV1Z1QVZZcXZzVmVuWVJuZ05oRDZPM0g4QU00UEQ4S0tMYzR3U1QwaWRiYzR5bmlxejdBa2pobjNJalA3WjNrUXhRRG5HR2ZrZ3RxSDUwZWhCek9FbWV3M19MclJDZEgzX3cz?oc=5",
+          "published": "Sat, 26 Dec 2026 22:55:30 GMT",
+          "source": "Indian Masterminds",
+          "summary": "BEML Emerges as L1 Bidder for India's AMCA Programme Alongside Bharat Forge and Data Patterns Indian Masterminds",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 10.172003185555555,
+          "id": "e0c36d42802a"
+        },
+        {
+          "title": "India's Defence Strength Powering National Security through Self-Reliance - Press Information Bureau",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
+          "published": "Sat, 26 Dec 2026 21:55:37 GMT",
+          "source": "Press Information Bureau",
+          "summary": "India's Defence Strength Powering National Security through Self-Reliance Press Information Bureau",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.170058741111111,
+          "id": "db1cb0b550ca"
+        },
+        {
+          "title": "India develops first indigenous 350kg thrust Expendable Turbo Jet Engine - DD News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOHotbzV2akp6R0gzZVVDU05iWDZWb3lyNmN1MnZqNzN1M1duU3czcGFuUEd3OXR2ajFEMXZMcjFfLXNQbWdwN05FbjhOd2NIVFBITUthU2h5UFJWcllfckV1Y1pKWV9feVdyaFpsOThJNUVjLWh2RDRsQVR4UmQ5UFMtN1BhYUlMWlpONm9aT1BpSTM1TVEtREJBcmpsOUE?oc=5",
+          "published": "Sat, 26 Dec 2026 19:34:08 GMT",
+          "source": "DD News",
+          "summary": "India develops first indigenous 350kg thrust Expendable Turbo Jet Engine DD News",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 13.528114296666667,
+          "id": "25acd8c6cc8f"
+        },
+        {
+          "title": "India targets Rs 3 lakh crore defence production, Rs 50,000 crore exports by 2029: Rajnath Singh - DD News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmdCOHF6d1dxY0xyM3N0Rko5akhuWFlibHp1N0h2Z29sdzljakhhRDlfTks5d0hIY2oxUEJnemtNQ1pqcW52U18wNlUwekcta0ZkWmFIbk13dG9qRll4SFd1WjlSMjlsc01ZMEx2Q0xtQzhTampMMlRka1k4SEpYTE40b09KWHRsQ3lYRk5lekNDUFgzX1FFUlczM2FROUlXWDM0Zm9wQ292ODJ0OGhMVmZQbW9SOGk3VUFv?oc=5",
+          "published": "Sat, 26 Dec 2026 18:37:17 GMT",
+          "source": "DD News",
+          "summary": "India targets Rs 3 lakh crore defence production, Rs 50,000 crore exports by 2029: Rajnath Singh DD News",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.475614296666667,
+          "id": "ad09809d6d5f"
+        },
+        {
+          "title": "BEML Consortium Wins L1 Bid for India’s AMCA Fighter Aircraft Programme - https://defence.newsd.in/",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSVg4NGNFYUFaWHY3REwwYXRNNTM3RXcwRHFSNmR1aEZYUzdSempsOEN0RFlCSGpNT3ctd085TVdtSlE1S1V2RklmU2Q4MnRaMm1qdWVkV2hMeDFHdWFSa3BGQXc5RUF6MVo2NkEwaFFmNHI5b0YwUUpTOTMwd3hQYWFpMHZFMkZKSVowLW56T1dSTkFKOU0wVU5wWFR0T2cxYmkyZzZEQQ?oc=5",
+          "published": "Sat, 26 Dec 2026 15:29:03 GMT",
+          "source": "https://defence.newsd.in/",
+          "summary": "BEML Consortium Wins L1 Bid for India’s AMCA Fighter Aircraft Programme https://defence.newsd.in/",
+          "sector": "Defence & aerospace",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 17.61283651888889,
+          "id": "9dcd1831d21a"
+        },
+        {
+          "title": "DRDO Successfully Tests Indigenous HEAUV in Arabian Sea, More Trials Planned - https://defence.newsd.in/",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTdvSDJ5MkNvNTFzQnZCS1ZKUmdoc3RTZnAyQThrMm9IZG13YVE3dVJnd1ZBdXhVVkdjMXZhRmR0cndaSW9JU3IzbEVzY09wUWZfQjhKUHl1OE51WlZnR0tUTUF4eW03OXJubHJnY1JZMklJNFdMaUtYTEQ1eXFUZmxKckp1ZjNKNXlmMVQ3LXE1Vm93YmdIcUhEamt6S2VjUVV1V2ZaSFIxRE41Y2lfeVpxUDg?oc=5",
+          "published": "Sat, 26 Dec 2026 15:28:54 GMT",
+          "source": "https://defence.newsd.in/",
+          "summary": "DRDO Successfully Tests Indigenous HEAUV in Arabian Sea, More Trials Planned https://defence.newsd.in/",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.61533651888889,
+          "id": "268876bbdbc5"
+        },
+        {
+          "title": "India's Indigenous Underwater Drone Completes Three-Day Deep Dive Trials In Arabian Sea - Marine Insight",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YdTkyMHR5TjktM0NwVzhibDJRSl9CdEowejlSMklXLWw3ZHFLTWtuY1o1OXlaa3ZKZzUza0xKNWJNaUNvckZyblJsdURUQjNGVVZGZldST0E1LXM5cmhBajBCcTY2d3JNMzdfWVRBOE5ldmhfXzFEcFl4MA?oc=5",
+          "published": "Sat, 26 Dec 2026 07:46:17 GMT",
+          "source": "Marine Insight",
+          "summary": "India's Indigenous Underwater Drone Completes Three-Day Deep Dive Trials In Arabian Sea Marine Insight",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 25.325614296666664,
+          "id": "fa2fcf723166"
+        }
+      ]
+    },
+    {
+      "name": "Renewable energy & storage",
+      "score": 19,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 5,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 3,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 25,
+      "positive_count": 5,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "ENGIE picked for 300MW of battery-backed renewables in India - Utilities Middle East",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSdDFGQ2RDOGtjbHB0ZFg2aU8yZXpDQy11SF9UNWd4aGw0a3hYY2hLMWk1Ql94WmJvWGtBdmQ4bWJpLW5HT3p5ZjJXdFQ5SU5sWGtZeERtV2R5QkpCMURhb1o1Wlp1NDFaelJN?oc=5",
+          "published": "Sun, 27 Dec 2026 08:36:10 GMT",
+          "source": "Utilities Middle East",
+          "summary": "ENGIE picked for 300MW of battery-backed renewables in India Utilities Middle East",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 0.4942254077777778,
+          "id": "36a5d6d6874c"
+        },
+        {
+          "title": "India Plans Local Battery Storage as Rooftop Solar Tests Distribution Grid - gadget.qoo10.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNDg4QTcyOW9yX295LVRVcGxQS2RCd19Mb0VsQ2NYLW04Uk1KTXdhMFFoVXZDYTJHSFVkU3VTR3BqOUYwYnd2TnZMZ0ZPMWVyUkpKNkFUN09LMFdfWWJiNjlMRG1MVjUyV0xvN1JsTUZtMHZZWUpuTlJZaVlRWU1MYzdNSUs2OUlhbWRn?oc=5",
+          "published": "Sun, 27 Dec 2026 05:06:31 GMT",
+          "source": "gadget.qoo10.co.id",
+          "summary": "India Plans Local Battery Storage as Rooftop Solar Tests Distribution Grid gadget.qoo10.co.id",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 3.988392074444444,
+          "id": "81b7ba6cc3c5"
+        },
+        {
+          "title": "India to add battery storage as rooftop solar surges - IntelliNews",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcVhveW52Q1JQZEZIZTgzTE5kZVAzTmhibWFBejFFVHZyNVFqZFJRUXcwckwtbWdCWjcxRHZfSlhoNnljbHc5OEpHbXFjUTFuYmZYVDgyOFRHRWhnU0VSTE0tbWpHbnczMHkwTXFEb3ZnX0VzMW9NbUZkaFk0eE5LZnVMbzVtMDZN?oc=5",
+          "published": "Sun, 27 Dec 2026 04:08:48 GMT",
+          "source": "IntelliNews",
+          "summary": "India to add battery storage as rooftop solar surges IntelliNews",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.950336518888889,
+          "id": "364e41a19079"
+        },
+        {
+          "title": "2 ‘Under-the-Radar’ stocks to watch in India’s Rs 2.65 lakh cr battery storage boom - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkw4YzR5dFV4TFdhZWV6d2xGU3FKa1o0NkdKbFJGMDFRZHpwWTRabjZzVzBNMXZlX3NOemlka0I3QzA5bDNrWjVjb2dRS1dMZ3kzVEV0d2R4NEIyclZuM21HMkNOOF9KMFI2THc4azIxNGZaSXNjSUc3eXlTeFBRSEVEQ3Z3NXFudXFrWXl1WEdmVVhkYzRqRmxRYVQ2M3U4Sm00a1laRXRMZ2FuNHVKa2tERHN3QzFuQlFmZFpCTDR3Q1BCS0Y0WTluNDF3SUprdllYWFNPTURnM2gz0gHjAUFVX3lxTE1MQ0t5RF9tZXFTWU1LSXpPM1JjRVNIT2FTOUFFcTBCTEJjOS1PUnllWjNYMnZxdHNTVGZQMi1IQWZZeGVTY1hsTEJtSVRXZHVhNDhiQ2I2TFBld1VqUmJrSGFtTjFIOTNYbFl0TmlfTXpfQi1WWGJLZmRKQ2lVb0s2bmc5TXVJNVBUS1hsRUkyYXJUSDRNbk9ySDhfUXI2TGhnVEUxTWNOcnNwM1ZsY2EyVjRVT2xuSEp3V2hsMTVwVUs3Mkg2djQ2cFhucmJ5bFZVZVNPU1BZZ3FzdzM3REczN244?oc=5",
+          "published": "Sat, 26 Dec 2026 23:55:00 GMT",
+          "source": "The Financial Express",
+          "summary": "2 ‘Under-the-Radar’ stocks to watch in India’s Rs 2.65 lakh cr battery storage boom The Financial Express",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.18033651888889,
+          "id": "62f3dc977e9d"
+        },
+        {
+          "title": "DVC Eyes Nuclear Power Collaboration With NPCIL, Plans ₹10,500 Crore Renewable Energy Investment - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnlIVDVfdUpPWkRCYlZnUjRnVUhtX1k3Z3NfcEQ5RXJDUUZZcktOVDdCZkxMVnBNZUwyekV4SXNQMWRFdGdQUUNUQ1dIWjR6cXhvaHlxbEtpMUliRDl6R0Ixa2VoSUNseG9wNEdsT3huQlNXTmxydGptRjVSWDl2SjZtU0dwZDlMbFRRTDUyTkpCMGpXVmFPMXp3?oc=5",
+          "published": "Sat, 26 Dec 2026 21:20:28 GMT",
+          "source": "Indian Masterminds",
+          "summary": "DVC Eyes Nuclear Power Collaboration With NPCIL, Plans ₹10,500 Crore Renewable Energy Investment Indian Masterminds",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 11.755892074444445,
+          "id": "d326072cb2a4"
+        },
+        {
+          "title": "India expands domestic manufacturing across solar, wind, battery and hydrogen sectors - DD News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1RFOU42VVRORzlKR2pNMElpOGlMbDVJUUQzb3pZc1R2NDdteVdVY3hMZXZMbzltLVY1U1F5Q0J4aE9QdDQ4aWxmT2Rib0JpRTdUTkcyU3oyaDhGdkRWRXVZZnFRYmpsWUx0T0FHMHBwSTg5UXN4dEg3NHJtcFdYM3NRRGoyTDktVFMxbm55WXdBTkQ1ck1wZ2ZUaUVNcmJTV3NxLTBhQ3NkN3hIYVE?oc=5",
+          "published": "Sat, 26 Dec 2026 19:44:09 GMT",
+          "source": "DD News",
+          "summary": "India expands domestic manufacturing across solar, wind, battery and hydrogen sectors DD News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 13.361169852222222,
+          "id": "971700b86af5"
+        },
+        {
+          "title": "India to host Bharat Renewable Energy Summit & Expo 2026 in New Delhi from November 2–5: Pralhad Joshi - DD News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaElUZHpwakwzRjhTZEF2T3Q1ODhDdHlMRW9CZ2NqZ1pETmY3bWlNbEJuMnA4Z0ZoZWRlRmFVY2RlU2EyUTZWSGNGSWxFTC1adkNiNmFqOHV1WDdwV1hOOEdVN3hMbWZxdkdQejFrMk8wbFdXNTRSZENNQTA5X0NyV3hKelEtcjZaR1dtbTBpbzBWbnl5b2tGdENacjhleURfaTliYmpZY1o3ZzJoVHMwWFA1X2xhZlVHQ3dyaXI3VTN0aW8?oc=5",
+          "published": "Sat, 26 Dec 2026 18:47:01 GMT",
+          "source": "DD News",
+          "summary": "India to host Bharat Renewable Energy Summit & Expo 2026 in New Delhi from November 2–5: Pralhad Joshi DD News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 14.313392074444446,
+          "id": "4113e1558732"
+        },
+        {
+          "title": "Juno Joule Secures Nearly €30 Million German Grant for India’s Green Energy Sector - Deccan Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOanQ0OXk3U01QVFdEemJNZUtQR1BOVTVQeGx4OFVMVVJPQW5HY1dTWGkxazlwaEdheVhrNURtYm5mSmlPc2xhSTB3Vm8wMGJtNUowUFRWbEl3MUhGSzA5dFdZeGZUak1JMkxrUnFuOHNDTmdwTzQ3bkJMT1pMeUg4MlBNSENMTEM1SVpvRHFEQmpId3c3Y0J2RjQ2Si0wN3htenVrZk5xT0FudUJ3ZnVUVml5SjNUOGN3S2JxYk5ldGM4cVNwcFdOd2xTamRzaldGaVg2WldHdHbSAd4BQVVfeXFMUHVUa1MzRmhDTURiQTl0bTJzSWtRajAzSjNjUVB0aUlabVUtZUxHajRVdGlSSlk3ZklVQlExTnJHVDNKMm93RF80c0R1ZlptNGpLUlQtMkRSc0VObzdCdDBIS29YVVBObGVPWkhRS1VwdVBVd1FyRV9CZDNxbW5wR2VqSXp4TGx5dklXQml4YlRGU1hTVEx4dG53am0ycU9zcjlxUElUbnF3WFpENnoyVzFINkNHRThtYk1ic3Y0ODd4RUpBc3IwZi1ybHhadm0wY2lsWW5sdXpmeWJWSnJR?oc=5",
+          "published": "Sat, 26 Dec 2026 17:35:16 GMT",
+          "source": "Deccan Chronicle",
+          "summary": "Juno Joule Secures Nearly €30 Million German Grant for India’s Green Energy Sector Deccan Chronicle",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 15.509225407777778,
+          "id": "43fa5ab3c647"
+        }
+      ]
+    },
+    {
+      "name": "Electronics & semiconductors",
+      "score": 11,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 3,
+        "source_quality": 2,
+        "breadth": 2,
+        "recency": 2,
+        "momentum": 2,
+        "negative_penalty": 0
+      },
+      "evidence_count": 12,
+      "positive_count": 2,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Bharat Electronics Limited Recruitment 2026: Apply For 25 Trainee Engineer Posts, Registration Closes January 6 - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWJYWEFLMU55SHBZQkE0REV5a3ZEVVAxVTRCN0FHN08xSXdZZG9aSDZmc3N1SlIxQ0RLQzlqM0ozdDRneTVpS2VWSHREUm1sc3dJcXNQY3hBMlUxblBzNVRNUEdKU1B5MHVjaU03N1hheHVaTFNHdTZ0VFBEWmN4U2dPSHA4RlZVRmM5RG9BdFdNYnJBVWlqMTh2a1pObmxvbGVXQTZDNGx0M1JHQklrXzh5VVpzbEJGUTJXc3NvcE1DTkJYb1hCWVJjRWIzM3oxTmN1NTM3Z0FnR1ZpQ3BwYUE0b1NNeGRMaGxz0gHrAUFVX3lxTFBpYlhYQUsxTnlIcFlCQTRERXlrdkRVUDFVNEI3QUc3TzFJd1lkb1pINmZzc3VKUjFDREtDOWozSjN0NGd5NWlLZVZIdERSbWxzd0lxc1BjeEEyVTFuUHM1VE1QR0pTUHkwdWNpTTc3WGF4dVpMU0d1NnRUUERaY3hTZ09IcDhGVlVGYzlEb0F0V01ickFVaWoxOHZrWk5ubG9sZVdBNkM0bHQzUkdCSWtfOHlVWnNsQkZRMldzc29wTUNOQlhvWEJZUmNFYjMzejFOY3U1MzdnQWdHVmlDcHBhQTRvU014ZExobHM?oc=5",
+          "published": "Sat, 26 Dec 2026 14:01:23 GMT",
+          "source": "NDTV",
+          "summary": "Bharat Electronics Limited Recruitment 2026: Apply For 25 Trainee Engineer Posts, Registration Closes January 6 NDTV",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 19.07394763,
+          "id": "f23001c4fe4b"
+        },
+        {
+          "title": "Electronics Manufacturing Stocks in Spotlight as Government Approves Rs 77,051 Crore Investment - Dalal Street Investment Journal",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSmUzZVBid2VHbXdEUmZ3bVZGMHI2cXdOUmIyVEJZZG9xMWZNbTVJN19tMUF5WldLWm8xaGhVbk84OE5HSWZvXzUwN2tjc0Z4TlpQSXEyMlNUczdJVHpHWlhPVnpEWDhNdWhlMUM0N1V0UGxDc3FnWUJES3BCOFp1akRuamVtSDZsd1gxbjlwRTIwMWdTTjlWYmZEYmF6OEtKTEFOV1hleTZ1MFpTU3I5aURhRnM3QWZNRDVSbW8xWnlTXzF5Z3FFN3RMamdYQV9ic2xoakc5Q0dkMm8?oc=5",
+          "published": "Sat, 26 Dec 2026 10:31:27 GMT",
+          "source": "Dalal Street Investment Journal",
+          "summary": "Electronics Manufacturing Stocks in Spotlight as Government Approves Rs 77,051 Crore Investment Dalal Street Investment Journal",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 22.572836518888888,
+          "id": "f15bfc08b9ce"
+        },
+        {
+          "title": "Top 10 Best PCB Manufacturers In India In 2027 - Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdC1KZU80UnJMNWxHS1ZpVldPcEVKcXhnay1KM1FvajgzaUJObFdQS2hyT2NWZjczR01sVHdGWlJ3ZGUtSmo2YWZEN1VRVFJIdXl5Z21zbVFMMjRBTWRwVEd4TGllaThza29EUmFLM2F2aUk3eVBXNURRS3pKR2U0QkgwNGZ2Y050dVE?oc=5",
+          "published": "Sat, 26 Dec 2026 10:00:01 GMT",
+          "source": "Inventiva",
+          "summary": "Top 10 Best PCB Manufacturers In India In 2027 Inventiva",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 23.096725407777775,
+          "id": "2ad6c97e86a1"
+        },
+        {
+          "title": "Panache Digilife tablet deal NSE:PANACHE three-year agreement - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWw5N2pBb29Zd1ZZOGMwZzB4V1JMeGFleXRxN2FQekpDTVZySm1oOGdXRllYR1ZhN2pRSlVxcEQ1NmpqWTljcldUTmlxejY5RGdnMi1hZEZFQ0U4MUVKQVBQdUkySHEyUGI2ZnJJTG16NXRQQWd4cUVmcmJzYjl2V0RUY0RzSi1nT3UwQTJSYzgzb0lIWlpvVXA2M2UybnpzN2VPVmhVOG93VmMtZS1sR2lmZw?oc=5",
+          "published": "Fri, 25 Dec 2026 10:16:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Panache Digilife tablet deal NSE:PANACHE three-year agreement Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 46.830336518888885,
+          "id": "57bfa8ad2993"
+        },
+        {
+          "title": "Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
+          "published": "Fri, 25 Dec 2026 06:51:07 GMT",
+          "source": "Samco",
+          "summary": "Top 6 Semiconductor Stocks In India To Invest In December 2026 Samco",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 50.24505874111111,
+          "id": "5b77e4770fdc"
+        },
+        {
+          "title": "SEMICON India 2026: India’s semiconductor push moves from ambition to ecosystem - DD News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2JVeFRFLXo1RmttWEh5aXczb0pRaHFJUm9SOFFHVms2eDZVdzlCVUFXX1Njc2JSbUtiVURvUkRxNEdKLVdCWmdsYXJNcGN6RlZmdzRoS09WXzZsRmQ1QlpybGZmR1Vlanc2VEpUQTkwUUQ4LWRNSlJGNUUyV2xmcDFFWEZvellqVG4zVHUxa2p4TFRqR2FKdDQ0UEFSYjFQMEdCdjZB?oc=5",
+          "published": "Fri, 25 Dec 2026 05:22:55 GMT",
+          "source": "DD News",
+          "summary": "SEMICON India 2026: India’s semiconductor push moves from ambition to ecosystem DD News",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 51.71505874111111,
+          "id": "23c55ae1748b"
+        },
+        {
+          "title": "How India is building its semiconductor ecosystem: From electronics manufacturing to Semicon 2.0 - DD News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRl9aMURkdm1SS0ZESnJqbFBfX0RtaFFHRHprd1pmdmdyMTExbXhmako5ejhBSWRhbmJ3YmxZUWxlZEpoSDZqVVJkaEt3c3RTWEMzMjNRUHZKZDgtUFVkLWstb2ZPUE5BRkhXa3NZeTFadkRUcFdPZVp6VkRvMFA5M3N4bGJKbFZObC1TcXNGekdLSU9TcWV2Rk9wMVQ0WHFWU29Rc0tLNWR6cVMweEFkYUxsMnhyRkFzM1NNN1hR?oc=5",
+          "published": "Fri, 25 Dec 2026 05:14:18 GMT",
+          "source": "DD News",
+          "summary": "How India is building its semiconductor ecosystem: From electronics manufacturing to Semicon 2.0 DD News",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 51.85866985222222,
+          "id": "8082130d6e9f"
+        },
+        {
+          "title": "2 chemical stocks in India’s Rs 1.27 lakh cr chip push. One supplies 10+ global chipmakers - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPejAxZHB6eEFkbGVXSWY3TldrbW9WLTBFcEEwZW5lNGFJWGFHR3BpNjJDazh5WlJjWFByZ19vT1lJR2VhbWpvSkN5VHFMVWhRQ1dhUTZaQXV1aC1ORzRXRlhIZ1ZXMGJTMG5NVWJmajR4Yk5IM3RFVGF2SnA1THJvekZUVnJKMmt6UTQwTHd2UGhGeTZsN3lacGM3UW1BT2Z3bjhqdnhLeGV4SWFrQS02VEtrS3loenRBcVhHSjh3ZVR0NEtOajBXYlhvV2F5TnNJUmRLY3Y2SG5VeXZyb21NeWo1dkt3QdIB7AFBVV95cUxPdWoyY1EzUk1neXA2a3hqNjg0bzI3OGpXZmNMLUs4aDFZSkNHZXhRLWxmZk9CZm5ZX2ViWE5CYnozX2QwNWVnaDh6Y2xaTzBwQlNOaXpILTFuckxqM3pHSFRucFZMNi1tTWwteWtwZUQxVllwRXJpaHVMdUg2ZTdwZDFiSnJZRWY0LUwyVk1ubE40Sm5KSHdqMVB5dDhmX1o3TG05czNXVXVhejdlX1Z1amJ3VnpZRW9JY1laWGZldTU0V1h1S294d1FIbDVJZlF3bWdNSmROT1BaSTRHN1JfR1V2V25NbWNJcXEzMA?oc=5",
+          "published": "Thu, 24 Dec 2026 23:45:00 GMT",
+          "source": "The Financial Express",
+          "summary": "2 chemical stocks in India’s Rs 1.27 lakh cr chip push. One supplies 10+ global chipmakers The Financial Express",
+          "sector": "Electronics & semiconductors",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 57.34700318555555,
+          "id": "13c478b0132a"
+        }
+      ]
+    },
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "ABB India stock gets INR 271 crore railway technology order - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeWZpLUtjYm5IOHhNLTBYdmZjVnVCdTl3aGJOYTg2aWpGdjYxOXB5R0E0ZU5WaTF1dGZ4bEhnUlA1MnhyVlREMTczS3BDYVFlazVSRGdsMERVSG1OU3BTdjhyVmRFd0E3Zi1zVTdVYTM5bmdia01vdEItN3IydzZ2bEhIZEZhX1l5MEctZ2dudlprejNsclhqVmlPWVdMWGVtME9OdjFKN3lTRVlmREdiRnpwQ2k2eXZmQVE?oc=5",
+          "published": "Fri, 25 Dec 2026 00:50:26 GMT",
+          "source": "AD HOC NEWS",
+          "summary": "ABB India stock gets INR 271 crore railway technology order AD HOC NEWS",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 56.25644763,
+          "id": "b0bd5e68bd1b"
+        }
+      ]
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 2,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Panache Digilife Enters into Contract Manufacturing Agreement for Projectors with Indian Subsidiary of a Taiwan-Based Company | EquityBulls - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RVi1qYk1Nc01YeVRXa1BPY3Y2SThJdTFiX2RSblpiazZyZ1pCUHc2dGV1Z3JqX2ZBaDJj?oc=5",
+          "published": "Thu, 24 Dec 2026 18:14:16 GMT",
+          "source": "Howl.link",
+          "summary": "Panache Digilife Enters into Contract Manufacturing Agreement for Projectors with Indian Subsidiary of a Taiwan-Based Company | EquityBulls Howl.link",
+          "sector": "Industrial manufacturing",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 62.85922540777778,
+          "id": "67c7756fcaaf"
+        },
+        {
+          "title": "Kaynes Technology India Ltd announces readiness to Commence PCB Manufacturing Operations through subsidiary - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aS0pIOGlqSUpaOWVsMEZPeGNuV2VUUXU2TFdaRUE0djB6NjFxOF95Vk5IYTRxMEJmaFhn?oc=5",
+          "published": "Thu, 24 Dec 2026 16:22:47 GMT",
+          "source": "Howl.link",
+          "summary": "Kaynes Technology India Ltd announces readiness to Commence PCB Manufacturing Operations through subsidiary Howl.link",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 64.71728096333334,
+          "id": "4f1e58134e10"
+        }
+      ]
+    },
+    {
+      "name": "Data centres & digital infrastructure",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Bondada Engineering Receives ₹5,600.99 Crores Advance Work Order for Gujarat BharatNet Phase III - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN2wzcF83WlVaUll1MnkyWk43RE5GemhyZmlTcVZUOUpyN3JGN2tZU3d3MkwwWDFQWDVzVXM3VjBHYUpHeDMtTXg3MEkweWpmODE4TDliNmtXWUhkd0puS0NJeHRxY1pySG5DNnlzYkg3NzRPOWR1cDZwcmlibTJCZDFhN0t1dFN1TmZoZlB2MnI0MmROa2FXQ0N1cmJkNW5fTUlaNG02VWluZGVGX0EwVEtCTzdnM1BmTVQ4TGxJUlp0VW96dDBOVVY0dGozTFVlVGpyMzd3cEF3REtGQlp3?oc=5",
+          "published": "Thu, 24 Dec 2026 10:07:30 GMT",
+          "source": "TipRanks",
+          "summary": "Bondada Engineering Receives ₹5,600.99 Crores Advance Work Order for Gujarat BharatNet Phase III TipRanks",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 70.97200318555555,
+          "id": "e55cea1e562f"
+        }
+      ]
+    },
+    {
+      "name": "Power-grid equipment & capital goods",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    },
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Arvaya Healthcare Ltd (524723)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/55686032-a979-45bb-9c56-b03d3c630bd1.pdf",
+          "published": "27-Dec-2026 13:23:32",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation under Regulation 9 read with Clause 4 of Schedule B of the SEBI (Prohibition of Insider Trading) Regulations, 2015: the Trading Window for dealing in securities of the Company shall remain closed for all Designated Persons and their immediate relatives from Friday, 1 January 2027 until 48 hours after declaration of the Unaudited Financial Results for the quarter and nine months ended 31 December 2026.",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "845123f23ddc"
+        }
+      ]
+    },
+    {
+      "name": "Water & waste infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": []
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "ASTRAMICRO",
+      "company": "Astra Microwave Products Ltd.",
+      "industry": "RF and microwave modules, radar and electronic-warfare subsystems",
+      "sector": "Defence & aerospace",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 29,
+      "sector_score": 21,
+      "catalyst_score": 11,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "BEL",
+      "catalyst": {
+        "title": "Order rush: BEL, Sterling & Wilson & 4 companies bag over ₹11,000-cr deals - The Financial Express",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUtJNVZPNzBuREFTeU5KclIzaEFSNkRFS2gzbG94RnhKVDJPREhDSTRUeDFBNVFUQkZCNDEtRW1vaVZRU3pxZGFLZnJmcXZnRnREV1dSM1RlSEp3dmNoX0RjMFUtdzdZZzN1NzB0VEF5RkZJaXNGQTVERlJnYzBsRFotVWRnWXhDOHo3WjFKcnhjV3ZpMUp2b1V6d1lqbEd2N3FqMmR6bDZMTUtKRTNaMUg4V2vSAbsBQVVfeXFMTmdSRkI0eTFlb3F6RTExZFlHRUxmdk1FSDB0bmxTM2pGY3h6U3VvV29hZEdIQW96WENydUZYTDV0dnV3Nmplbk1NcHc2b1ktc3g2Z0RaNU1ScTlGTWhvVlk2NzVqazlwX0oyeHZmRHpjTngtYVlqMkVQaS0tUl84SXBHSVM3M0o2YXhyV3Y1a1FSS0ZvdDNHRU1fWDV3WWttQnVsZHpZZnhLWW9FcW1tdGdjQ0Rzb3RGNEg0bw?oc=5",
+        "published": "Sat, 26 Dec 2026 00:30:00 GMT",
+        "source": "The Financial Express",
+        "summary": "Order rush: BEL, Sterling & Wilson & 4 companies bag over ₹11,000-cr deals The Financial Express",
+        "sector": "Defence & aerospace",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 32.59700318555555,
+        "id": "59180f069be0"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "Bharat Electronics stock secures INR 1,035 crore in orders - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHNhcXBCUmtxM2hBOVNqc0tsTTRzd1RmTFJEWklJMjRYcmNtWEV2a0RtSTVyU3VJRUJOaWR5djZ3Znp3SVY3WS1Qa3paZ2RhUk13N01oZVVfRmpLMGVEVVRzZlJ2SC01ZXRzN0hSaWpVSnFzQnBob2h0N2paa3ZuRHY1SHhhWUlPZGcydkdZdnZfU2ZlX3QxQy16VFhEZ18yQkJ2Y3kzR0cwWkdveW1weV9PVFJ0YThXczIxYlVR?oc=5",
+          "published": "Thu, 24 Dec 2026 15:54:41 GMT",
+          "source": "AD HOC NEWS",
+          "summary": "Bharat Electronics stock secures INR 1,035 crore in orders AD HOC NEWS",
+          "sector": "Electronics & semiconductors",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 65.18561429666667,
+          "id": "fe3fd2795626"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "BEL",
+        "role": "RF and microwave modules, radar and electronic-warfare subsystems",
+        "relationship": "Defence-electronics subsystem supplier; large radar/electronic-warfare awards can pull through RF and microwave content.",
+        "evidence_title": "Astra Microwave FY2024-25 annual report",
+        "evidence_url": "https://astramwp.com/wp-content/uploads/2025/08/Astra-Annual-Report-FY25.pdf",
+        "revenue_exposure": "disclosed at defence/space/meteorology segment level; customer-program exposure not separately disclosed",
+        "mapping_confidence": 4
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": false
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "company": "Data Patterns (India) Ltd.",
+      "industry": "Capital Goods",
+      "sector": "Defence & aerospace",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 27,
+      "sector_score": 21,
+      "catalyst_score": 9,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "data patterns",
+      "catalyst": {
+        "title": "BEML Emerges as L1 Bidder for India's AMCA Programme Alongside Bharat Forge and Data Patterns - Indian Masterminds",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1NoRnNWclVrR1Y2WEtndEliT2VNMFJRaXhkaC0zemNVbmw0S0JENkttU0YzbEJZUkJvRjctV1Z1QVZZcXZzVmVuWVJuZ05oRDZPM0g4QU00UEQ4S0tMYzR3U1QwaWRiYzR5bmlxejdBa2pobjNJalA3WjNrUXhRRG5HR2ZrZ3RxSDUwZWhCek9FbWV3M19MclJDZEgzX3cz?oc=5",
+        "published": "Sat, 26 Dec 2026 22:55:30 GMT",
+        "source": "Indian Masterminds",
+        "summary": "BEML Emerges as L1 Bidder for India's AMCA Programme Alongside Bharat Forge and Data Patterns Indian Masterminds",
+        "sector": "Defence & aerospace",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 10.172003185555555,
+        "id": "e0c36d42802a"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    }
+  ],
+  "near_misses": [
+    {
+      "symbol": "KAYNES",
+      "company": "Kaynes Technology India Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Kaynes Technology India Ltd announces readiness to Commence PCB Manufacturing Operations through subsidiary - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aS0pIOGlqSUpaOWVsMEZPeGNuV2VUUXU2TFdaRUE0djB6NjFxOF95Vk5IYTRxMEJmaFhn?oc=5",
+          "published": "Thu, 24 Dec 2026 16:22:47 GMT",
+          "source": "Howl.link",
+          "summary": "Kaynes Technology India Ltd announces readiness to Commence PCB Manufacturing Operations through subsidiary Howl.link",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 64.71728096333334,
+          "id": "4f1e58134e10"
+        }
+      ]
+    },
+    {
+      "symbol": "URBANCO",
+      "company": "Urban Company Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Solar PV Module Manufacturing Expands Across India - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkVnltbnlVcE9mMlF3OURlUmJFV3NjeUQySTZnd2huUFVEREMyZGw5LW9SOWJONGllRzdMU3ByTnE2ZXBUSUpiMVhWSzhOSmk3MHJkdVZ0cXZWRW1DVmx4R09leF84TTRHbE1jRTc2SmVCQXQ0SnRtblBB?oc=5",
+          "published": "Thu, 24 Dec 2026 10:05:49 GMT",
+          "source": "Urban Acres",
+          "summary": "Solar PV Module Manufacturing Expands Across India Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 71.0000587411111,
+          "id": "d0d635032f25"
+        }
+      ]
+    }
+  ]
+}

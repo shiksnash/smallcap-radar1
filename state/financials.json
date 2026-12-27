@@ -44,7 +44,7 @@
     ]
   },
   "ASTRAMICRO": {
-    "fetched_at": "2026-12-26T08:52:41.347797+00:00",
+    "fetched_at": "2026-12-27T09:06:04.546143+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
