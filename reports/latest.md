@@ -1,6 +1,6 @@
 # India Small-cap Catalyst Radar
 
-Generated: **2026-12-28T15:32:19.785557+05:30**
+Generated: **2026-12-29T04:45:45.976025+05:30**
 
 > Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision.
 
@@ -10,13 +10,13 @@ Generated: **2026-12-28T15:32:19.785557+05:30**
 
 | Sector | Score / 25 | Direction | + / - evidence |
 |---|---:|---|---:|
-| Defence & aerospace | 18 | BULLISH | 5 / 0 |
-| Healthcare & pharmaceuticals | 15 | BULLISH | 2 / 0 |
-| Renewable energy & storage | 14 | BULLISH | 3 / 0 |
-| Industrial manufacturing | 11 | BULLISH | 1 / 0 |
-| Railways & transport infrastructure | 8 | BULLISH | 1 / 0 |
+| Defence & aerospace | 22 | BULLISH | 11 / 0 |
+| Renewable energy & storage | 21 | BULLISH | 6 / 0 |
+| Industrial manufacturing | 17 | BULLISH | 3 / 0 |
 | Electronics & semiconductors | 0 | NEUTRAL | 0 / 0 |
 | Power-grid equipment & capital goods | 0 | NEUTRAL | 0 / 0 |
+| Railways & transport infrastructure | 0 | NEUTRAL | 0 / 0 |
+| Healthcare & pharmaceuticals | 0 | NEUTRAL | 0 / 0 |
 | Data centres & digital infrastructure | 0 | NEUTRAL | 0 / 0 |
 | Water & waste infrastructure | 0 | NEUTRAL | 0 / 0 |
 
@@ -24,11 +24,12 @@ Generated: **2026-12-28T15:32:19.785557+05:30**
 
 | Status | Company | Sector | Total / 85 | Catalyst / 25 | Financial / 35 | Risk |
 |---|---|---|---:|---:|---:|---:|
-| WATCHLIST · ADJACENT | Astra Microwave Products Ltd. (ASTRAMICRO) | Defence & aerospace | 56 | 8 | 30 | 0 |
-| WATCHLIST · DIRECT | Data Patterns (India) Ltd. (DATAPATTNS) | Defence & aerospace | 22 | 7 | 0 | -3 |
+| FLAGGED · ADJACENT | Astra Microwave Products Ltd. (ASTRAMICRO) | Defence & aerospace | 65 | 13 | 30 | 0 |
+| WATCHLIST · DIRECT | Data Patterns (India) Ltd. (DATAPATTNS) | Defence & aerospace | 51 | 6 | 28 | -5 |
+| WATCHLIST · DIRECT | India Cements Ltd. (INDIACEM) | Industrial manufacturing | 26 | 14 | 5 | -10 |
 
-### WATCHLIST: Astra Microwave Products Ltd. (ASTRAMICRO)
-- Catalyst: [Order rush: BEL, Sterling & Wilson & 4 companies bag over ₹11,000-cr deals - The Financial Express](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUtJNVZPNzBuREFTeU5KclIzaEFSNkRFS2gzbG94RnhKVDJPREhDSTRUeDFBNVFUQkZCNDEtRW1vaVZRU3pxZGFLZnJmcXZnRnREV1dSM1RlSEp3dmNoX0RjMFUtdzdZZzN1NzB0VEF5RkZJaXNGQTVERlJnYzBsRFotVWRnWXhDOHo3WjFKcnhjV3ZpMUp2b1V6d1lqbEd2N3FqMmR6bDZMTUtKRTNaMUg4V2vSAbsBQVVfeXFMTmdSRkI0eTFlb3F6RTExZFlHRUxmdk1FSDB0bmxTM2pGY3h6U3VvV29hZEdIQW96WENydUZYTDV0dnV3Nmplbk1NcHc2b1ktc3g2Z0RaNU1ScTlGTWhvVlk2NzVqazlwX0oyeHZmRHpjTngtYVlqMkVQaS0tUl84SXBHSVM3M0o2YXhyV3Y1a1FSS0ZvdDNHRU1fWDV3WWttQnVsZHpZZnhLWW9FcW1tdGdjQ0Rzb3RGNEg0bw?oc=5)
+### FLAGGED: Astra Microwave Products Ltd. (ASTRAMICRO)
+- Catalyst: [BEL eyes major defence order as India plans Japanese Unicorn antennas for warships - ET Now](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbGt6RnQtd1A4VFVHRVVxb2xRVm1jakdLeld0RFh6cHh5Vk1Ia3laSDB0WTl0dzZab0pWTVFQcmRNVjl1UGxFQm5oVk9RTHduZXhFOVFNMVdQdWxhWFhQR1J5czREWG5FM0VLOGFwTDNOUlhJMHp0T19yVzRJdU5aSGl2UUdSNmE0a2RWZTdmcmVsN04xZU5MaUtOQVlycFdrdC13VnUwcllkTW9BWTU2UGxCRW1kZi1PQ0NCVHFiWFVoS1dnTi1Oa0lnY9IB0AFBVV95cUxQeWw5WUF3cXp1R1QyMm1JNTlkMkxTZS01WlNYOVRoTUh3LU4yWV9GYjJER2ZZV2dNaXE0QzRoY2ZtQnNfMXdSWDNsT3Fwd05sMXN6aFBnNjA3b0NHRkJPck1BbzA2bnM1bU56TG1OcXduMWN3RnJEeWJMQ1JSTmVlYnZCR1dYZmtnWUJLdEhZTUpzRk1VajlWeFNvM0dibXRDM1ltdV9GUndXUnZwNlpnTU9hV3NYdko0X1JJb1d3RkRDdzZTOGFmZE1iRVFIbU1x?oc=5)
 - Confidence: MEDIUM; matched as: `BEL`
 - Revenue CAGR: 12.6%; Profit CAGR: 40.3%; ROE: 14.7%
 - Debt/equity: 0.21882975984868677; Interest cover: 6.767762385172962; OCF/PAT: 2.0041058025359275
@@ -40,9 +41,16 @@ Generated: **2026-12-28T15:32:19.785557+05:30**
 ### WATCHLIST: Data Patterns (India) Ltd. (DATAPATTNS)
 - Catalyst: [BEML Emerges as L1 Bidder for India's AMCA Programme Alongside Bharat Forge and Data Patterns - Indian Masterminds](https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1NoRnNWclVrR1Y2WEtndEliT2VNMFJRaXhkaC0zemNVbmw0S0JENkttU0YzbEJZUkJvRjctV1Z1QVZZcXZzVmVuWVJuZ05oRDZPM0g4QU00UEQ4S0tMYzR3U1QwaWRiYzR5bmlxejdBa2pobjNJalA3WjNrUXhRRG5HR2ZrZ3RxSDUwZWhCek9FbWV3M19MclJDZEgzX3cz?oc=5)
 - Confidence: LOW; matched as: `data patterns`
-- Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
-- Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
-- Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
+- Revenue CAGR: 26.8%; Profit CAGR: 29.8%; ROE: 15.6%
+- Debt/equity: 0.003035766747121206; Interest cover: 686.9245283018868; OCF/PAT: 0.2953532077974721
+- Risks: Weak cash conversion: OCF/PAT 0.30x.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
+
+### WATCHLIST: India Cements Ltd. (INDIACEM)
+- Catalyst: [HCC Gets ₹375 Crore Contract From Adani’s Ambuja Cements to Build 2.9 MTPA Grinding Unit in Maharashtra - Kotak Neo](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLUdNNHBHMF93RGZOSFRoTDZVcklzTDNDcVVVSVhhS190TUZpdlBiWVhZY09DNi0yQm5tQmVrWGIxYjhmVzE4ZFRXMG5YSWRIdmpFQlBVQjZxX3lGc2lNWmhVaGZMMDZlNGRKNHpEZWR5dHQ0am5ySjJ5MDZuQi1JU2EyOXY2YVM3RWwwS3JNWk4wcmpyQmdMdDFxMXZkUGplemxSZE9PWEQzOS03aVNZV0w1Z1BDOWlRTXM5ZzhqbURpVldSUFNFVUNrQnVDZVlRci02WGFB?oc=5)
+- Confidence: HIGH; matched as: `cements`
+- Revenue CAGR: -7.3%; Profit CAGR: n/a; ROE: -0.7%
+- Debt/equity: 0.128878725062142; Interest cover: 0.3455027616299557; OCF/PAT: 0.3975396428868825
+- Risks: Weak interest cover (0.35x).; Weak cash conversion: OCF/PAT 0.40x.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
 
 ## Run health warnings
 
@@ -52,14 +60,14 @@ Generated: **2026-12-28T15:32:19.785557+05:30**
 
 | Source | Status | Items |
 |---|---|---:|
-| NSE Corporate Announcements | OK | 249 |
+| NSE Corporate Announcements | OK | 3 |
 | BSE Corporate Announcements | OK | 250 |
-| Google News · Defence & aerospace | OK | 116 |
-| Google News · Electronics & semiconductors | OK | 93 |
-| Google News · Power-grid equipment & capital goods | PARTIAL | 54 |
-| Google News · Renewable energy & storage | OK | 150 |
+| Google News · Defence & aerospace | OK | 120 |
+| Google News · Electronics & semiconductors | OK | 86 |
+| Google News · Power-grid equipment & capital goods | OK | 56 |
+| Google News · Renewable energy & storage | OK | 148 |
 | Google News · Railways & transport infrastructure | OK | 50 |
-| Google News · Industrial manufacturing | OK | 68 |
-| Google News · Healthcare & pharmaceuticals | OK | 101 |
+| Google News · Industrial manufacturing | OK | 71 |
+| Google News · Healthcare & pharmaceuticals | OK | 104 |
 | Google News · Data centres & digital infrastructure | PARTIAL | 27 |
-| Google News · Water & waste infrastructure | OK | 49 |
+| Google News · Water & waste infrastructure | PARTIAL | 48 |

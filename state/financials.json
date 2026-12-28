@@ -30,11 +30,20 @@
     ]
   },
   "INDIACEM": {
-    "fetched_at": "2026-12-19T17:30:06.927598+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-28T23:15:59.466240+00:00",
+    "data": {
+      "revenue_cagr_3y": -0.07345490342275796,
+      "profit_cagr_3y": null,
+      "roe": -0.006642493271144953,
+      "debt_equity": 0.128878725062142,
+      "interest_cover": 0.3455027616299557,
+      "ocf_pat": 0.3975396428868825,
+      "market_cap_inr": 77830971392.0,
+      "trailing_pe": 63.582275,
+      "price_to_book": 0.7654865,
+      "data_periods": 4
+    },
+    "warnings": []
   },
   "DYNAMATECH": {
     "fetched_at": "2026-12-17T08:41:31.642586+00:00",
@@ -673,10 +682,19 @@
     ]
   },
   "DATAPATTNS": {
-    "fetched_at": "2026-12-27T18:24:48.833512+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-28T23:15:58.747218+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.2681426495729944,
+      "profit_cagr_3y": 0.2983498284100037,
+      "roe": 0.1563218258380041,
+      "debt_equity": 0.003035766747121206,
+      "interest_cover": 686.9245283018868,
+      "ocf_pat": 0.2953532077974721,
+      "market_cap_inr": 290668773376.0,
+      "trailing_pe": 120.94106,
+      "price_to_book": 17.02898,
+      "data_periods": 4
+    },
+    "warnings": []
   }
 }
