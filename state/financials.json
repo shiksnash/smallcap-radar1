@@ -44,11 +44,20 @@
     ]
   },
   "ASTRAMICRO": {
-    "fetched_at": "2026-12-27T09:06:04.546143+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-28T10:02:45.388954+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.1263204952157817,
+      "profit_cagr_3y": 0.403301173257965,
+      "roe": 0.14679372254618084,
+      "debt_equity": 0.21882975984868677,
+      "interest_cover": 6.767762385172962,
+      "ocf_pat": 2.0041058025359275,
+      "market_cap_inr": 183155359744.0,
+      "trailing_pe": 83.28924,
+      "price_to_book": 13.222644,
+      "data_periods": 4
+    },
+    "warnings": []
   },
   "PWL": {
     "fetched_at": "2026-12-19T17:30:05.053915+00:00",
