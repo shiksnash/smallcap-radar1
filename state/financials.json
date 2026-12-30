@@ -30,11 +30,20 @@
     ]
   },
   "INDIACEM": {
-    "fetched_at": "2026-12-29T20:41:23.710009+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-30T20:07:54.794245+00:00",
+    "data": {
+      "revenue_cagr_3y": -0.07345490342275796,
+      "profit_cagr_3y": null,
+      "roe": -0.006642493271144953,
+      "debt_equity": 0.128878725062142,
+      "interest_cover": 0.3455027616299557,
+      "ocf_pat": 0.3975396428868825,
+      "market_cap_inr": 74391101440.0,
+      "trailing_pe": 60.772152,
+      "price_to_book": 0.7316545,
+      "data_periods": 4
+    },
+    "warnings": []
   },
   "DYNAMATECH": {
     "fetched_at": "2026-12-17T08:41:31.642586+00:00",
@@ -565,11 +574,20 @@
     ]
   },
   "CLEAN": {
-    "fetched_at": "2026-12-29T20:41:19.315813+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-30T20:07:53.147293+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.005608507397348861,
+      "profit_cagr_3y": -0.0802602554065791,
+      "roe": 0.14500518067321602,
+      "debt_equity": 0.0013505740413228932,
+      "interest_cover": 875.7740112994351,
+      "ocf_pat": 1.195340837342971,
+      "market_cap_inr": 64238125056.0,
+      "trailing_pe": 27.585579,
+      "price_to_book": 3.8446126,
+      "data_periods": 4
+    },
+    "warnings": []
   },
   "GMDCLTD": {
     "fetched_at": "2026-12-24T09:04:02.669231+00:00",
@@ -694,10 +712,19 @@
     "warnings": []
   },
   "JWL": {
-    "fetched_at": "2026-12-29T20:41:21.583250+00:00",
-    "data": {},
-    "warnings": [
-      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
-    ]
+    "fetched_at": "2026-12-30T20:07:54.009989+00:00",
+    "data": {
+      "revenue_cagr_3y": 0.1209107441559405,
+      "profit_cagr_3y": 0.1230397023291192,
+      "roe": 0.057439937202573406,
+      "debt_equity": 0.3345531558862851,
+      "interest_cover": 5.292164790962985,
+      "ocf_pat": 0.055220597733613354,
+      "market_cap_inr": 77871161344.0,
+      "trailing_pe": 48.203705,
+      "price_to_book": 2.56511,
+      "data_periods": 4
+    },
+    "warnings": []
   }
 }

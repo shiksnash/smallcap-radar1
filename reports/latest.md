@@ -1,6 +1,6 @@
 # India Small-cap Catalyst Radar
 
-Generated: **2026-12-30T15:09:55.531687+05:30**
+Generated: **2026-12-31T01:37:38.508165+05:30**
 
 > Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision.
 
@@ -10,10 +10,10 @@ Generated: **2026-12-30T15:09:55.531687+05:30**
 
 | Sector | Score / 25 | Direction | + / - evidence |
 |---|---:|---|---:|
-| Defence & aerospace | 22 | BULLISH | 18 / 0 |
-| Renewable energy & storage | 20 | BULLISH | 11 / 1 |
-| Industrial manufacturing | 17 | BULLISH | 5 / 0 |
-| Electronics & semiconductors | 10 | BULLISH | 1 / 0 |
+| Renewable energy & storage | 23 | BULLISH | 12 / 0 |
+| Defence & aerospace | 22 | BULLISH | 17 / 0 |
+| Industrial manufacturing | 15 | BULLISH | 3 / 0 |
+| Electronics & semiconductors | 11 | BULLISH | 2 / 0 |
 | Power-grid equipment & capital goods | 8 | BULLISH | 1 / 0 |
 | Water & waste infrastructure | 8 | BULLISH | 1 / 0 |
 | Railways & transport infrastructure | 0 | NEUTRAL | 0 / 0 |
@@ -24,33 +24,31 @@ Generated: **2026-12-30T15:09:55.531687+05:30**
 
 | Status | Company | Sector | Total / 85 | Catalyst / 25 | Financial / 35 | Risk |
 |---|---|---|---:|---:|---:|---:|
-| WATCHLIST · DIRECT | Urban Company Ltd. (URBANCO) | Renewable energy & storage | 30 | 13 | 0 | -3 |
-| WATCHLIST · DIRECT | Clean Science and Technology Ltd. (CLEAN) | Renewable energy & storage | 28 | 11 | 0 | -3 |
-| WATCHLIST · DIRECT | Jupiter Wagons Ltd. (JWL) | Renewable energy & storage | 28 | 11 | 0 | -3 |
-| WATCHLIST · ADJACENT | Astra Microwave Products Ltd. (ASTRAMICRO) | Defence & aerospace | 28 | 9 | 0 | -3 |
-| WATCHLIST · DIRECT | India Cements Ltd. (INDIACEM) | Industrial manufacturing | 26 | 12 | 0 | -3 |
+| FLAGGED · DIRECT | Clean Science and Technology Ltd. (CLEAN) | Renewable energy & storage | 56 | 13 | 20 | 0 |
+| WATCHLIST · DIRECT | Jupiter Wagons Ltd. (JWL) | Renewable energy & storage | 47 | 10 | 19 | -5 |
+| WATCHLIST · DIRECT | Urban Company Ltd. (URBANCO) | Renewable energy & storage | 32 | 12 | 0 | -3 |
+| WATCHLIST · ADJACENT | Astra Microwave Products Ltd. (ASTRAMICRO) | Defence & aerospace | 27 | 8 | 0 | -3 |
+| WATCHLIST · DIRECT | India Cements Ltd. (INDIACEM) | Industrial manufacturing | 19 | 9 | 5 | -10 |
 | WATCHLIST · ADJACENT | Transformers & Rectifiers (India) Ltd. (TRIL) | Power-grid equipment & capital goods | 15 | 10 | 0 | -3 |
 | WATCHLIST · ADJACENT | VA Tech Wabag Ltd. (WABAG) | Water & waste infrastructure | 13 | 8 | 0 | -3 |
-| WATCHLIST · DIRECT | Aditya Birla Real Estate Ltd. (ABREL) | Other / unclassified | 6 | 9 | 0 | -3 |
-| WATCHLIST · DIRECT | Honasa Consumer Ltd. (HONASA) | Other / unclassified | 3 | 6 | 0 | -3 |
 
-### WATCHLIST: Urban Company Ltd. (URBANCO)
-- Catalyst: [SPML Secures 1.1 GWh Battery Cell Supply for Storage Projects - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HZEJ6dFpCdkpSOFZOajB4TGswYVBzRFVVWVlHNVpxeHBDOUFOZE5YanJIcllFOXUtOXdwVWpmSUV5R1FyYU85ZGU3eDZuUXJUdjR1SF9tZUlTbDRVSjJXZVZlWW5ZcHo4dWtxNnVKLVJITm9ZRHRnS2Nn?oc=5)
-- Confidence: HIGH; matched as: `urban`
-- Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
-- Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
-- Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
-
-### WATCHLIST: Clean Science and Technology Ltd. (CLEAN)
-- Catalyst: [IIFCL Secures $300M NDB Loan for Clean Energy & Digital Infra - Rediff MoneyWiz](https://news.google.com/rss/articles/CBMirwFBVV95cUxON2Q5MU43ZHNCMmRlWUlNNkE3bURPd0tjdEJDbjdhVFRxcHY2cVprSkJSZWhPTzJORVZYZGNES2hVeFZGbi02S3FkSjV1Z1lMZUVaMmJGeXZwT29vNHJ6Q1BzbVBuVUZ4UG9ZZDFOc3dMRFpKWjdqTUc2ampxY1NKSktiRER0U21lbm41a2xHSl9UZjVrZ05HNVAwa3QtY09lWTlDOXBrZ3d3WWZWWkJV0gG0AUFVX3lxTE1rcEpRU1Z4b3JTUGhXTU1OT2RaLUlsZUM1Z0JjUG1QRmdZZTY3RXlLbXozbDN1c2NjSDREaEl6NlVQNHNkZl9DSmc1XzAwVGNPeTBOOGRQY21JTm5VZjdCcDRuX0lSOUkxY3czZFlFOHpZb3lxR1VhUXdQS1lUeDNNYWZFdGM5cTh5aDlBZHl0MWdBdVdSUDEza3oydGxoSU5ZWnBRdFNGTTBhemdLM0Z2NWJVbA?oc=5)
-- Confidence: LOW; matched as: `clean`
-- Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
-- Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
-- Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
+### FLAGGED: Clean Science and Technology Ltd. (CLEAN)
+- Catalyst: [IIFCL secures $300 million NDB loan for clean energy and digital infra - climate.economictimes.indiatimes.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbFJ6R0hTTURDTXBUUndCaWxrNHhNMWlvX3Z6R2l2TnhrTWp0NFNBQXpLTmNwY1BMSXdlcUZKcml4bi1MYl9iZ1lkY0hQMG5jQkJPSWY1Z211QUNsR2dxSnVMSzJUbWhCV2ZJRE1XTFJ3NTl4cWJCeG5Hak5RdzAtTmRObEEta2hqUG9MQms5My1nQ0NLZmp0dmtRMUVSMC1DdXZfUEp5eGlwY0E0R3lhTmwtdURVbDRLX2tMYkV4UkJGMGZ2MkFYZ0xSd1VvalNCUU9vdHc0ZWZibFhvbnFTYnJyWUFZYl8ycTljS0pia9IB9AFBVV95cUxNVXpOakJtSm1SNHJZcGlIeVZhN3BxNU1DaHJFemhfVnJ0UHpMSTJ6eG9JR2dTMzNjTkREUXdvdDJvNU1DWHprdG1Ddzd3NU1MeTRpWG04NFE0Z3lGemFFWlRsTkdSSEFrcVNqcEYzeGhoR1BVQUswekhOSTRSSnRlMVJIR3ZINGtFUGd6ZEluZ1B0dFNYQmk4Vm10Mi1ma1FxaGJ5V20zbDE5dGtrUkx4VXlnSTI5c2Rrb010X21WRjlqalNXYmpIQk5aYk5ETlB5a0RaMmpORlpfbmtWWFVER3c5bjZEXzFieTZrbXNIRFJJdnlj?oc=5)
+- Confidence: HIGH; matched as: `clean`
+- Revenue CAGR: 0.6%; Profit CAGR: -8.0%; ROE: 14.5%
+- Debt/equity: 0.0013505740413228932; Interest cover: 875.7740112994351; OCF/PAT: 1.195340837342971
+- Risks: Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
 
 ### WATCHLIST: Jupiter Wagons Ltd. (JWL)
 - Catalyst: [₹500 Cr Battery Storage Order Book, PESA Partnership: How Is Jupiter Wagons Expanding Beyond Its Core Railway Business? - Trade Brains](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU3BrVGlURVI5RkV0YkVmdkhKeDFMVFNrNHJFWUhCT1pyU2J4Qjk2TTB6VXp6Zl9PSGhRLTlXcHJ0WGRqYlk1VmM2TzV4eDZXR0psVGpya2pNbWFrZW9UdGFCWGpWaElyU2EwWmN6bnJocUZIN2xNSlNuV0JCeXQ2SldMa3o2R0hacFhGdDVjV0VLRFUxWWdDa3ZCMjFDbzkxV28tcUwyc0RQUG9GS1JkUDBYQndiTU02QkRyZjd0THlVZ25VRUdaYnBwQ0Z5elZvQmVVaVVaTUtOeXdMc3hkdFdhMHotR2xGVGNwU0lqc2ZxR1Jn?oc=5)
 - Confidence: LOW; matched as: `jupiter wagons`
+- Revenue CAGR: 12.1%; Profit CAGR: 12.3%; ROE: 5.7%
+- Debt/equity: 0.3345531558862851; Interest cover: 5.292164790962985; OCF/PAT: 0.055220597733613354
+- Risks: Weak cash conversion: OCF/PAT 0.06x.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
+
+### WATCHLIST: Urban Company Ltd. (URBANCO)
+- Catalyst: [SPML Secures 1.1 GWh Battery Cell Supply for Storage Projects - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HZEJ6dFpCdkpSOFZOajB4TGswYVBzRFVVWVlHNVpxeHBDOUFOZE5YanJIcllFOXUtOXdwVWpmSUV5R1FyYU85ZGU3eDZuUXJUdjR1SF9tZUlTbDRVSjJXZVZlWW5ZcHo4dWtxNnVKLVJITm9ZRHRnS2Nn?oc=5)
+- Confidence: HIGH; matched as: `urban`
 - Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
 - Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
 - Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
@@ -66,11 +64,11 @@ Generated: **2026-12-30T15:09:55.531687+05:30**
 - Revenue exposure: disclosed at defence/space/meteorology segment level; customer-program exposure not separately disclosed
 
 ### WATCHLIST: India Cements Ltd. (INDIACEM)
-- Catalyst: [HCC Gets ₹375 Crore Contract From Adani’s Ambuja Cements to Build 2.9 MTPA Grinding Unit in Maharashtra - Kotak Neo](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLUdNNHBHMF93RGZOSFRoTDZVcklzTDNDcVVVSVhhS190TUZpdlBiWVhZY09DNi0yQm5tQmVrWGIxYjhmVzE4ZFRXMG5YSWRIdmpFQlBVQjZxX3lGc2lNWmhVaGZMMDZlNGRKNHpEZWR5dHQ0am5ySjJ5MDZuQi1JU2EyOXY2YVM3RWwwS3JNWk4wcmpyQmdMdDFxMXZkUGplemxSZE9PWEQzOS03aVNZV0w1Z1BDOWlRTXM5ZzhqbURpVldSUFNFVUNrQnVDZVlRci02WGFB?oc=5)
-- Confidence: HIGH; matched as: `cements`
-- Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
-- Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
-- Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
+- Catalyst: [HCC bags ₹375 crore contract from Adani Group's Ambuja Cements for Maharashtra project - CNBC TV18](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVXRwSFI3YlZCa3B6ZHg5V1RhVm1KYS03LTJ5UVo4d1lCQVM3cWZHOGJoS1Q2ekpFTWk4RnpGSlJJTlNmV1oxQjBpWEd1eVk5N28zMHk3VEF6eW9GbFo4MUxKTmVDZ1JBNWQxLVVZQk9yYWJyU1lDYUVXOGRCVGNCcFVMRkk0b2RsLTFDVV92bzhwUGVGQUdfSEVpV2JjM004YWprU0QtX01Db0tDUlAwSHJHRW9uV3JCc1RrcmtjUEtUdG1LOWtiUGpYVjhRcXN4b3ZoazM0S19fZG53d21obzl2dEpGZ9IB6wFBVV95cUxPWng1VWdTM0NTRWtFVF9YVnU0TEZELWg2UTFKRm9tbjNCcWIxZmEyQklyNnVtbU1scFRWd0p5azNJWG9FajI2NTZmZ2VhNnFLSzFZcXpZb3NGZDhNZG9ncTM4WE5jRHFOVUw2c0tLNDU0RnZpaEdsbGlpTWtiTWdMU2FFaWItQmM4aU9aNjZMZWl3cVhFdXdzb19FWkpOYndnLVZud1BUc01tZ3VPa29wRjdRdmt5d3dETHh5R0p1d1VLcXNoWS0tOGdEZVZCOHFUUWFMMHdLZ0ZfM0lPaHFIbjhtdkNIeXFxaUZF?oc=5)
+- Confidence: LOW; matched as: `cements`
+- Revenue CAGR: -7.3%; Profit CAGR: n/a; ROE: -0.7%
+- Debt/equity: 0.128878725062142; Interest cover: 0.3455027616299557; OCF/PAT: 0.3975396428868825
+- Risks: Weak interest cover (0.35x).; Weak cash conversion: OCF/PAT 0.40x.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
 
 ### WATCHLIST: Transformers & Rectifiers (India) Ltd. (TRIL)
 - Catalyst: [SPML Infra shares rally 8% after securing Rs 532 crore power transmission order from Power Grid - Business Upturn](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRjVFZ2hwMkc3MTBibFJaamJ5aDc5WV9wbG9VRmhObTZidXg4aGU4VkJPbzUxaUJ2YmlnUkxuZXVYVENyMkRvX0tzcDZ3VUV4SWd4Z0U4T2F4a3g4TEYydjZISVQ2R3hZeTRYQzNidExEUXJTS2dMMlZHS0V3WVhBbFEzYWhiS0JUd3BBUEhnNlJWX3dVS29tek5KZHduMzlpR2lPTmY3QWdnM2p0dmVsSzVGWXJ0S2tBakNIWlNnenRvTzg0bVJmeHVXUkxGU25sS25sdXZLNjEtOVk?oc=5)
@@ -92,36 +90,22 @@ Generated: **2026-12-30T15:09:55.531687+05:30**
 - Link evidence: [VA Tech Wabag annual reports](https://www.wabag.com/investors/annual-reports/)
 - Revenue exposure: order-specific; government/customer concentration should be verified in the latest report
 
-### WATCHLIST: Aditya Birla Real Estate Ltd. (ABREL)
-- Catalyst: [Aditya Birla Lifestyle Brands Limited](https://nsearchives.nseindia.in/corporate/ABLBL_30122026150330_SEIntimationDemandOrder.pdf)
-- Confidence: LOW; matched as: `aditya birla`
-- Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
-- Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
-- Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
-
-### WATCHLIST: Honasa Consumer Ltd. (HONASA)
-- Catalyst: [Honasa Consumer Limited](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_21481_WebXMLFile_20261230_123855284.xml)
-- Confidence: LOW; matched as: `honasa consumer`
-- Revenue CAGR: n/a; Profit CAGR: n/a; ROE: n/a
-- Debt/equity: n/a; Interest cover: n/a; OCF/PAT: n/a
-- Risks: Insufficient financial history; verify annual reports manually.; Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.; Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification.
-
 ## Run health warnings
 
-- Google News discovery had 2 failed/empty sector queries; see source health.
+- Google News discovery had 1 failed/empty sector queries; see source health.
 
 ## Source health
 
 | Source | Status | Items |
 |---|---|---:|
-| NSE Corporate Announcements | OK | 250 |
+| NSE Corporate Announcements | OK | 5 |
 | BSE Corporate Announcements | OK | 250 |
-| Google News · Defence & aerospace | OK | 120 |
-| Google News · Electronics & semiconductors | PARTIAL | 61 |
+| Google News · Defence & aerospace | OK | 123 |
+| Google News · Electronics & semiconductors | OK | 109 |
 | Google News · Power-grid equipment & capital goods | OK | 64 |
-| Google News · Renewable energy & storage | OK | 159 |
+| Google News · Renewable energy & storage | OK | 156 |
 | Google News · Railways & transport infrastructure | PARTIAL | 49 |
-| Google News · Industrial manufacturing | OK | 80 |
+| Google News · Industrial manufacturing | OK | 77 |
 | Google News · Healthcare & pharmaceuticals | OK | 104 |
 | Google News · Data centres & digital infrastructure | OK | 28 |
-| Google News · Water & waste infrastructure | OK | 49 |
+| Google News · Water & waste infrastructure | OK | 50 |
