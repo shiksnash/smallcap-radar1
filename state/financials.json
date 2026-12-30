@@ -44,20 +44,11 @@
     ]
   },
   "ASTRAMICRO": {
-    "fetched_at": "2026-12-29T09:49:00.383164+00:00",
-    "data": {
-      "revenue_cagr_3y": 0.1263204952157817,
-      "profit_cagr_3y": 0.403301173257965,
-      "roe": 0.14679372254618084,
-      "debt_equity": 0.21882975984868677,
-      "interest_cover": 6.767762385172962,
-      "ocf_pat": 2.0041058025359275,
-      "market_cap_inr": 176949985280.0,
-      "trailing_pe": 80.46737,
-      "price_to_book": 12.774655,
-      "data_periods": 4
-    },
-    "warnings": []
+    "fetched_at": "2026-12-30T09:40:28.147009+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "PWL": {
     "fetched_at": "2026-12-19T17:30:05.053915+00:00",
@@ -150,36 +141,18 @@
     ]
   },
   "URBANCO": {
-    "fetched_at": "2026-12-29T09:48:59.559215+00:00",
-    "data": {
-      "revenue_cagr_3y": 0.3469108928920517,
-      "profit_cagr_3y": null,
-      "roe": -0.10954053713629938,
-      "debt_equity": 0.06334700199198541,
-      "interest_cover": 13.55,
-      "ocf_pat": 0.42004173587155574,
-      "market_cap_inr": 329513402368.0,
-      "trailing_pe": null,
-      "price_to_book": 15.403226,
-      "data_periods": 4
-    },
-    "warnings": []
+    "fetched_at": "2026-12-30T09:40:25.798176+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "TRIL": {
-    "fetched_at": "2026-12-29T09:49:01.273423+00:00",
-    "data": {
-      "revenue_cagr_3y": null,
-      "profit_cagr_3y": null,
-      "roe": null,
-      "debt_equity": null,
-      "interest_cover": null,
-      "ocf_pat": null,
-      "market_cap_inr": null,
-      "trailing_pe": null,
-      "price_to_book": null,
-      "data_periods": 0
-    },
-    "warnings": []
+    "fetched_at": "2026-12-30T09:40:30.526436+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "ZFCVINDIA": {
     "fetched_at": "2026-12-24T09:04:04.713603+00:00",
@@ -368,20 +341,11 @@
     ]
   },
   "WABAG": {
-    "fetched_at": "2026-12-29T09:49:02.031662+00:00",
-    "data": {
-      "revenue_cagr_3y": 0.09877139916547395,
-      "profit_cagr_3y": 2.054557372144803,
-      "roe": 0.14424761533969244,
-      "debt_equity": 0.08892349620401012,
-      "interest_cover": 22.243478260869566,
-      "ocf_pat": 0.5578947368421052,
-      "market_cap_inr": 114530033664.0,
-      "trailing_pe": 27.041796,
-      "price_to_book": 4.152775,
-      "data_periods": 4
-    },
-    "warnings": []
+    "fetched_at": "2026-12-30T09:40:32.964069+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "TEJASNET": {
     "fetched_at": "2026-12-17T08:41:19.898674+00:00",
@@ -594,7 +558,7 @@
     ]
   },
   "ABREL": {
-    "fetched_at": "2026-12-23T19:30:37.982928+00:00",
+    "fetched_at": "2026-12-30T09:40:21.790817+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -677,7 +641,7 @@
     ]
   },
   "HONASA": {
-    "fetched_at": "2026-12-26T08:52:39.497473+00:00",
+    "fetched_at": "2026-12-30T09:40:23.845932+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
