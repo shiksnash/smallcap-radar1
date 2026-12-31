@@ -7,20 +7,11 @@
     ]
   },
   "CROMPTON": {
-    "fetched_at": "2026-12-18T18:01:14.937226+00:00",
-    "data": {
-      "revenue_cagr_3y": 0.05645046904048234,
-      "profit_cagr_3y": null,
-      "roe": -0.08164042746856354,
-      "debt_equity": 0.06714425378417557,
-      "interest_cover": 2.5769057284618855,
-      "ocf_pat": -2.987529421480778,
-      "market_cap_inr": 139935580160.0,
-      "trailing_pe": null,
-      "price_to_book": 4.621765,
-      "data_periods": 4
-    },
-    "warnings": []
+    "fetched_at": "2026-12-31T09:40:33.427794+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "CLEANMAX": {
     "fetched_at": "2026-12-01T13:40:39.575045+00:00",
@@ -53,7 +44,7 @@
     ]
   },
   "ASTRAMICRO": {
-    "fetched_at": "2026-12-30T09:40:28.147009+00:00",
+    "fetched_at": "2026-12-31T09:40:54.423787+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -150,14 +141,14 @@
     ]
   },
   "URBANCO": {
-    "fetched_at": "2026-12-30T09:40:25.798176+00:00",
+    "fetched_at": "2026-12-31T09:40:47.862177+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
     ]
   },
   "TRIL": {
-    "fetched_at": "2026-12-30T09:40:30.526436+00:00",
+    "fetched_at": "2026-12-31T09:40:57.632073+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -350,7 +341,7 @@
     ]
   },
   "WABAG": {
-    "fetched_at": "2026-12-30T09:40:32.964069+00:00",
+    "fetched_at": "2026-12-31T09:41:00.747435+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -507,20 +498,11 @@
     ]
   },
   "ENGINERSIN": {
-    "fetched_at": "2026-12-25T09:17:14.767730+00:00",
-    "data": {
-      "revenue_cagr_3y": 0.05675769384610363,
-      "profit_cagr_3y": 0.25934844000416746,
-      "roe": 0.21985002095060396,
-      "debt_equity": 0.005341172185418043,
-      "interest_cover": 423.8264240132356,
-      "ocf_pat": 0.4612872898283288,
-      "market_cap_inr": 187525431296.0,
-      "trailing_pe": 20.905388,
-      "price_to_book": 5.6117125,
-      "data_periods": 4
-    },
-    "warnings": []
+    "fetched_at": "2026-12-31T09:40:51.289408+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "GRSE": {
     "fetched_at": "2026-12-21T09:19:19.636151+00:00",
@@ -567,7 +549,7 @@
     ]
   },
   "ABREL": {
-    "fetched_at": "2026-12-30T09:40:21.790817+00:00",
+    "fetched_at": "2026-12-31T09:40:41.526254+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -673,7 +655,7 @@
     ]
   },
   "DATAPATTNS": {
-    "fetched_at": "2026-12-29T20:41:16.089078+00:00",
+    "fetched_at": "2026-12-31T09:40:44.777441+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -726,5 +708,19 @@
       "data_periods": 4
     },
     "warnings": []
+  },
+  "EMAMILTD": {
+    "fetched_at": "2026-12-31T09:40:30.393324+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
+  },
+  "GPIL": {
+    "fetched_at": "2026-12-31T09:40:37.986238+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   }
 }
