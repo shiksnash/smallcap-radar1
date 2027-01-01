@@ -299,7 +299,7 @@
     ]
   },
   "KPIL": {
-    "fetched_at": "2026-12-15T10:41:36.931025+00:00",
+    "fetched_at": "2027-01-01T09:59:08.486202+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -341,7 +341,7 @@
     ]
   },
   "WABAG": {
-    "fetched_at": "2026-12-31T09:41:00.747435+00:00",
+    "fetched_at": "2027-01-01T09:59:18.354255+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -362,7 +362,7 @@
     ]
   },
   "CGCL": {
-    "fetched_at": "2026-12-22T09:18:06.691173+00:00",
+    "fetched_at": "2027-01-01T09:59:16.267891+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -498,7 +498,7 @@
     ]
   },
   "ENGINERSIN": {
-    "fetched_at": "2026-12-31T09:40:51.289408+00:00",
+    "fetched_at": "2027-01-01T09:59:11.309777+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -669,20 +669,11 @@
     "warnings": []
   },
   "CANHLIFE": {
-    "fetched_at": "2026-12-29T09:48:58.688925+00:00",
-    "data": {
-      "revenue_cagr_3y": 0.07309429625273967,
-      "profit_cagr_3y": 0.0823217644041716,
-      "roe": 0.07886164176222539,
-      "debt_equity": 0.1557176403171657,
-      "interest_cover": 16.105150214592275,
-      "ocf_pat": null,
-      "market_cap_inr": 114471624704.0,
-      "trailing_pe": 85.82979,
-      "price_to_book": 7.0160584,
-      "data_periods": 2
-    },
-    "warnings": []
+    "fetched_at": "2027-01-01T09:59:06.582695+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "JWL": {
     "fetched_at": "2026-12-31T20:28:17.173366+00:00",
@@ -692,7 +683,7 @@
     ]
   },
   "EMAMILTD": {
-    "fetched_at": "2026-12-31T09:40:30.393324+00:00",
+    "fetched_at": "2027-01-01T09:59:13.341689+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
