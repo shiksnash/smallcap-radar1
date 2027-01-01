@@ -392,20 +392,11 @@
     ]
   },
   "IRCON": {
-    "fetched_at": "2026-12-25T09:17:14.328577+00:00",
-    "data": {
-      "revenue_cagr_3y": -0.05023632965656488,
-      "profit_cagr_3y": -0.08020869541468156,
-      "roe": 0.08969758866273815,
-      "debt_equity": 0.8633078461853633,
-      "interest_cover": 2.967250981700588,
-      "ocf_pat": -1.0371303340218652,
-      "market_cap_inr": 99845152768.0,
-      "trailing_pe": 20.454721,
-      "price_to_book": 1.4789017,
-      "data_periods": 4
-    },
-    "warnings": []
+    "fetched_at": "2027-01-01T20:44:12.529576+00:00",
+    "data": {},
+    "warnings": [
+      "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+    ]
   },
   "USHAMART": {
     "fetched_at": "2026-12-26T08:52:37.571919+00:00",
@@ -697,7 +688,7 @@
     ]
   },
   "IEX": {
-    "fetched_at": "2026-12-31T20:28:12.515504+00:00",
+    "fetched_at": "2027-01-01T20:44:09.775957+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
