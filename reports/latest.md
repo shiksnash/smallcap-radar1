@@ -1,6 +1,6 @@
 # India Small-cap Catalyst Radar
 
-Generated: **2027-01-02T02:13:54.525326+05:30**
+Generated: **2027-01-02T14:55:23.605650+05:30**
 
 > Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision.
 
@@ -10,12 +10,12 @@ Generated: **2027-01-02T02:13:54.525326+05:30**
 
 | Sector | Score / 25 | Direction | + / - evidence |
 |---|---:|---|---:|
-| Railways & transport infrastructure | 20 | BULLISH | 5 / 0 |
-| Defence & aerospace | 17 | BULLISH | 3 / 0 |
-| Renewable energy & storage | 14 | BULLISH | 3 / 0 |
-| Industrial manufacturing | 11 | BULLISH | 2 / 0 |
+| Railways & transport infrastructure | 21 | BULLISH | 7 / 0 |
+| Renewable energy & storage | 20 | BULLISH | 5 / 0 |
+| Defence & aerospace | 15 | BULLISH | 3 / 0 |
+| Water & waste infrastructure | 11 | BULLISH | 2 / 0 |
 | Electronics & semiconductors | 8 | BULLISH | 1 / 0 |
-| Water & waste infrastructure | 8 | BULLISH | 1 / 0 |
+| Industrial manufacturing | 8 | BULLISH | 1 / 0 |
 | Power-grid equipment & capital goods | 0 | NEUTRAL | 0 / 0 |
 | Healthcare & pharmaceuticals | 0 | NEUTRAL | 0 / 0 |
 | Data centres & digital infrastructure | 0 | NEUTRAL | 0 / 0 |
@@ -24,10 +24,10 @@ Generated: **2027-01-02T02:13:54.525326+05:30**
 
 | Status | Company | Sector | Total / 85 | Catalyst / 25 | Financial / 35 | Risk |
 |---|---|---|---:|---:|---:|---:|
-| WATCHLIST · DIRECT | IRCON International Ltd. (IRCON) | Railways & transport infrastructure | 31 | 14 | 0 | -3 |
-| WATCHLIST · DIRECT | Indian Energy Exchange Ltd. (IEX) | Renewable energy & storage | 21 | 10 | 0 | -3 |
-| WATCHLIST · DIRECT | Engineers India Ltd. (ENGINERSIN) | Water & waste infrastructure | 15 | 10 | 0 | -3 |
-| WATCHLIST · ADJACENT | VA Tech Wabag Ltd. (WABAG) | Water & waste infrastructure | 13 | 8 | 0 | -3 |
+| WATCHLIST · DIRECT | IRCON International Ltd. (IRCON) | Railways & transport infrastructure | 31 | 13 | 0 | -3 |
+| WATCHLIST · DIRECT | Indian Energy Exchange Ltd. (IEX) | Renewable energy & storage | 27 | 10 | 0 | -3 |
+| WATCHLIST · DIRECT | Engineers India Ltd. (ENGINERSIN) | Water & waste infrastructure | 17 | 9 | 0 | -3 |
+| WATCHLIST · ADJACENT | VA Tech Wabag Ltd. (WABAG) | Water & waste infrastructure | 17 | 9 | 0 | -3 |
 
 ### WATCHLIST: IRCON International Ltd. (IRCON)
 - Catalyst: [IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak - IndiaIPO](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVGhKNGhDaXkyRENKbEJmcS13MHZWckIxWFpTdkp5ODY1bFYwRVZNOEhPTUo0UTV6bXhOczltM2dKcWtUSG93T0xYOTI1YzJqbHhGc3BibUtJQm5oLTVEYm5lY3VWZDMzNm5XdEJ3al9KVjhBVTZfWlpjYjZMbVNONWMzU21lWW1mRWNGekYzS0toNHRHYTFTTm0wWnhsaVdsbi1wYW9lVmp2N1piTER3emkwSGt5Z0M5dkJUSTZVTk82dWJCRlB2VHVUOVpta3F6Y25fTzMzelYyZw?oc=5)
@@ -62,20 +62,20 @@ Generated: **2027-01-02T02:13:54.525326+05:30**
 
 ## Run health warnings
 
-- Feed returned no usable items: NSE Corporate Announcements
+- Google News discovery had 1 failed/empty sector queries; see source health.
 
 ## Source health
 
 | Source | Status | Items |
 |---|---|---:|
-| NSE Corporate Announcements | FAILED | 0 |
-| BSE Corporate Announcements | OK | 22 |
-| Google News · Defence & aerospace | OK | 130 |
-| Google News · Electronics & semiconductors | OK | 114 |
-| Google News · Power-grid equipment & capital goods | OK | 58 |
-| Google News · Renewable energy & storage | OK | 150 |
-| Google News · Railways & transport infrastructure | OK | 65 |
-| Google News · Industrial manufacturing | OK | 83 |
+| NSE Corporate Announcements | OK | 204 |
+| BSE Corporate Announcements | OK | 250 |
+| Google News · Defence & aerospace | OK | 131 |
+| Google News · Electronics & semiconductors | OK | 111 |
+| Google News · Power-grid equipment & capital goods | OK | 55 |
+| Google News · Renewable energy & storage | OK | 149 |
+| Google News · Railways & transport infrastructure | OK | 72 |
+| Google News · Industrial manufacturing | OK | 80 |
 | Google News · Healthcare & pharmaceuticals | OK | 102 |
-| Google News · Data centres & digital infrastructure | OK | 27 |
-| Google News · Water & waste infrastructure | OK | 49 |
+| Google News · Data centres & digital infrastructure | PARTIAL | 27 |
+| Google News · Water & waste infrastructure | OK | 48 |

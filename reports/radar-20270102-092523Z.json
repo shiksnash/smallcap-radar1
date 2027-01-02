@@ -1,0 +1,2189 @@
+{
+  "meta": {
+    "version": "2.1",
+    "generated_at_utc": "2027-01-02T09:25:23.605650+00:00",
+    "generated_at_ist": "2027-01-02T14:55:23.605650+05:30",
+    "universe_count": 250,
+    "universe_source": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
+    "news_items_seen": 517,
+    "candidate_count": 4,
+    "flagged_count": 0,
+    "direct_count": 3,
+    "adjacent_count": 1,
+    "value_chain_mappings_loaded": 14,
+    "company_match_evidence_count": 95,
+    "source_health": [
+      {
+        "source": "NSE Corporate Announcements",
+        "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+        "status": "OK",
+        "items": 204,
+        "message": ""
+      },
+      {
+        "source": "BSE Corporate Announcements",
+        "url": "https://www.bseindia.com/data/xml/announcements.xml",
+        "status": "OK",
+        "items": 250,
+        "message": ""
+      },
+      {
+        "source": "Google News · Defence & aerospace",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 131,
+        "message": ""
+      },
+      {
+        "source": "Google News · Electronics & semiconductors",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 111,
+        "message": ""
+      },
+      {
+        "source": "Google News · Power-grid equipment & capital goods",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 55,
+        "message": ""
+      },
+      {
+        "source": "Google News · Renewable energy & storage",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 149,
+        "message": ""
+      },
+      {
+        "source": "Google News · Railways & transport infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 72,
+        "message": ""
+      },
+      {
+        "source": "Google News · Industrial manufacturing",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 80,
+        "message": ""
+      },
+      {
+        "source": "Google News · Healthcare & pharmaceuticals",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 102,
+        "message": ""
+      },
+      {
+        "source": "Google News · Data centres & digital infrastructure",
+        "url": "Google News RSS",
+        "status": "PARTIAL",
+        "items": 27,
+        "message": "Feed returned no usable items: Google News · Data centres & digital infrastructure"
+      },
+      {
+        "source": "Google News · Water & waste infrastructure",
+        "url": "Google News RSS",
+        "status": "OK",
+        "items": 48,
+        "message": ""
+      }
+    ],
+    "collection_stats": {
+      "raw_items": 1229,
+      "deduplicated_items": 561,
+      "india_relevant_items": 517,
+      "irrelevant_items_filtered": 44,
+      "stale_items_filtered": 647,
+      "exchange_items": 454,
+      "google_items": 775
+    },
+    "warnings": [
+      "Google News discovery had 1 failed/empty sector queries; see source health."
+    ],
+    "disclaimer": "Research queue only. Not investment advice. Verify primary filings, valuation, governance and liquidity before technical analysis or any investment decision."
+  },
+  "score_guide": {
+    "sector_score": "0-25 opportunity score: volume 0-7 + source quality 0-5 + breadth 0-5 + recency 0-4 + momentum 0-4 - negative penalty 0-10. Higher means stronger, fresher, broader and more credible positive catalyst evidence; it is not a probability of return.",
+    "candidate_score": "0-85 before technical analysis: sector 25 + company catalyst 25 + financial quality 35 + risk penalties."
+  },
+  "sectors": [
+    {
+      "name": "Railways & transport infrastructure",
+      "score": 21,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 6,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 4,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 8,
+      "positive_count": 7,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "LCC Projects Limited wins Rs 311.76 crore Surat Metro order - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMVZrcDJNUFB3Vll6bTQyaV9FQ1FFTENrQ3dFeWdPSmczRlctV28xMkdDaGpDX2tEeVNha2FfTVNSZWphWWxiQzN6ZWZKQ1ZIdFhkaXF6QnFER0EtWUc5Y18yaHZaR3gtNjZjZnV6ektxN3NwbEh4Sl9sZUxpaGRETzkzVE1jWjhCemhtYlZDdFo3cEF4c0JNVA?oc=5",
+          "published": "Sat, 02 Jan 2027 05:44:15 GMT",
+          "source": "Multibagg AI",
+          "summary": "LCC Projects Limited wins Rs 311.76 crore Surat Metro order Multibagg AI",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 3.6857237916666667,
+          "id": "e2ff315767ac"
+        },
+        {
+          "title": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak - IndiaIPO",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVGhKNGhDaXkyRENKbEJmcS13MHZWckIxWFpTdkp5ODY1bFYwRVZNOEhPTUo0UTV6bXhOczltM2dKcWtUSG93T0xYOTI1YzJqbHhGc3BibUtJQm5oLTVEYm5lY3VWZDMzNm5XdEJ3al9KVjhBVTZfWlpjYjZMbVNONWMzU21lWW1mRWNGekYzS0toNHRHYTFTTm0wWnhsaVdsbi1wYW9lVmp2N1piTER3emkwSGt5Z0M5dkJUSTZVTk82dWJCRlB2VHVUOVpta3F6Y25fTzMzelYyZw?oc=5",
+          "published": "Fri, 01 Jan 2027 18:35:25 GMT",
+          "source": "IndiaIPO",
+          "summary": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak IndiaIPO",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 14.832946013888888,
+          "id": "acced5596ead"
+        },
+        {
+          "title": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYl9FOUJOclMzN3lWZm9YWFExN1FHQ0g5TlpPWlhkZnJWaDVOU1ZPbEZEUjZSVFBSeVV5eWhpY0x4cVJQY211WVYyYkVkY3BZYkt4aWdKMUFpMWEySEhGS3Bwc0dNbEtlUW5pMjJWTGdwSEREZ29MT3lkYmxEYW01LVZNcnpjd0RKSzRzRFpFeVdzOUtVMWpmMzc1dWREM0xFeEF5ZjZwWmRDUVpzbS1FTEJhbTRfaG5WbU8zZzBXZDJZeWNZVWoweVhKR182TU03eFZuZXdBV2dvMlFSTEczRE5MLUVBd05IOTdVd0pyd0x3X0VMQXl1MnEzbTJRN1V5QTVmVDhrdWVmU3fSAZACQVVfeXFMT1F2LWxnbERFQVJUQWNUeVNlT1cxM3NkRkduOUdwQ25yQlBNbnNZR2lUZDVFbi01TjVHajJjYjYwUHo5dkFjVXQyVmNNZGlkTlYyS1Q4cFdmVkVpOFBBOEtJaGRzM3pRWEhkTUlLYW9kQ2pHQjZtYUFmVDFTaUtkT3A2SEd3UGlJRkVyb2I1MTktVDJyVnNncjhzT2xPUXM0elB2dXhwLVpWUE9MeXBTWUx6ZTJIcUFQRi02UkczNlo4OWNxT2hhV0k2eFNLM0RSTHlla1AwSW5jVjg2TmZmUHhpTWZaaDhyS0REYU1jMFZ5ZlM4X3RpVFZZLUNZMnpsZ0N1TzJVM1dnYVRhQ19ubTk?oc=5",
+          "published": "Fri, 01 Jan 2027 13:58:37 GMT",
+          "source": "Livemint",
+          "summary": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak Livemint",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 19.446279347222223,
+          "id": "de787e369cac"
+        },
+        {
+          "title": "LCC Projects JV Secures ₹601.09 Crore Ahmedabad Metro Order; Shares Rise 2.9% - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV250Wmh0NjdaLUs0bmpOc20xbzJuT1lxVk1EeVB5M3VtbFRkbWF1NzBOYlN4dmR3Vmx4WGdDSi1Oak13bjBsSFo3bzNLdFYzYXVxaS05NHJWTXhyVXFpNUt2YUtRWEgxQkdyUGdKajJoVkxGazZEVXVadlFkQktKa19CMTFLTU93U04wUGx4czRKdw?oc=5",
+          "published": "Fri, 01 Jan 2027 10:45:51 GMT",
+          "source": "HDFC Sky",
+          "summary": "LCC Projects JV Secures ₹601.09 Crore Ahmedabad Metro Order; Shares Rise 2.9% HDFC Sky",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 22.659057125,
+          "id": "89a9b55d914e"
+        },
+        {
+          "title": "LCC Projects JV Bags ₹601 Crore Ahmedabad Metro Order for 8.68-km Viaduct - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVktHZ2tSNURSV0FsUEdhYWtIeWtTYTg3cExiczJiRHlWN2FiQW9ZTVFLRFRzYV8yMUhXSWdCMlpITThQc1VHYm1TVnQ2Q3ZnQkc4Z3NEYmUydGp4WFlrUWFJVlVlZ2VxclpqNXpXVGh1MlpBR0tSODl2VElDR3FrV1FKY2YweC1LaGhCN3ZXTnNaUE9RMTJER3VhYWo3TmV3bmhCNWE2dHQwMk05V1BOZTZicw?oc=5",
+          "published": "Fri, 01 Jan 2027 10:41:27 GMT",
+          "source": "Kotak Neo",
+          "summary": "LCC Projects JV Bags ₹601 Crore Ahmedabad Metro Order for 8.68-km Viaduct Kotak Neo",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 22.73239045833333,
+          "id": "7b5f09e0b847"
+        },
+        {
+          "title": "LCC Projects JV wins Rs 601.09 crore Ahmedabad Metro order - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcWFETXdLenZwUjR0X1BKaTZGQ05CNHhWWkxkZHJOV2w4VDZGMVowR1hyRjVpOUtRRktHVXdrV3NrSGh4dkY2MUItNHFzU0NsRV9rSmlEX1ZtN1I2NFF6aXo2Q2p2MndPeGczQXl6aERnQ1dneHR1WkRTeWdFczVSLUxtY1N2b3VyS1JKWVpTelU?oc=5",
+          "published": "Fri, 01 Jan 2027 08:17:40 GMT",
+          "source": "Multibagg AI",
+          "summary": "LCC Projects JV wins Rs 601.09 crore Ahmedabad Metro order Multibagg AI",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 25.12877934722222,
+          "id": "adf93546d60a"
+        },
+        {
+          "title": "LCC Projects Limited JV Wins ₹601.09 Crore Metro Order - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jLWhySHpoN3JEUlJLQmZqYXlkWlNiSlJReGs3Z05QS2k5NmhDU1NEYmsyV2RnZDJTb3JtMEpWODBaTzI3UTFaWlRGTlRWZDVZbVdwVjBUVWFELVAxR2MyZWhSV1BzMlJmelJMdlJiOFVVRDZGVHFKYVhXNA?oc=5",
+          "published": "Fri, 01 Jan 2027 08:17:08 GMT",
+          "source": "Multibagg AI",
+          "summary": "LCC Projects Limited JV Wins ₹601.09 Crore Metro Order Multibagg AI",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 25.13766823611111,
+          "id": "6ea360eb169f"
+        },
+        {
+          "title": "Groww Mutual Fund - Groww Nifty India Railways PSU ETF",
+          "url": "",
+          "published": "02-Jan-2027 07:00:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "GROWWRAIL : Groww Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Groww Mutual Fund - Groww Nifty India Railways PSU ETF as on January 01, 2027 is Rs. 24.4969. |SUBJECT: Declaration of NAV",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "c2a2001dbe81"
+        }
+      ]
+    },
+    {
+      "name": "Renewable energy & storage",
+      "score": 20,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 5,
+        "source_quality": 2,
+        "breadth": 5,
+        "recency": 4,
+        "momentum": 4,
+        "negative_penalty": 0
+      },
+      "evidence_count": 29,
+      "positive_count": 5,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "MNRE Approves INR 1,206 Crore SAHAS Scheme To Accelerate Green Hydrogen Production In India - SolarQuarter",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZnVTVTZmZmZDeHdIVThFXy1vYVc1TGF1dzU3czZkeEFHRVFyb1NDTGlFbXlHVHY4QU5RWldrV3dqSWlsd3k5eDdtUDJKYWItMkt3UDVUMUhtTmtRZUFFMGxCR01mcURycUdtVGNpQ2JhSU1HdkhzTmtJVjAzMjJOVFdFZDRIal9tVURjdEFTVnlVUEJYanY4NnVPUWdCaUswLVktRzNuc2lCbjN1VEZLNXEzaTFrb3pDVUotQkFkVnpkNU9mUEE?oc=5",
+          "published": "Sat, 02 Jan 2027 04:25:28 GMT",
+          "source": "SolarQuarter",
+          "summary": "MNRE Approves INR 1,206 Crore SAHAS Scheme To Accelerate Green Hydrogen Production In India SolarQuarter",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 4.998779347222222,
+          "id": "bdb83e92f847"
+        },
+        {
+          "title": "India's PLI battery scheme commissions just 1.4 GWh capacity against 40 GWh allocation - Indian Chemical News",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSTdYTU1vT0E0d2g4c3ZTNVFCTUI5T3lMcGJHWXNwdDVVRHZCengzalJ5Y3N0bEczNi13UWRrdmU4aDFueGpoSjdDZEJkb1Z6S3dEcmxkR3JDS0Ffck9Gdl93bFZfeXQtYm04S1I1NnR3T3VPZzZ2T3NlLW95NDZ6RU43RG4zbE1waGdzZWptMkh4cERLdjM4NW1TNVpxMFlhaC1EUlFCT09UZXBCQ21aWEt1MVRxbWJoNm0xM2Uxb2Jkd054dGlHUzJObmlSd9IB1AFBVV95cUxPc0UwVFBsTXdMY0VXY1FOTzFod1BkRnZwRlRqV291YVdUaERLMHloSVhoTkNhZGF0TVVTdDNtc2JSXzNDeEhvWXdsZmZkX19Bd2ZNUV9QMmRkZmZYc2w3cW9rbjNyUWFpdXlCZmpfVzNVVXhCbUdSYlVXR0RDNU0wT0FYLWpUMk4wM2JfeUNZN09NVTB3THo0dE5pNlp3WU9QZmpVNE02QTdkLUNTQlNjaGh6YjFqNFJBQWZ0QVhtSnU0V3h0SlQyUkYtM1BrNXUxVzZUOQ?oc=5",
+          "published": "Sat, 02 Jan 2027 03:38:27 GMT",
+          "source": "Indian Chemical News",
+          "summary": "India's PLI battery scheme commissions just 1.4 GWh capacity against 40 GWh allocation Indian Chemical News",
+          "sector": "Renewable energy & storage",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 5.782390458333333,
+          "id": "c5c3219f0b21"
+        },
+        {
+          "title": "India adds record 44.7 gw of solar capacity in 2026; Adani Green leads battery storage expansion - Indian Chemical News",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeUFLMk1xeDctT29NZ3NIVTB0RHZNZTVtbFY1ZExhNUpjLVhQQ1lsZWRoRFZmQkFnalplZDYwbjdaVWRyQXdtbWRoNDN1N3FHU2NhOWN5bGZMTHZJVlU2NDBSVC03NkJDTVBlVkJfRHZPMkV5b2s0MVNHWUR6QjFPaVVSQnlpcFRRTzk2RUdyakM5bXJ3dUdZNVpSS0pYWlZGZmtIVV9sM0h6QV9xZDdRMHcwaWpkdklqSDhOcG5xMTVYT1dyY3RIclVpdDBCZU5xNVN0aE5IeVhIbmRZWEHSAeQBQVVfeXFMTU95N2ZxN2prSU9PejhxRk1VRHRtem14WnNkU3d1NmMyLTZZSmhqT3pIMHZHOEZXaTB4U01KVjlydnZzV0RlS3RaelAwYmZhOXltVFpmZHNqX3RKNkFKTDRTS2dFS1BtbkxVV0RJdmZER0Y2Y1pVWkg3WjhuX0hNVW5vUjQxRHhsZ1hEbXZtWXF4NmVEdllKdHFtUkpRXzJabVc5ZWZZWS1HWFhNT2M0VWRycHVHcE5yWFNvUjhnLTNpcnRHejljUUdPeXZHdTN5Q3R2UDV1dnJJRjVENnZxWWNTUExv?oc=5",
+          "published": "Sat, 02 Jan 2027 03:30:53 GMT",
+          "source": "Indian Chemical News",
+          "summary": "India adds record 44.7 gw of solar capacity in 2026; Adani Green leads battery storage expansion Indian Chemical News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 5.908501569444445,
+          "id": "3dfc5df85358"
+        },
+        {
+          "title": "India+gdp+growth+and+inflation+outlook | Tag | energy - ET EnergyWorld",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2lFaGhKcVA0X2pFTm55SVpNYVpvODllU1BZRldlR3RFbDVTdmJQektFd2ViRXR4akMtMTNpd09tZEp0eTZxSHVTVVdKN3I4RDJWZThWbVVJMXpQcFQ1RkVHaTRJX1FuTTZqY2RVcFB4MWx2U1k5bXFZWF9oWkhUNTFpVFhZOGpSZDEzS25LTQ?oc=5",
+          "published": "Fri, 01 Jan 2027 15:31:01 GMT",
+          "source": "ET EnergyWorld",
+          "summary": "India+gdp+growth+and+inflation+outlook | Tag | energy ET EnergyWorld",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.90627934722222,
+          "id": "460a959729cb"
+        },
+        {
+          "title": "India proposes local manufacturing norms for battery storage equipment, allows cell imports - ET Auto",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUEQ5VGpONFNINUQ4Ylo0WThFVktfY1JRYXBaU2dVeEpCUTRqZ0g5N25PZExRZWZSZnBuU2ZnWUJFWF9JYUwwbkhsZ0dFaFdHRF9PVVBtcFB3YkdsdDZaNy00a2tTMW9JVkRHcHl6amNqZ1RFYTB6WDlRRWR2Zk5fdEcwQ0tLeEVhTEJTeGg2MExlYkJvZ0dCZEtmUG1KLVlIYjBRd0JOQ05xeTVGdG1RZURhVEc3cHRCQS03Y2JWYnlXLUZYVnhKZFp5azdSeTB0VGpwSnRHZ3dKNVZSWFp0WFZtelNwRk1NelcxMW40amZCUUtxcEHSAfsBQVVfeXFMTVdOODJONmoxUC1ZUHd2Zkh1OUV5aDNuVGt2ay1xZWd3a19XcE9UNnBLdlRqeU1NTWNVbjZuc0ZHc1NwRU1RVzZWVldmRVo3UVRlUng0OWFYMlNKdndxUkpPOW50c3dDTHoteFFXVmg4RFNrOGFXdURXbXBLRW9haEN5OEI5a08xcDBScy1McHdvTFVjZTRmY1pZN0ZZMld6LU5qNUtnX3RDU2FoMm1HTHdrMlpNQkpMa0Izbjh6ZmlLMlRmNlllOWhjRktPaDQxVGYwNnFwel9PQmlpSEtGUnBZY1NwZDFpUllQWFg1MlNQdklpcUQ2ZExNeUk?oc=5",
+          "published": "Fri, 01 Jan 2027 08:26:53 GMT",
+          "source": "ET Auto",
+          "summary": "India proposes local manufacturing norms for battery storage equipment, allows cell imports ET Auto",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 24.97516823611111,
+          "id": "282a4d4295e2"
+        },
+        {
+          "title": "India’s battery demand to hit 92 GWh in 2027; domestic manufacturing costs 20% higher than China - Indian Chemical News",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOREVyNF9uaUVmNzNKeVhiSVpfZHM4RFRvLW1VZ1BBZGpNMkNfaV92dHRZM003aldIMHh0MVJYYmZyYlNUWC1iZWNGVDFWU2U0QkhEUV8tYWZSNE5PQmVmVURVb2FiODB5VmdtZXMxcEwtTW1ubnBxVWZLaTFmLXVFRFA5RXc4QzBYTTdLdWRGZkJ2UHJ3OGdnZ3ZyYWpUNTdaazRZMkE5QnVHVjAtdUNtX1JmTndEVU0yNTN0Tkp3eVJmZ3dMRUdkTUVndDc5TUIwZEl1ektBZzVvUdIB4AFBVV95cUxPNzVyWmljUkZuYkVGZGUtSFpzdl96T1R3ZF9PS1BKV0szaWtla0xCTTNzQmUwQWJQSWhnZEhtSjdmNVB1MnJGNW5jdGZNLTQ2OHcxTDdHTlNqYUx3aVRudUlTejlmUVdwbk0xMXJEVmJBZi1rdzRNdnpuVV9wYkFUTmZLN1oyZWh6X3RETWRiT1h6MXQyb0JYdmVvWEFsMU5zbUN0dnk0dUNfaXk1Zks3eWtqX1VqUVJSYXR6N1d6dFY4SFlKX0FsN2xMUmFtU2lzNXdQR0NJLXQ5U3NNZFNlNw?oc=5",
+          "published": "Fri, 01 Jan 2027 04:06:32 GMT",
+          "source": "Indian Chemical News",
+          "summary": "India’s battery demand to hit 92 GWh in 2027; domestic manufacturing costs 20% higher than China Indian Chemical News",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 29.314334902777777,
+          "id": "98e93f492750"
+        },
+        {
+          "title": "India proposes local battery storage equipment rules, would allow imported cells - ET EnergyWorld",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQTFpV1FyWnB1ZUxfSVJscF9nTndnd0xMU2dMcXdlX2dGYjZ2Mk4zNUROMGdpcVNhWHBSOFNtNGZyaWYzSjdGR0pIOGVhamxxRHJPaFJ0YjJVWXVUV2hxNTNScTlOZzZnNjlXOUVmbnFsbEJKMEpKSGdEQ3A0RWNFTVZwX2RVd29aaHplUFJtMXpwa3V0X2hxdW9ZQ0NVV1RSN205VWU2TlNTTUlPODZjN1F3cW42SEVVcGhTSGdnLUp1UV9Cc3pURXVsdGJuZVVweGJNdUhlWm00Vzd30gHiAUFVX3lxTFBTRzJmeXlobUtkZ0ZKd04td3BNdjJjTnphWU1KSk1DcnVhazhuSjQwWVZWbHVQVU5xSVRDcExCMFQxWlVLOGMtQ0xlQ3hGaVBaekZBT2ltQUNKZEhvalltT2hhTmE0MEpvN0J3a0p3eVBDWGU2MW0xSWZLYXlxenoyS25jVFZ0M05NT1ZGSnVrbzNMYTFaM24zeGdMZllkM3FvZzJaaE5FYjZ0RlM1VXVtWlZ2VUtTN21Qb2ppZDEwdUhBdmlpTTA1OWliVjRWVVg4ZDZBV1RrRzRKRmFPZXJ0Snc?oc=5",
+          "published": "Thu, 31 Dec 2026 18:20:00 GMT",
+          "source": "ET EnergyWorld",
+          "summary": "India proposes local battery storage equipment rules, would allow imported cells ET EnergyWorld",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 39.089890458333336,
+          "id": "56f7697a428d"
+        },
+        {
+          "title": "Mumbai Battery Storage Highlights India’s EV Gap - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxX2NYQTNwZzF1UV9uTEZUN0p1UU5LNHcxRWxVUmF6clgwRmZrb3E1TjExcmpRU1lmemlQUEVzV3dNN3JRbkRHOUZTSy1rU0E3MXZuSUVoZGI4X01vU3dxcEdIcFRNamhQN1JLcEs4cHNWdjJPREZvRA?oc=5",
+          "published": "Thu, 31 Dec 2026 12:02:58 GMT",
+          "source": "Urban Acres",
+          "summary": "Mumbai Battery Storage Highlights India’s EV Gap Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 45.373779347222225,
+          "id": "ba38a35b79bd"
+        }
+      ]
+    },
+    {
+      "name": "Defence & aerospace",
+      "score": 15,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 4,
+        "source_quality": 2,
+        "breadth": 3,
+        "recency": 3,
+        "momentum": 3,
+        "negative_penalty": 0
+      },
+      "evidence_count": 32,
+      "positive_count": 3,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "2027 Could Change India’s Military Power Forever: 4 Major Defence Projects To Watch - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmFXQmp0OHJPOXFBeHNmT2Y3M2kzaHVBZDhIbFNEeTFoS1ZFNGZvdHdqNXJMTEdvVzlSM1VLSkIxYlIycHcwbkdiRzVLeTItd3ZpQ1QxaDVMTHoyZVZQNlhXWVd2ZVVkWm5oMVlndnE5dWNGdzQwQmh2M05oZWFFczVLYVhYUE9Ham01dEln?oc=5",
+          "published": "Sat, 02 Jan 2027 09:03:20 GMT",
+          "source": "Indian Masterminds",
+          "summary": "2027 Could Change India’s Military Power Forever: 4 Major Defence Projects To Watch Indian Masterminds",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 0.3676682361111111,
+          "id": "892cd4656c73"
+        },
+        {
+          "title": "Major Boost To India's Military Power: Indian Army Advances 140 Projects Under ₹10 Lakh Crore Plan - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLURwakdLSVBhRDU3bk9qTTFHLU5hYmNPYllmeENYRVIwT1NQOVIwVmVrRXRqYk9GV3Q4UVZkYmlXeXVjUmFvS0F3Slk4SXBxZmNRRGZRYU1UTm9OaklRVVZ2eWJYUUJPMDNBUEYzczJMajBUdC10WHM0ZWxoSktLLUtGOHhYNi13eVc3NDh6QkVaS0F1OWhV?oc=5",
+          "published": "Sat, 02 Jan 2027 08:26:35 GMT",
+          "source": "Indian Masterminds",
+          "summary": "Major Boost To India's Military Power: Indian Army Advances 140 Projects Under ₹10 Lakh Crore Plan Indian Masterminds",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 0.9801682361111111,
+          "id": "6228c75bd9cc"
+        },
+        {
+          "title": "PM to hand over 71K govt job letters to youth today - The Hans India",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3VXbDQzdEVWU3NHV3o0dThrR1dWSDJkS2VJVl93MmpMT01KbzdSdnpBTkN6QWRGcEdkS1o4NFBXNGtZNWlPb0RFVDVyTEEtQkVZVjdFdjQ2cXFTN2tVMkxRUkR6ZEwtYUZnbUwzbEFMd0dEZE5qRnNrSGdPV0Y5OG9yNjBfbVR5dTZKVXRFNzhQdDRqMndDRzVHRzByemF2MXlVYUVpeVh1ZUNkOVhz0gG0AUFVX3lxTE0tTHpZamdYMGRURU5KaXFISkMtY1F3QTJDVm5KOWpWRGo5czh3dFBpN3UxN1B6WDlIcmdLdzlGQ21LcXlBQ2ZUSUtuYjV2eUNfUDNfZDJIZk53RTlRanpYTnZCV1lHWGF6YXhicUplbHByTlRWVnAwekdpcGMzMkNaSnJUWFlIZWh5Y2haTVNGNHhxUTkxVWtqV01BQUZKQ3pud0RXYWlZaWs5Y0l0SDg2dTlyeA?oc=5",
+          "published": "Fri, 01 Jan 2027 23:40:54 GMT",
+          "source": "The Hans India",
+          "summary": "PM to hand over 71K govt job letters to youth today The Hans India",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 9.741557125,
+          "id": "33f168b2cbb2"
+        },
+        {
+          "title": "India to Double S-400 Fleet Amid Pakistan Stealth Jet Pursuit - Times of Islamabad",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFlZcUFwTGZ4SWxZRkxncU9qN2FveUF3dm5TXzJDZFY1LWItUzF3NlRHcFplOV9KTmQya0Q4NXplb0h5c0VmYXNwaDRmRTJ5MW1BSHJqcVF1eE8zakYtaVpQZ09rQVlzMnFXWmNYUlYxLXFNd2szT0pCUTRibGJOeEJPVE0zLVlua1pqQXhNa2R0bzFhVllHY01wZllObmdPRVo2NQ?oc=5",
+          "published": "Fri, 01 Jan 2027 17:56:13 GMT",
+          "source": "Times of Islamabad",
+          "summary": "India to Double S-400 Fleet Amid Pakistan Stealth Jet Pursuit Times of Islamabad",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 15.486279347222222,
+          "id": "731c6d287404"
+        },
+        {
+          "title": "India's defence sector records ₹1.78 lakh crore production and ₹38,424 crore exports in 2026 - Defence Watch",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbnpDX0t4SWJQdFBPWVhNS3V3TWVtSWxWRGRsZjYzaHNtSktCWXE5UG5QbzlxR1ZHenMwdDRNbW5pUHF1ajZnUlo4dWk4NmpVckZaaFFjWnpfMjQ1c0l0Qi1oUkFzRUtvdkFudW1La09FVl9RRWN0dzQ1QmhBZGxEazBtZ3FmY2EyQWwwWHpiUmUzWUwtdDlyM181OG50YndQcjNRa2huM0hxbWxuMzJKTmpVdjJZSFdCRmJHQXpXenNQMHBUUUhHVWFkeGR1bHR50gHeAUFVX3lxTE5zbkxGcW56dTExeDF1X20tOGZmTEIxeFBCQXBWX0l0ZmNVa2VadHdXT0F1WW5ydnBHc3BJbldXNXRSRm1KdThPM0sxSm95MlU3Y0JYS2tSSHI5RWVGLU1RMGcyWnZOLWIxU19QblpUbjNNSXZjUkEyZmN1ZGtwb2NNR3dWQnd1NXRaYWVaQWtoTVFnaGZkU21rWE45QVBJbFV2YjZlVWxhX3BueW1YY0h5a2RqaHd1NWN0RXpvb0ZDTmo0RkVodjRqT2hrT1hrM2hVOFc4R25MM0M2ZUVXQQ?oc=5",
+          "published": "Fri, 01 Jan 2027 16:26:08 GMT",
+          "source": "Defence Watch",
+          "summary": "India's defence sector records ₹1.78 lakh crore production and ₹38,424 crore exports in 2026 Defence Watch",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 16.987668236111112,
+          "id": "2606b2176463"
+        },
+        {
+          "title": "India Reportedly Approves Sudarshan Chakra Multi-Layered Missile Shield - Times of Islamabad",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWkpYYTFOdEs0Tm1raW5RemVGU24wYVNLX2RtR004emhXZkliYlk0OWhuZmltUEJCZy1KTld2T09hM1NlN2ZDd0RHWlR2S0pjT3JpVjgtb3BPU1g0NHdBaGNIRWFEX0pmV0JFbk82eEg2ZE9IbEk5SUhCTVhVbFVHZktXNUZyRXJJVUNybDFnZEpRUEZSeEpPTENxTXlOQkc0Wl9sSDhjcHAwRHFTM3o4TklR?oc=5",
+          "published": "Fri, 01 Jan 2027 15:58:42 GMT",
+          "source": "Times of Islamabad",
+          "summary": "India Reportedly Approves Sudarshan Chakra Multi-Layered Missile Shield Times of Islamabad",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.444890458333333,
+          "id": "9a9be673983b"
+        },
+        {
+          "title": "India Set For Major Defence Deals In 2027 - Rediff.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1pUNjlWdV9ZVC1VeUhQVnM2MGFUdWNxSHpuUVV3bTlTdlZpdTA5c1RrR3BkNG42SUVqQWh4eEZ1QzZkRm9BNVRfYUZuaGFKR1I1U2JLelVaSGJQb3FOUmZXRmxmRTEtMzVzMlZvTU5WS21yU3BhbnZBNHY5a3NZWTdWY2FDRTRLeXJlUG1Ibkh3a1HSAZYBQVVfeXFMTm8tamtfUTc2S25HTDRBUkZueGk3MzhYVDhDR3Q1blNkeEtKWUhjcHR6U0RGNG1ZNGNrcG84VVV3eHNGNHQ0ZTFQVkZFajMyUnAwVGNhdXpheGllZDZXZ2ttUHF0YmxHRjVvTWdlc2FOa0tGX2RTeWFzNXphYjJLSks2MXFmNWNmcDhzQ2NQQVc4TnlZV3B3?oc=5",
+          "published": "Fri, 01 Jan 2027 13:59:07 GMT",
+          "source": "Rediff.com",
+          "summary": "India Set For Major Defence Deals In 2027 Rediff.com",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 19.437946013888887,
+          "id": "1789161bb49f"
+        },
+        {
+          "title": "DRDO Foundation Day 2027: History, Achievements and Role - Dainik Jagran MP CG",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaUM0VEVLcDIydnpNckR4LTc0Sy1nZDdVQ042VWdNZzU2a3Y4MWdjYXQtNlJheXJkZkk5V19mem1yV0ZfcEVXZE9XcnczUVBVNDRVUUU1RHNpajNqazlzSnU1N3pBTkRyNzRobTVUSk5OOVlUbGhXZ0VUUHNaWk90VHZoQXptXy1Vc3ZVVG9GTmd1WGxWOG9leTlLRmpHOGlLeWRWcVlmNUtqc1pOU2F3TXZaWGVkRlNyUGFoU2NJbzY?oc=5",
+          "published": "Fri, 01 Jan 2027 11:13:10 GMT",
+          "source": "Dainik Jagran MP CG",
+          "summary": "DRDO Foundation Day 2027: History, Achievements and Role Dainik Jagran MP CG",
+          "sector": "Defence & aerospace",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 22.203779347222223,
+          "id": "7fcc9c2582ae"
+        }
+      ]
+    },
+    {
+      "name": "Water & waste infrastructure",
+      "score": 11,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 3,
+        "source_quality": 2,
+        "breadth": 2,
+        "recency": 2,
+        "momentum": 2,
+        "negative_penalty": 0
+      },
+      "evidence_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Enviro Infra Engineers secures ₹ 169.99 crore contract for sewage project - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcENDS3VUWUhRN3FLVFY1b2hISFBEX1JKQTVVeVRieldHWnpEeVpYTlA5THdHM1BKLWh4SDVnSVBvQTVhek4yc2tiMjlpT3FWeC1KQV9Oc3lxbUJmcmZwV3NIZF9HU0FkOUtmS0sxRERzUEZtWFZMWGRiZGd3N0lGRXBpeHVrMnAwMTNKQ2F4dTBGUjROMVFRZmQ3U3IyRjBmR0RmbTFFS25LMzQ2OENXRg?oc=5",
+          "published": "Thu, 31 Dec 2026 04:56:36 GMT",
+          "source": "Business Upturn",
+          "summary": "Enviro Infra Engineers secures ₹ 169.99 crore contract for sewage project Business Upturn",
+          "sector": "Water & waste infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 52.47989045833334,
+          "id": "dd8fa0b7fb2d"
+        },
+        {
+          "title": "Technocraft Ventures Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/TECHNOCRAFT_02012027121742_Intimation_of_receipt_of_Lowest_Bidder__L-1__status_from_UP_Jal_Nigam.pdf",
+          "published": "02-Jan-2027 12:19:12",
+          "source": "NSE Corporate Announcements",
+          "summary": "Technocraft Ventures Limited has informed the Exchange regarding receipt of lowest bidder (L-1) for the tender invited by Uttar Pradesh Jal Nigam for Construction and Commissioning of 100 MLD Sewage Treatment Plant in replacement of the existing 78 MLD STP at Dhandhupura, Agra |SUBJECT: Updates",
+          "sector": "Water & waste infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "62bde1beda35"
+        }
+      ]
+    },
+    {
+      "name": "Electronics & semiconductors",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 15,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "India Expands Chipmaking, AI And Electronics Manufacturing In 2026 - IndiaWest",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZllZZzJHQ3JYUndlb2dqM1I0YlRHajhOWDlJX2lGT25MWXYyVXNBTjd2R2tlbV9yaGNhTHh4eFdsLVdFLU11RDFoUGxtd2ZmeEFIZUQycVloY0dQWm5yMlQ4VkNubWxaT094X1FCLXRIcV80RnFTLVNyeVFYMjItbE4weFRWdk1td2JjUXZyLVp3dw?oc=5",
+          "published": "Fri, 01 Jan 2027 16:33:45 GMT",
+          "source": "IndiaWest",
+          "summary": "India Expands Chipmaking, AI And Electronics Manufacturing In 2026 IndiaWest",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 16.860723791666665,
+          "id": "bda6b34c5c9f"
+        },
+        {
+          "title": "Bharat Electronics stock gets interim finance chief after CFO retires - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZTJrUWZWZEttTmFCTG0yNnBZLTA2RmtDcVYzRVhXNnhzZmN4eXJvMU1ES0lRbEZ5VEpMQjZyNzV3anZxN3c0bWE3cVJ1WElDckFKS1NLbnBSYVZWNTFsVzZIcjZSWE1TZlh1LTY5T3Y2QlprMXJQYlVMa1JRb3FVZVZOMWZxdG9UYmJiOVZLWm1SSGVVUXVRZ0FkMjhpSVZnVlc1ejdXM2RBQjlVMTJ4TFJ6MlRLei1Qd0pkcVhMRGRMUnFMTDQ3ODZPSDI?oc=5",
+          "published": "Fri, 01 Jan 2027 15:52:13 GMT",
+          "source": "AD HOC NEWS",
+          "summary": "Bharat Electronics stock gets interim finance chief after CFO retires AD HOC NEWS",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 17.55294601388889,
+          "id": "3131c76ae573"
+        },
+        {
+          "title": "Ashwini Vaishnaw reveals India's 2027 tech plans: New mobile brand and semiconductor push - Zee Business",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZzJxUHV0anBtVmRfUjlSblZhVlVmQVh6Vk8wa2VHaWpOUmpNQWRSMWVfc1JibmZmSEt6R0dzMld2dlJPX3dLTFl6bTZMelF6MmtRYWdRdG9IaEVwU2F1UDlSS0pfZVQ0STJwMmRLQ0lQdkRpamo0TmVxank0VGMyLUg3MVRkdUtPanhGaVoyT3pKcmI0c0pQbDRhT0liOXdxcjJBRFBrTFdRZXRUYndRUjN6YlB6NU1uMTNSV2lncy1qMDk5UFNz?oc=5",
+          "published": "Fri, 01 Jan 2027 13:01:16 GMT",
+          "source": "Zee Business",
+          "summary": "Ashwini Vaishnaw reveals India's 2027 tech plans: New mobile brand and semiconductor push Zee Business",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 20.402112680555554,
+          "id": "53243b517ea3"
+        },
+        {
+          "title": "Top 6 Semiconductor Stocks In India To Invest In January 2027 - Samco",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
+          "published": "Fri, 01 Jan 2027 06:51:07 GMT",
+          "source": "Samco",
+          "summary": "Top 6 Semiconductor Stocks In India To Invest In January 2027 Samco",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 26.571279347222223,
+          "id": "df1e3ea143c6"
+        },
+        {
+          "title": "NITI Aayog and Tata Electronics collaborate to boost India’s electronics manufacturing - Projects Today",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNi1HMWNuakU2TC1PRjc5ZmtlQk5TN2FVbllMd3FKX3FIbGtTWnJyX3cyVExBb19id196NWxYeDlwbGlfc2NMOVBTMFI0UWY4TU5LTHZ3WjlMalhXbWt1MS1oX0wzZExpWUZobG01LTZrMVJTV1I3aExkcTJUeXVZQ2dEQlJrYzFibWQzMkt3YTlfMXNDNmdsdmNrOVFaX29MZVhFTlpiU0t1b3RWX2RJTzlzYlh1ek51bjFBdnJRNDI?oc=5",
+          "published": "Fri, 01 Jan 2027 05:56:19 GMT",
+          "source": "Projects Today",
+          "summary": "NITI Aayog and Tata Electronics collaborate to boost India’s electronics manufacturing Projects Today",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 27.484612680555554,
+          "id": "83923407d89b"
+        },
+        {
+          "title": "Ashwini Vaishnaw launches Semicon 2.0 portal, announces 12 more ECMS approvals worth Rs 7,503 crore - DD News",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemp6eHItZnpVZk9yaDByUnExTlB3WW14Qy1wVFRPVEh1WWZXQm1JV014STVFZlRZUV9xcjlDbmRxdkQtZDVsN2hwekVWMmxkY1Z0d0lpTzBtZHhNRGRoenZTX2RLWTl2djd0S0tJRi1IQzhVelZZMFdYaERpZ1JLekE1OGJmMHRCcFRkTTJ2d01zV2hDODQ1d3M2aDJhRVhIRXNLdExEQWdadU5YSHY0b3AwcnJBcjF4QzRQLWozcjY?oc=5",
+          "published": "Thu, 31 Dec 2026 17:13:23 GMT",
+          "source": "DD News",
+          "summary": "Ashwini Vaishnaw launches Semicon 2.0 portal, announces 12 more ECMS approvals worth Rs 7,503 crore DD News",
+          "sector": "Electronics & semiconductors",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 40.20016823611112,
+          "id": "2d44912d2797"
+        },
+        {
+          "title": "India-EU FTA Benefits for Electronics: Tariff Concessions and Market Access - India Briefing",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRHZKMmZlTm1oZG9XRTRPTHJ0YjZxNGtVdXQzYVdFNWVIQVdLRTJFTWpPelBYTWFwdFA2N2VEZ01yaEgyLWVaY1h0dnAwcF9ZWkQ1alQ2WnFoNlBZa2tMXzNrX3lzd2lJUkhlUDNpR25FelV2Zkx5eDJiS0VlaktoNHMyMjAzUQ?oc=5",
+          "published": "Thu, 31 Dec 2026 10:12:14 GMT",
+          "source": "India Briefing",
+          "summary": "India-EU FTA Benefits for Electronics: Tariff Concessions and Market Access India Briefing",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 47.21933490277778,
+          "id": "ac9d7d5698d5"
+        },
+        {
+          "title": "Cyient DLM CYIENTDLM Trading Window Closure Q3 FY27 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT2NkQ3FGaEZmcXdTV3JzR1NMS3BDV2FFblRSWEhRMFV0N0dHbEdQaE5oNVVDNWZKQ0JIUnAtM25FMVFBLVVTVTNhS2REQzhBVEhRYzZmaEYtU25vMm05eVpIVk5QV01DMVUxYVFfa1JQazBCdVJEWm5YOWpIRzFvZ0hVT0o4eDBJd1o3QmlGX2VCZjNUdDBkNFd5MHBaZWhXQVZQZ3luU0hqd0taZWZTY1Nn?oc=5",
+          "published": "Thu, 31 Dec 2026 07:29:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Cyient DLM CYIENTDLM Trading Window Closure Q3 FY27 Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 49.93989045833334,
+          "id": "3afde13cffa6"
+        }
+      ]
+    },
+    {
+      "name": "Industrial manufacturing",
+      "score": 8,
+      "direction": "BULLISH",
+      "score_components": {
+        "volume": 2,
+        "source_quality": 2,
+        "breadth": 1,
+        "recency": 2,
+        "momentum": 1,
+        "negative_penalty": 0
+      },
+      "evidence_count": 6,
+      "positive_count": 1,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Kia India Records Highest-Ever Wholesales At 3.30 Lakh Units In CY2026, Grows 18% - BW Auto World",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUnJZTkY4UDRobzcyc2JxelIwVVN0bndKeU1felhaS0ZPU1ZFemlEa2k3TEtjZm43b1dqVkNnZUVKLVVHd3VKV0d1RkRldUFfRV9iS3pTd005Vi00MVduYVBYaVpweEJHVUdZTjhjXzZPWkxfX3M1SGU5OXRxZ20ySlVLR2ZtTGpuZDdBUHRXR0VBVDRUaWMxQ1JxeVA0UGMyZmppMEZOT2hvUXJIYllza3dkbEY0bnEyRUE?oc=5",
+          "published": "Fri, 01 Jan 2027 08:35:35 GMT",
+          "source": "BW Auto World",
+          "summary": "Kia India Records Highest-Ever Wholesales At 3.30 Lakh Units In CY2026, Grows 18% BW Auto World",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 24.83016823611111,
+          "id": "b91e12f42d3a"
+        },
+        {
+          "title": "BGauss Crosses 1 Lakh Customer Milestone As India’s Electric Two-Wheeler Market Expands - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTHhwT2tGU2JFOGI4eTR4bWt2MTNiX2RRTlZZNkVBYXAwNXB1eVgtODRQZU5DanNlaTZKaHYyWUIxVTdXNkFldTFoYTkyTXQ3cG8tT3pXSE5NTl9PZV91N0QxUGFuYWU5SWU0blowcWQ3aldldWRLcngzc0tESlAyODVkU2JmX0RBUzNMRjhPenpWS3lER1dZcjVpQTlhQnBiOTY0LWM5TFRqX3hSNktDcXRXcTFub1VCR09nZkwzcDRzSUZGdnB6UjBKRGlGQnhzaktJWkY3Tk9CeGvSAeIBQVVfeXFMTm9KWG85NjZYaEdzZGk2blZCZ09mZzAyd1pnbnNwbjZNM1RucXF0ZE9hWHpIcDN5TkQydExWWmMzRWVxVWdKZ3llazZ6TVlGZk44VTZGTE04akM2VjBfWVkzTVBjLXJqQ0ZvWWFYeG5FLTJfTFlhXzlrd2gtV3BLUzBhYmk3Y3d0Sm9vTk1TVmwzc1NPdmJsRm5KZXMzYXpITUlFZWoyWUZZMDJlSEpnV1g1aklfWTFXcUJvaHZFR21TUlVpYVRqM0RjSHZqMzI1ZmZ6NngyYVRISjhWWkV4SDdKUQ?oc=5",
+          "published": "Thu, 31 Dec 2026 20:16:39 GMT",
+          "source": "The Financial Express",
+          "summary": "BGauss Crosses 1 Lakh Customer Milestone As India’s Electric Two-Wheeler Market Expands The Financial Express",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 37.14572379166667,
+          "id": "e873826df26a"
+        },
+        {
+          "title": "India and Slovakia review progress in implementing Comprehensive Partnership - IANS LIVE",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRWRjR2ZWNHcwVTlFTzRaZ3hRNWN0SXRwUDkyazZxMWFyMmg4SFd3VmFndTBjTHYxR2x1SjY5X05DQ2syRU9BVjZHb2hMejVZSURIXzBMT2EyTnZja1VjekJMY0xwbVhLa1FiYXQzVXkyclNvR3RRZ3VKbHIwemdzMUtXX1ZUT2hqc3hWcmsyOThBVWtMRnZDWllBdXV5YXdERHg3TnhfQUxMU1dTa1N5ZE1B?oc=5",
+          "published": "Thu, 31 Dec 2026 13:26:00 GMT",
+          "source": "IANS LIVE",
+          "summary": "India and Slovakia review progress in implementing Comprehensive Partnership IANS LIVE",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 43.989890458333335,
+          "id": "d1aabc7beb53"
+        },
+        {
+          "title": "Aimtron Electronics secures orders worth Rs 68 crore - Manufacturing Today India",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2RUNkR2lVa0RmZzJPU3VTN01fbU4wQTVBT3Vpa2tzV1d6dHI0TDdYSkZ0LTJwZmFMNGRfVVBxTlYwb1czdFVqVHhjSm5nRVh3R25NNlN1ZmVkeTZaN1dlZmo5dHhjcHJVOUM1QmVsQ0lVX3JzUXhXNE5GUG95T28?oc=5",
+          "published": "Thu, 31 Dec 2026 11:01:16 GMT",
+          "source": "Manufacturing Today India",
+          "summary": "Aimtron Electronics secures orders worth Rs 68 crore Manufacturing Today India",
+          "sector": "Industrial manufacturing",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 46.40211268055556,
+          "id": "4b0dee721340"
+        },
+        {
+          "title": "Craftsman Automation Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/CRAFTSMAN_02012027131004_Craftsman_Cyber_Security_Disclosure_02012027_signed.pdf",
+          "published": "02-Jan-2027 13:15:28",
+          "source": "NSE Corporate Announcements",
+          "summary": "Craftsman Automation Limited has informed the Exchange about Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations andDisclosure Requirements) Regulations, 2015 (\"SEBI LODR Regulations\"), we wish to inform youthat Craftsman Automation Limited (\"the Company\") and DR Axion India Limited, its wholly owned subsidiary, have experienced a cyber security incident involving a ransomware attack impacting certain information technology systems of the Company and its subsidiary. |SUBJECT: General Updates",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "466bbef93584"
+        },
+        {
+          "title": "Craftsman Automation Ltd (543276)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/046a6838-8515-432d-8835-f917da1faafb.pdf",
+          "published": "02-Jan-2027 13:15:19",
+          "source": "BSE Corporate Announcements",
+          "summary": "Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we wish to inform you that Craftsman Automation Limited (\"the Company\") and DR Axion India Limited, its Wholly Owned Subsidiary, have experienced a Cyber Security incident involving a ransomware attack impacting certain Information Technology systems of the Company and its subsidiary.",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "bfc6b61320f5"
+        }
+      ]
+    },
+    {
+      "name": "Power-grid equipment & capital goods",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 2,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "B&B Triplewall Containers Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/BBTCL_02012027131734_TransmissionOfShares.pdf",
+          "published": "02-Jan-2027 13:18:10",
+          "source": "NSE Corporate Announcements",
+          "summary": "B&B Triplewall Containers Limited has informed the Exchange about General Updates under SEBI (LODR), 2015 for the transmission of the shares of Late Mr. Mohanlal Agarwalla (Promoter Group) to his legal heir Mrs. Vidya Devi Agarwalla (Promoter Group). |SUBJECT: General Updates",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "35ea7ec0937f"
+        },
+        {
+          "title": "B&B Triplewall Containers Ltd (543668)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ca9827dc-267b-49d7-991a-0c86c6104fae.pdf",
+          "published": "02-Jan-2027 12:57:46",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation under SEBI (LODR), 2015 for the transmission of the shares of Late Mr. Mohanlal Agarwalla (Promoter Group) to his legal heir Mrs. Vidya Devi Agarwalla (Promoter Group)",
+          "sector": "Power-grid equipment & capital goods",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f9113b085098"
+        }
+      ]
+    },
+    {
+      "name": "Healthcare & pharmaceuticals",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Wardwizard Healthcare Ltd (512063)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/aa81db3b-2ae7-410b-9af2-e5669d7ca1bb.pdf",
+          "published": "02-Jan-2027 14:37:00",
+          "source": "BSE Corporate Announcements",
+          "summary": "Certificate under Reg 74(5) of SEBI D&P Regulation 2018 for the Quarter ended 31st December 2026 for your kind persual",
+          "sector": "Healthcare & pharmaceuticals",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "85ec320923d0"
+        }
+      ]
+    },
+    {
+      "name": "Data centres & digital infrastructure",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "score_components": {
+        "volume": 0,
+        "source_quality": 0,
+        "breadth": 0,
+        "recency": 0,
+        "momentum": 0,
+        "negative_penalty": 0
+      },
+      "evidence_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "evidence": [
+        {
+          "title": "Blue Cloud Softech Solutions Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/BLUECLOUD_02012027090940_Final_voting.pdf",
+          "published": "02-Jan-2027 09:09:50",
+          "source": "NSE Corporate Announcements",
+          "summary": "Blue Cloud Softech Solutions Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
+          "sector": "Data centres & digital infrastructure",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "a22e9e0a42c7"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "IRCON",
+      "company": "IRCON International Ltd.",
+      "industry": "Construction",
+      "sector": "Railways & transport infrastructure",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "HIGH",
+      "total_score": 31,
+      "sector_score": 21,
+      "catalyst_score": 13,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "ircon international",
+      "catalyst": {
+        "title": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak - IndiaIPO",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVGhKNGhDaXkyRENKbEJmcS13MHZWckIxWFpTdkp5ODY1bFYwRVZNOEhPTUo0UTV6bXhOczltM2dKcWtUSG93T0xYOTI1YzJqbHhGc3BibUtJQm5oLTVEYm5lY3VWZDMzNm5XdEJ3al9KVjhBVTZfWlpjYjZMbVNONWMzU21lWW1mRWNGekYzS0toNHRHYTFTTm0wWnhsaVdsbi1wYW9lVmp2N1piTER3emkwSGt5Z0M5dkJUSTZVTk82dWJCRlB2VHVUOVpta3F6Y25fTzMzelYyZw?oc=5",
+        "published": "Fri, 01 Jan 2027 18:35:25 GMT",
+        "source": "IndiaIPO",
+        "summary": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak IndiaIPO",
+        "sector": "Railways & transport infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 14.832946013888888,
+        "id": "acced5596ead"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYl9FOUJOclMzN3lWZm9YWFExN1FHQ0g5TlpPWlhkZnJWaDVOU1ZPbEZEUjZSVFBSeVV5eWhpY0x4cVJQY211WVYyYkVkY3BZYkt4aWdKMUFpMWEySEhGS3Bwc0dNbEtlUW5pMjJWTGdwSEREZ29MT3lkYmxEYW01LVZNcnpjd0RKSzRzRFpFeVdzOUtVMWpmMzc1dWREM0xFeEF5ZjZwWmRDUVpzbS1FTEJhbTRfaG5WbU8zZzBXZDJZeWNZVWoweVhKR182TU03eFZuZXdBV2dvMlFSTEczRE5MLUVBd05IOTdVd0pyd0x3X0VMQXl1MnEzbTJRN1V5QTVmVDhrdWVmU3fSAZACQVVfeXFMT1F2LWxnbERFQVJUQWNUeVNlT1cxM3NkRkduOUdwQ25yQlBNbnNZR2lUZDVFbi01TjVHajJjYjYwUHo5dkFjVXQyVmNNZGlkTlYyS1Q4cFdmVkVpOFBBOEtJaGRzM3pRWEhkTUlLYW9kQ2pHQjZtYUFmVDFTaUtkT3A2SEd3UGlJRkVyb2I1MTktVDJyVnNncjhzT2xPUXM0elB2dXhwLVpWUE9MeXBTWUx6ZTJIcUFQRi02UkczNlo4OWNxT2hhV0k2eFNLM0RSTHlla1AwSW5jVjg2TmZmUHhpTWZaaDhyS0REYU1jMFZ5ZlM4X3RpVFZZLUNZMnpsZ0N1TzJVM1dnYVRhQ19ubTk?oc=5",
+          "published": "Fri, 01 Jan 2027 13:58:37 GMT",
+          "source": "Livemint",
+          "summary": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak Livemint",
+          "sector": "Railways & transport infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 19.446279347222223,
+          "id": "de787e369cac"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "IEX",
+      "company": "Indian Energy Exchange Ltd.",
+      "industry": "Financial Services",
+      "sector": "Renewable energy & storage",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 27,
+      "sector_score": 20,
+      "catalyst_score": 10,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "indian energy",
+      "catalyst": {
+        "title": "Indian energy storage company orders 1.1 GWh of LFP battery cells - ESS News",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT1luWVlCTmpzaVJncjB5djdMNGxqT0lpZEJPZ2w4VGhGZGR6UWNyaVNiNGhnMEtUamJuX0liYnhOZ0xQa3VRa3NsV1ZjZkZMbkE2UGwwSkEybnRSNFlYSjhiSFJiUGFSSWZFOENVU0VPSGNsTnEzY1lfc0NGX2tXYUxEMlVka3B3TzRmdUdlTlpFUTZpZGotcWNEaWhCc19aNXRLUw?oc=5",
+        "published": "Thu, 31 Dec 2026 10:57:04 GMT",
+        "source": "ESS News",
+        "summary": "Indian energy storage company orders 1.1 GWh of LFP battery cells ESS News",
+        "sector": "Renewable energy & storage",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 46.47211268055556,
+        "id": "03966a66bed5"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "company": "Engineers India Ltd.",
+      "industry": "Construction",
+      "sector": "Water & waste infrastructure",
+      "beneficiary_type": "DIRECT",
+      "linkage": null,
+      "status": "WATCHLIST",
+      "confidence": "LOW",
+      "total_score": 17,
+      "sector_score": 11,
+      "catalyst_score": 9,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "engineers",
+      "catalyst": {
+        "title": "Enviro Infra Engineers secures ₹ 169.99 crore contract for sewage project - Business Upturn",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcENDS3VUWUhRN3FLVFY1b2hISFBEX1JKQTVVeVRieldHWnpEeVpYTlA5THdHM1BKLWh4SDVnSVBvQTVhek4yc2tiMjlpT3FWeC1KQV9Oc3lxbUJmcmZwV3NIZF9HU0FkOUtmS0sxRERzUEZtWFZMWGRiZGd3N0lGRXBpeHVrMnAwMTNKQ2F4dTBGUjROMVFRZmQ3U3IyRjBmR0RmbTFFS25LMzQ2OENXRg?oc=5",
+        "published": "Thu, 31 Dec 2026 04:56:36 GMT",
+        "source": "Business Upturn",
+        "summary": "Enviro Infra Engineers secures ₹ 169.99 crore contract for sewage project Business Upturn",
+        "sector": "Water & waste infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 52.47989045833334,
+        "id": "dd8fa0b7fb2d"
+      },
+      "corroborating_evidence": [],
+      "negative_evidence": [],
+      "financials": {},
+      "risks": [
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": true
+    },
+    {
+      "symbol": "WABAG",
+      "company": "VA Tech Wabag Ltd.",
+      "industry": "water-treatment EPC and operations",
+      "sector": "Water & waste infrastructure",
+      "beneficiary_type": "ADJACENT",
+      "status": "WATCHLIST",
+      "confidence": "MEDIUM",
+      "total_score": 17,
+      "sector_score": 11,
+      "catalyst_score": 9,
+      "financial_score": 0,
+      "risk_penalty": -3,
+      "matched_alias": "sector: sewage project",
+      "catalyst": {
+        "title": "Enviro Infra Engineers secures ₹ 169.99 crore contract for sewage project - Business Upturn",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcENDS3VUWUhRN3FLVFY1b2hISFBEX1JKQTVVeVRieldHWnpEeVpYTlA5THdHM1BKLWh4SDVnSVBvQTVhek4yc2tiMjlpT3FWeC1KQV9Oc3lxbUJmcmZwV3NIZF9HU0FkOUtmS0sxRERzUEZtWFZMWGRiZGd3N0lGRXBpeHVrMnAwMTNKQ2F4dTBGUjROMVFRZmQ3U3IyRjBmR0RmbTFFS25LMzQ2OENXRg?oc=5",
+        "published": "Thu, 31 Dec 2026 04:56:36 GMT",
+        "source": "Business Upturn",
+        "summary": "Enviro Infra Engineers secures ₹ 169.99 crore contract for sewage project Business Upturn",
+        "sector": "Water & waste infrastructure",
+        "polarity": "positive",
+        "source_weight": 2,
+        "age_hours": 52.47989045833334,
+        "id": "dd8fa0b7fb2d"
+      },
+      "corroborating_evidence": [
+        {
+          "title": "Technocraft Ventures Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/TECHNOCRAFT_02012027121742_Intimation_of_receipt_of_Lowest_Bidder__L-1__status_from_UP_Jal_Nigam.pdf",
+          "published": "02-Jan-2027 12:19:12",
+          "source": "NSE Corporate Announcements",
+          "summary": "Technocraft Ventures Limited has informed the Exchange regarding receipt of lowest bidder (L-1) for the tender invited by Uttar Pradesh Jal Nigam for Construction and Commissioning of 100 MLD Sewage Treatment Plant in replacement of the existing 78 MLD STP at Dhandhupura, Agra |SUBJECT: Updates",
+          "sector": "Water & waste infrastructure",
+          "polarity": "positive",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "62bde1beda35"
+        }
+      ],
+      "negative_evidence": [],
+      "financials": {},
+      "linkage": {
+        "trigger": "sector: sewage project",
+        "role": "water-treatment EPC and operations",
+        "relationship": "Municipal and industrial water capex creates EPC and O&M tender opportunities.",
+        "evidence_title": "VA Tech Wabag annual reports",
+        "evidence_url": "https://www.wabag.com/investors/annual-reports/",
+        "revenue_exposure": "order-specific; government/customer concentration should be verified in the latest report",
+        "mapping_confidence": 3
+      },
+      "risks": [
+        "Second-order hypothesis: the prime/sector catalyst does not prove an order for this supplier. Verify a new filing and quantify revenue exposure.",
+        "This curated supplier is outside the current Nifty Smallcap 250 universe; verify current market-cap and liquidity eligibility.",
+        "Insufficient financial history; verify annual reports manually.",
+        "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while.",
+        "Promoter pledge, auditor qualifications and related-party transactions still require primary-document verification."
+      ],
+      "universe_member": false
+    }
+  ],
+  "near_misses": [
+    {
+      "symbol": "SIGNATURE",
+      "company": "Signatureglobal (India) Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Grover Jewells Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/GROVER_02012027142432_OCREDITmerged.pdf",
+          "published": "02-Jan-2027 14:24:59",
+          "source": "NSE Corporate Announcements",
+          "summary": "Grover Jewells Limited has informed the Exchange about the participation at IIJS Bharat Signature, 2027 |SUBJECT: General Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "c243626ca29f"
+        },
+        {
+          "title": "Grover Jewells Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/GROVER_02012027140911_camumbai.pdf",
+          "published": "02-Jan-2027 14:09:29",
+          "source": "NSE Corporate Announcements",
+          "summary": "Grover Jewells Limited has informed the Exchange about the participation at IIJS Bharat Signature, 2027. |SUBJECT: General Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "22684185e2c3"
+        }
+      ]
+    },
+    {
+      "symbol": "CUPID",
+      "company": "Cupid Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Cupid Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/CUPID_02012027134418_Outcome_of_BM_02012027.pdf",
+          "published": "02-Jan-2027 13:44:28",
+          "source": "NSE Corporate Announcements",
+          "summary": "Cupid Limited has informed the Exchange regarding Outcome of Board Meeting held on January 02, 2027. |SUBJECT: Outcome of Board Meeting",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "c8e7f3fee3f8"
+        },
+        {
+          "title": "Cupid Ltd (530843)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/69f2eb44-75de-4270-80fc-2421f649012e.pdf",
+          "published": "02-Jan-2027 13:46:50",
+          "source": "BSE Corporate Announcements",
+          "summary": "Outcome of Board Meeting held on January 02, 2027",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "74dc8937fd42"
+        }
+      ]
+    },
+    {
+      "symbol": "ANGELONE",
+      "company": "Angel One Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Angel One Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_18748_WebXMLFile_20270102_133757204.xml",
+          "published": "02-Jan-2027 13:37:58",
+          "source": "NSE Corporate Announcements",
+          "summary": "ANGEL ONE LIMITED has informed the Exchange about Options to purchase securities ESOPS (Sub-para 10-Para B) |SUBJECT: Options to purchase securities ESOPS (Sub-para 10-Para B)",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "f96a81517d55"
+        },
+        {
+          "title": "Angel One Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_02012027133311_January022027_Intimation_of_grants.pdf",
+          "published": "02-Jan-2027 13:34:31",
+          "source": "NSE Corporate Announcements",
+          "summary": "Angel One Limited has informed the Exchange regarding Grant of 29828 Options. |SUBJECT: ESOP/ESOS/ESPS",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "72708c031aad"
+        },
+        {
+          "title": "Angel One Ltd (543235)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9dc58453-b411-4346-9fd5-975436f9b508.pdf",
+          "published": "02-Jan-2027 13:29:28",
+          "source": "BSE Corporate Announcements",
+          "summary": "Intimation of Grants of Options under Angel Broking Employee Long Term Incentive Plan 2021.",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "fbcf3e962bb6"
+        }
+      ]
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "company": "Karur Vysya Bank Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Karur Vysya Bank Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_02012027131607_Intimation_DSC.pdf",
+          "published": "02-Jan-2027 13:22:40",
+          "source": "NSE Corporate Announcements",
+          "summary": "Karur Vysya Bank Limited has informed the Exchange regarding 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Opening of New Branch'. |SUBJECT: Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "afcc4f63be03"
+        },
+        {
+          "title": "Karur Vysya Bank Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_02012027120640_Intimation_NSE_BSE_DSC.pdf",
+          "published": "02-Jan-2027 12:07:53",
+          "source": "NSE Corporate Announcements",
+          "summary": "Karur Vysya Bank Limited has informed the Exchange about Certificate under SEBI (Depositories and Participants) Regulations, 2018 |SUBJECT: Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "6c8b9cffb1fe"
+        },
+        {
+          "title": "Karur Vysya Bank Ltd (590003)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/93C9B033-B5C7-431B-9AA2-83EA1B8D28DE-135327.pdf",
+          "published": "02-Jan-2027 13:53:34",
+          "source": "BSE Corporate Announcements",
+          "summary": "Karur Vysya Bank Ltd has informed BSE regarding \"Opening of New Branch\".",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "79e1569048ca"
+        }
+      ]
+    },
+    {
+      "symbol": "CRAFTSMAN",
+      "company": "Craftsman Automation Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Craftsman Automation Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/CRAFTSMAN_02012027131004_Craftsman_Cyber_Security_Disclosure_02012027_signed.pdf",
+          "published": "02-Jan-2027 13:15:28",
+          "source": "NSE Corporate Announcements",
+          "summary": "Craftsman Automation Limited has informed the Exchange about Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations andDisclosure Requirements) Regulations, 2015 (\"SEBI LODR Regulations\"), we wish to inform youthat Craftsman Automation Limited (\"the Company\") and DR Axion India Limited, its wholly owned subsidiary, have experienced a cyber security incident involving a ransomware attack impacting certain information technology systems of the Company and its subsidiary. |SUBJECT: General Updates",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "466bbef93584"
+        },
+        {
+          "title": "Craftsman Automation Ltd (543276)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/046a6838-8515-432d-8835-f917da1faafb.pdf",
+          "published": "02-Jan-2027 13:15:19",
+          "source": "BSE Corporate Announcements",
+          "summary": "Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we wish to inform you that Craftsman Automation Limited (\"the Company\") and DR Axion India Limited, its Wholly Owned Subsidiary, have experienced a Cyber Security incident involving a ransomware attack impacting certain Information Technology systems of the Company and its subsidiary.",
+          "sector": "Industrial manufacturing",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "bfc6b61320f5"
+        }
+      ]
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "company": "Anand Rathi Wealth Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Anand Rathi Wealth Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_19810_WebXMLFile_20270102_124437216.xml",
+          "published": "02-Jan-2027 12:44:38",
+          "source": "NSE Corporate Announcements",
+          "summary": "ANAND RATHI WEALTH LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "a0b747fd8153"
+        }
+      ]
+    },
+    {
+      "symbol": "GPIL",
+      "company": "Godawari Power & Ispat Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Godawari Power And Ispat limited",
+          "url": "https://nsearchives.nseindia.in/corporate/GPIL_02012027122709_GPILNSEBSEJPL02012027.pdf",
+          "published": "02-Jan-2027 12:33:09",
+          "source": "NSE Corporate Announcements",
+          "summary": "Godawari Power And Ispat limited has informed the Exchange regarding 'Updates on Disposal of Stake in Jammu Pigments Limited, An Associate Company'. |SUBJECT: Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "460aeb65d658"
+        }
+      ]
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "company": "Deepak Nitrite Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Deepak Nitrite Limited",
+          "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_02012027122749_NSE-DNL-Change_name_WOS.pdf",
+          "published": "02-Jan-2027 12:28:14",
+          "source": "NSE Corporate Announcements",
+          "summary": "Deepak Nitrite Limited has informed the Exchange about General Updates - Change of Name of Wholly owned subsidiary of the Company |SUBJECT: General Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "29f369805bd4"
+        }
+      ]
+    },
+    {
+      "symbol": "UCOBANK",
+      "company": "UCO Bank",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "UCO Bank",
+          "url": "https://nsearchives.nseindia.in/corporate/UCOBANK_02012027114213_NSEBSEPROV31122026.pdf",
+          "published": "02-Jan-2027 11:51:02",
+          "source": "NSE Corporate Announcements",
+          "summary": "UCO Bank has informed the Exchange regarding 'Provisional Business Updates - 31.12.2026'. |SUBJECT: Updates",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "34575a2beaa3"
+        }
+      ]
+    },
+    {
+      "symbol": "INDIACEM",
+      "company": "India Cements Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Groww Mutual Fund - Groww Nifty Cements ETF",
+          "url": "",
+          "published": "02-Jan-2027 07:00:00",
+          "source": "NSE Corporate Announcements",
+          "summary": "Groww Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Groww Mutual Fund - Groww Nifty Cements ETF as on January 01, 2027 is Rs. 13.131. |SUBJECT: Declaration of NAV",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 999.0,
+          "id": "e1e2dde3572c"
+        }
+      ]
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "company": "Manappuram Finance Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Manappuram Finance Ltd (531213)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "0a560301886c"
+        },
+        {
+          "title": "Manappuram Finance Ltd (978060)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "383a6488934b"
+        },
+        {
+          "title": "Manappuram Finance Ltd (978059)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "2f5c15cb7a34"
+        },
+        {
+          "title": "Manappuram Finance Ltd (977762)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "62842616291a"
+        },
+        {
+          "title": "Manappuram Finance Ltd (977728)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e12b8a35554b"
+        },
+        {
+          "title": "Manappuram Finance Ltd (977421)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "7778118372e3"
+        },
+        {
+          "title": "Manappuram Finance Ltd (977377)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "0e9d6abde75e"
+        },
+        {
+          "title": "Manappuram Finance Ltd (975919)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ab101bf439d4"
+        },
+        {
+          "title": "Manappuram Finance Ltd (975573)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "efc356a6cb6a"
+        },
+        {
+          "title": "Manappuram Finance Ltd (974661)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a3dbba86bde9"
+        },
+        {
+          "title": "Manappuram Finance Ltd (960436)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "abab8fdf3651"
+        },
+        {
+          "title": "Manappuram Finance Ltd (959735)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a44c229c15c8"
+        },
+        {
+          "title": "Manappuram Finance Ltd (936492)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e40c143d2dd4"
+        },
+        {
+          "title": "Manappuram Finance Ltd (733184)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "f8cb72e48b1a"
+        },
+        {
+          "title": "Manappuram Finance Ltd (733176)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "c688b085c2c1"
+        },
+        {
+          "title": "Manappuram Finance Ltd (733161)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e3a22946b8c4"
+        },
+        {
+          "title": "Manappuram Finance Ltd (733148)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "84f2f722b0cf"
+        },
+        {
+          "title": "Manappuram Finance Ltd (733134)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "0663bd0f48ee"
+        },
+        {
+          "title": "Manappuram Finance Ltd (733125)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "d75d2520975b"
+        },
+        {
+          "title": "Manappuram Finance Ltd (733109)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ef1673a665c5"
+        },
+        {
+          "title": "Manappuram Finance Ltd (733075)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "8d1a5329dbd6"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732979)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "e75022830f8d"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732977)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a705c225def8"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732962)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a158e7eac626"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732920)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a8df55f90554"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732919)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a71e091eeeed"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732914)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "5de4eb08e6df"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732836)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "dff43a9627e5"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732835)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "50d669d17117"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732630)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "76104b2b00da"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732615)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "d3f5e393a9ef"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732606)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a388d23dff2e"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732595)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "1fb1e66411b8"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732584)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "85f98b7c157d"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732556)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b66303398110"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732516)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "bf080f881748"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732506)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "894a16e66c1c"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732467)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "df224df62aa7"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732322)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "341c5c2ce8c8"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732320)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "6bf8b80f4869"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732300)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "56396cf1c820"
+        },
+        {
+          "title": "Manappuram Finance Ltd (732041)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "4e8e4866a779"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731950)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "715f6344ebcf"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731948)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "77af06d581f4"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731903)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a697a3ff60a7"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731871)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "6228b62e9f4a"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731856)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "59f85ab73ec4"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731800)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "597c3ba15994"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731790)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ebdba9215489"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731738)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "b8de14da5016"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731683)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "89e412ecf55f"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731369)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ad1f55b324c8"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731348)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "99838a825c13"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731295)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ee3c744a8b44"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731233)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "ee4966a75f68"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731231)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:53",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "291ffe9fd7c9"
+        },
+        {
+          "title": "Manappuram Finance Ltd (731103)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "30205a83e508"
+        },
+        {
+          "title": "Manappuram Finance Ltd (730766)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "86a20231c53d"
+        },
+        {
+          "title": "Manappuram Finance Ltd (730696)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a4d30ee3a0e1"
+        },
+        {
+          "title": "Manappuram Finance Ltd (730695)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "3cde9fe2f11d"
+        },
+        {
+          "title": "Manappuram Finance Ltd (730662)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "a98d3b8ce5f5"
+        },
+        {
+          "title": "Manappuram Finance Ltd (730587)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "4a408a4c4dcd"
+        },
+        {
+          "title": "Manappuram Finance Ltd (730547)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "2350ea4bd033"
+        },
+        {
+          "title": "Manappuram Finance Ltd (730514)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "6f23960f0690"
+        },
+        {
+          "title": "Manappuram Finance Ltd (730478)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "41f86326afc0"
+        },
+        {
+          "title": "Manappuram Finance Ltd (730043)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "7fb70e4df5bb"
+        },
+        {
+          "title": "Manappuram Finance Ltd (729894)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "51e207e30465"
+        },
+        {
+          "title": "Manappuram Finance Ltd (729470)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "6d8cbb12b787"
+        },
+        {
+          "title": "Manappuram Finance Ltd (729273)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ca89a65-2e18-4bc7-af2a-359a5fc54413.pdf",
+          "published": "02-Jan-2027 14:50:52",
+          "source": "BSE Corporate Announcements",
+          "summary": "Please find attached",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "16985079b39e"
+        }
+      ]
+    },
+    {
+      "symbol": "APTUS",
+      "company": "Aptus Value Housing Finance India Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Aptus Value Housing Finance India Ltd (976591)",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d7abedc8-5753-4821-93af-8c352f9efde0.pdf",
+          "published": "02-Jan-2027 14:04:50",
+          "source": "BSE Corporate Announcements",
+          "summary": "intimation of Interest payment",
+          "sector": "",
+          "polarity": "neutral",
+          "source_weight": 5,
+          "age_hours": 999.0,
+          "id": "fa31bfde6e0c"
+        }
+      ]
+    },
+    {
+      "symbol": "CYIENT",
+      "company": "Cyient Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Cyient DLM CYIENTDLM Trading Window Closure Q3 FY27 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT2NkQ3FGaEZmcXdTV3JzR1NMS3BDV2FFblRSWEhRMFV0N0dHbEdQaE5oNVVDNWZKQ0JIUnAtM25FMVFBLVVTVTNhS2REQzhBVEhRYzZmaEYtU25vMm05eVpIVk5QV01DMVUxYVFfa1JQazBCdVJEWm5YOWpIRzFvZ0hVT0o4eDBJd1o3QmlGX2VCZjNUdDBkNFd5MHBaZWhXQVZQZ3luU0hqd0taZWZTY1Nn?oc=5",
+          "published": "Thu, 31 Dec 2026 07:29:00 GMT",
+          "source": "Kalkine India",
+          "summary": "Cyient DLM CYIENTDLM Trading Window Closure Q3 FY27 Kalkine India",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 49.93989045833334,
+          "id": "3afde13cffa6"
+        }
+      ]
+    },
+    {
+      "symbol": "URBANCO",
+      "company": "Urban Company Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "India expands Electronics Component Manufacturing Scheme - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Fd1hUU0tKREpmNlhteVdncnhCUlVJc2RhcEQ1V0hkSHluTDhiV3BZVm4weDRnVmg0NkpZaHduTWFHMVRFZ0gtRF9jTGQxeTJwZXlUaFF0VGphWlY1Y3RLUXo3LTZNaS1HdU11UEpSX3d1bzJUNnBUSmJ3?oc=5",
+          "published": "Wed, 30 Dec 2026 12:46:17 GMT",
+          "source": "Urban Acres",
+          "summary": "India expands Electronics Component Manufacturing Scheme Urban Acres",
+          "sector": "Electronics & semiconductors",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 68.65183490277778,
+          "id": "3f8f4e1ae8f0"
+        },
+        {
+          "title": "Mumbai Battery Storage Highlights India’s EV Gap - Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxX2NYQTNwZzF1UV9uTEZUN0p1UU5LNHcxRWxVUmF6clgwRmZrb3E1TjExcmpRU1lmemlQUEVzV3dNN3JRbkRHOUZTSy1rU0E3MXZuSUVoZGI4X01vU3dxcEdIcFRNamhQN1JLcEs4cHNWdjJPREZvRA?oc=5",
+          "published": "Thu, 31 Dec 2026 12:02:58 GMT",
+          "source": "Urban Acres",
+          "summary": "Mumbai Battery Storage Highlights India’s EV Gap Urban Acres",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 45.373779347222225,
+          "id": "ba38a35b79bd"
+        }
+      ]
+    },
+    {
+      "symbol": "JMFINANCIL",
+      "company": "JM Financial Ltd.",
+      "reason": "Company matched, but the evidence did not contain a positive or negative catalyst phrase",
+      "evidence": [
+        {
+          "title": "Solar cell prices may remain under pressure over next six months: JM Financial - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOal9UQWtaV3hBUzRfQ3VySlRtb2FDQXBZUkQydzI5SnhjM0NXZ2J5UVNoSTdLWWxPMjg5MHg2UHBlS1JlTklDWWF3M1BYWW9IZ0s1ekdsN1dNTTRadVdTVWFBa0xkMVFlSXp3VF9qYkFReWxRa2ZicWdVMl9oaDgyTHBDMVBURHZQRTVudmZaeElDNy04ajEwOE54aDJaZzdRb0dqbmx2cXRiSlpjaWlpZFFIZ0VSaU4xVXVRM040MTZ1UGdUMmRRYWhPa1BEbjE4ZG16NWFFS3M0d1VvWF9qclNhVXdoRHhkUXdESUsxeTJXT2NwLWFoT0libko4VjlheWJnOHlCSXlhN1FBQ2RtV0tOOW3SAZoCQVVfeXFMTld5N1Z5NXFPWFBiZ1IxRkpmbDJ5SDlXUU1raUMzbVRKS0c1TzJMZzRRYkRmN1hjM05uT2xTaVpqcF9QLXN4SGd4QmZST3JOd0xyb1VMandHSjY1c1BteS1SS3IySV9LendHMXdObUU4YWZRYVFyX1lnYk5ZSWR1S0ZGWDNmbTJtbllJd3JubldYdGtaczhvZ3M3aklmR2ZpaXB2VjRvZkdXZ0N5ZkxoRlFrUnZiRmtJYWxuNTJ2anlRblkyYXh2UmZKZmdfVmpYM2kycmhBMzdrck5iU2xxOURldnVZUjZnLTRScnQydThSdTZfbTBjd1k2c0lMRjB2NWdQZkh1cENPdmFsWTB1WmFxc0RJUnVZTjZB?oc=5",
+          "published": "Wed, 30 Dec 2026 10:10:48 GMT",
+          "source": "CNBC TV18",
+          "summary": "Solar cell prices may remain under pressure over next six months: JM Financial CNBC TV18",
+          "sector": "Renewable energy & storage",
+          "polarity": "neutral",
+          "source_weight": 2,
+          "age_hours": 71.24322379166667,
+          "id": "618638571e2d"
+        }
+      ]
+    }
+  ]
+}

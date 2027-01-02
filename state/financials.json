@@ -341,7 +341,7 @@
     ]
   },
   "WABAG": {
-    "fetched_at": "2027-01-01T09:59:18.354255+00:00",
+    "fetched_at": "2027-01-02T09:25:44.826107+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
@@ -489,7 +489,7 @@
     ]
   },
   "ENGINERSIN": {
-    "fetched_at": "2027-01-01T09:59:11.309777+00:00",
+    "fetched_at": "2027-01-02T09:25:41.964571+00:00",
     "data": {},
     "warnings": [
       "Financial retrieval failed: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
